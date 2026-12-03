@@ -1,0 +1,3838 @@
+{
+  "huggingface_diffusers/0": {
+    "file": "examples/dreambooth/train_dreambooth_lora.py",
+    "site": 648,
+    "next_line": 653,
+    "body": "vae.requires_grad_(False)",
+    "indent": 4
+  },
+  "huggingface_diffusers/2": {
+    "file": "examples/dreambooth/train_dreambooth_lora.py",
+    "site": 938,
+    "next_line": 939,
+    "body": "pipeline.set_progress_bar_config(disable=True)",
+    "indent": 8
+  },
+  "huggingface_diffusers/6": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 291,
+    "next_line": 292,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/8": {
+    "file": "examples/text_to_image/train_text_to_image_lora.py",
+    "site": 427,
+    "next_line": 428,
+    "body": "vae.to(accelerator.device, dtype=weight_dtype)",
+    "indent": 4
+  },
+  "huggingface_diffusers/9": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/10": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion.py",
+    "site": 277,
+    "next_line": 279,
+    "body": "assert image.shape == (1, 64, 64, 3)",
+    "indent": 8
+  },
+  "huggingface_diffusers/12": {
+    "file": "examples/text_to_image/train_text_to_image_lora.py",
+    "site": 428,
+    "next_line": 429,
+    "body": "text_encoder.to(accelerator.device, dtype=weight_dtype)",
+    "indent": 4
+  },
+  "huggingface_diffusers/13": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/15": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 339,
+    "next_line": 340,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/16": {
+    "file": "tests/test_scheduler.py",
+    "site": 925,
+    "next_line": 927,
+    "body": "assert torch.sum(torch.abs(output - new_output)) < 1e-5, \"Scheduler outputs are not identical\"",
+    "indent": 12
+  },
+  "huggingface_diffusers/19": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_img2img.py",
+    "site": 194,
+    "next_line": 195,
+    "body": "inputs[\"prompt\"] = [inputs[\"prompt\"]] * batch_size",
+    "indent": 8
+  },
+  "huggingface_diffusers/20": {
+    "file": "examples/unconditional_image_generation/train_unconditional.py",
+    "site": 504,
+    "next_line": 505,
+    "body": "optimizer.zero_grad()",
+    "indent": 16
+  },
+  "huggingface_diffusers/24": {
+    "file": "src/diffusers/models/unet_2d.py",
+    "site": 120,
+    "next_line": 123,
+    "body": "if class_embed_type is None and num_class_embeds is not None:",
+    "indent": 8
+  },
+  "huggingface_diffusers/29": {
+    "file": "src/diffusers/pipelines/paint_by_example/pipeline_paint_by_example.py",
+    "site": 115,
+    "next_line": 118,
+    "body": "if isinstance(mask, PIL.Image.Image):",
+    "indent": 8
+  },
+  "huggingface_diffusers/31": {
+    "file": "tests/pipelines/unclip/test_unclip.py",
+    "site": 392,
+    "next_line": 393,
+    "body": "gc.collect()",
+    "indent": 8
+  },
+  "huggingface_diffusers/34": {
+    "file": "tests/pipelines/ddim/test_ddim.py",
+    "site": 91,
+    "next_line": 92,
+    "body": "ddim.set_progress_bar_config(disable=None)",
+    "indent": 8
+  },
+  "huggingface_diffusers/40": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 339,
+    "next_line": 340,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/50": {
+    "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+    "site": 439,
+    "next_line": 445,
+    "body": "super_res_latents = pipe.prepare_latents(",
+    "indent": 8
+  },
+  "huggingface_diffusers/51": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_img2img.py",
+    "site": 115,
+    "next_line": 116,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/52": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/53": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+    "site": 212,
+    "next_line": 213,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/56": {
+    "file": "examples/research_projects/colossalai/train_dreambooth_colossalai.py",
+    "site": 441,
+    "next_line": 442,
+    "body": "tokenizer = AutoTokenizer.from_pretrained(",
+    "indent": 8
+  },
+  "huggingface_diffusers/57": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_instruction_pix2pix.py",
+    "site": 119,
+    "next_line": 120,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/59": {
+    "file": "tests/test_scheduler.py",
+    "site": 1267,
+    "next_line": 1268,
+    "body": "new_output = new_scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample",
+    "indent": 16
+  },
+  "huggingface_diffusers/60": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 196,
+    "next_line": 198,
+    "body": "for cpu_offloaded_model in [self.unet, self.text_encoder, self.vae]:",
+    "indent": 12
+  },
+  "huggingface_diffusers/63": {
+    "file": "tests/test_pipelines.py",
+    "site": 221,
+    "next_line": 222,
+    "body": "images, output_str = pipeline(num_inference_steps=2, output_type=\"np\")",
+    "indent": 8
+  },
+  "huggingface_diffusers/65": {
+    "file": "tests/pipelines/paint_by_example/test_paint_by_example.py",
+    "site": 150,
+    "next_line": 151,
+    "body": "out_1 = output.images",
+    "indent": 8
+  },
+  "huggingface_diffusers/68": {
+    "file": "examples/research_projects/intel_opts/inference_bf16.py",
+    "site": 29,
+    "next_line": 30,
+    "body": "model.vae = model.vae.to(memory_format=torch.channels_last)",
+    "indent": 8
+  },
+  "huggingface_diffusers/69": {
+    "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion_dual_guided.py",
+    "site": 80,
+    "next_line": 90,
+    "body": "self.vae_scale_factor = 2 ** (len(self.vae.config.block_out_channels) - 1)",
+    "indent": 8
+  },
+  "huggingface_diffusers/72": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 291,
+    "next_line": 292,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/73": {
+    "file": "examples/text_to_image/train_text_to_image_lora.py",
+    "site": 413,
+    "next_line": 414,
+    "body": "unet = UNet2DConditionModel.from_pretrained(",
+    "indent": 4
+  },
+  "huggingface_diffusers/74": {
+    "file": "tests/test_pipelines_common.py",
+    "site": 335,
+    "next_line": 336,
+    "body": "pipe.to(torch_device)",
+    "indent": 8
+  },
+  "huggingface_diffusers/76": {
+    "file": "tests/test_modeling_common.py",
+    "site": 196,
+    "next_line": 197,
+    "body": "loss = torch.nn.functional.mse_loss(output, noise)",
+    "indent": 12
+  },
+  "huggingface_diffusers/77": {
+    "file": "tests/test_pipelines.py",
+    "site": 387,
+    "next_line": 389,
+    "body": "image = self.dummy_image().cpu().permute(0, 2, 3, 1)[0]",
+    "indent": 8
+  },
+  "huggingface_diffusers/80": {
+    "file": "tests/pipelines/stable_diffusion_2/test_stable_diffusion_depth.py",
+    "site": 168,
+    "next_line": 169,
+    "body": "pipe_loaded.to(torch_device)",
+    "indent": 12
+  },
+  "huggingface_diffusers/82": {
+    "file": "examples/research_projects/dreambooth_inpaint/train_dreambooth_inpaint.py",
+    "site": 797,
+    "next_line": 802,
+    "body": "pipeline.save_pretrained(args.output_dir)",
+    "indent": 8
+  },
+  "huggingface_diffusers/85": {
+    "file": "examples/text_to_image/train_text_to_image_lora.py",
+    "site": 410,
+    "next_line": 413,
+    "body": "vae = AutoencoderKL.from_pretrained(args.pretrained_model_name_or_path, subfolder=\"vae\", revision=args.revision)",
+    "indent": 4
+  },
+  "huggingface_diffusers/87": {
+    "file": "src/diffusers/pipelines/stable_diffusion_safe/pipeline_stable_diffusion_safe.py",
+    "site": 181,
+    "next_line": 183,
+    "body": "for cpu_offloaded_model in [self.unet, self.text_encoder, self.vae, self.safety_checker]:",
+    "indent": 12
+  },
+  "huggingface_diffusers/90": {
+    "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+    "site": 241,
+    "next_line": 242,
+    "body": "pipe = pipe.to(device)",
+    "indent": 8
+  },
+  "huggingface_diffusers/91": {
+    "file": "tests/test_scheduler_flax.py",
+    "site": 749,
+    "next_line": 751,
+    "body": "new_state = new_scheduler.set_timesteps(new_state, num_inference_steps, shape=sample.shape)",
+    "indent": 16
+  },
+  "huggingface_diffusers/92": {
+    "file": "examples/dreambooth/train_dreambooth.py",
+    "site": 603,
+    "next_line": 606,
+    "body": "vae = AutoencoderKL.from_pretrained(args.pretrained_model_name_or_path, subfolder=\"vae\", revision=args.revision)",
+    "indent": 4
+  },
+  "huggingface_diffusers/93": {
+    "file": "tests/pipelines/vq_diffusion/test_vq_diffusion.py",
+    "site": 116,
+    "next_line": 118,
+    "body": "pipe = VQDiffusionPipeline(",
+    "indent": 8
+  },
+  "huggingface_diffusers/96": {
+    "file": "examples/text_to_image/train_text_to_image.py",
+    "site": 523,
+    "next_line": 524,
+    "body": "input_ids = torch.stack([example[\"input_ids\"] for example in examples])",
+    "indent": 8
+  },
+  "huggingface_diffusers/100": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 296,
+    "next_line": 298,
+    "body": "bs_embed, seq_len, _ = prompt_embeds.shape",
+    "indent": 12
+  },
+  "huggingface_diffusers/103": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 136,
+    "next_line": 139,
+    "body": "is_unet_sample_size_less_64 = hasattr(unet.config, \"sample_size\") and unet.config.sample_size < 64",
+    "indent": 12
+  },
+  "huggingface_diffusers/107": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/108": {
+    "file": "src/diffusers/models/cross_attention.py",
+    "site": 314,
+    "next_line": 315,
+    "body": "value = attn.to_v(encoder_hidden_states) + scale * self.to_v_lora(encoder_hidden_states)",
+    "indent": 4
+  },
+  "huggingface_diffusers/110": {
+    "file": "tests/test_scheduler.py",
+    "site": 1740,
+    "next_line": 1742,
+    "body": "for i, t in enumerate(scheduler.timesteps):",
+    "indent": 8
+  },
+  "huggingface_diffusers/112": {
+    "file": "tests/test_pipelines_common.py",
+    "site": 89,
+    "next_line": 90,
+    "body": "pipe.set_progress_bar_config(disable=None)",
+    "indent": 8
+  },
+  "huggingface_diffusers/116": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_img2img.py",
+    "site": 115,
+    "next_line": 116,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/118": {
+    "file": "tests/test_scheduler.py",
+    "site": 111,
+    "next_line": 112,
+    "body": "new_obj_1 = SchedulerObject2.from_config(config)",
+    "indent": 16
+  },
+  "huggingface_diffusers/119": {
+    "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+    "site": 290,
+    "next_line": 292,
+    "body": "output = pipe(**pipeline_inputs)",
+    "indent": 8
+  },
+  "huggingface_diffusers/122": {
+    "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+    "site": 149,
+    "next_line": 151,
+    "body": "if self.vqvae is not None:",
+    "indent": 8
+  },
+  "huggingface_diffusers/123": {
+    "file": "tests/pipelines/stable_diffusion_2/test_stable_diffusion_v_pred.py",
+    "site": 327,
+    "next_line": 328,
+    "body": "assert image.shape == (1, 768, 768, 3)",
+    "indent": 8
+  },
+  "huggingface_diffusers/125": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 291,
+    "next_line": 292,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/126": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/128": {
+    "file": "src/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion_inpaint.py",
+    "site": 119,
+    "next_line": 122,
+    "body": "if isinstance(mask, (PIL.Image.Image, np.ndarray)):",
+    "indent": 8
+  },
+  "huggingface_diffusers/130": {
+    "file": "tests/test_scheduler.py",
+    "site": 917,
+    "next_line": 919,
+    "body": "new_scheduler.set_timesteps(num_inference_steps)",
+    "indent": 16
+  },
+  "huggingface_diffusers/131": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion.py",
+    "site": 255,
+    "next_line": 256,
+    "body": "output = sd_pipe(**inputs, height=136, width=136)",
+    "indent": 8
+  },
+  "huggingface_diffusers/133": {
+    "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion_image_variation.py",
+    "site": 174,
+    "next_line": 175,
+    "body": "negative_prompt_embeds = self.image_encoder(pixel_values)",
+    "indent": 12
+  },
+  "huggingface_diffusers/134": {
+    "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion_dual_guided.py",
+    "site": 301,
+    "next_line": 302,
+    "body": "image_embeddings = self.image_encoder(pixel_values)",
+    "indent": 8
+  },
+  "huggingface_diffusers/135": {
+    "file": "tests/test_scheduler.py",
+    "site": 279,
+    "next_line": 280,
+    "body": "new_scheduler = scheduler_class.from_pretrained(tmpdirname)",
+    "indent": 12
+  },
+  "huggingface_diffusers/137": {
+    "file": "tests/test_scheduler.py",
+    "site": 2020,
+    "next_line": 2021,
+    "body": "new_output = new_scheduler.step(residual, time_step, sample, **kwargs).prev_sample",
+    "indent": 12
+  },
+  "huggingface_diffusers/138": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion.py",
+    "site": 491,
+    "next_line": 492,
+    "body": "components[\"scheduler\"] = LMSDiscreteScheduler.from_config(components[\"scheduler\"].config)",
+    "indent": 8
+  },
+  "huggingface_diffusers/139": {
+    "file": "tests/pipelines/stable_diffusion_2/test_stable_diffusion_depth.py",
+    "site": 282,
+    "next_line": 283,
+    "body": "image = pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/140": {
+    "file": "src/diffusers/pipelines/stable_diffusion_safe/pipeline_stable_diffusion_safe.py",
+    "site": 181,
+    "next_line": 183,
+    "body": "for cpu_offloaded_model in [self.unet, self.text_encoder, self.vae, self.safety_checker]:",
+    "indent": 12
+  },
+  "huggingface_diffusers/141": {
+    "file": "tests/pipelines/stable_diffusion_2/test_stable_diffusion.py",
+    "site": 128,
+    "next_line": 129,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/142": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 339,
+    "next_line": 340,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/144": {
+    "file": "tests/test_pipelines.py",
+    "site": 522,
+    "next_line": 523,
+    "body": "assert os.path.exists(unet_path), f\"Could not find {unet_path}\"",
+    "indent": 12
+  },
+  "huggingface_diffusers/146": {
+    "file": "examples/research_projects/colossalai/train_dreambooth_colossalai.py",
+    "site": 441,
+    "next_line": 442,
+    "body": "tokenizer = AutoTokenizer.from_pretrained(",
+    "indent": 8
+  },
+  "huggingface_diffusers/147": {
+    "file": "tests/test_scheduler_flax.py",
+    "site": 748,
+    "next_line": 749,
+    "body": "new_scheduler, new_state = scheduler_class.from_pretrained(tmpdirname)",
+    "indent": 16
+  },
+  "huggingface_diffusers/149": {
+    "file": "tests/pipelines/stable_diffusion/test_onnx_stable_diffusion.py",
+    "site": 299,
+    "next_line": 300,
+    "body": "pipe = OnnxStableDiffusionPipeline.from_pretrained(tmpdirname)",
+    "indent": 12
+  },
+  "huggingface_diffusers/150": {
+    "file": "src/diffusers/pipelines/stable_diffusion_safe/pipeline_stable_diffusion_safe.py",
+    "site": 181,
+    "next_line": 183,
+    "body": "for cpu_offloaded_model in [self.unet, self.text_encoder, self.vae, self.safety_checker]:",
+    "indent": 12
+  },
+  "huggingface_diffusers/155": {
+    "file": "examples/textual_inversion/textual_inversion.py",
+    "site": 641,
+    "next_line": 642,
+    "body": "vae.to(accelerator.device, dtype=weight_dtype)",
+    "indent": 4
+  },
+  "huggingface_diffusers/161": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_inpaint.py",
+    "site": 121,
+    "next_line": 122,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/165": {
+    "file": "tests/test_scheduler.py",
+    "site": 2010,
+    "next_line": 2011,
+    "body": "new_scheduler.set_timesteps(num_inference_steps)",
+    "indent": 16
+  },
+  "huggingface_diffusers/168": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_instruction_pix2pix.py",
+    "site": 119,
+    "next_line": 120,
+    "body": "image = sd_pipe(**inputs).images",
+    "indent": 8
+  },
+  "huggingface_diffusers/169": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion.py",
+    "site": 461,
+    "next_line": 464,
+    "body": "images = sd_pipe(prompt, num_inference_steps=2, output_type=\"np\").images",
+    "indent": 8
+  },
+  "huggingface_diffusers/170": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/171": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 339,
+    "next_line": 340,
+    "body": "attention_mask=attention_mask,",
+    "indent": 12
+  },
+  "huggingface_diffusers/172": {
+    "file": "tests/test_unet_2d_blocks.py",
+    "site": 27,
+    "next_line": 28,
+    "body": "super().test_output(expected_slice)",
+    "indent": 8
+  },
+  "huggingface_diffusers/174": {
+    "file": "src/diffusers/models/vq_model.py",
+    "site": 88,
+    "next_line": 99,
+    "body": "vq_embed_dim = vq_embed_dim if vq_embed_dim is not None else latent_channels",
+    "indent": 8
+  },
+  "huggingface_diffusers/175": {
+    "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+    "site": 306,
+    "next_line": 308,
+    "body": "return output",
+    "indent": 8
+  },
+  "huggingface_diffusers/176": {
+    "file": "tests/test_pipelines_common.py",
+    "site": 378,
+    "next_line": 379,
+    "body": "output_loaded = pipe_loaded(**inputs)[0]",
+    "indent": 16
+  },
+  "huggingface_diffusers/178": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 348,
+    "next_line": 350,
+    "body": "negative_prompt_embeds = negative_prompt_embeds.repeat(1, num_images_per_prompt, 1)",
+    "indent": 12
+  },
+  "huggingface_diffusers/182": {
+    "file": "tests/test_pipelines_common.py",
+    "site": 89,
+    "next_line": 90,
+    "body": "pipe.set_progress_bar_config(disable=None)",
+    "indent": 8
+  },
+  "huggingface_diffusers/184": {
+    "file": "src/diffusers/pipelines/stable_diffusion_safe/pipeline_stable_diffusion_safe.py",
+    "site": 181,
+    "next_line": 183,
+    "body": "for cpu_offloaded_model in [self.unet, self.text_encoder, self.vae, self.safety_checker]:",
+    "indent": 12
+  },
+  "huggingface_diffusers/185": {
+    "file": "tests/pipelines/stable_diffusion/test_stable_diffusion.py",
+    "site": 290,
+    "next_line": 292,
+    "body": "image = pipe(\"example prompt\", num_inference_steps=2).images[0]",
+    "indent": 8
+  },
+  "huggingface_diffusers/186": {
+    "file": "examples/textual_inversion/textual_inversion.py",
+    "site": 642,
+    "next_line": 645,
+    "body": "num_update_steps_per_epoch = math.ceil(len(train_dataloader) / args.gradient_accumulation_steps)",
+    "indent": 4
+  },
+  "huggingface_diffusers/187": {
+    "file": "tests/test_scheduler.py",
+    "site": 414,
+    "next_line": 415,
+    "body": "new_scheduler = scheduler_class.from_pretrained(tmpdirname)",
+    "indent": 16
+  },
+  "huggingface_diffusers/189": {
+    "file": "tests/test_scheduler.py",
+    "site": 1799,
+    "next_line": 1801,
+    "body": "for i, t in enumerate(scheduler.timesteps):",
+    "indent": 8
+  },
+  "huggingface_diffusers/190": {
+    "file": "src/diffusers/models/unet_1d.py",
+    "site": 95,
+    "next_line": 98,
+    "body": "timestep_input_dim = 2 * block_out_channels[0]",
+    "indent": 12
+  },
+  "huggingface_diffusers/192": {
+    "file": "examples/dreambooth/train_dreambooth.py",
+    "site": 602,
+    "next_line": 603,
+    "body": "text_encoder = text_encoder_cls.from_pretrained(",
+    "indent": 4
+  },
+  "huggingface_diffusers/193": {
+    "file": "tests/test_pipelines_common.py",
+    "site": 354,
+    "next_line": 355,
+    "body": "for name, module in components.items():",
+    "indent": 8
+  },
+  "huggingface_diffusers/195": {
+    "file": "tests/test_scheduler.py",
+    "site": 1261,
+    "next_line": 1262,
+    "body": "new_scheduler = scheduler_class.from_pretrained(tmpdirname)",
+    "indent": 16
+  },
+  "huggingface_diffusers/197": {
+    "file": "src/diffusers/pipelines/alt_diffusion/pipeline_alt_diffusion.py",
+    "site": 362,
+    "next_line": 363,
+    "body": "image, has_nsfw_concept = self.safety_checker(",
+    "indent": 12
+  },
+  "huggingface_diffusers/198": {
+    "file": "tests/pipelines/stable_diffusion_2/test_stable_diffusion_depth.py",
+    "site": 185,
+    "next_line": 186,
+    "body": "pipe.set_progress_bar_config(disable=None)",
+    "indent": 8
+  },
+  "huggingface_diffusers/199": {
+    "file": "tests/test_scheduler.py",
+    "site": 291,
+    "next_line": 293,
+    "body": "if \"generator\" in set(inspect.signature(scheduler.step).parameters.keys()):",
+    "indent": 16
+  },
+  "nerfstudio-project_nerfstudio/5": {
+    "file": "tests/model_components/test_renderers.py",
+    "site": 52,
+    "next_line": 54,
+    "body": "accumulation = acc_renderer(weights=weights)",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/7": {
+    "file": "tests/cameras/test_cameras.py",
+    "site": 60,
+    "next_line": 72,
+    "body": "C1 = Cameras(",
+    "indent": 0
+  },
+  "nerfstudio-project_nerfstudio/15": {
+    "file": "tests/field_components/test_field_outputs.py",
+    "site": 38,
+    "next_line": 39,
+    "body": "assert density_head.get_out_dim() == 1",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/19": {
+    "file": "tests/model_components/test_ray_sampler.py",
+    "site": 26,
+    "next_line": 27,
+    "body": "ray_bundle = collider(ray_bundle)",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/44": {
+    "file": "nerfstudio/viewer/server/viewer_utils.py",
+    "site": 436,
+    "next_line": 437,
+    "body": "self.prev_crop_bg_color = None",
+    "indent": 16
+  },
+  "nerfstudio-project_nerfstudio/51": {
+    "file": "nerfstudio/fields/semantic_nerf_field.py",
+    "site": 65,
+    "next_line": 66,
+    "body": "num_layers=base_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/52": {
+    "file": "nerfstudio/fields/semantic_nerf_field.py",
+    "site": 77,
+    "next_line": 84,
+    "body": "self.field_head_density = DensityFieldHead(in_dim=self.mlp_base.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/57": {
+    "file": "nerfstudio/pipelines/base_pipeline.py",
+    "site": 306,
+    "next_line": 307,
+    "body": "assert \"image_idx\" not in metrics_dict",
+    "indent": 16
+  },
+  "nerfstudio-project_nerfstudio/58": {
+    "file": "nerfstudio/models/semantic_nerfw.py",
+    "site": 81,
+    "next_line": 83,
+    "body": "scene_contraction = SceneContraction(order=float(\"inf\"))",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/60": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 366,
+    "next_line": 367,
+    "body": "num_layers=head_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/62": {
+    "file": "nerfstudio/viewer/server/viewer_utils.py",
+    "site": 872,
+    "next_line": 873,
+    "body": "print(f\"Error: {e}\")",
+    "indent": 16
+  },
+  "nerfstudio-project_nerfstudio/65": {
+    "file": "nerfstudio/models/nerfacto.py",
+    "site": 131,
+    "next_line": 134,
+    "body": "self.field = TCNNNerfactoField(",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/68": {
+    "file": "nerfstudio/data/dataparsers/phototourism_dataparser.py",
+    "site": 169,
+    "next_line": 170,
+    "body": "image_filenames = [image_filenames[i] for i in indices]",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/69": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 75,
+    "next_line": 77,
+    "body": "self.embedding_appearance = Embedding(self.num_images, self.appearance_embedding_dim)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/72": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 104,
+    "next_line": 105,
+    "body": "self.field_head_rgb = RGBFieldHead(in_dim=self.mlp_head.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/76": {
+    "file": "tests/field_components/test_fields.py",
+    "site": 20,
+    "next_line": 21,
+    "body": "aabb = torch.tensor(",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/77": {
+    "file": "nerfstudio/fields/semantic_nerf_field.py",
+    "site": 77,
+    "next_line": 84,
+    "body": "self.field_head_density = DensityFieldHead(in_dim=self.mlp_base.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/81": {
+    "file": "nerfstudio/pipelines/base_pipeline.py",
+    "site": 258,
+    "next_line": 259,
+    "body": "if camera_opt_param_group in self.datamanager.get_param_groups():",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/85": {
+    "file": "nerfstudio/pipelines/base_pipeline.py",
+    "site": 121,
+    "next_line": 122,
+    "body": "loss_dict = self.model.get_loss_dict(model_outputs, batch, metrics_dict)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/87": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 105,
+    "next_line": 107,
+    "body": "self.field_head_transient_uncertainty = UncertaintyFieldHead(in_dim=self.mlp_transient.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/90": {
+    "file": "nerfstudio/viewer/server/viewer_utils.py",
+    "site": 484,
+    "next_line": 486,
+    "body": "self._check_camera_path_payload(trainer, step)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/93": {
+    "file": "tests/model_components/test_ray_sampler.py",
+    "site": 26,
+    "next_line": 27,
+    "body": "ray_bundle = collider(ray_bundle)",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/96": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 358,
+    "next_line": 359,
+    "body": "num_layers=base_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/101": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 366,
+    "next_line": 367,
+    "body": "num_layers=head_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/108": {
+    "file": "nerfstudio/models/mipnerf.py",
+    "site": 106,
+    "next_line": 107,
+    "body": "weights_coarse = ray_samples_uniform.get_weights(field_outputs_coarse[FieldHeadNames.DENSITY])",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/115": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 104,
+    "next_line": 105,
+    "body": "self.field_head_rgb = RGBFieldHead(in_dim=self.mlp_head.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/116": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 77,
+    "next_line": 78,
+    "body": "self.embedding_transient = Embedding(self.num_images, self.transient_embedding_dim)",
+    "indent": 12
+  },
+  "nerfstudio-project_nerfstudio/121": {
+    "file": "nerfstudio/models/semantic_nerfw.py",
+    "site": 83,
+    "next_line": 85,
+    "body": "if self.config.use_transient_embedding:",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/123": {
+    "file": "nerfstudio/models/mipnerf.py",
+    "site": 69,
+    "next_line": 74,
+    "body": "self.sampler_uniform = UniformSampler(num_samples=self.config.num_coarse_samples)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/124": {
+    "file": "nerfstudio/utils/plotly_utils.py",
+    "site": 478,
+    "next_line": 479,
+    "body": "directions = ray_bundle.directions.view(-1, 3)",
+    "indent": 4
+  },
+  "nerfstudio-project_nerfstudio/128": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 104,
+    "next_line": 105,
+    "body": "self.field_head_rgb = RGBFieldHead(in_dim=self.mlp_head.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/135": {
+    "file": "nerfstudio/fields/semantic_nerf_field.py",
+    "site": 84,
+    "next_line": 85,
+    "body": "self.field_head_rgb = RGBFieldHead(in_dim=self.mlp_head.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/138": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 107,
+    "next_line": 108,
+    "body": "self.field_head_transient_rgb = TransientRGBFieldHead(in_dim=self.mlp_transient.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/141": {
+    "file": "nerfstudio/fields/nerfw_field.py",
+    "site": 95,
+    "next_line": 104,
+    "body": "self.field_head_density = DensityFieldHead(in_dim=self.mlp_base.get_out_dim())",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/144": {
+    "file": "tests/cameras/test_cameras.py",
+    "site": 60,
+    "next_line": 72,
+    "body": "C1 = Cameras(",
+    "indent": 0
+  },
+  "nerfstudio-project_nerfstudio/145": {
+    "file": "nerfstudio/exporter/texture_utils.py",
+    "site": 266,
+    "next_line": 267,
+    "body": "num_vertices = p.shape[1]",
+    "indent": 16
+  },
+  "nerfstudio-project_nerfstudio/152": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 96,
+    "next_line": 97,
+    "body": "hidden_dim: int = 64,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/155": {
+    "file": "nerfstudio/models/nerfacto.py",
+    "site": 285,
+    "next_line": 286,
+    "body": "image = batch[\"image\"].to(self.device)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/156": {
+    "file": "tests/field_components/test_field_outputs.py",
+    "site": 28,
+    "next_line": 29,
+    "body": "with pytest.raises(SystemError):",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/162": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 358,
+    "next_line": 359,
+    "body": "num_layers=base_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/165": {
+    "file": "nerfstudio/models/depth_nerfacto.py",
+    "site": 63,
+    "next_line": 65,
+    "body": "if self.config.should_decay_sigma:",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/172": {
+    "file": "nerfstudio/pipelines/base_pipeline.py",
+    "site": 288,
+    "next_line": 289,
+    "body": "model_outputs = self.model(ray_bundle)",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/190": {
+    "file": "nerfstudio/fields/semantic_nerf_field.py",
+    "site": 72,
+    "next_line": 73,
+    "body": "num_layers=head_mlp_num_layers,",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/193": {
+    "file": "nerfstudio/fields/nerfacto_field.py",
+    "site": 354,
+    "next_line": 355,
+    "body": "self.direction_encoding = direction_encoding",
+    "indent": 8
+  },
+  "nerfstudio-project_nerfstudio/197": {
+    "file": "nerfstudio/models/semantic_nerfw.py",
+    "site": 118,
+    "next_line": 126,
+    "body": "self.renderer_rgb = RGBRenderer(background_color=self.config.background_color)",
+    "indent": 8
+  },
+  "awslabs_fortuna/3": {
+    "file": "tests/fortuna/test_temp_scaling.py",
+    "site": 40,
+    "next_line": 45,
+    "body": "status = prob_model.calibrate(self.class_data_loader)",
+    "indent": 8
+  },
+  "awslabs_fortuna/6": {
+    "file": "fortuna/prob_model/predictive/base.py",
+    "site": 294,
+    "next_line": 295,
+    "body": "_post_sample = self.posterior.sample(inputs=inputs, rng=key1)",
+    "indent": 12
+  },
+  "awslabs_fortuna/7": {
+    "file": "fortuna/prob_model/likelihood/classification.py",
+    "site": 107,
+    "next_line": 110,
+    "body": "return jax.nn.softmax(outputs, -1)",
+    "indent": 8
+  },
+  "awslabs_fortuna/10": {
+    "file": "tests/fortuna/test_predictive.py",
+    "site": 44,
+    "next_line": 46,
+    "body": "self.rng = random.PRNGKey(0)",
+    "indent": 8
+  },
+  "awslabs_fortuna/11": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 667,
+    "next_line": 670,
+    "body": "prob_reg.save_state(checkpoint_path=tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/15": {
+    "file": "fortuna/prob_model/regression.py",
+    "site": 122,
+    "next_line": 123,
+    "body": "for x, y in data_loader:",
+    "indent": 8
+  },
+  "awslabs_fortuna/16": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 36,
+    "next_line": 44,
+    "body": "self.reg_lik.rng = rng",
+    "indent": 8
+  },
+  "awslabs_fortuna/20": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 215,
+    "next_line": 221,
+    "body": "status = prob_class.train(",
+    "indent": 12
+  },
+  "awslabs_fortuna/23": {
+    "file": "fortuna/prob_model/base.py",
+    "site": 43,
+    "next_line": 44,
+    "body": "fit_config: FitConfig = FitConfig(),",
+    "indent": 8
+  },
+  "awslabs_fortuna/24": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 150,
+    "next_line": 157,
+    "body": "status = prob_reg.train(",
+    "indent": 12
+  },
+  "awslabs_fortuna/25": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 241,
+    "next_line": 248,
+    "body": "sample = prob_class.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/28": {
+    "file": "fortuna/prob_model/base.py",
+    "site": 192,
+    "next_line": 193,
+    "body": "state=state,",
+    "indent": 8
+  },
+  "awslabs_fortuna/30": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 207,
+    "next_line": 208,
+    "body": "self.assertFalse(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/34": {
+    "file": "fortuna/prob_model/posterior/laplace/laplace_posterior.py",
+    "site": 196,
+    "next_line": 205,
+    "body": "logging.info(\"Preliminary run with MAP completed.\")",
+    "indent": 12
+  },
+  "awslabs_fortuna/38": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 103,
+    "next_line": 106,
+    "body": "lik_log_var=self.reg_lik.model_manager.likelihood_log_variance_model.init(",
+    "indent": 12
+  },
+  "awslabs_fortuna/39": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 188,
+    "next_line": 195,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/42": {
+    "file": "fortuna/prob_model/predictive/regression.py",
+    "site": 92,
+    "next_line": 95,
+    "body": "(ensemble_outputs, jnp.array(keys)),",
+    "indent": 8
+  },
+  "awslabs_fortuna/47": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 160,
+    "next_line": 161,
+    "body": "assert samples.shape == (10, self.n_inputs, self.output_dim)",
+    "indent": 8
+  },
+  "awslabs_fortuna/49": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 759,
+    "next_line": 762,
+    "body": "prob_class.save_state(checkpoint_path=tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/50": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 177,
+    "next_line": 184,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/51": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 621,
+    "next_line": 629,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/54": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 629,
+    "next_line": 630,
+    "body": "prob_reg.posterior.load_state(tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/58": {
+    "file": "fortuna/calib_model/regression.py",
+    "site": 50,
+    "next_line": 51,
+    "body": "self.predictive = RegressionPredictive(",
+    "indent": 8
+  },
+  "awslabs_fortuna/59": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 272,
+    "next_line": 275,
+    "body": "prob_class.save_state(checkpoint_path=tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/64": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 210,
+    "next_line": 211,
+    "body": "self.assertFalse(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/67": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 85,
+    "next_line": 87,
+    "body": "self.class_data_gen_fun = DataLoader.from_callable_iterable(",
+    "indent": 8
+  },
+  "awslabs_fortuna/68": {
+    "file": "tests/fortuna/test_predictive.py",
+    "site": 114,
+    "next_line": 117,
+    "body": "assert variance.shape == (self.n_inputs, self.output_dim)",
+    "indent": 8
+  },
+  "awslabs_fortuna/70": {
+    "file": "tests/fortuna/test_prob_output_layer.py",
+    "site": 19,
+    "next_line": 20,
+    "body": "self.rng_targets = random.PRNGKey(1)",
+    "indent": 8
+  },
+  "awslabs_fortuna/72": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 142,
+    "next_line": 143,
+    "body": "assert log_probs.shape == (self.n_inputs,)",
+    "indent": 8
+  },
+  "awslabs_fortuna/73": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 221,
+    "next_line": 228,
+    "body": "sample = prob_class.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/74": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 722,
+    "next_line": 723,
+    "body": "prob_class.posterior.load_state(tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/76": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 203,
+    "next_line": 204,
+    "body": "self.assertTrue(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/80": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 157,
+    "next_line": 164,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/81": {
+    "file": "tests/fortuna/calib_model/test_calibrate.py",
+    "site": 74,
+    "next_line": 76,
+    "body": "class_train_data = make_array_random_data(",
+    "indent": 8
+  },
+  "awslabs_fortuna/85": {
+    "file": "fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_posterior.py",
+    "site": 132,
+    "next_line": 135,
+    "body": "state, _status = _fit(i)",
+    "indent": 12
+  },
+  "awslabs_fortuna/86": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 702,
+    "next_line": 710,
+    "body": "sample = prob_class.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/87": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 609,
+    "next_line": 617,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/91": {
+    "file": "fortuna/prob_output_layer/classification.py",
+    "site": 142,
+    "next_line": 143,
+    "body": "return jnp.exp(log_liks) * log_liks",
+    "indent": 12
+  },
+  "awslabs_fortuna/92": {
+    "file": "fortuna/calib_model/classification.py",
+    "site": 51,
+    "next_line": 54,
+    "body": "self.prob_output_layer = ClassificationProbOutputLayer()",
+    "indent": 8
+  },
+  "awslabs_fortuna/93": {
+    "file": "fortuna/prob_model/predictive/regression.py",
+    "site": 172,
+    "next_line": 175,
+    "body": "return jsp.special.logsumexp(logps, 0) - jnp.log(n_posterior_samples)",
+    "indent": 16
+  },
+  "awslabs_fortuna/94": {
+    "file": "tests/fortuna/test_prob_output_layer.py",
+    "site": 31,
+    "next_line": 34,
+    "body": "assert self.reg_prob_output_layer.log_prob(outputs, targets).shape == (",
+    "indent": 8
+  },
+  "awslabs_fortuna/101": {
+    "file": "fortuna/prob_model/predictive/base.py",
+    "site": 237,
+    "next_line": 238,
+    "body": "fun = pmap(fun)",
+    "indent": 12
+  },
+  "awslabs_fortuna/109": {
+    "file": "fortuna/prob_model/calib_config/base.py",
+    "site": 9,
+    "next_line": 10,
+    "body": "checkpointer: CalibCheckpointer = CalibCheckpointer(),",
+    "indent": 8
+  },
+  "awslabs_fortuna/112": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 145,
+    "next_line": 146,
+    "body": "assert log_probs.shape == (self.n_batches * self.batch_size,)",
+    "indent": 8
+  },
+  "awslabs_fortuna/114": {
+    "file": "tests/fortuna/calib_model/test_calibrate.py",
+    "site": 73,
+    "next_line": 74,
+    "body": "self.reg_val_data_loader = DataLoader.from_iterable(reg_val_data)",
+    "indent": 8
+  },
+  "awslabs_fortuna/115": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 85,
+    "next_line": 87,
+    "body": "self.class_data_gen_fun = DataLoader.from_callable_iterable(",
+    "indent": 8
+  },
+  "awslabs_fortuna/116": {
+    "file": "tests/fortuna/test_prior.py",
+    "site": 21,
+    "next_line": 22,
+    "body": "-(jnp.log(2 * jnp.pi) + self.log_var),",
+    "indent": 8
+  },
+  "awslabs_fortuna/117": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 428,
+    "next_line": 435,
+    "body": "status = prob_class.train(",
+    "indent": 12
+  },
+  "awslabs_fortuna/118": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 157,
+    "next_line": 164,
+    "body": "sample = prob_reg.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/119": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 714,
+    "next_line": 722,
+    "body": "sample = prob_class.posterior.sample()",
+    "indent": 12
+  },
+  "awslabs_fortuna/120": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 207,
+    "next_line": 208,
+    "body": "self.assertFalse(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/121": {
+    "file": "fortuna/prob_model/regression.py",
+    "site": 109,
+    "next_line": 112,
+    "body": "self.joint = Joint(self.prior, self.likelihood)",
+    "indent": 8
+  },
+  "awslabs_fortuna/122": {
+    "file": "fortuna/prob_model/predictive/base.py",
+    "site": 865,
+    "next_line": 866,
+    "body": "fun2 = pmap(fun2)",
+    "indent": 12
+  },
+  "awslabs_fortuna/124": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 195,
+    "next_line": 196,
+    "body": "prob_reg.posterior.load_state(tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/126": {
+    "file": "fortuna/prob_model/posterior/state.py",
+    "site": 78,
+    "next_line": 93,
+    "body": "kwargs = {",
+    "indent": 8
+  },
+  "awslabs_fortuna/128": {
+    "file": "fortuna/prob_model/predictive/regression.py",
+    "site": 92,
+    "next_line": 95,
+    "body": "(ensemble_outputs, jnp.array(keys)),",
+    "indent": 8
+  },
+  "awslabs_fortuna/130": {
+    "file": "tests/fortuna/test_predictive.py",
+    "site": 77,
+    "next_line": 80,
+    "body": "assert log_probs.shape == (self.n_inputs,)",
+    "indent": 8
+  },
+  "awslabs_fortuna/132": {
+    "file": "fortuna/prob_model/predictive/regression.py",
+    "site": 99,
+    "next_line": 102,
+    "body": "_curr_sum -= jnp.mean(log_liks, 0)",
+    "indent": 12
+  },
+  "awslabs_fortuna/135": {
+    "file": "fortuna/prob_model/regression.py",
+    "site": 131,
+    "next_line": 132,
+    "body": "outputs = self.model_manager.apply(",
+    "indent": 12
+  },
+  "awslabs_fortuna/139": {
+    "file": "fortuna/calib_model/base.py",
+    "site": 98,
+    "next_line": 99,
+    "body": "state=state,",
+    "indent": 12
+  },
+  "awslabs_fortuna/143": {
+    "file": "fortuna/prob_output_layer/regression.py",
+    "site": 54,
+    "next_line": 57,
+    "body": "return jnp.quantile(samples, q, axis=0)",
+    "indent": 12
+  },
+  "awslabs_fortuna/144": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 160,
+    "next_line": 161,
+    "body": "assert samples.shape == (10, self.n_inputs, self.output_dim)",
+    "indent": 8
+  },
+  "awslabs_fortuna/147": {
+    "file": "fortuna/calib_model/classification.py",
+    "site": 54,
+    "next_line": 55,
+    "body": "self.predictive = ClassificationPredictive(",
+    "indent": 8
+  },
+  "awslabs_fortuna/148": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 263,
+    "next_line": 272,
+    "body": "prob_class.load_state(checkpoint_path=tmp_dir)",
+    "indent": 12
+  },
+  "awslabs_fortuna/151": {
+    "file": "tests/fortuna/test_data.py",
+    "site": 31,
+    "next_line": 32,
+    "body": "inputs = InputsLoader.from_data_loader(data)",
+    "indent": 8
+  },
+  "awslabs_fortuna/152": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 150,
+    "next_line": 157,
+    "body": "status = prob_reg.train(",
+    "indent": 12
+  },
+  "awslabs_fortuna/157": {
+    "file": "tests/fortuna/prob_model/test_likelihood.py",
+    "site": 75,
+    "next_line": 77,
+    "body": "self.class_data_arr = DataLoader.from_array_data(",
+    "indent": 8
+  },
+  "awslabs_fortuna/161": {
+    "file": "fortuna/prob_model/classification.py",
+    "site": 126,
+    "next_line": 129,
+    "body": "if outputs.shape[1] != output_dim:",
+    "indent": 8
+  },
+  "awslabs_fortuna/162": {
+    "file": "tests/fortuna/test_prob_output_layer.py",
+    "site": 41,
+    "next_line": 42,
+    "body": "-0.5 * (jnp.log(2 * jnp.pi) + 1 + jnp.exp(-1)),",
+    "indent": 8
+  },
+  "awslabs_fortuna/166": {
+    "file": "fortuna/calib_model/calib_config/base.py",
+    "site": 11,
+    "next_line": 12,
+    "body": "processor: CalibProcessor = CalibProcessor(),",
+    "indent": 8
+  },
+  "awslabs_fortuna/167": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 210,
+    "next_line": 211,
+    "body": "self.assertFalse(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/168": {
+    "file": "tests/fortuna/calib_model/test_calibrate.py",
+    "site": 107,
+    "next_line": 108,
+    "body": "checkpointer=CalibCheckpointer(save_checkpoint_dir=directory),",
+    "indent": 12
+  },
+  "awslabs_fortuna/170": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 164,
+    "next_line": 167,
+    "body": "with self.assertRaises(ValueError):",
+    "indent": 12
+  },
+  "awslabs_fortuna/172": {
+    "file": "fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_posterior.py",
+    "site": 132,
+    "next_line": 135,
+    "body": "state, _status = _fit(i)",
+    "indent": 12
+  },
+  "awslabs_fortuna/175": {
+    "file": "fortuna/prob_model/posterior/map/map_posterior.py",
+    "site": 107,
+    "next_line": 112,
+    "body": "self.state.put(state, keep=fit_config.checkpointer.keep_top_n_checkpoints)",
+    "indent": 12
+  },
+  "awslabs_fortuna/177": {
+    "file": "tests/fortuna/test_model.py",
+    "site": 85,
+    "next_line": 90,
+    "body": "self.assertRaises(Exception, mlp.init, self.rng, self.inputs)",
+    "indent": 8
+  },
+  "awslabs_fortuna/187": {
+    "file": "fortuna/calib_model/regression.py",
+    "site": 47,
+    "next_line": 50,
+    "body": "self.prob_output_layer = RegressionProbOutputLayer()",
+    "indent": 8
+  },
+  "awslabs_fortuna/190": {
+    "file": "tests/fortuna/test_mixin.py",
+    "site": 203,
+    "next_line": 204,
+    "body": "self.assertTrue(improved)",
+    "indent": 8
+  },
+  "awslabs_fortuna/191": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 428,
+    "next_line": 435,
+    "body": "status = prob_class.train(",
+    "indent": 12
+  },
+  "awslabs_fortuna/194": {
+    "file": "tests/fortuna/calib_model/test_calibrate.py",
+    "site": 157,
+    "next_line": 166,
+    "body": "calib_status = calib_model.calibrate(",
+    "indent": 12
+  },
+  "awslabs_fortuna/198": {
+    "file": "tests/fortuna/prob_model/test_prob_model.py",
+    "site": 41,
+    "next_line": 42,
+    "body": "state = prob_reg.joint.init(self.input_shape)",
+    "indent": 12
+  },
+  "awslabs_fortuna/199": {
+    "file": "tests/fortuna/prob_model/test_train.py",
+    "site": 252,
+    "next_line": 259,
+    "body": "sample = prob_class.posterior.sample()",
+    "indent": 12
+  },
+  "huggingface_evaluate/0": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/1": {
+    "file": "tests/test_evaluator.py",
+    "site": 276,
+    "next_line": 277,
+    "body": "self.assertEqual(evaluator.task, \"text-classification\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/4": {
+    "file": "src/evaluate/evaluator/text_classification.py",
+    "site": 120,
+    "next_line": 122,
+    "body": "self.check_for_mismatch_in_device_setup(device, model_or_pipeline)",
+    "indent": 8
+  },
+  "huggingface_evaluate/5": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/9": {
+    "file": "src/evaluate/evaluator/question_answering.py",
+    "site": 200,
+    "next_line": 202,
+    "body": "if squad_v2_format and metric.name == \"squad\":",
+    "indent": 8
+  },
+  "huggingface_evaluate/10": {
+    "file": "tests/test_evaluator.py",
+    "site": 808,
+    "next_line": 809,
+    "body": "self.assertListEqual(predictions[\"predictions\"][0], [\"B-LOC\", \"I-LOC\", \"O\", \"O\", \"B-LOC\", \"O\"])",
+    "indent": 8
+  },
+  "huggingface_evaluate/11": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/15": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/16": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/18": {
+    "file": "comparisons/exact_match/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/22": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/23": {
+    "file": "tests/test_evaluator.py",
+    "site": 265,
+    "next_line": 266,
+    "body": "results = self.evaluator.compute(",
+    "indent": 8
+  },
+  "huggingface_evaluate/24": {
+    "file": "src/evaluate/evaluator/token_classification.py",
+    "site": 253,
+    "next_line": 256,
+    "body": "predictions, perf_results = self.call_pipeline(pipe, pipe_inputs)",
+    "indent": 8
+  },
+  "huggingface_evaluate/25": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/26": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/27": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/28": {
+    "file": "src/evaluate/evaluator/base.py",
+    "site": 255,
+    "next_line": 257,
+    "body": "metric_inputs.update(predictions)",
+    "indent": 8
+  },
+  "huggingface_evaluate/29": {
+    "file": "tests/test_metric.py",
+    "site": 111,
+    "next_line": 112,
+    "body": "return results",
+    "indent": 8
+  },
+  "huggingface_evaluate/30": {
+    "file": "tests/test_evaluator.py",
+    "site": 276,
+    "next_line": 277,
+    "body": "self.assertEqual(evaluator.task, \"text-classification\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/31": {
+    "file": "tests/test_metric.py",
+    "site": 442,
+    "next_line": 443,
+    "body": "del metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/32": {
+    "file": "tests/test_load.py",
+    "site": 96,
+    "next_line": 99,
+    "body": "module_factory_result = factory.get_module()",
+    "indent": 8
+  },
+  "huggingface_evaluate/33": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/34": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/35": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/36": {
+    "file": "tests/test_evaluator.py",
+    "site": 280,
+    "next_line": 286,
+    "body": "self.assertEqual(results[\"f1\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/38": {
+    "file": "tests/test_metric.py",
+    "site": 237,
+    "next_line": 238,
+    "body": "other_metric.add(prediction=other_pred, reference=other_ref)",
+    "indent": 12
+  },
+  "huggingface_evaluate/42": {
+    "file": "tests/test_evaluator.py",
+    "site": 253,
+    "next_line": 262,
+    "body": "model = AutoModelForSequenceClassification.from_pretrained(self.default_model)",
+    "indent": 8
+  },
+  "huggingface_evaluate/43": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/45": {
+    "file": "metrics/bleurt/app.py",
+    "site": 7,
+    "next_line": 8,
+    "body": "sys.path = [\"/home/user/app\"] + sys.path",
+    "indent": 0
+  },
+  "huggingface_evaluate/46": {
+    "file": "tests/test_metric.py",
+    "site": 128,
+    "next_line": 129,
+    "body": "results = metric.compute()",
+    "indent": 8
+  },
+  "huggingface_evaluate/47": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/48": {
+    "file": "tests/test_metric.py",
+    "site": 658,
+    "next_line": 659,
+    "body": "results = metric.compute()",
+    "indent": 4
+  },
+  "huggingface_evaluate/49": {
+    "file": "tests/test_metric.py",
+    "site": 171,
+    "next_line": 172,
+    "body": "del metric",
+    "indent": 12
+  },
+  "huggingface_evaluate/52": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/53": {
+    "file": "tests/test_metric.py",
+    "site": 172,
+    "next_line": 175,
+    "body": "metric = DummyMetric(keep_in_memory=True, experiment_id=\"test_dummy_metric\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/54": {
+    "file": "tests/test_evaluator.py",
+    "site": 280,
+    "next_line": 286,
+    "body": "self.assertEqual(results[\"f1\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/55": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/56": {
+    "file": "comparisons/exact_match/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/59": {
+    "file": "tests/test_metric.py",
+    "site": 488,
+    "next_line": 489,
+    "body": "del metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/60": {
+    "file": "tests/test_trainer_evaluator_parity.py",
+    "site": 66,
+    "next_line": 76,
+    "body": "self.assertEqual(transformers_results[\"eval_accuracy\"], evaluator_results[\"accuracy\"])",
+    "indent": 8
+  },
+  "huggingface_evaluate/61": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/65": {
+    "file": "tests/test_evaluator.py",
+    "site": 265,
+    "next_line": 266,
+    "body": "results = self.evaluator.compute(",
+    "indent": 8
+  },
+  "huggingface_evaluate/69": {
+    "file": "tests/test_trainer_evaluator_parity.py",
+    "site": 143,
+    "next_line": 158,
+    "body": "metrics = trainer.evaluate()",
+    "indent": 8
+  },
+  "huggingface_evaluate/71": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/72": {
+    "file": "src/evaluate/evaluator/text_classification.py",
+    "site": 122,
+    "next_line": 125,
+    "body": "data = self.load_data(data=data, subset=subset, split=split)",
+    "indent": 8
+  },
+  "huggingface_evaluate/73": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/74": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/75": {
+    "file": "tests/test_evaluator.py",
+    "site": 276,
+    "next_line": 277,
+    "body": "self.assertEqual(evaluator.task, \"text-classification\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/76": {
+    "file": "tests/test_metric.py",
+    "site": 232,
+    "next_line": 233,
+    "body": "self.assertDictEqual(expected_results, metric.compute())",
+    "indent": 8
+  },
+  "huggingface_evaluate/77": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/78": {
+    "file": "src/evaluate/evaluator/base.py",
+    "site": 254,
+    "next_line": 255,
+    "body": "predictions = self.predictions_processor(predictions, label_mapping)",
+    "indent": 8
+  },
+  "huggingface_evaluate/80": {
+    "file": "tests/test_evaluator.py",
+    "site": 603,
+    "next_line": 604,
+    "body": "self.assertEqual(evaluator.task, \"question-answering\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/81": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/82": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/86": {
+    "file": "tests/test_evaluator.py",
+    "site": 340,
+    "next_line": 349,
+    "body": "self.assertAlmostEqual(results[\"accuracy\"][\"score\"], 0.666666, 5)",
+    "indent": 8
+  },
+  "huggingface_evaluate/87": {
+    "file": "tests/test_load.py",
+    "site": 99,
+    "next_line": 100,
+    "body": "assert importlib.import_module(module_factory_result.module_path) is not None",
+    "indent": 8
+  },
+  "huggingface_evaluate/88": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/90": {
+    "file": "tests/test_load.py",
+    "site": 71,
+    "next_line": 72,
+    "body": "assert importlib.import_module(module_factory_result.module_path) is not None",
+    "indent": 16
+  },
+  "huggingface_evaluate/92": {
+    "file": "tests/test_metric.py",
+    "site": 171,
+    "next_line": 172,
+    "body": "del metric",
+    "indent": 12
+  },
+  "huggingface_evaluate/95": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/97": {
+    "file": "tests/test_metric.py",
+    "site": 160,
+    "next_line": 161,
+    "body": "del metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/98": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/99": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/100": {
+    "file": "tests/test_evaluator.py",
+    "site": 299,
+    "next_line": 300,
+    "body": "self.evaluator.prepare_data(data=data, input_column=\"text\", label_column=\"label\", second_input_column=None)",
+    "indent": 8
+  },
+  "huggingface_evaluate/104": {
+    "file": "tests/test_evaluator.py",
+    "site": 290,
+    "next_line": 294,
+    "body": "self.assertEqual(results[\"accuracy\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/108": {
+    "file": "tests/test_evaluator.py",
+    "site": 276,
+    "next_line": 277,
+    "body": "self.assertEqual(evaluator.task, \"text-classification\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/109": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/110": {
+    "file": "tests/test_metric.py",
+    "site": 465,
+    "next_line": 466,
+    "body": "del metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/112": {
+    "file": "src/evaluate/evaluator/base.py",
+    "site": 276,
+    "next_line": 278,
+    "body": "return result",
+    "indent": 8
+  },
+  "huggingface_evaluate/114": {
+    "file": "src/evaluate/evaluator/question_answering.py",
+    "site": 185,
+    "next_line": 193,
+    "body": "if squad_v2_format is None:",
+    "indent": 8
+  },
+  "huggingface_evaluate/115": {
+    "file": "metrics/character/character.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "for ref in refs:",
+    "indent": 12
+  },
+  "huggingface_evaluate/116": {
+    "file": "metrics/bleurt/app.py",
+    "site": 7,
+    "next_line": 8,
+    "body": "sys.path = [\"/home/user/app\"] + sys.path",
+    "indent": 0
+  },
+  "huggingface_evaluate/118": {
+    "file": "tests/test_metric.py",
+    "site": 176,
+    "next_line": 177,
+    "body": "del metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/123": {
+    "file": "src/evaluate/evaluator/text_classification.py",
+    "site": 66,
+    "next_line": 68,
+    "body": "if second_input_column is not None:",
+    "indent": 12
+  },
+  "huggingface_evaluate/125": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/126": {
+    "file": "tests/test_evaluator.py",
+    "site": 299,
+    "next_line": 300,
+    "body": "self.evaluator.prepare_data(data=data, input_column=\"text\", label_column=\"label\", second_input_column=None)",
+    "indent": 8
+  },
+  "huggingface_evaluate/127": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/128": {
+    "file": "tests/test_metric.py",
+    "site": 233,
+    "next_line": 234,
+    "body": "self.assertDictEqual(other_expected_results, other_metric.compute())",
+    "indent": 8
+  },
+  "huggingface_evaluate/130": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/133": {
+    "file": "tests/test_evaluator.py",
+    "site": 808,
+    "next_line": 809,
+    "body": "self.assertListEqual(predictions[\"predictions\"][0], [\"B-LOC\", \"I-LOC\", \"O\", \"O\", \"B-LOC\", \"O\"])",
+    "indent": 8
+  },
+  "huggingface_evaluate/135": {
+    "file": "tests/test_evaluator.py",
+    "site": 808,
+    "next_line": 809,
+    "body": "self.assertListEqual(predictions[\"predictions\"][0], [\"B-LOC\", \"I-LOC\", \"O\", \"O\", \"B-LOC\", \"O\"])",
+    "indent": 8
+  },
+  "huggingface_evaluate/138": {
+    "file": "src/evaluate/evaluator/question_answering.py",
+    "site": 182,
+    "next_line": 184,
+    "body": "data = self.load_data(data=data, subset=subset, split=split)",
+    "indent": 8
+  },
+  "huggingface_evaluate/141": {
+    "file": "tests/test_evaluator.py",
+    "site": 276,
+    "next_line": 277,
+    "body": "self.assertEqual(evaluator.task, \"text-classification\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/142": {
+    "file": "tests/test_evaluator.py",
+    "site": 603,
+    "next_line": 604,
+    "body": "self.assertEqual(evaluator.task, \"question-answering\")",
+    "indent": 8
+  },
+  "huggingface_evaluate/143": {
+    "file": "tests/test_metric.py",
+    "site": 110,
+    "next_line": 111,
+    "body": "results = metric.compute(predictions=preds, references=refs)",
+    "indent": 8
+  },
+  "huggingface_evaluate/144": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/151": {
+    "file": "metrics/bleurt/app.py",
+    "site": 7,
+    "next_line": 8,
+    "body": "sys.path = [\"/home/user/app\"] + sys.path",
+    "indent": 0
+  },
+  "huggingface_evaluate/152": {
+    "file": "tests/test_metric.py",
+    "site": 219,
+    "next_line": 220,
+    "body": "self.assertDictEqual(",
+    "indent": 8
+  },
+  "huggingface_evaluate/154": {
+    "file": "tests/test_metric.py",
+    "site": 171,
+    "next_line": 172,
+    "body": "del metric",
+    "indent": 12
+  },
+  "huggingface_evaluate/155": {
+    "file": "tests/test_metric.py",
+    "site": 128,
+    "next_line": 129,
+    "body": "results = metric.compute()",
+    "indent": 8
+  },
+  "huggingface_evaluate/156": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/157": {
+    "file": "tests/test_metric.py",
+    "site": 240,
+    "next_line": 241,
+    "body": "del metric, other_metric",
+    "indent": 8
+  },
+  "huggingface_evaluate/158": {
+    "file": "tests/test_evaluator.py",
+    "site": 290,
+    "next_line": 294,
+    "body": "self.assertEqual(results[\"accuracy\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/159": {
+    "file": "tests/test_evaluator.py",
+    "site": 242,
+    "next_line": 249,
+    "body": "self.assertEqual(results[\"accuracy\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/162": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/163": {
+    "file": "comparisons/mcnemar/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/165": {
+    "file": "metrics/bleurt/app.py",
+    "site": 7,
+    "next_line": 8,
+    "body": "sys.path = [\"/home/user/app\"] + sys.path",
+    "indent": 0
+  },
+  "huggingface_evaluate/166": {
+    "file": "tests/test_metric.py",
+    "site": 128,
+    "next_line": 129,
+    "body": "results = metric.compute()",
+    "indent": 8
+  },
+  "huggingface_evaluate/167": {
+    "file": "tests/test_load.py",
+    "site": 71,
+    "next_line": 72,
+    "body": "assert importlib.import_module(module_factory_result.module_path) is not None",
+    "indent": 8
+  },
+  "huggingface_evaluate/171": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/172": {
+    "file": "tests/test_evaluator.py",
+    "site": 242,
+    "next_line": 249,
+    "body": "self.assertEqual(results[\"accuracy\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/176": {
+    "file": "tests/test_metric.py",
+    "site": 232,
+    "next_line": 233,
+    "body": "self.assertDictEqual(expected_results, metric.compute())",
+    "indent": 8
+  },
+  "huggingface_evaluate/178": {
+    "file": "tests/test_metric.py",
+    "site": 239,
+    "next_line": 240,
+    "body": "self.assertDictEqual(other_expected_results, other_metric.compute())",
+    "indent": 12
+  },
+  "huggingface_evaluate/179": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/181": {
+    "file": "tests/test_evaluator.py",
+    "site": 253,
+    "next_line": 262,
+    "body": "model = AutoModelForSequenceClassification.from_pretrained(self.default_model)",
+    "indent": 8
+  },
+  "huggingface_evaluate/182": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "huggingface_evaluate/185": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/190": {
+    "file": "tests/test_evaluator.py",
+    "site": 265,
+    "next_line": 266,
+    "body": "results = self.evaluator.compute(",
+    "indent": 8
+  },
+  "huggingface_evaluate/191": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/192": {
+    "file": "src/evaluate/evaluator/base.py",
+    "site": 251,
+    "next_line": 254,
+    "body": "predictions, perf_results = self.call_pipeline(pipe, pipe_inputs)",
+    "indent": 8
+  },
+  "huggingface_evaluate/194": {
+    "file": "tests/test_evaluator.py",
+    "site": 290,
+    "next_line": 294,
+    "body": "self.assertEqual(results[\"accuracy\"], 1.0)",
+    "indent": 8
+  },
+  "huggingface_evaluate/196": {
+    "file": "metrics/bleurt/app.py",
+    "site": 6,
+    "next_line": 7,
+    "body": "module = evaluate.load(\"bleurt\")",
+    "indent": 0
+  },
+  "huggingface_evaluate/198": {
+    "file": "measurements/honest/app.py",
+    "site": 4,
+    "next_line": 5,
+    "body": "launch_gradio_widget(module)",
+    "indent": 0
+  },
+  "google_vizier/7": {
+    "file": "vizier/_src/algorithms/evolution/nsga2_test.py",
+    "site": 75,
+    "next_line": 76,
+    "body": "trial4 = vz.Trial(id=4)",
+    "indent": 4
+  },
+  "google_vizier/30": {
+    "file": "vizier/_src/algorithms/optimizers/vectorized_base_test.py",
+    "site": 239,
+    "next_line": 240,
+    "body": "converter = converters.TrialToArrayConverter.from_study_config(study_config)",
+    "indent": 4
+  },
+  "google_vizier/33": {
+    "file": "vizier/_src/algorithms/optimizers/eagle_strategy_test.py",
+    "site": 38,
+    "next_line": 39,
+    "body": "root.add_float_param('x2', 0.0, 1.0)",
+    "indent": 2
+  },
+  "google_vizier/34": {
+    "file": "vizier/_src/pyglove/core.py",
+    "site": 174,
+    "next_line": 176,
+    "body": "self._trial_client.update_metadata(mu)",
+    "indent": 4
+  },
+  "google_vizier/35": {
+    "file": "vizier/_src/benchmarks/experimenters/atari100k_experimenter.py",
+    "site": 93,
+    "next_line": 94,
+    "body": "ss.root.add_bool_param('JaxFullRainbowAgent.noisy')",
+    "indent": 6
+  },
+  "google_vizier/36": {
+    "file": "vizier/_src/algorithms/designers/harmonica.py",
+    "site": 236,
+    "next_line": 237,
+    "body": "self._search_space = problem_statement.search_space",
+    "indent": 4
+  },
+  "google_vizier/37": {
+    "file": "vizier/_src/algorithms/random/random_sample_test.py",
+    "site": 117,
+    "next_line": 118,
+    "body": "parameter_dict = random_sample.sample_parameters(self.rng, space)",
+    "indent": 4
+  },
+  "google_vizier/39": {
+    "file": "vizier/_src/benchmarks/experimenters/nasbench201_experimenter_test.py",
+    "site": 42,
+    "next_line": 43,
+    "body": "eval_objective = trial.final_measurement.metrics[metric_name].value",
+    "indent": 6
+  },
+  "google_vizier/40": {
+    "file": "vizier/_src/pyglove/backend.py",
+    "site": 256,
+    "next_line": 259,
+    "body": "self._study = self.tuner.create_study(",
+    "indent": 4
+  },
+  "google_vizier/45": {
+    "file": "vizier/_src/benchmarks/experimenters/hpob_experimenter.py",
+    "site": 522,
+    "next_line": 523,
+    "body": "for metric in trial.final_measurement.metrics:",
+    "indent": 8
+  },
+  "google_vizier/47": {
+    "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+    "site": 141,
+    "next_line": 144,
+    "body": "proto.final_measurement.metrics.add(metric_id='pr-auc', value=0.8)",
+    "indent": 4
+  },
+  "google_vizier/54": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 1041,
+    "next_line": 1042,
+    "body": "np.testing.assert_equal(expected, actual)",
+    "indent": 4
+  },
+  "google_vizier/55": {
+    "file": "vizier/_src/algorithms/designers/eagle_strategy/eagle_strategy.py",
+    "site": 150,
+    "next_line": 151,
+    "body": "metadata.ns('eagle')['firefly_pool'] = (",
+    "indent": 4
+  },
+  "google_vizier/57": {
+    "file": "vizier/_src/benchmarks/experimenters/noisy_experimenter_test.py",
+    "site": 58,
+    "next_line": 59,
+    "body": "unnoised_value = t.final_measurement.metrics[metric_name].value",
+    "indent": 4
+  },
+  "google_vizier/61": {
+    "file": "vizier/_src/algorithms/optimizers/vectorized_base_test.py",
+    "site": 238,
+    "next_line": 239,
+    "body": "root.add_float_param('x2', 0.0, 10.0)",
+    "indent": 4
+  },
+  "google_vizier/67": {
+    "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+    "site": 328,
+    "next_line": 329,
+    "body": "proto.final_measurement.metrics.add(metric_id='objective', value=77.7)",
+    "indent": 4
+  },
+  "google_vizier/70": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 274,
+    "next_line": 285,
+    "body": "converter = core.DefaultTrialConverter.from_study_config(study_config)",
+    "indent": 4
+  },
+  "google_vizier/71": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 321,
+    "next_line": 323,
+    "body": "trial_proto.parameters.add(",
+    "indent": 8
+  },
+  "google_vizier/73": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 1023,
+    "next_line": 1024,
+    "body": "expected = np.zeros([0, 4], dtype=np.float32)",
+    "indent": 4
+  },
+  "google_vizier/77": {
+    "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+    "site": 163,
+    "next_line": 164,
+    "body": "candidate_obj_values.append(",
+    "indent": 8
+  },
+  "google_vizier/79": {
+    "file": "vizier/pyvizier/converters/feature_mapper_test.py",
+    "site": 95,
+    "next_line": 96,
+    "body": "converter = core.TrialToArrayConverter.from_study_config(",
+    "indent": 4
+  },
+  "google_vizier/83": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 310,
+    "next_line": 311,
+    "body": "root.add_int_param('units', 10, 1000, scale_type=vz.ScaleType.LOG)",
+    "indent": 4
+  },
+  "google_vizier/84": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 431,
+    "next_line": 432,
+    "body": "np.testing.assert_allclose(expected, actual)",
+    "indent": 4
+  },
+  "google_vizier/88": {
+    "file": "vizier/pyvizier/converters/core.py",
+    "site": 1082,
+    "next_line": 1088,
+    "body": "for parameter_config in all_parameter_configs:",
+    "indent": 10
+  },
+  "google_vizier/89": {
+    "file": "vizier/_src/algorithms/evolution/nsga2_test.py",
+    "site": 138,
+    "next_line": 139,
+    "body": "logging.info('Iteration %s: Suggestion took %s.', i, tock - tick)",
+    "indent": 6
+  },
+  "google_vizier/90": {
+    "file": "vizier/_src/algorithms/optimizers/random_vectorized_optimizer_test.py",
+    "site": 31,
+    "next_line": 32,
+    "body": "problem.search_space.root.add_float_param('f2', 0.0, 10.0)",
+    "indent": 4
+  },
+  "google_vizier/93": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 222,
+    "next_line": 223,
+    "body": "sc.metric_information.append(",
+    "indent": 4
+  },
+  "google_vizier/97": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 310,
+    "next_line": 311,
+    "body": "root.add_int_param('units', 10, 1000, scale_type=vz.ScaleType.LOG)",
+    "indent": 4
+  },
+  "google_vizier/100": {
+    "file": "vizier/service/vizier_client_test.py",
+    "site": 88,
+    "next_line": 90,
+    "body": "client = vizier_client.create_or_load_study(",
+    "indent": 4
+  },
+  "google_vizier/104": {
+    "file": "vizier/_src/algorithms/designers/eagle_strategy/eagle_strategy.py",
+    "site": 315,
+    "next_line": 316,
+    "body": "if not trial.metadata.ns('eagle').get('parent_fly_id'):",
+    "indent": 8
+  },
+  "google_vizier/111": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 772,
+    "next_line": 775,
+    "body": "self.assertGreaterEqual(actual[0].value, 1e-4)",
+    "indent": 4
+  },
+  "google_vizier/114": {
+    "file": "vizier/_src/algorithms/optimizers/vectorized_base_test.py",
+    "site": 238,
+    "next_line": 239,
+    "body": "root.add_float_param('x2', 0.0, 10.0)",
+    "indent": 4
+  },
+  "google_vizier/118": {
+    "file": "vizier/_src/benchmarks/experimenters/shifting_experimenter_test.py",
+    "site": 121,
+    "next_line": 126,
+    "body": "trial = pyvizier.Trial(parameters={'x0': -5.0, 'x1': 5.0})",
+    "indent": 4
+  },
+  "google_vizier/121": {
+    "file": "vizier/pyvizier/converters/feature_mapper_test.py",
+    "site": 55,
+    "next_line": 56,
+    "body": "trial1 = vz.Trial(parameters={'d1': 10})",
+    "indent": 4
+  },
+  "google_vizier/122": {
+    "file": "vizier/testing/test_studies.py",
+    "site": 27,
+    "next_line": 28,
+    "body": "root.add_float_param('logdouble', 1e-4, 1e2, scale_type=vz.ScaleType.LOG)",
+    "indent": 4
+  },
+  "google_vizier/127": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 848,
+    "next_line": 849,
+    "body": "np.testing.assert_equal(expected, actual)",
+    "indent": 4
+  },
+  "google_vizier/132": {
+    "file": "vizier/_src/algorithms/designers/eagle_strategy/eagle_strategy_utils.py",
+    "site": 305,
+    "next_line": 307,
+    "body": "if param_config.type == vz.ParameterType.DISCRETE:",
+    "indent": 6
+  },
+  "google_vizier/136": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 890,
+    "next_line": 892,
+    "body": "self.assertEqual({",
+    "indent": 4
+  },
+  "google_vizier/138": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 727,
+    "next_line": 729,
+    "body": "parameters = py_study_config.trial_parameters(trial_proto)",
+    "indent": 4
+  },
+  "google_vizier/139": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 1057,
+    "next_line": 1060,
+    "body": "np.testing.assert_equal(expected, actual)",
+    "indent": 4
+  },
+  "google_vizier/141": {
+    "file": "vizier/_src/algorithms/optimizers/eagle_strategy_test.py",
+    "site": 38,
+    "next_line": 39,
+    "body": "root.add_float_param('x2', 0.0, 1.0)",
+    "indent": 4
+  },
+  "google_vizier/143": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 310,
+    "next_line": 311,
+    "body": "root.add_int_param('units', 10, 1000, scale_type=vz.ScaleType.LOG)",
+    "indent": 4
+  },
+  "google_vizier/144": {
+    "file": "vizier/_src/algorithms/designers/harmonica.py",
+    "site": 273,
+    "next_line": 274,
+    "body": "for p in self._search_space.parameters",
+    "indent": 6
+  },
+  "google_vizier/146": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 726,
+    "next_line": 727,
+    "body": "trial_proto.final_measurement.metrics.add(metric_id='objective', value=77.7)",
+    "indent": 4
+  },
+  "google_vizier/148": {
+    "file": "vizier/_src/algorithms/regression/trial_regression_utils.py",
+    "site": 148,
+    "next_line": 149,
+    "body": "last_step = step",
+    "indent": 8
+  },
+  "google_vizier/178": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 450,
+    "next_line": 451,
+    "body": "root.add_discrete_param('batch_size', [8, 16, 32], index=index)",
+    "indent": 6
+  },
+  "google_vizier/179": {
+    "file": "vizier/_src/benchmarks/analyzers/convergence_curve_test.py",
+    "site": 117,
+    "next_line": 118,
+    "body": "np.testing.assert_array_equal(curve.ys, expected)",
+    "indent": 4
+  },
+  "google_vizier/180": {
+    "file": "vizier/_src/algorithms/optimizers/vectorized_base_test.py",
+    "site": 111,
+    "next_line": 112,
+    "body": "score_fn = lambda x: np.sum(x, axis=-1)",
+    "indent": 4
+  },
+  "google_vizier/181": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 321,
+    "next_line": 323,
+    "body": "trial_proto.parameters.add(",
+    "indent": 8
+  },
+  "google_vizier/191": {
+    "file": "vizier/pyvizier/converters/core_test.py",
+    "site": 429,
+    "next_line": 431,
+    "body": "expected = -np.asarray([[1.0], [2.0], [4.0]], dtype)",
+    "indent": 4
+  },
+  "google_vizier/197": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 727,
+    "next_line": 729,
+    "body": "parameters = py_study_config.trial_parameters(trial_proto)",
+    "indent": 4
+  },
+  "google_vizier/198": {
+    "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+    "site": 731,
+    "next_line": 732,
+    "body": "self.assertEqual({'objective': 77.7}, metrics)",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/9": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 67,
+    "next_line": 69,
+    "body": "self.register_hook_in_eval(self._hook_on_batch_end, \"on_batch_end\")",
+    "indent": 35
+  },
+  "alibaba_FederatedScope/15": {
+    "file": "federatedscope/core/workers/base_worker.py",
+    "site": 26,
+    "next_line": 27,
+    "body": "if self._cfg is not None:",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/19": {
+    "file": "federatedscope/contrib/trainer/local_entropy.py",
+    "site": 111,
+    "next_line": 113,
+    "body": "self.model.to(self.device)",
+    "indent": 12
+  },
+  "alibaba_FederatedScope/20": {
+    "file": "federatedscope/gfl/dataloader/dataloader_node.py",
+    "site": 53,
+    "next_line": 57,
+    "body": "global_dataset = DBLPNew(path,",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/26": {
+    "file": "federatedscope/core/trainers/trainer_FedEM.py",
+    "site": 234,
+    "next_line": 235,
+    "body": "ctx.eval_metrics = self.ctx.monitor.eval(ctx)",
+    "indent": 46
+  },
+  "alibaba_FederatedScope/37": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 92,
+    "next_line": 93,
+    "body": "ctx.num_samples = CtxVar(0, LIFECYCLE.ROUTINE)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/42": {
+    "file": "federatedscope/nlp/hetero_tasks/trainer/trainer.py",
+    "site": 355,
+    "next_line": 356,
+    "body": "if self.pretrain_task == 'mlm':",
+    "indent": 20
+  },
+  "alibaba_FederatedScope/43": {
+    "file": "federatedscope/nlp/hetero_tasks/dataset/agnews.py",
+    "site": 60,
+    "next_line": 67,
+    "body": "return dataset, encoded_inputs, examples",
+    "indent": 35
+  },
+  "alibaba_FederatedScope/45": {
+    "file": "federatedscope/nlp/hetero_tasks/trainer/trainer.py",
+    "site": 235,
+    "next_line": 237,
+    "body": "batch_size = self.ctx.cfg.data.batch_size",
+    "indent": 12
+  },
+  "alibaba_FederatedScope/47": {
+    "file": "federatedscope/gfl/flitplus/trainer.py",
+    "site": 74,
+    "next_line": 75,
+    "body": "ctx.y_prob = CtxVar(pred, LIFECYCLE.BATCH)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/59": {
+    "file": "tests/test_asyn_cifar10.py",
+    "site": 56,
+    "next_line": 57,
+    "body": "cfg.train.optimizer.weight_decay = 0.0",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/64": {
+    "file": "federatedscope/core/trainers/torch_trainer.py",
+    "site": 400,
+    "next_line": 401,
+    "body": "ctx.ys_prob = CtxVar(np.concatenate(ctx.ys_prob), LIFECYCLE.ROUTINE)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/66": {
+    "file": "federatedscope/gfl/flitplus/trainer.py",
+    "site": 74,
+    "next_line": 75,
+    "body": "ctx.y_prob = CtxVar(pred, LIFECYCLE.BATCH)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/67": {
+    "file": "tests/test_xgb.py",
+    "site": 43,
+    "next_line": 44,
+    "body": "cfg.vertical.algo = 'xgb'",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/69": {
+    "file": "federatedscope/core/configs/config.py",
+    "site": 123,
+    "next_line": 124,
+    "body": "self.__cfg_check_funcs__.clear()",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/70": {
+    "file": "benchmark/FedHPOBench/fedhpobench/benchmarks/surrogate_benchmark.py",
+    "site": 59,
+    "next_line": 60,
+    "body": "self._check(configuration, fidelity)",
+    "indent": 31
+  },
+  "alibaba_FederatedScope/71": {
+    "file": "federatedscope/nlp/hetero_tasks/dataset/imdb.py",
+    "site": 109,
+    "next_line": 114,
+    "body": "return dataset, encoded_inputs, examples",
+    "indent": 35
+  },
+  "alibaba_FederatedScope/73": {
+    "file": "federatedscope/core/trainers/trainer_Ditto.py",
+    "site": 63,
+    "next_line": 66,
+    "body": "base_trainer.register_hook_in_eval(new_hook=_hook_on_fit_end_free_cuda,",
+    "indent": 36
+  },
+  "alibaba_FederatedScope/82": {
+    "file": "federatedscope/gfl/trainer/graphtrainer.py",
+    "site": 25,
+    "next_line": 26,
+    "body": "ctx.y_prob = CtxVar(pred, LIFECYCLE.BATCH)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/83": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 211,
+    "next_line": 212,
+    "body": "setattr(ctx, 'eval_metrics', results)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/85": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 69,
+    "next_line": 70,
+    "body": "self.register_hook_in_eval(self._hook_on_fit_end, \"on_fit_end\")",
+    "indent": 35
+  },
+  "alibaba_FederatedScope/95": {
+    "file": "federatedscope/core/trainers/trainer_FedEM.py",
+    "site": 234,
+    "next_line": 235,
+    "body": "ctx.eval_metrics = self.ctx.monitor.eval(ctx)",
+    "indent": 33
+  },
+  "alibaba_FederatedScope/104": {
+    "file": "federatedscope/core/fed_runner.py",
+    "site": 60,
+    "next_line": 62,
+    "body": "self.mode = self.cfg.federate.mode.lower()",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/106": {
+    "file": "benchmark/FedHPOBench/demo/base_fed_tabular_benchmark.py",
+    "site": 94,
+    "next_line": 95,
+    "body": "root_path = self.download_and_extract(self.url, self.data_path,",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/108": {
+    "file": "tests/test_asyn_cifar10.py",
+    "site": 66,
+    "next_line": 67,
+    "body": "cfg.asyn.aggregator = 'goal_achieved'",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/109": {
+    "file": "benchmark/FedHPOBench/fedhpobench/optimizers/optuna_optimizer.py",
+    "site": 98,
+    "next_line": 99,
+    "body": "benchmark = cfg.benchmark.cls[0][cfg.benchmark.type](",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/110": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 55,
+    "next_line": 57,
+    "body": "self.register_hook_in_train(self._hook_on_batch_end, \"on_batch_end\")",
+    "indent": 36
+  },
+  "alibaba_FederatedScope/118": {
+    "file": "benchmark/FedHPOBench/fedhpobench/benchmarks/raw_benchmark.py",
+    "site": 56,
+    "next_line": 57,
+    "body": "self._check(configuration, fidelity)",
+    "indent": 31
+  },
+  "alibaba_FederatedScope/122": {
+    "file": "federatedscope/nlp/hetero_tasks/trainer/trainer.py",
+    "site": 391,
+    "next_line": 393,
+    "body": "ctx.contrastive_loss_batch = CtxVar(",
+    "indent": 24
+  },
+  "alibaba_FederatedScope/123": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 62,
+    "next_line": 64,
+    "body": "self.register_hook_in_eval(self._hook_on_epoch_start, \"on_epoch_start\")",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/142": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 49,
+    "next_line": 51,
+    "body": "self.register_hook_in_train(self._hook_on_batch_forward,",
+    "indent": 36
+  },
+  "alibaba_FederatedScope/144": {
+    "file": "federatedscope/gfl/trainer/linktrainer.py",
+    "site": 199,
+    "next_line": 200,
+    "body": "ctx.y_prob = CtxVar(pred, LIFECYCLE.BATCH)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/146": {
+    "file": "federatedscope/core/trainers/torch_trainer.py",
+    "site": 182,
+    "next_line": 183,
+    "body": "ctx.ys_prob = CtxVar([], LIFECYCLE.ROUTINE)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/148": {
+    "file": "benchmark/FedHPOBench/fedhpobench/optimizers/smac_optimizer.py",
+    "site": 32,
+    "next_line": 33,
+    "body": "benchmark = cfg.benchmark.cls[0][cfg.benchmark.type](",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/154": {
+    "file": "federatedscope/nlp/hetero_tasks/trainer/trainer.py",
+    "site": 391,
+    "next_line": 393,
+    "body": "ctx.contrastive_loss_batch = CtxVar(",
+    "indent": 28
+  },
+  "alibaba_FederatedScope/156": {
+    "file": "federatedscope/nlp/hetero_tasks/dataset/squad.py",
+    "site": 331,
+    "next_line": 339,
+    "body": "return dataset, encoded_inputs, examples",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/159": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 209,
+    "next_line": 210,
+    "body": "ctx.ys_prob = CtxVar(np.concatenate(ctx.ys_prob), LIFECYCLE.ROUTINE)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/180": {
+    "file": "federatedscope/gfl/trainer/nodetrainer.py",
+    "site": 38,
+    "next_line": 39,
+    "body": "ctx.y_prob = CtxVar(pred, LIFECYCLE.BATCH)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/183": {
+    "file": "tests/test_fedsageplus.py",
+    "site": 49,
+    "next_line": 50,
+    "body": "cfg.trainer.type = 'nodefullbatch_trainer'",
+    "indent": 4
+  },
+  "alibaba_FederatedScope/187": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 94,
+    "next_line": 95,
+    "body": "ctx.ys_prob = CtxVar([], LIFECYCLE.ROUTINE)",
+    "indent": 8
+  },
+  "alibaba_FederatedScope/197": {
+    "file": "federatedscope/core/trainers/tf_trainer.py",
+    "site": 65,
+    "next_line": 67,
+    "body": "self.register_hook_in_eval(self._hook_on_batch_forward,",
+    "indent": 8
+  },
+  "pytorch_rl/3": {
+    "file": "test/test_tensordictmodules.py",
+    "site": 58,
+    "next_line": 59,
+    "body": "assert \"out_1\" in td.keys()",
+    "indent": 8
+  },
+  "pytorch_rl/8": {
+    "file": "test/test_specs.py",
+    "site": 949,
+    "next_line": 950,
+    "body": "ts_same = CompositeSpec(ts1=bounded, ts2=nd)",
+    "indent": 8
+  },
+  "pytorch_rl/9": {
+    "file": "test/mocking_classes.py",
+    "site": 357,
+    "next_line": 362,
+    "body": "action_spec = action_spec_cls(*batch_size, 7)",
+    "indent": 12
+  },
+  "pytorch_rl/11": {
+    "file": "torchrl/trainers/trainers.py",
+    "site": 889,
+    "next_line": 890,
+    "body": "reward = reward / self._reward_stats[\"std\"].to(reward.device)",
+    "indent": 12
+  },
+  "pytorch_rl/14": {
+    "file": "test/test_cost.py",
+    "site": 3472,
+    "next_line": 3473,
+    "body": "td_module_value = ValueOperator(module=module_value, in_keys=[\"hidden\"])",
+    "indent": 4
+  },
+  "pytorch_rl/18": {
+    "file": "test/test_transforms.py",
+    "site": 2361,
+    "next_line": 2362,
+    "body": "td_expanded = td.expand(2, 2).reshape(-1).to_tensordict()",
+    "indent": 8
+  },
+  "pytorch_rl/22": {
+    "file": "torchrl/trainers/helpers/models.py",
+    "site": 407,
+    "next_line": 408,
+    "body": "td = td.to(device)",
+    "indent": 8
+  },
+  "pytorch_rl/29": {
+    "file": "test/test_libs.py",
+    "site": 91,
+    "next_line": 92,
+    "body": "tdreset.append(env0.reset())",
+    "indent": 8
+  },
+  "pytorch_rl/37": {
+    "file": "benchmarks/storage/benchmark_sample_latency_over_rpc.py",
+    "site": 117,
+    "next_line": 120,
+    "body": "sampler=RandomSampler(),",
+    "indent": 8
+  },
+  "pytorch_rl/38": {
+    "file": "test/test_cost.py",
+    "site": 304,
+    "next_line": 307,
+    "body": "target_value = loss_fn.target_value_network_params.clone()",
+    "indent": 8
+  },
+  "pytorch_rl/46": {
+    "file": "test/test_specs.py",
+    "site": 77,
+    "next_line": 78,
+    "body": "assert (ts.encode(ts.to_numpy(r)) == r).all()",
+    "indent": 8
+  },
+  "pytorch_rl/47": {
+    "file": "test/test_transforms.py",
+    "site": 457,
+    "next_line": 458,
+    "body": "assert observation_spec.shape == torch.Size([nchannels, 20, 21])",
+    "indent": 12
+  },
+  "pytorch_rl/49": {
+    "file": "test/test_specs.py",
+    "site": 1140,
+    "next_line": 1141,
+    "body": "assert spec2.rand().shape == spec2.shape",
+    "indent": 8
+  },
+  "pytorch_rl/53": {
+    "file": "test/test_specs.py",
+    "site": 805,
+    "next_line": 808,
+    "body": "assert ts != ts_other",
+    "indent": 8
+  },
+  "pytorch_rl/55": {
+    "file": "test/test_libs.py",
+    "site": 373,
+    "next_line": 374,
+    "body": "torch.manual_seed(0)",
+    "indent": 12
+  },
+  "pytorch_rl/59": {
+    "file": "torchrl/envs/vec_env.py",
+    "site": 753,
+    "next_line": 754,
+    "body": "if msg != \"loaded\":",
+    "indent": 12
+  },
+  "pytorch_rl/67": {
+    "file": "test/test_cost.py",
+    "site": 930,
+    "next_line": 936,
+    "body": "return actor.to(device)",
+    "indent": 8
+  },
+  "pytorch_rl/68": {
+    "file": "torchrl/envs/transforms/transforms.py",
+    "site": 167,
+    "next_line": 168,
+    "body": "return tensordict",
+    "indent": 8
+  },
+  "pytorch_rl/71": {
+    "file": "torchrl/envs/transforms/r3m.py",
+    "site": 111,
+    "next_line": 112,
+    "body": "if self.del_keys:",
+    "indent": 8
+  },
+  "pytorch_rl/73": {
+    "file": "test/test_transforms.py",
+    "site": 2317,
+    "next_line": 2318,
+    "body": "env.step(td)",
+    "indent": 4
+  },
+  "pytorch_rl/74": {
+    "file": "test/test_rb.py",
+    "site": 705,
+    "next_line": 711,
+    "body": "data = TensorDict({\"a\": torch.arange(50)}, [50])",
+    "indent": 8
+  },
+  "pytorch_rl/81": {
+    "file": "test/test_tensordictmodules.py",
+    "site": 517,
+    "next_line": 518,
+    "body": "td_out = vmap(tdmodule, (0, 0))(td_repeat, params)",
+    "indent": 8
+  },
+  "pytorch_rl/82": {
+    "file": "test/test_cost.py",
+    "site": 930,
+    "next_line": 936,
+    "body": "return actor.to(device)",
+    "indent": 8
+  },
+  "pytorch_rl/83": {
+    "file": "test/test_transforms.py",
+    "site": 537,
+    "next_line": 538,
+    "body": "assert observation_spec.shape[-3] == expected_size",
+    "indent": 12
+  },
+  "pytorch_rl/84": {
+    "file": "test/test_helpers.py",
+    "site": 331,
+    "next_line": 338,
+    "body": "if action_space == \"continuous\":",
+    "indent": 4
+  },
+  "pytorch_rl/92": {
+    "file": "test/test_loggers.py",
+    "site": 85,
+    "next_line": 87,
+    "body": "event_acc = EventAccumulator(logger.experiment.get_logdir())",
+    "indent": 12
+  },
+  "pytorch_rl/100": {
+    "file": "test/test_specs.py",
+    "site": 1141,
+    "next_line": 1142,
+    "body": "assert spec2.zero().shape == spec2.shape",
+    "indent": 8
+  },
+  "pytorch_rl/104": {
+    "file": "examples/dreamer/dreamer.py",
+    "site": 287,
+    "next_line": 288,
+    "body": "if j == cfg.optim_steps_per_batch - 1 and do_log:",
+    "indent": 16
+  },
+  "pytorch_rl/105": {
+    "file": "test/test_rb.py",
+    "site": 374,
+    "next_line": 375,
+    "body": "torch.testing.assert_close(td2[idx0].get(\"a\").view(1), s.get(\"a\").unique().view(1))",
+    "indent": 4
+  },
+  "pytorch_rl/106": {
+    "file": "torchrl/envs/transforms/vip.py",
+    "site": 255,
+    "next_line": 261,
+    "body": "transforms.append(normalize)",
+    "indent": 8
+  },
+  "pytorch_rl/107": {
+    "file": "test/test_modules.py",
+    "site": 454,
+    "next_line": 455,
+    "body": "td_copy = td.clone()",
+    "indent": 8
+  },
+  "pytorch_rl/108": {
+    "file": "torchrl/envs/transforms/r3m.py",
+    "site": 296,
+    "next_line": 299,
+    "body": "resize = Resize(size, size, in_keys=in_keys)",
+    "indent": 8
+  },
+  "pytorch_rl/110": {
+    "file": "test/test_specs.py",
+    "site": 1146,
+    "next_line": 1147,
+    "body": "assert spec2.rand().shape == spec2.shape",
+    "indent": 8
+  },
+  "pytorch_rl/112": {
+    "file": "test/test_specs.py",
+    "site": 1146,
+    "next_line": 1147,
+    "body": "assert spec2.rand().shape == spec2.shape",
+    "indent": 8
+  },
+  "pytorch_rl/113": {
+    "file": "test/test_libs.py",
+    "site": 93,
+    "next_line": 94,
+    "body": "assert env0.from_pixels is from_pixels",
+    "indent": 12
+  },
+  "pytorch_rl/117": {
+    "file": "test/test_helpers.py",
+    "site": 1024,
+    "next_line": 1025,
+    "body": "if initialized:",
+    "indent": 4
+  },
+  "pytorch_rl/122": {
+    "file": "test/test_rb.py",
+    "site": 283,
+    "next_line": 284,
+    "body": "assert mystorage._storage.shape == (max_size, *shape)",
+    "indent": 8
+  },
+  "pytorch_rl/123": {
+    "file": "test/test_rb.py",
+    "site": 154,
+    "next_line": 155,
+    "body": "assert writer._cursor == size - 1",
+    "indent": 12
+  },
+  "pytorch_rl/124": {
+    "file": "test/test_specs.py",
+    "site": 1596,
+    "next_line": 1599,
+    "body": "assert spec == spec.clone()",
+    "indent": 12
+  },
+  "pytorch_rl/126": {
+    "file": "test/test_libs.py",
+    "site": 390,
+    "next_line": 391,
+    "body": "env.close()",
+    "indent": 4
+  },
+  "pytorch_rl/129": {
+    "file": "test/test_cost.py",
+    "site": 304,
+    "next_line": 307,
+    "body": "target_value = loss_fn.target_value_network_params.clone()",
+    "indent": 8
+  },
+  "pytorch_rl/131": {
+    "file": "test/test_transforms.py",
+    "site": 565,
+    "next_line": 566,
+    "body": "base_env.set_seed(0)",
+    "indent": 8
+  },
+  "pytorch_rl/132": {
+    "file": "test/test_libs.py",
+    "site": 680,
+    "next_line": 682,
+    "body": "assert tensordict.shape == torch.Size(",
+    "indent": 8
+  },
+  "pytorch_rl/135": {
+    "file": "test/test_trainer.py",
+    "site": 635,
+    "next_line": 636,
+    "body": "td = TensorDict({\"reward\": torch.ones(3)}, [3])",
+    "indent": 8
+  },
+  "pytorch_rl/136": {
+    "file": "examples/dreamer/dreamer_utils.py",
+    "site": 91,
+    "next_line": 92,
+    "body": "env.append_transform(CatFrames(N=cfg.catframes, in_keys=[\"pixels\"], dim=-3))",
+    "indent": 12
+  },
+  "pytorch_rl/139": {
+    "file": "test/test_specs.py",
+    "site": 627,
+    "next_line": 630,
+    "body": "assert ts != ts_other",
+    "indent": 8
+  },
+  "pytorch_rl/142": {
+    "file": "test/test_cost.py",
+    "site": 1159,
+    "next_line": 1160,
+    "body": "named_buffers = list(loss_fn.named_buffers())",
+    "indent": 8
+  },
+  "pytorch_rl/149": {
+    "file": "test/test_tensordictmodules.py",
+    "site": 737,
+    "next_line": 744,
+    "body": "tdmodule2 = SafeModule(",
+    "indent": 12
+  },
+  "pytorch_rl/153": {
+    "file": "test/test_cost.py",
+    "site": 310,
+    "next_line": 311,
+    "body": "if loss_fn.delay_value:",
+    "indent": 12
+  },
+  "pytorch_rl/154": {
+    "file": "test/test_transforms.py",
+    "site": 592,
+    "next_line": 593,
+    "body": "env = TransformedEnv(GymEnv(PENDULUM_VERSIONED), fs)",
+    "indent": 4
+  },
+  "pytorch_rl/161": {
+    "file": "test/test_specs.py",
+    "site": 979,
+    "next_line": 980,
+    "body": "assert ts != ts_other",
+    "indent": 8
+  },
+  "pytorch_rl/164": {
+    "file": "test/test_cost.py",
+    "site": 1255,
+    "next_line": 1261,
+    "body": "if version == 1:",
+    "indent": 12
+  },
+  "pytorch_rl/170": {
+    "file": "torchrl/objectives/a2c.py",
+    "site": 66,
+    "next_line": 69,
+    "body": "self.register_buffer(\"gamma\", torch.tensor(gamma, device=self.device))",
+    "indent": 8
+  },
+  "pytorch_rl/172": {
+    "file": "test/test_exploration.py",
+    "site": 34,
+    "next_line": 35,
+    "body": "ou = _OrnsteinUhlenbeckProcess(10.0, mu=2.0, x0=-4, sigma=0.1, sigma_min=0.01)",
+    "indent": 4
+  },
+  "pytorch_rl/175": {
+    "file": "test/test_collector.py",
+    "site": 176,
+    "next_line": 177,
+    "body": "env.set_seed(seed)",
+    "indent": 12
+  },
+  "pytorch_rl/177": {
+    "file": "torchrl/envs/transforms/r3m.py",
+    "site": 338,
+    "next_line": 339,
+    "body": "transforms = [*transforms, cattensors, network, flatten]",
+    "indent": 12
+  },
+  "pytorch_rl/182": {
+    "file": "test/test_rb.py",
+    "site": 373,
+    "next_line": 374,
+    "body": "assert (val == s.get(\"a\")).sum() >= 1",
+    "indent": 4
+  },
+  "pytorch_rl/184": {
+    "file": "torchrl/trainers/helpers/models.py",
+    "site": 600,
+    "next_line": 601,
+    "body": "in_keys=[\"action\", gSDE_state_key, \"_eps_gSD\"],",
+    "indent": 12
+  },
+  "pytorch_rl/187": {
+    "file": "test/test_transforms.py",
+    "site": 568,
+    "next_line": 569,
+    "body": "td2 = env.reset()",
+    "indent": 8
+  },
+  "pytorch_rl/189": {
+    "file": "test/test_helpers.py",
+    "site": 228,
+    "next_line": 229,
+    "body": "if exploration == \"random\":",
+    "indent": 12
+  },
+  "pytorch_rl/195": {
+    "file": "test/test_specs.py",
+    "site": 1269,
+    "next_line": 1270,
+    "body": "spec2 = spec.expand(*shape2_real)",
+    "indent": 8
+  },
+  "pytorch_rl/197": {
+    "file": "test/test_rb.py",
+    "site": 498,
+    "next_line": 501,
+    "body": "if size > 5 or storage is None:",
+    "indent": 8
+  },
+  "pytorch_rl/198": {
+    "file": "test/test_libs.py",
+    "site": 390,
+    "next_line": 391,
+    "body": "env.close()",
+    "indent": 8
+  },
+  "opendilab_ACE/5": {
+    "file": "ding/worker/collector/battle_sample_serial_collector.py",
+    "site": 162,
+    "next_line": 163,
+    "body": "self._env_info[env_id] = {'time': 0., 'step': 0, 'train_sample': 0}",
+    "indent": 8
+  },
+  "opendilab_ACE/11": {
+    "file": "ding/torch_utils/network/tests/test_nn_module.py",
+    "site": 117,
+    "next_line": 118,
+    "body": "output = self.run_model(input, channel_shuffle)",
+    "indent": 8
+  },
+  "opendilab_ACE/13": {
+    "file": "ding/worker/collector/marine_parallel_collector.py",
+    "site": 312,
+    "next_line": 313,
+    "body": "last = time.time()",
+    "indent": 16
+  },
+  "opendilab_ACE/14": {
+    "file": "ding/worker/collector/sample_serial_collector.py",
+    "site": 131,
+    "next_line": 132,
+    "body": "self._policy_output_pool = CachePool('policy_output', self._env_num)",
+    "indent": 12
+  },
+  "opendilab_ACE/16": {
+    "file": "ding/envs/env_manager/base_env_manager.py",
+    "site": 232,
+    "next_line": 234,
+    "body": "env_ids = list(range(self._env_num)) if reset_param is None else list(reset_param.keys())",
+    "indent": 8
+  },
+  "opendilab_ACE/18": {
+    "file": "ding/envs/env_manager/tests/test_subprocess_env_manager.py",
+    "site": 91,
+    "next_line": 92,
+    "body": "timestep = env_manager.step(action)",
+    "indent": 8
+  },
+  "opendilab_ACE/22": {
+    "file": "ding/worker/collector/battle_sample_serial_collector.py",
+    "site": 332,
+    "next_line": 333,
+    "body": "self._logger.info(\"collect end:\\n{}\".format('\\n'.join(['{}: {}'.format(k, v) for k, v in info.items()])))",
+    "indent": 12
+  },
+  "opendilab_ACE/23": {
+    "file": "ding/league/tests/test_player.py",
+    "site": 12,
+    "next_line": 13,
+    "body": "env = LeagueMetricEnv()",
+    "indent": 0
+  },
+  "opendilab_ACE/25": {
+    "file": "ding/worker/collector/battle_episode_serial_collector.py",
+    "site": 177,
+    "next_line": 178,
+    "body": "self._tb_logger.flush()",
+    "indent": 8
+  },
+  "opendilab_ACE/27": {
+    "file": "ding/worker/collector/battle_episode_serial_collector.py",
+    "site": 155,
+    "next_line": 156,
+    "body": "self._env_info[env_id] = {'time': 0., 'step': 0}",
+    "indent": 16
+  },
+  "opendilab_ACE/38": {
+    "file": "ding/envs/env_manager/tests/test_base_env_manager.py",
+    "site": 84,
+    "next_line": 86,
+    "body": "action[0] = 'error'",
+    "indent": 8
+  },
+  "opendilab_ACE/45": {
+    "file": "ding/worker/collector/marine_parallel_collector.py",
+    "site": 81,
+    "next_line": 82,
+    "body": "self._policy_output_pool = CachePool('policy_output', self._env_num)",
+    "indent": 8
+  },
+  "opendilab_ACE/47": {
+    "file": "ding/model/template/tests/test_qmix.py",
+    "site": 11,
+    "next_line": 12,
+    "body": "total_q = mixer(agent_q, state_embedding)",
+    "indent": 4
+  },
+  "opendilab_ACE/52": {
+    "file": "ding/envs/env_manager/tests/test_base_env_manager.py",
+    "site": 111,
+    "next_line": 112,
+    "body": "assert not env_manager._closed",
+    "indent": 8
+  },
+  "opendilab_ACE/57": {
+    "file": "ding/worker/collector/battle_episode_serial_collector.py",
+    "site": 177,
+    "next_line": 178,
+    "body": "self._tb_logger.flush()",
+    "indent": 8
+  },
+  "opendilab_ACE/58": {
+    "file": "ding/worker/coordinator/comm_coordinator.py",
+    "site": 281,
+    "next_line": 284,
+    "body": "self._logger.error('collector_task({}) start failed: {}'.format(task_id, start_task.result))",
+    "indent": 12
+  },
+  "opendilab_ACE/62": {
+    "file": "ding/envs/env_manager/base_env_manager.py",
+    "site": 40,
+    "next_line": 41,
+    "body": "for _ in range(max_retry):",
+    "indent": 8
+  },
+  "opendilab_ACE/75": {
+    "file": "ding/torch_utils/tests/test_distribution.py",
+    "site": 30,
+    "next_line": 31,
+    "body": "assert entropy.requires_grad",
+    "indent": 8
+  },
+  "opendilab_ACE/77": {
+    "file": "ding/worker/collector/marine_parallel_collector.py",
+    "site": 292,
+    "next_line": 293,
+    "body": "time.sleep(1)",
+    "indent": 16
+  },
+  "opendilab_ACE/81": {
+    "file": "ding/utils/loader/mapping.py",
+    "site": 33,
+    "next_line": 34,
+    "body": "_value_errors = []",
+    "indent": 8
+  },
+  "opendilab_ACE/84": {
+    "file": "ding/rl_utils/tests/test_value_rescale.py",
+    "site": 10,
+    "next_line": 11,
+    "body": "assert isinstance(value_transform(t), torch.Tensor)",
+    "indent": 12
+  },
+  "opendilab_ACE/85": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 246,
+    "next_line": 247,
+    "body": "self._traj_buffer[env_id].append(transition)",
+    "indent": 16
+  },
+  "opendilab_ACE/88": {
+    "file": "ding/worker/collector/battle_episode_serial_collector.py",
+    "site": 76,
+    "next_line": 77,
+    "body": "self._env.launch()",
+    "indent": 12
+  },
+  "opendilab_ACE/89": {
+    "file": "ding/torch_utils/network/tests/test_nn_module.py",
+    "site": 83,
+    "next_line": 84,
+    "body": "block = deconv2d_block(",
+    "indent": 8
+  },
+  "opendilab_ACE/91": {
+    "file": "ding/envs/env_manager/tests/test_base_env_manager.py",
+    "site": 118,
+    "next_line": 119,
+    "body": "action = {i: np.random.randn(4) for i in range(env_manager.env_num)}",
+    "indent": 8
+  },
+  "opendilab_ACE/93": {
+    "file": "ding/envs/env_manager/subprocess_env_manager.py",
+    "site": 467,
+    "next_line": 468,
+    "body": "if self._env_episode_count[env_id] < self._episode_num and self._auto_reset:",
+    "indent": 24
+  },
+  "opendilab_ACE/99": {
+    "file": "ding/policy/impala.py",
+    "site": 403,
+    "next_line": 412,
+    "body": "return super()._monitor_vars_learn() + ['policy_loss', 'value_loss', 'entropy_loss']",
+    "indent": 8
+  },
+  "opendilab_ACE/101": {
+    "file": "ding/torch_utils/tests/test_distribution.py",
+    "site": 26,
+    "next_line": 27,
+    "body": "assert entropy.requires_grad",
+    "indent": 8
+  },
+  "opendilab_ACE/106": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 93,
+    "next_line": 94,
+    "body": "self._unroll_len = _policy.get_attribute('unroll_len')",
+    "indent": 12
+  },
+  "opendilab_ACE/108": {
+    "file": "ding/envs/env_manager/tests/test_base_env_manager.py",
+    "site": 66,
+    "next_line": 67,
+    "body": "obs = env_manager.launch(reset_param=reset_param)",
+    "indent": 12
+  },
+  "opendilab_ACE/112": {
+    "file": "ding/torch_utils/tests/test_distribution.py",
+    "site": 42,
+    "next_line": 43,
+    "body": "assert ret.shape == torch.Size([3])",
+    "indent": 8
+  },
+  "opendilab_ACE/113": {
+    "file": "ding/league/tests/test_one_vs_one_league.py",
+    "site": 58,
+    "next_line": 59,
+    "body": "assert (len(league.active_players) == 1)",
+    "indent": 8
+  },
+  "opendilab_ACE/123": {
+    "file": "ding/entry/application_entry.py",
+    "site": 121,
+    "next_line": 122,
+    "body": "policy = create_policy(cfg.policy, model=model, enable_field=['collect', 'eval'])",
+    "indent": 8
+  },
+  "opendilab_ACE/127": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 146,
+    "next_line": 147,
+    "body": "self._policy_output_pool.reset(env_id)",
+    "indent": 16
+  },
+  "opendilab_ACE/130": {
+    "file": "ding/worker/collector/battle_episode_serial_collector.py",
+    "site": 130,
+    "next_line": 132,
+    "body": "for env_id in range(self._env_num)",
+    "indent": 12
+  },
+  "opendilab_ACE/132": {
+    "file": "ding/worker/collector/sample_serial_collector.py",
+    "site": 134,
+    "next_line": 135,
+    "body": "self._traj_buffer = {env_id: TrajBuffer(maxlen=maxlen) for env_id in range(self._env_num)}",
+    "indent": 8
+  },
+  "opendilab_ACE/136": {
+    "file": "ding/league/starcraft_player.py",
+    "site": 49,
+    "next_line": 52,
+    "body": "win_rates = self._payoff[self, historical]",
+    "indent": 8
+  },
+  "opendilab_ACE/138": {
+    "file": "ding/envs/env_manager/tests/test_subprocess_env_manager.py",
+    "site": 74,
+    "next_line": 76,
+    "body": "with pytest.raises(AssertionError):",
+    "indent": 8
+  },
+  "opendilab_ACE/139": {
+    "file": "ding/worker/collector/battle_interaction_serial_evaluator.py",
+    "site": 234,
+    "next_line": 235,
+    "body": "info = {",
+    "indent": 8
+  },
+  "opendilab_ACE/148": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 93,
+    "next_line": 94,
+    "body": "self._unroll_len = _policy.get_attribute('unroll_len')",
+    "indent": 12
+  },
+  "opendilab_ACE/150": {
+    "file": "ding/worker/coordinator/comm_coordinator.py",
+    "site": 67,
+    "next_line": 68,
+    "body": "self._master.start()",
+    "indent": 8
+  },
+  "opendilab_ACE/152": {
+    "file": "ding/worker/collector/sample_serial_collector.py",
+    "site": 157,
+    "next_line": 158,
+    "body": "self._env_info[env_id] = {'time': 0., 'step': 0, 'train_sample': 0}",
+    "indent": 8
+  },
+  "opendilab_ACE/155": {
+    "file": "ding/worker/collector/marine_parallel_collector.py",
+    "site": 274,
+    "next_line": 275,
+    "body": "return finish_info",
+    "indent": 12
+  },
+  "opendilab_ACE/160": {
+    "file": "ding/envs/env_manager/tests/test_base_env_manager.py",
+    "site": 73,
+    "next_line": 74,
+    "body": "assert len(timestep) == env_manager.env_num",
+    "indent": 8
+  },
+  "opendilab_ACE/163": {
+    "file": "ding/envs/env_manager/subprocess_env_manager.py",
+    "site": 392,
+    "next_line": 393,
+    "body": "logging.error('\\nEnv Process Reset Exception:\\n' + ''.join(traceback.format_tb(e.__traceback__)) + repr(e))",
+    "indent": 16
+  },
+  "opendilab_ACE/164": {
+    "file": "ding/worker/collector/zergling_parallel_collector.py",
+    "site": 155,
+    "next_line": 156,
+    "body": "self._policy.reset([env_id])",
+    "indent": 16
+  },
+  "opendilab_ACE/166": {
+    "file": "ding/worker/learner/comm/flask_fs_learner.py",
+    "site": 123,
+    "next_line": 124,
+    "body": "self._slave.start()",
+    "indent": 8
+  },
+  "opendilab_ACE/167": {
+    "file": "ding/worker/collector/sample_serial_collector.py",
+    "site": 280,
+    "next_line": 282,
+    "body": "self._policy.reset([env_id])",
+    "indent": 20
+  },
+  "opendilab_ACE/174": {
+    "file": "ding/worker/collector/sample_serial_collector.py",
+    "site": 77,
+    "next_line": 78,
+    "body": "self._env.launch()",
+    "indent": 12
+  },
+  "opendilab_ACE/180": {
+    "file": "ding/torch_utils/tests/test_distribution.py",
+    "site": 39,
+    "next_line": 40,
+    "body": "assert ret[0].shape == torch.Size([3])",
+    "indent": 8
+  },
+  "opendilab_ACE/184": {
+    "file": "ding/worker/collector/battle_interaction_serial_evaluator.py",
+    "site": 194,
+    "next_line": 195,
+    "body": "eval_monitor = VectorEvalMonitor(self._env.env_num, n_episode)",
+    "indent": 8
+  },
+  "opendilab_ACE/190": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 238,
+    "next_line": 239,
+    "body": "self._reset_stat(env_id)",
+    "indent": 24
+  },
+  "opendilab_ACE/193": {
+    "file": "ding/utils/data/dataloader.py",
+    "site": 300,
+    "next_line": 301,
+    "body": "self.async_train_queue.join_thread()",
+    "indent": 16
+  },
+  "opendilab_ACE/195": {
+    "file": "ding/worker/collector/episode_serial_collector.py",
+    "site": 146,
+    "next_line": 147,
+    "body": "self._policy_output_pool.reset(env_id)",
+    "indent": 8
+  }
+}

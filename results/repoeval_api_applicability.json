@@ -1,0 +1,7 @@
+{
+  "benchmark": "RepoEval-API",
+  "n": 1600,
+  "nonblank_prefix_ends_with_member_receiver": 12,
+  "current_line_ends_with_receiver": 12,
+  "blank_or_indent_last_line": 40
+}

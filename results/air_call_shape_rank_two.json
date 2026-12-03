@@ -1,0 +1,284 @@
+{
+  "development_leave_project_out": {
+    "Qwen2.5-Coder-3B": {
+      "n": 512,
+      "baseline": 257,
+      "ranked": 256,
+      "wins": 2,
+      "losses": 3,
+      "changed": 20,
+      "oracle": 266
+    },
+    "starcoder2-3b": {
+      "n": 512,
+      "baseline": 236,
+      "ranked": 237,
+      "wins": 2,
+      "losses": 1,
+      "changed": 18,
+      "oracle": 252
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 512,
+      "baseline": 226,
+      "ranked": 231,
+      "wins": 5,
+      "losses": 0,
+      "changed": 35,
+      "oracle": 235
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 512,
+      "baseline": 273,
+      "ranked": 277,
+      "wins": 4,
+      "losses": 0,
+      "changed": 19,
+      "oracle": 282
+    }
+  },
+  "coefficients": [
+    0.7945345610629477,
+    0.0,
+    0.0,
+    1.93328532308559,
+    0.5197974491175283,
+    0.161344799425155,
+    0.19497291170563497,
+    0.0,
+    0.20356572297213682,
+    0.9871632869209155,
+    1.1781863651299578,
+    0.26064049338597556,
+    0.3996556463792305,
+    0.2827283364945081
+  ],
+  "confirmation": {
+    "Qwen2.5-Coder-3B": {
+      "n": 256,
+      "baseline": 127,
+      "ranked": 130,
+      "wins": 4,
+      "losses": 1,
+      "changed": 16,
+      "oracle": 136
+    },
+    "starcoder2-3b": {
+      "n": 256,
+      "baseline": 124,
+      "ranked": 125,
+      "wins": 1,
+      "losses": 0,
+      "changed": 10,
+      "oracle": 130
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 256,
+      "baseline": 113,
+      "ranked": 116,
+      "wins": 3,
+      "losses": 0,
+      "changed": 18,
+      "oracle": 122
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 256,
+      "baseline": 137,
+      "ranked": 138,
+      "wins": 1,
+      "losses": 0,
+      "changed": 14,
+      "oracle": 146
+    }
+  },
+  "full": {
+    "Qwen2.5-Coder-3B": {
+      "n": 1600,
+      "baseline": 789,
+      "ranked": 803,
+      "wins": 21,
+      "losses": 7,
+      "changed": 97,
+      "oracle": 838
+    },
+    "starcoder2-3b": {
+      "n": 1600,
+      "baseline": 749,
+      "ranked": 753,
+      "wins": 7,
+      "losses": 3,
+      "changed": 72,
+      "oracle": 789
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 1600,
+      "baseline": 706,
+      "ranked": 720,
+      "wins": 16,
+      "losses": 2,
+      "changed": 129,
+      "oracle": 753
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 1600,
+      "baseline": 834,
+      "ranked": 844,
+      "wins": 10,
+      "losses": 0,
+      "changed": 68,
+      "oracle": 886
+    }
+  },
+  "full_without_repository_support": {
+    "Qwen2.5-Coder-3B": {
+      "n": 1600,
+      "baseline": 789,
+      "ranked": 799,
+      "wins": 14,
+      "losses": 4,
+      "changed": 63,
+      "oracle": 838
+    },
+    "starcoder2-3b": {
+      "n": 1600,
+      "baseline": 749,
+      "ranked": 752,
+      "wins": 4,
+      "losses": 1,
+      "changed": 52,
+      "oracle": 789
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 1600,
+      "baseline": 706,
+      "ranked": 719,
+      "wins": 15,
+      "losses": 2,
+      "changed": 96,
+      "oracle": 753
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 1600,
+      "baseline": 834,
+      "ranked": 841,
+      "wins": 7,
+      "losses": 0,
+      "changed": 47,
+      "oracle": 886
+    }
+  },
+  "outside_development_repos": {
+    "Qwen2.5-Coder-3B": {
+      "n": 800,
+      "baseline": 391,
+      "ranked": 403,
+      "wins": 15,
+      "losses": 3,
+      "changed": 53,
+      "oracle": 420
+    },
+    "starcoder2-3b": {
+      "n": 800,
+      "baseline": 371,
+      "ranked": 374,
+      "wins": 3,
+      "losses": 0,
+      "changed": 36,
+      "oracle": 392
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 800,
+      "baseline": 343,
+      "ranked": 349,
+      "wins": 8,
+      "losses": 2,
+      "changed": 69,
+      "oracle": 370
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 800,
+      "baseline": 413,
+      "ranked": 418,
+      "wins": 5,
+      "losses": 0,
+      "changed": 35,
+      "oracle": 447
+    }
+  },
+  "outside_development_repos_without_repository_support": {
+    "Qwen2.5-Coder-3B": {
+      "n": 800,
+      "baseline": 391,
+      "ranked": 401,
+      "wins": 12,
+      "losses": 2,
+      "changed": 37,
+      "oracle": 420
+    },
+    "starcoder2-3b": {
+      "n": 800,
+      "baseline": 371,
+      "ranked": 373,
+      "wins": 2,
+      "losses": 0,
+      "changed": 26,
+      "oracle": 392
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 800,
+      "baseline": 343,
+      "ranked": 349,
+      "wins": 8,
+      "losses": 2,
+      "changed": 53,
+      "oracle": 370
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 800,
+      "baseline": 413,
+      "ranked": 417,
+      "wins": 4,
+      "losses": 0,
+      "changed": 25,
+      "oracle": 447
+    }
+  },
+  "confirmation_without_repository_support": {
+    "Qwen2.5-Coder-3B": {
+      "n": 256,
+      "baseline": 127,
+      "ranked": 129,
+      "wins": 3,
+      "losses": 1,
+      "changed": 10,
+      "oracle": 136
+    },
+    "starcoder2-3b": {
+      "n": 256,
+      "baseline": 124,
+      "ranked": 125,
+      "wins": 1,
+      "losses": 0,
+      "changed": 7,
+      "oracle": 130
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 256,
+      "baseline": 113,
+      "ranked": 116,
+      "wins": 3,
+      "losses": 0,
+      "changed": 14,
+      "oracle": 122
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 256,
+      "baseline": 137,
+      "ranked": 138,
+      "wins": 1,
+      "losses": 0,
+      "changed": 10,
+      "oracle": 146
+    }
+  }
+}

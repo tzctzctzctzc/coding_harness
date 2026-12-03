@@ -1,0 +1,2730 @@
+{
+  "tables": {
+    "Qwen2.5-Coder-7B": {
+      "cross_paper": {
+        "EM": 37.97,
+        "ES": 71.35,
+        "identifier_EM": 48.67,
+        "identifier_F1": 71.28
+      },
+      "cross_always_supply_definitions": {
+        "n": 2665,
+        "correct": 1084,
+        "EM": 40.675422,
+        "ES": 72.64398,
+        "identifier_EM": 51.482176,
+        "identifier_F1": 72.89541
+      },
+      "cross_always_supply_definitions_original_scorer": 39.62476547842402,
+      "repo_paper": {
+        "EM": 50.69,
+        "ES": 74.91,
+        "identifier_EM": 54.69,
+        "identifier_F1": 76.85
+      },
+      "repo_release_prompt_fixed96_source": {
+        "EM": 54.93749999999999,
+        "ES": 78.00355076347392,
+        "identifier_EM": 58.56249999999999,
+        "identifier_F1": 79.40205316756244,
+        "official_EM": 53.625
+      },
+      "repo_our_prompt_fixed48_extracted": {
+        "EM": 52.125,
+        "ES": 77.3279226841178,
+        "identifier_EM": 56.25,
+        "identifier_F1": 79.52232356367314,
+        "official_EM": 51.87500000000001
+      },
+      "repo_our_prompt_fixed48_suggestion48": {
+        "EM": 52.125,
+        "ES": 77.32424621352956,
+        "identifier_EM": 56.25,
+        "identifier_F1": 79.52232356367314,
+        "official_EM": 51.87500000000001
+      },
+      "repo_our_prompt_fixed48_source": {
+        "EM": 53.31249999999999,
+        "ES": 77.96468786392957,
+        "identifier_EM": 57.3125,
+        "identifier_F1": 79.90184303447012,
+        "official_EM": 53.0625
+      },
+      "repo_our_prompt_fixed96_source": {
+        "EM": 54.6875,
+        "ES": 78.30749957850867,
+        "identifier_EM": 58.75,
+        "identifier_F1": 80.11779759380285,
+        "official_EM": 54.43750000000001
+      },
+      "repo_our_prompt_adaptive_source": {
+        "EM": 54.5625,
+        "ES": 78.58518641630926,
+        "identifier_EM": 59.12500000000001,
+        "identifier_F1": 80.20867830677754,
+        "official_EM": 54.3125
+      },
+      "repo_our_prompt_adaptive_suggestion96": {
+        "EM": 54.50000000000001,
+        "ES": 78.55602252362365,
+        "identifier_EM": 59.06249999999999,
+        "identifier_F1": 80.19185667230884,
+        "official_EM": 54.25
+      },
+      "gain_vs_fixed96_same_prompt_postprocess": {
+        "wins": 3,
+        "losses": 5,
+        "gain": -0.125,
+        "repo_ci95": [
+          -0.4375,
+          0.1875
+        ]
+      },
+      "mean_model_output_tokens": {
+        "fixed48": 38.5025,
+        "fixed96": 62.66875,
+        "adaptive": 24.9825
+      },
+      "source_suggestions_longer_than_96": 4,
+      "full_fixed96_predictions_sha256": "cccfc7ac664d8214ac72ac5070a153d7ca13105630ee5e186da52e180934f9fa",
+      "repo_adaptive_retry": {
+        "EM": 55.0625,
+        "ES": 79.04568624773982,
+        "identifier_EM": 59.62499999999999,
+        "identifier_F1": 80.62511197523327,
+        "original_scorer_EM": 54.8125
+      },
+      "repo_selected_predictions": {
+        "path": "air_call_fallback/Qwen2.5-Coder-7B_adaptive.jsonl.gz",
+        "sha256": "78c1ce83d83fb1863a9cc748829732c842ae57db2cf7711e7ee9434dba48727b"
+      },
+      "local_release_raw_fixed48": {
+        "cceval": {
+          "n": 2665,
+          "correct": 435,
+          "EM": 16.322702,
+          "ES": 47.232367,
+          "identifier_EM": 19.812383,
+          "identifier_F1": 41.545547
+        },
+        "repoapi": {
+          "n": 1600,
+          "correct": 787,
+          "EM": 49.1875,
+          "ES": 73.37155,
+          "identifier_EM": 52.8125,
+          "identifier_F1": 75.165165
+        }
+      },
+      "repo_primary_render": "long_local_native",
+      "repo_single48_main": {
+        "EM": 52.4375,
+        "ES": 77.45714435024946,
+        "identifier_EM": 56.56250000000001,
+        "identifier_F1": 79.60170401244251,
+        "original_scorer_EM": 52.37500000000001
+      },
+      "repo_single48_render": "same selected prompt with the three empty-suffix FIM markers removed",
+      "repo_fixed96_same_retry": {
+        "EM": 55.1875,
+        "ES": 78.82546950927667,
+        "identifier_EM": 59.25,
+        "identifier_F1": 80.56196863818674,
+        "original_scorer_EM": 54.93749999999999
+      },
+      "repo_fixed48_same_retry_and_source": {
+        "EM": 53.75,
+        "ES": 78.42957289793169,
+        "identifier_EM": 57.8125,
+        "identifier_F1": 80.31848083311425,
+        "original_scorer_EM": 53.5
+      },
+      "paired_adaptive_retry_vs": {
+        "fixed48": {
+          "wins": 44,
+          "losses": 4,
+          "gain_pp": 2.5,
+          "repo_ci95": [
+            0.6875,
+            5.25
+          ]
+        },
+        "fixed48_source": {
+          "wins": 25,
+          "losses": 4,
+          "gain_pp": 1.3125,
+          "repo_ci95": [
+            -0.0625,
+            3.5
+          ]
+        },
+        "fixed96": {
+          "wins": 3,
+          "losses": 5,
+          "gain_pp": -0.125,
+          "repo_ci95": [
+            -0.5,
+            0.1875
+          ]
+        }
+      },
+      "retry_costs": {
+        "fixed48": {
+          "extra_requests": 312,
+          "mean_emitted": 47.78125,
+          "mean_total_input": 7236.42875,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 258,
+          "mean_emitted": 46.190625,
+          "mean_total_input": 7018.586875,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 207,
+          "mean_emitted": 31.140625,
+          "mean_total_input": 6814.144375,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 204,
+          "mean_emitted": 68.736875,
+          "mean_total_input": 6802.971875,
+          "max_total_model_tokens": 144
+        }
+      },
+      "matched_reserved_extensions": {
+        "n": 1600,
+        "policies": {
+          "fixed48": {
+            "raw": 52.125,
+            "source": 53.31249999999999,
+            "tokens": 38.5025,
+            "reserved_extensions": 0,
+            "assignments_different_from_open": 113
+          },
+          "uniform_expected": {
+            "raw": 52.63847017859029,
+            "source": 53.64451520792527,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0.0
+              ],
+              "awslabs_fortuna": [
+                200,
+                12.466666666666669
+              ],
+              "google_vizier": [
+                200,
+                0.8394160583941606
+              ],
+              "huggingface_diffusers": [
+                200,
+                0.8839285714285714
+              ],
+              "huggingface_evaluate": [
+                200,
+                0.09782608695652173
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2.4761904761904763
+              ],
+              "opendilab_ACE": [
+                200,
+                0.0
+              ],
+              "pytorch_rl": [
+                200,
+                0.923728813559322
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.171556220646161,
+              2.6549219629086327
+            ],
+            "tokens": 41.307171601979256,
+            "reserved_extensions": 113.00000000000045
+          },
+          "longest_line": {
+            "raw": 53.125,
+            "source": 54.125,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                4
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                3
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.1875,
+              1.125
+            ],
+            "tokens": 40.9775,
+            "reserved_extensions": 113,
+            "assignments_different_from_open": 180
+          },
+          "bracket_count": {
+            "raw": 53.43750000000001,
+            "source": 54.1875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                3
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                3
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.1875,
+              1.0
+            ],
+            "tokens": 41.046875,
+            "reserved_extensions": 113,
+            "assignments_different_from_open": 150
+          },
+          "literal_open_paren": {
+            "raw": 53.37499999999999,
+            "source": 54.3125,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                2
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.1875,
+              0.6875
+            ],
+            "tokens": 41.0775,
+            "reserved_extensions": 113,
+            "assignments_different_from_open": 158
+          },
+          "first_statement_open": {
+            "raw": 54.6875,
+            "source": 54.75,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                0
+              ],
+              "google_vizier": [
+                200,
+                0
+              ],
+              "huggingface_diffusers": [
+                200,
+                0
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "tokens": 41.2425,
+            "reserved_extensions": 113,
+            "assignments_different_from_open": 0
+          },
+          "open_call": {
+            "raw": 54.6875,
+            "source": 54.75,
+            "tokens": 41.2425,
+            "reserved_extensions": 113,
+            "assignments_different_from_open": 0
+          },
+          "fixed96": {
+            "raw": 54.625,
+            "source": 54.6875,
+            "tokens": 62.66875,
+            "reserved_extensions": 1600,
+            "assignments_different_from_open": 1487
+          }
+        },
+        "outside_development_repositories": {
+          "n": 800,
+          "source_em": {
+            "fixed48": 52.37500000000001,
+            "uniform_expected": 52.42824792960663,
+            "longest_line": 52.37500000000001,
+            "bracket_count": 52.37500000000001,
+            "literal_open_paren": 52.5,
+            "first_statement_open": 52.75,
+            "open_call": 52.75,
+            "fixed96": 52.5
+          }
+        },
+        "protocol": "Shared archived fixed-48/96 generations, no early stop; random assignment expectation conditional on the number eligible and extended in each repository."
+      },
+      "live_paired_64": {
+        "model": "Qwen2.5-Coder-7B",
+        "concurrency": 4,
+        "index_build_seconds": 10.712868558999617,
+        "prepared_prompt_to_response": {
+          "fixed48": {
+            "n": 64,
+            "p50_s": 6.313479776494205,
+            "p95_s": 6.956372182280756,
+            "mean_ttft_s": 3.4974646104574276,
+            "mean_model_tokens": 38.359375,
+            "requests_per_second": 0.6202809880871721,
+            "mean_source_s": 0.0010455344408910605,
+            "correct": 31,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "fixed96": {
+            "n": 64,
+            "p50_s": 6.706530140014365,
+            "p95_s": 8.05039610126696,
+            "mean_ttft_s": 3.4950181342528595,
+            "mean_model_tokens": 63.21875,
+            "requests_per_second": 0.5422469004442196,
+            "mean_source_s": 0.0001107040934584802,
+            "correct": 32,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "adaptive": {
+            "n": 64,
+            "p50_s": 6.0056596740323585,
+            "p95_s": 7.44675152558193,
+            "mean_ttft_s": 3.4925866962994405,
+            "mean_model_tokens": 29.515625,
+            "requests_per_second": 0.6103191885682547,
+            "mean_source_s": 8.142495971696917e-06,
+            "correct": 32,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "fixed96_retry": {
+            "n": 64,
+            "p50_s": 7.391631326987408,
+            "p95_s": 9.660192926673329,
+            "mean_ttft_s": 3.5005621549034913,
+            "mean_model_tokens": 67.71875,
+            "requests_per_second": 0.498934104939017,
+            "mean_source_s": 0.00011887065556948073,
+            "correct": 32,
+            "extra_requests": 6,
+            "alternate_selected": 0,
+            "full_run_comparison": {
+              "same_text": 57,
+              "same_em": 64,
+              "same_retry_decision": 64,
+              "same_secondary_accepted": 64,
+              "live_correct": 32,
+              "replay_correct": 32
+            }
+          },
+          "adaptive_retry": {
+            "n": 64,
+            "p50_s": 6.076924038992729,
+            "p95_s": 8.91058098236972,
+            "mean_ttft_s": 3.4938867669370666,
+            "mean_model_tokens": 34.765625,
+            "requests_per_second": 0.540247674599685,
+            "mean_source_s": 3.0179674467945006e-05,
+            "correct": 32,
+            "extra_requests": 7,
+            "alternate_selected": 0,
+            "full_run_comparison": {
+              "same_text": 62,
+              "same_em": 64,
+              "same_retry_decision": 64,
+              "same_secondary_accepted": 64,
+              "live_correct": 32,
+              "replay_correct": 32
+            }
+          }
+        }
+      },
+      "cross_matched_original_scorer": {
+        "n": 2665,
+        "native_em": 33.50844277673546,
+        "always_em": 39.62476547842402,
+        "gated_em": 40.075046904315194,
+        "gain_vs_native_repo_ci95": {
+          "always": [
+            4.008097165991903,
+            8.160123171670516
+          ],
+          "gated": [
+            4.680073126142596,
+            8.441799925622908
+          ]
+        }
+      },
+      "cross_matched": {
+        "n": 2665,
+        "control_em": 34.8593,
+        "our_em": 40.6754,
+        "gain_pp": 5.8161,
+        "repo_ci95": [
+          3.831269349845201,
+          7.8936770036246475
+        ],
+        "selected_gain_pp": 6.341450469043153,
+        "selected_paired_repo_ci95": [
+          4.49438202247191,
+          8.18576678917474
+        ]
+      },
+      "cross_auxiliary_hint_gate_trial": {
+        "full": {
+          "n": 2665,
+          "metrics": {
+            "native_air": {
+              "EM": 34.85928705440901,
+              "ES": 69.3290582889583,
+              "identifier_EM": 44.9906191369606,
+              "identifier_F1": 68.23745863220772
+            },
+            "always_source": {
+              "EM": 40.67542213883677,
+              "ES": 72.64397964885285,
+              "identifier_EM": 51.48217636022514,
+              "identifier_F1": 72.89541035640597
+            },
+            "gated": {
+              "EM": 41.20075046904315,
+              "ES": 72.99105486891546,
+              "identifier_EM": 52.15759849906191,
+              "identifier_F1": 73.28246842948106
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 240,
+              "losses": 71,
+              "gain": 6.341463414634147,
+              "repo_ci95": [
+                4.49438202247191,
+                8.18576678917474
+              ]
+            },
+            "always_source": {
+              "wins": 38,
+              "losses": 24,
+              "gain": 0.525328330206379,
+              "repo_ci95": [
+                -0.13568521031207598,
+                1.176948051948052
+              ]
+            }
+          }
+        },
+        "outside_development_repos": {
+          "n": 727,
+          "metrics": {
+            "native_air": {
+              "EM": 36.58872077028886,
+              "ES": 71.26093532861775,
+              "identifier_EM": 48.4181568088033,
+              "identifier_F1": 72.01764360191419
+            },
+            "always_source": {
+              "EM": 41.40302613480055,
+              "ES": 73.087603513516,
+              "identifier_EM": 52.68225584594223,
+              "identifier_F1": 74.47283463573531
+            },
+            "gated": {
+              "EM": 42.09078404401651,
+              "ES": 73.72861976614895,
+              "identifier_EM": 53.782668500687755,
+              "identifier_F1": 75.22401910769004
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 55,
+              "losses": 15,
+              "gain": 5.502063273727648,
+              "repo_ci95": [
+                2.8758169934640523,
+                8.156028368794326
+              ]
+            },
+            "always_source": {
+              "wins": 13,
+              "losses": 8,
+              "gain": 0.687757909215956,
+              "repo_ci95": [
+                -0.7079646017699115,
+                2.2666666666666666
+              ]
+            }
+          }
+        }
+      },
+      "cross_control_archive_sha256": "2dd2a099d94a6294e3c5e5ecadb409ab5db20a1d6df6264b0e0b2e9bdbe37f1e",
+      "cross_selected": {
+        "EM": 41.20075046904315,
+        "ES": 72.99105486891546,
+        "identifier_EM": 52.15759849906191,
+        "identifier_F1": 73.28246842948106
+      },
+      "cross_ours": {
+        "EM": 41.20075046904315,
+        "ES": 72.99105486891546,
+        "identifier_EM": 52.15759849906191,
+        "identifier_F1": 73.28246842948106
+      },
+      "cross_selected_predictions": {
+        "path": "air_cross_matched_backbones/Qwen2.5-Coder-7B/selected_predictions.jsonl.gz",
+        "sha256": "0c7779a327f4402d017b2503a0f753502f8f3625de94bbe7e489e4a639109841"
+      },
+      "cross_selected_original_scorer_EM": 40.075046904315194,
+      "cross_ours_publisher_scorer": 40.075046904315194
+    },
+    "Qwen2.5-Coder-3B": {
+      "cross_paper": {
+        "EM": 34.45,
+        "ES": 68.83,
+        "identifier_EM": 45.74,
+        "identifier_F1": 69.05
+      },
+      "cross_always_supply_definitions": {
+        "EM": 37.3358348968105,
+        "ES": 70.34401453054794,
+        "identifier_EM": 48.630393996247655,
+        "identifier_F1": 71.18929425331105
+      },
+      "cross_always_supply_definitions_original_scorer": 37.4859287054409,
+      "repo_paper": {
+        "EM": 49.62,
+        "ES": 74.03,
+        "identifier_EM": 54.0,
+        "identifier_F1": 75.84
+      },
+      "repo_release_prompt_fixed96_source": {
+        "EM": 39.75,
+        "ES": 64.57676309288254,
+        "identifier_EM": 43.6875,
+        "identifier_F1": 65.21575870022357,
+        "official_EM": 36.5625
+      },
+      "repo_our_prompt_fixed48_extracted": {
+        "EM": 49.3125,
+        "ES": 74.22402245764215,
+        "identifier_EM": 53.0625,
+        "identifier_F1": 76.17306447713389,
+        "official_EM": 49.0
+      },
+      "repo_our_prompt_fixed48_suggestion48": {
+        "EM": 49.375,
+        "ES": 74.22732922727738,
+        "identifier_EM": 53.0625,
+        "identifier_F1": 76.17931447713389,
+        "official_EM": 49.0625
+      },
+      "repo_our_prompt_fixed48_source": {
+        "EM": 50.375,
+        "ES": 74.76532481077676,
+        "identifier_EM": 54.0,
+        "identifier_F1": 76.52193500257616,
+        "official_EM": 50.0625
+      },
+      "repo_our_prompt_fixed96_source": {
+        "EM": 51.87500000000001,
+        "ES": 75.1907994990294,
+        "identifier_EM": 55.50000000000001,
+        "identifier_F1": 76.79263007950026,
+        "official_EM": 51.5625
+      },
+      "repo_our_prompt_adaptive_source": {
+        "EM": 51.31250000000001,
+        "ES": 75.25543383800874,
+        "identifier_EM": 55.3125,
+        "identifier_F1": 76.91749733881974,
+        "official_EM": 51.0
+      },
+      "repo_our_prompt_adaptive_suggestion96": {
+        "EM": 51.24999999999999,
+        "ES": 75.22400310594492,
+        "identifier_EM": 55.25,
+        "identifier_F1": 76.89879882747417,
+        "official_EM": 50.9375
+      },
+      "gain_vs_fixed96_same_prompt_postprocess": {
+        "wins": 1,
+        "losses": 10,
+        "gain": -0.5625,
+        "repo_ci95": [
+          -1.0,
+          -0.125
+        ]
+      },
+      "mean_model_output_tokens": {
+        "fixed48": 46.029375,
+        "fixed96": 87.66,
+        "adaptive": 26.673125
+      },
+      "source_suggestions_longer_than_96": 4,
+      "full_fixed96_predictions_sha256": "58896dd1b83859454ffa1504306fcfef486e2009e27ead132b0c40102dd12335",
+      "repo_adaptive_retry": {
+        "EM": 51.81249999999999,
+        "ES": 75.86737406930084,
+        "identifier_EM": 55.8125,
+        "identifier_F1": 77.47663008129226,
+        "original_scorer_EM": 51.4375
+      },
+      "repo_selected_predictions": {
+        "path": "air_call_fallback/Qwen2.5-Coder-3B_adaptive.jsonl.gz",
+        "sha256": "74ee9cf57a9d4b3da273bdcc1c9b3187a8bdae87468b05de5256967139df7568"
+      },
+      "local_release_raw_fixed48": {
+        "cceval": {
+          "EM": 9.606003752345217,
+          "ES": 36.44125646522088,
+          "identifier_EM": 12.045028142589118,
+          "identifier_F1": 30.641419427425387
+        },
+        "repoapi": {
+          "EM": 34.8125,
+          "ES": 59.45137300179392,
+          "identifier_EM": 38.5625,
+          "identifier_F1": 60.065305732517395
+        }
+      },
+      "repo_primary_render": "harness",
+      "repo_single48_main": {
+        "EM": 50.31250000000001,
+        "ES": 75.2758472876052,
+        "identifier_EM": 53.87499999999999,
+        "identifier_F1": 77.52860614800325,
+        "original_scorer_EM": 49.9375
+      },
+      "repo_single48_render": "same selected prompt with the three empty-suffix FIM markers removed",
+      "repo_fixed96_same_retry": {
+        "EM": 52.37500000000001,
+        "ES": 75.84193831673278,
+        "identifier_EM": 56.00000000000001,
+        "identifier_F1": 77.36591325487322,
+        "original_scorer_EM": 52.0
+      },
+      "repo_fixed48_same_retry_and_source": {
+        "EM": 51.0,
+        "ES": 75.47978019411939,
+        "identifier_EM": 54.625,
+        "identifier_F1": 77.12600088285524,
+        "original_scorer_EM": 50.5
+      },
+      "paired_adaptive_retry_vs": {
+        "fixed48": {
+          "wins": 38,
+          "losses": 9,
+          "gain_pp": 1.8125,
+          "repo_ci95": [
+            -0.0625,
+            4.8125
+          ]
+        },
+        "fixed48_source": {
+          "wins": 21,
+          "losses": 8,
+          "gain_pp": 0.8125,
+          "repo_ci95": [
+            -0.5625,
+            3.1875
+          ]
+        },
+        "fixed96": {
+          "wins": 1,
+          "losses": 10,
+          "gain_pp": -0.5625,
+          "repo_ci95": [
+            -1.0,
+            -0.125
+          ]
+        }
+      },
+      "retry_costs": {
+        "fixed48": {
+          "extra_requests": 334,
+          "mean_emitted": 55.508125,
+          "mean_total_input": 7304.6725,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 285,
+          "mean_emitted": 54.185625,
+          "mean_total_input": 7111.525,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 226,
+          "mean_emitted": 33.13625,
+          "mean_total_input": 6872.69625,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 222,
+          "mean_emitted": 94.03125,
+          "mean_total_input": 6857.560625,
+          "max_total_model_tokens": 144
+        }
+      },
+      "matched_reserved_extensions": {
+        "n": 1600,
+        "policies": {
+          "fixed48": {
+            "raw": 49.3125,
+            "source": 50.375,
+            "tokens": 46.029375,
+            "reserved_extensions": 0,
+            "assignments_different_from_open": 130
+          },
+          "uniform_expected": {
+            "raw": 49.73424392055948,
+            "source": 50.65910882056455,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                -2.7755575615628914e-17
+              ],
+              "awslabs_fortuna": [
+                200,
+                12.732620320855615
+              ],
+              "google_vizier": [
+                200,
+                0.9304812834224598
+              ],
+              "huggingface_diffusers": [
+                200,
+                0.8624338624338623
+              ],
+              "huggingface_evaluate": [
+                200,
+                0.0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0.0
+              ],
+              "opendilab_ACE": [
+                200,
+                -0.02127659574468085
+              ],
+              "pytorch_rl": [
+                200,
+                0.95
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.056825292979861185,
+              2.558798506776448
+            ],
+            "tokens": 49.749009051403426,
+            "reserved_extensions": 129.99999999999986
+          },
+          "longest_line": {
+            "raw": 50.0625,
+            "source": 51.0,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                7
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0625,
+              1.5
+            ],
+            "tokens": 49.605,
+            "reserved_extensions": 130,
+            "assignments_different_from_open": 214
+          },
+          "bracket_count": {
+            "raw": 50.0,
+            "source": 50.9375,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                8
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0625,
+              1.6875
+            ],
+            "tokens": 49.5625,
+            "reserved_extensions": 130,
+            "assignments_different_from_open": 194
+          },
+          "literal_open_paren": {
+            "raw": 50.24999999999999,
+            "source": 51.1875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                4
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                1
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0625,
+              0.9375
+            ],
+            "tokens": 49.5875,
+            "reserved_extensions": 130,
+            "assignments_different_from_open": 188
+          },
+          "first_statement_open": {
+            "raw": 51.5625,
+            "source": 51.625,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                0
+              ],
+              "google_vizier": [
+                200,
+                0
+              ],
+              "huggingface_diffusers": [
+                200,
+                0
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "tokens": 49.7175,
+            "reserved_extensions": 130,
+            "assignments_different_from_open": 0
+          },
+          "open_call": {
+            "raw": 51.5625,
+            "source": 51.625,
+            "tokens": 49.7175,
+            "reserved_extensions": 130,
+            "assignments_different_from_open": 0
+          },
+          "fixed96": {
+            "raw": 51.81249999999999,
+            "source": 51.87500000000001,
+            "tokens": 87.66,
+            "reserved_extensions": 1600,
+            "assignments_different_from_open": 1470
+          }
+        },
+        "outside_development_repositories": {
+          "n": 800,
+          "source_em": {
+            "fixed48": 49.375,
+            "uniform_expected": 49.37765957446808,
+            "longest_line": 49.375,
+            "bracket_count": 49.375,
+            "literal_open_paren": 49.375,
+            "first_statement_open": 49.375,
+            "open_call": 49.375,
+            "fixed96": 49.5
+          }
+        },
+        "protocol": "Shared archived fixed-48/96 generations, no early stop; random assignment expectation conditional on the number eligible and extended in each repository."
+      },
+      "cross_matched_original_scorer": {
+        "n": 2665,
+        "native_em": 31.48217636022514,
+        "always_em": 37.4859287054409,
+        "gated_em": 37.5984990619137,
+        "gain_vs_native_repo_ci95": {
+          "always": [
+            4.234026173979984,
+            7.6923076923076925
+          ],
+          "gated": [
+            4.3934681181959565,
+            7.733224222585925
+          ]
+        }
+      },
+      "cross_matched": {
+        "n": 2665,
+        "control_em": 31.51969981238274,
+        "our_em": 37.3358348968105,
+        "gain_pp": 5.816135084427767,
+        "repo_ci95": [
+          4.043026706231454,
+          7.501904036557502
+        ],
+        "selected_gain_pp": 5.928705440900565,
+        "selected_paired_repo_ci95": [
+          4.233870967741935,
+          7.5307173999207295
+        ]
+      },
+      "cross_auxiliary_hint_gate_trial": {
+        "full": {
+          "n": 2665,
+          "metrics": {
+            "native_air": {
+              "EM": 31.51969981238274,
+              "ES": 66.7333718835084,
+              "identifier_EM": 41.76360225140713,
+              "identifier_F1": 66.217202248994
+            },
+            "always_source": {
+              "EM": 37.3358348968105,
+              "ES": 70.34401453054808,
+              "identifier_EM": 48.630393996247655,
+              "identifier_F1": 71.18929425331129
+            },
+            "gated": {
+              "EM": 37.448405253283305,
+              "ES": 70.36771823532126,
+              "identifier_EM": 48.330206378986865,
+              "identifier_F1": 71.05454449804505
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 229,
+              "losses": 71,
+              "gain": 5.928705440900563,
+              "repo_ci95": [
+                4.233870967741935,
+                7.5307173999207295
+              ]
+            },
+            "always_source": {
+              "wins": 29,
+              "losses": 26,
+              "gain": 0.1125703564727955,
+              "repo_ci95": [
+                -0.44874007594062826,
+                0.7065823726292302
+              ]
+            }
+          }
+        },
+        "outside_development_repos": {
+          "n": 727,
+          "metrics": {
+            "native_air": {
+              "EM": 34.52544704264099,
+              "ES": 68.68351304804011,
+              "identifier_EM": 45.667125171939475,
+              "identifier_F1": 69.69077997458129
+            },
+            "always_source": {
+              "EM": 39.20220082530949,
+              "ES": 71.11301960576527,
+              "identifier_EM": 50.75653370013755,
+              "identifier_F1": 73.21078776030637
+            },
+            "gated": {
+              "EM": 39.61485557083906,
+              "ES": 71.56970090194845,
+              "identifier_EM": 51.169188445667125,
+              "identifier_F1": 73.47995732634459
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 50,
+              "losses": 13,
+              "gain": 5.089408528198074,
+              "repo_ci95": [
+                2.9023746701846966,
+                7.320872274143302
+              ]
+            },
+            "always_source": {
+              "wins": 9,
+              "losses": 6,
+              "gain": 0.4126547455295736,
+              "repo_ci95": [
+                -0.8185538881309686,
+                1.9033674963396778
+              ]
+            }
+          }
+        }
+      },
+      "cross_control_archive_sha256": "a44ae1fabd4e3250135fffb67054f353841bf357e22203096d728f859f61f39a",
+      "cross_selected": {
+        "EM": 37.448405253283305,
+        "ES": 70.36771823532126,
+        "identifier_EM": 48.330206378986865,
+        "identifier_F1": 71.05454449804505
+      },
+      "cross_ours": {
+        "EM": 37.448405253283305,
+        "ES": 70.36771823532126,
+        "identifier_EM": 48.330206378986865,
+        "identifier_F1": 71.05454449804505
+      },
+      "cross_selected_predictions": {
+        "path": "air_cross_matched_backbones/Qwen2.5-Coder-3B/selected_predictions.jsonl.gz",
+        "sha256": "21c2c56ffc3259e607c47567ec9dae7d675dd9c74736457a031635cd4c632cca"
+      },
+      "cross_selected_original_scorer_EM": 37.5984990619137,
+      "cross_ours_publisher_scorer": 37.5984990619137
+    },
+    "starcoder2-3b": {
+      "cross_paper": {
+        "EM": 33.77,
+        "ES": 68.12,
+        "identifier_EM": 43.75,
+        "identifier_F1": 68.06
+      },
+      "cross_always_supply_definitions": {
+        "EM": 36.92307692307693,
+        "ES": 69.79788551462761,
+        "identifier_EM": 47.95497185741088,
+        "identifier_F1": 70.92441259773759
+      },
+      "cross_always_supply_definitions_original_scorer": 37.110694183864915,
+      "repo_paper": {
+        "EM": 46.38,
+        "ES": 72.14,
+        "identifier_EM": 50.88,
+        "identifier_F1": 74.48
+      },
+      "repo_release_prompt_fixed96_source": {
+        "EM": 49.9375,
+        "ES": 75.53491578095752,
+        "identifier_EM": 53.8125,
+        "identifier_F1": 77.00904203635955,
+        "official_EM": 49.625
+      },
+      "repo_our_prompt_fixed48_extracted": {
+        "EM": 46.8125,
+        "ES": 73.47910521121909,
+        "identifier_EM": 50.74999999999999,
+        "identifier_F1": 75.70597360605184,
+        "official_EM": 46.4375
+      },
+      "repo_our_prompt_fixed48_suggestion48": {
+        "EM": 47.0625,
+        "ES": 73.51637142373178,
+        "identifier_EM": 50.875,
+        "identifier_F1": 75.72759940539102,
+        "official_EM": 46.6875
+      },
+      "repo_our_prompt_fixed48_source": {
+        "EM": 48.5,
+        "ES": 74.4826793785904,
+        "identifier_EM": 52.25,
+        "identifier_F1": 76.2990056831301,
+        "official_EM": 48.125
+      },
+      "repo_our_prompt_fixed96_source": {
+        "EM": 49.9375,
+        "ES": 75.53491578095752,
+        "identifier_EM": 53.8125,
+        "identifier_F1": 77.00904203635955,
+        "official_EM": 49.625
+      },
+      "repo_our_prompt_adaptive_source": {
+        "EM": 49.9375,
+        "ES": 75.71298906167924,
+        "identifier_EM": 54.25,
+        "identifier_F1": 77.20343863347195,
+        "official_EM": 49.6875
+      },
+      "repo_our_prompt_adaptive_suggestion96": {
+        "EM": 49.0625,
+        "ES": 75.53673405873845,
+        "identifier_EM": 53.37499999999999,
+        "identifier_F1": 77.07174088784838,
+        "official_EM": 48.8125
+      },
+      "gain_vs_fixed96_same_prompt_postprocess": {
+        "wins": 5,
+        "losses": 5,
+        "gain": 0.0,
+        "repo_ci95": [
+          -0.25,
+          0.25
+        ]
+      },
+      "mean_model_output_tokens": {
+        "fixed48": 48,
+        "fixed96": 96,
+        "adaptive": 32.546875
+      },
+      "source_suggestions_longer_than_96": 22,
+      "full_fixed96_predictions_sha256": "ac513d4f90aac3d8930085c800a43cbdd99ebe1d8f96f666dae481de839943f4",
+      "repo_adaptive_retry": {
+        "EM": 50.0,
+        "ES": 75.857691881196,
+        "identifier_EM": 54.37499999999999,
+        "identifier_F1": 77.34245118342199,
+        "original_scorer_EM": 49.8125
+      },
+      "repo_selected_predictions": {
+        "path": "air_call_fallback/starcoder2-3b_adaptive.jsonl.gz",
+        "sha256": "de033cf1cde4e4b029b5c7279fca72de45f54ba554446617847f0ecd20ee0e25"
+      },
+      "local_release_raw_fixed48": {
+        "cceval": {
+          "EM": 29.9812382739212,
+          "ES": 65.57098558291536,
+          "identifier_EM": 39.73733583489681,
+          "identifier_F1": 65.08756747670314
+        },
+        "repoapi": {
+          "EM": 45.375,
+          "ES": 71.36679793001383,
+          "identifier_EM": 49.25,
+          "identifier_F1": 73.57580789043034
+        }
+      },
+      "repo_primary_render": "AIRCoder release prompt",
+      "repo_single48_main": {
+        "EM": 47.0625,
+        "ES": 73.51637142373178,
+        "identifier_EM": 50.875,
+        "identifier_F1": 75.72759940539102,
+        "official_EM": 46.6875
+      },
+      "repo_single48_render": "frozen single-prompt renderer",
+      "repo_fixed96_same_retry": {
+        "EM": 49.9375,
+        "ES": 75.61848921451329,
+        "identifier_EM": 53.87499999999999,
+        "identifier_F1": 77.09318133456135,
+        "original_scorer_EM": 49.6875
+      },
+      "repo_fixed48_same_retry_and_source": {
+        "EM": 48.625,
+        "ES": 74.72890946609297,
+        "identifier_EM": 52.5625,
+        "identifier_F1": 76.6454483017254,
+        "original_scorer_EM": 48.3125
+      },
+      "paired_adaptive_retry_vs": {
+        "fixed48": {
+          "wins": 49,
+          "losses": 3,
+          "gain_pp": 2.875,
+          "repo_ci95": [
+            1.5625,
+            4.75
+          ]
+        },
+        "fixed48_source": {
+          "wins": 26,
+          "losses": 4,
+          "gain_pp": 1.375,
+          "repo_ci95": [
+            0.375,
+            2.9375
+          ]
+        },
+        "fixed96": {
+          "wins": 6,
+          "losses": 5,
+          "gain_pp": 0.0625,
+          "repo_ci95": [
+            -0.1875,
+            0.3125
+          ]
+        }
+      },
+      "retry_costs": {
+        "fixed48": {
+          "extra_requests": 372,
+          "mean_emitted": 59.16,
+          "mean_total_input": 7566.6475,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 304,
+          "mean_emitted": 57.12,
+          "mean_total_input": 7297.07,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 221,
+          "mean_emitted": 39.176875,
+          "mean_total_input": 6969.0425,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 216,
+          "mean_emitted": 102.48,
+          "mean_total_input": 6951.199375,
+          "max_total_model_tokens": 144
+        }
+      },
+      "matched_reserved_extensions": {
+        "n": 1600,
+        "policies": {
+          "fixed48": {
+            "raw": 46.8125,
+            "source": 48.5,
+            "tokens": 48,
+            "reserved_extensions": 0,
+            "assignments_different_from_open": 204
+          },
+          "uniform_expected": {
+            "raw": 47.183125,
+            "source": 48.8146875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0.835
+              ],
+              "awslabs_fortuna": [
+                200,
+                10.950000000000003
+              ],
+              "google_vizier": [
+                200,
+                2.81
+              ],
+              "huggingface_diffusers": [
+                200,
+                1.78
+              ],
+              "huggingface_evaluate": [
+                200,
+                0.0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                1.63
+              ],
+              "opendilab_ACE": [
+                200,
+                -0.04
+              ],
+              "pytorch_rl": [
+                200,
+                0.0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.2603125,
+              2.482187500000001
+            ],
+            "tokens": 54.12,
+            "reserved_extensions": 203.99999999999864
+          },
+          "longest_line": {
+            "raw": 47.4375,
+            "source": 48.75,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                13
+              ],
+              "google_vizier": [
+                200,
+                2
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.25,
+              2.8125
+            ],
+            "tokens": 54.12,
+            "reserved_extensions": 204,
+            "assignments_different_from_open": 330
+          },
+          "bracket_count": {
+            "raw": 47.6875,
+            "source": 48.8125,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                12
+              ],
+              "google_vizier": [
+                200,
+                2
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.25,
+              2.625
+            ],
+            "tokens": 54.12,
+            "reserved_extensions": 204,
+            "assignments_different_from_open": 262
+          },
+          "literal_open_paren": {
+            "raw": 47.5625,
+            "source": 48.8125,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                12
+              ],
+              "google_vizier": [
+                200,
+                2
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.25,
+              2.625
+            ],
+            "tokens": 54.12,
+            "reserved_extensions": 204,
+            "assignments_different_from_open": 288
+          },
+          "first_statement_open": {
+            "raw": 49.0625,
+            "source": 49.9375,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                0
+              ],
+              "google_vizier": [
+                200,
+                0
+              ],
+              "huggingface_diffusers": [
+                200,
+                0
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "tokens": 54.12,
+            "reserved_extensions": 204,
+            "assignments_different_from_open": 0
+          },
+          "open_call": {
+            "raw": 49.0625,
+            "source": 49.9375,
+            "tokens": 54.12,
+            "reserved_extensions": 204,
+            "assignments_different_from_open": 0
+          },
+          "fixed96": {
+            "raw": 49.0625,
+            "source": 49.9375,
+            "tokens": 96,
+            "reserved_extensions": 1600,
+            "assignments_different_from_open": 1396
+          }
+        },
+        "outside_development_repositories": {
+          "n": 800,
+          "source_em": {
+            "fixed48": 48.0,
+            "uniform_expected": 48.071875,
+            "longest_line": 48.125,
+            "bracket_count": 48.125,
+            "literal_open_paren": 48.125,
+            "first_statement_open": 48.375,
+            "open_call": 48.375,
+            "fixed96": 48.5
+          }
+        },
+        "protocol": "Shared archived fixed-48/96 generations, no early stop; random assignment expectation conditional on the number eligible and extended in each repository."
+      },
+      "cross_matched_original_scorer": {
+        "n": 2665,
+        "native_em": 30.844277673545967,
+        "always_em": 37.110694183864915,
+        "gated_em": 37.373358348968104,
+        "gain_vs_native_repo_ci95": {
+          "always": [
+            4.238998788857489,
+            8.220157255182274
+          ],
+          "gated": [
+            4.613564668769716,
+            8.4271703596077
+          ]
+        }
+      },
+      "cross_matched": {
+        "n": 2665,
+        "control_em": 30.619136960600375,
+        "our_em": 36.92307692307693,
+        "gain_pp": 6.303939962476548,
+        "repo_ci95": [
+          4.349514563106796,
+          8.19940964250574
+        ],
+        "selected_gain_pp": 6.52908067542214,
+        "selected_paired_repo_ci95": [
+          4.643584521384929,
+          8.35424883470778
+        ]
+      },
+      "cross_auxiliary_hint_gate_trial": {
+        "full": {
+          "n": 2665,
+          "metrics": {
+            "native_air": {
+              "EM": 30.619136960600375,
+              "ES": 65.64885948761851,
+              "identifier_EM": 40.26266416510319,
+              "identifier_F1": 65.21059853704823
+            },
+            "always_source": {
+              "EM": 36.92307692307692,
+              "ES": 69.79788551462771,
+              "identifier_EM": 47.95497185741088,
+              "identifier_F1": 70.92441259773784
+            },
+            "gated": {
+              "EM": 37.148217636022515,
+              "ES": 70.1283247382302,
+              "identifier_EM": 48.06754221388368,
+              "identifier_F1": 71.25127419951396
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 242,
+              "losses": 68,
+              "gain": 6.529080675422139,
+              "repo_ci95": [
+                4.643584521384929,
+                8.35424883470778
+              ]
+            },
+            "always_source": {
+              "wins": 27,
+              "losses": 21,
+              "gain": 0.225140712945591,
+              "repo_ci95": [
+                -0.20064205457463885,
+                0.6581352833638026
+              ]
+            }
+          }
+        },
+        "outside_development_repos": {
+          "n": 727,
+          "metrics": {
+            "native_air": {
+              "EM": 34.11279229711142,
+              "ES": 67.14764985166029,
+              "identifier_EM": 44.29160935350757,
+              "identifier_F1": 68.26048206722216
+            },
+            "always_source": {
+              "EM": 37.00137551581843,
+              "ES": 70.14249612030086,
+              "identifier_EM": 49.38101788170564,
+              "identifier_F1": 73.09627024840957
+            },
+            "gated": {
+              "EM": 37.13892709766162,
+              "ES": 69.82736542212564,
+              "identifier_EM": 48.555708390646494,
+              "identifier_F1": 72.33049697231992
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 41,
+              "losses": 19,
+              "gain": 3.0261348005502064,
+              "repo_ci95": [
+                0.9287925696594427,
+                5.091937765205092
+              ]
+            },
+            "always_source": {
+              "wins": 8,
+              "losses": 7,
+              "gain": 0.1375515818431912,
+              "repo_ci95": [
+                -0.7915567282321899,
+                1.1142061281337048
+              ]
+            }
+          }
+        }
+      },
+      "cross_control_archive_sha256": "ede5a57b1ff4298afd6d8b6bdf8eb31a6c63e53ba945fc80c75e20b7c807eddb",
+      "cross_selected": {
+        "EM": 37.148217636022515,
+        "ES": 70.1283247382302,
+        "identifier_EM": 48.06754221388368,
+        "identifier_F1": 71.25127419951396
+      },
+      "cross_ours": {
+        "EM": 37.148217636022515,
+        "ES": 70.1283247382302,
+        "identifier_EM": 48.06754221388368,
+        "identifier_F1": 71.25127419951396
+      },
+      "cross_selected_predictions": {
+        "path": "air_cross_matched_backbones/starcoder2-3b/selected_predictions.jsonl.gz",
+        "sha256": "9343a86097e19d7ca45c6a122089a3f78bc8b940bd5456eab65a7db718c360bc"
+      },
+      "cross_selected_original_scorer_EM": 37.373358348968104,
+      "cross_ours_publisher_scorer": 37.373358348968104
+    },
+    "deepseek-coder-1.3b-base": {
+      "cross_paper": {
+        "EM": 31.26,
+        "ES": 66.63,
+        "identifier_EM": 41.84,
+        "identifier_F1": 66.63
+      },
+      "cross_always_supply_definitions": {
+        "EM": 32.870544090056285,
+        "ES": 65.16804253723399,
+        "identifier_EM": 43.03939962476548,
+        "identifier_F1": 65.48711083324184
+      },
+      "cross_always_supply_definitions_original_scorer": 33.02063789868668,
+      "repo_paper": {
+        "EM": 43.94,
+        "ES": 70.41,
+        "identifier_EM": 48.25,
+        "identifier_F1": 72.7
+      },
+      "repo_release_prompt_fixed96_source": {
+        "EM": 48.9375,
+        "ES": 73.81317027165251,
+        "identifier_EM": 52.75,
+        "identifier_F1": 75.33120981891477,
+        "official_EM": 48.6875
+      },
+      "repo_our_prompt_fixed48_extracted": {
+        "EM": 44.125,
+        "ES": 71.31290109309226,
+        "identifier_EM": 48.4375,
+        "identifier_F1": 73.8035981551037,
+        "official_EM": 43.75
+      },
+      "repo_our_prompt_fixed48_suggestion48": {
+        "EM": 44.5,
+        "ES": 71.33475696288137,
+        "identifier_EM": 48.5,
+        "identifier_F1": 73.80547864868045,
+        "official_EM": 44.125
+      },
+      "repo_our_prompt_fixed48_source": {
+        "EM": 46.1875,
+        "ES": 72.40882206917921,
+        "identifier_EM": 50.24999999999999,
+        "identifier_F1": 74.46118749963222,
+        "official_EM": 45.8125
+      },
+      "repo_our_prompt_fixed96_source": {
+        "EM": 48.9375,
+        "ES": 73.81317027165251,
+        "identifier_EM": 52.75,
+        "identifier_F1": 75.33120981891477,
+        "official_EM": 48.6875
+      },
+      "repo_our_prompt_adaptive_source": {
+        "EM": 49.0,
+        "ES": 74.07548029309883,
+        "identifier_EM": 53.0625,
+        "identifier_F1": 75.44515524070083,
+        "official_EM": 48.625
+      },
+      "repo_our_prompt_adaptive_suggestion96": {
+        "EM": 48.1875,
+        "ES": 73.78147708248916,
+        "identifier_EM": 52.25,
+        "identifier_F1": 75.27772533503509,
+        "official_EM": 47.8125
+      },
+      "gain_vs_fixed96_same_prompt_postprocess": {
+        "wins": 9,
+        "losses": 8,
+        "gain": 0.0625,
+        "repo_ci95": [
+          -0.125,
+          0.25
+        ]
+      },
+      "mean_model_output_tokens": {
+        "fixed48": 48,
+        "fixed96": 95.92875,
+        "adaptive": 36.915
+      },
+      "source_suggestions_longer_than_96": 27,
+      "full_fixed96_predictions_sha256": "a93cea1cb79939f3b9d65ff00e9b9c1cc5902028c1b98f4495b30674a19e8eb9",
+      "repo_adaptive_retry": {
+        "EM": 49.375,
+        "ES": 74.84110566428056,
+        "identifier_EM": 53.5,
+        "identifier_F1": 76.26823052079139,
+        "original_scorer_EM": 49.0625
+      },
+      "repo_selected_predictions": {
+        "path": "air_call_fallback/deepseek-coder-1.3b-base_adaptive.jsonl.gz",
+        "sha256": "a713ef4215197234f81565058671b4cc3de8b9d050f924f8caf75f8150c3e384"
+      },
+      "local_release_raw_fixed48": {
+        "cceval": {
+          "EM": 27.954971857410882,
+          "ES": 63.97972687205142,
+          "identifier_EM": 37.5609756097561,
+          "identifier_F1": 63.07161184808011
+        },
+        "repoapi": {
+          "EM": 43.0,
+          "ES": 69.78456743739756,
+          "identifier_EM": 47.25,
+          "identifier_F1": 72.0408437100089
+        }
+      },
+      "repo_primary_render": "AIRCoder release prompt",
+      "repo_single48_main": {
+        "EM": 44.5,
+        "ES": 71.33475696288137,
+        "identifier_EM": 48.5,
+        "identifier_F1": 73.80547864868045,
+        "official_EM": 44.125
+      },
+      "repo_single48_render": "frozen single-prompt renderer",
+      "repo_fixed96_same_retry": {
+        "EM": 49.375,
+        "ES": 74.5092133636967,
+        "identifier_EM": 53.25,
+        "identifier_F1": 76.0482742083437,
+        "original_scorer_EM": 49.1875
+      },
+      "repo_fixed48_same_retry_and_source": {
+        "EM": 46.9375,
+        "ES": 73.2999294995369,
+        "identifier_EM": 50.9375,
+        "identifier_F1": 75.46341874651534,
+        "original_scorer_EM": 46.5625
+      },
+      "paired_adaptive_retry_vs": {
+        "fixed48": {
+          "wins": 77,
+          "losses": 9,
+          "gain_pp": 4.25,
+          "repo_ci95": [
+            1.6875,
+            7.375
+          ]
+        },
+        "fixed48_source": {
+          "wins": 49,
+          "losses": 10,
+          "gain_pp": 2.4375,
+          "repo_ci95": [
+            0.9375,
+            4.1875
+          ]
+        },
+        "fixed96": {
+          "wins": 9,
+          "losses": 9,
+          "gain_pp": 0.0,
+          "repo_ci95": [
+            -0.3125,
+            0.25
+          ]
+        }
+      },
+      "retry_costs": {
+        "fixed48": {
+          "extra_requests": 475,
+          "mean_emitted": 62.230625,
+          "mean_total_input": 8011.56625,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 397,
+          "mean_emitted": 59.890625,
+          "mean_total_input": 7702.7925,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 279,
+          "mean_emitted": 45.265625,
+          "mean_total_input": 7229.8825,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 258,
+          "mean_emitted": 103.649375,
+          "mean_total_input": 7143.97875,
+          "max_total_model_tokens": 144
+        }
+      },
+      "matched_reserved_extensions": {
+        "n": 1600,
+        "policies": {
+          "fixed48": {
+            "raw": 44.125,
+            "source": 46.1875,
+            "tokens": 48,
+            "reserved_extensions": 0,
+            "assignments_different_from_open": 278
+          },
+          "uniform_expected": {
+            "raw": 45.049375000000005,
+            "source": 46.862500000000004,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                6.04
+              ],
+              "awslabs_fortuna": [
+                200,
+                10.48
+              ],
+              "google_vizier": [
+                200,
+                4.0
+              ],
+              "huggingface_diffusers": [
+                200,
+                5.799999999999999
+              ],
+              "huggingface_evaluate": [
+                200,
+                7.68
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2.2
+              ],
+              "opendilab_ACE": [
+                200,
+                4.163336342344337e-17
+              ],
+              "pytorch_rl": [
+                200,
+                1.0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              1.24,
+              3.4974999999999996
+            ],
+            "tokens": 56.326296875000004,
+            "reserved_extensions": 277.9999999999962
+          },
+          "longest_line": {
+            "raw": 45.75,
+            "source": 47.6875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                5
+              ],
+              "awslabs_fortuna": [
+                200,
+                7
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                7
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                1
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.625,
+              2.5
+            ],
+            "tokens": 56.34,
+            "reserved_extensions": 278,
+            "assignments_different_from_open": 374
+          },
+          "bracket_count": {
+            "raw": 46.625,
+            "source": 48.1875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                1
+              ],
+              "awslabs_fortuna": [
+                200,
+                3
+              ],
+              "google_vizier": [
+                200,
+                0
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                7
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                1
+              ],
+              "opendilab_ACE": [
+                200,
+                1
+              ],
+              "pytorch_rl": [
+                200,
+                1
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.4375,
+              1.8125
+            ],
+            "tokens": 56.34,
+            "reserved_extensions": 278,
+            "assignments_different_from_open": 282
+          },
+          "literal_open_paren": {
+            "raw": 46.0625,
+            "source": 47.75,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                5
+              ],
+              "awslabs_fortuna": [
+                200,
+                3
+              ],
+              "google_vizier": [
+                200,
+                1
+              ],
+              "huggingface_diffusers": [
+                200,
+                2
+              ],
+              "huggingface_evaluate": [
+                200,
+                7
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                2
+              ],
+              "opendilab_ACE": [
+                200,
+                1
+              ],
+              "pytorch_rl": [
+                200,
+                2
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.8125,
+              2.1875
+            ],
+            "tokens": 56.34,
+            "reserved_extensions": 278,
+            "assignments_different_from_open": 324
+          },
+          "first_statement_open": {
+            "raw": 48.3125,
+            "source": 49.1875,
+            "open_minus_policy_by_repo": {
+              "alibaba_FederatedScope": [
+                200,
+                0
+              ],
+              "awslabs_fortuna": [
+                200,
+                0
+              ],
+              "google_vizier": [
+                200,
+                0
+              ],
+              "huggingface_diffusers": [
+                200,
+                0
+              ],
+              "huggingface_evaluate": [
+                200,
+                0
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                0
+              ],
+              "opendilab_ACE": [
+                200,
+                0
+              ],
+              "pytorch_rl": [
+                200,
+                0
+              ]
+            },
+            "open_minus_policy_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "tokens": 56.34,
+            "reserved_extensions": 278,
+            "assignments_different_from_open": 0
+          },
+          "open_call": {
+            "raw": 48.3125,
+            "source": 49.1875,
+            "tokens": 56.34,
+            "reserved_extensions": 278,
+            "assignments_different_from_open": 0
+          },
+          "fixed96": {
+            "raw": 48.0625,
+            "source": 48.9375,
+            "tokens": 95.92875,
+            "reserved_extensions": 1600,
+            "assignments_different_from_open": 1322
+          }
+        },
+        "outside_development_repositories": {
+          "n": 800,
+          "source_em": {
+            "fixed48": 44.375,
+            "uniform_expected": 44.885000000000005,
+            "longest_line": 45.25,
+            "bracket_count": 45.625,
+            "literal_open_paren": 45.0,
+            "first_statement_open": 46.875,
+            "open_call": 46.875,
+            "fixed96": 46.875
+          }
+        },
+        "protocol": "Shared archived fixed-48/96 generations, no early stop; random assignment expectation conditional on the number eligible and extended in each repository."
+      },
+      "live_paired_64": {
+        "model": "deepseek-coder-1.3b-base",
+        "concurrency": 4,
+        "index_build_seconds": 10.433027460006997,
+        "prepared_prompt_to_response": {
+          "fixed48": {
+            "n": 64,
+            "p50_s": 1.9540361465187743,
+            "p95_s": 2.1445267957809846,
+            "mean_ttft_s": 0.8770622561087293,
+            "mean_model_tokens": 48,
+            "requests_per_second": 1.9984378696998344,
+            "mean_source_s": 0.0019315018107590731,
+            "correct": 29,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "fixed96": {
+            "n": 64,
+            "p50_s": 2.5675510139553808,
+            "p95_s": 2.7891701551736334,
+            "mean_ttft_s": 0.8777943272179982,
+            "mean_model_tokens": 96,
+            "requests_per_second": 1.533042022685108,
+            "mean_source_s": 0.0009307340142186149,
+            "correct": 31,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "adaptive": {
+            "n": 64,
+            "p50_s": 1.7706033990252763,
+            "p95_s": 2.474868851128849,
+            "mean_ttft_s": 0.8780688735168951,
+            "mean_model_tokens": 42.765625,
+            "requests_per_second": 1.8414515085018757,
+            "mean_source_s": 0.0006929119990672916,
+            "correct": 31,
+            "extra_requests": 0,
+            "alternate_selected": 0
+          },
+          "fixed96_retry": {
+            "n": 64,
+            "p50_s": 2.7351207780011464,
+            "p95_s": 3.6827010215754843,
+            "mean_ttft_s": 0.8756195146270329,
+            "mean_model_tokens": 106.5,
+            "requests_per_second": 1.2438244636256333,
+            "mean_source_s": 0.002055284346170083,
+            "correct": 31,
+            "extra_requests": 14,
+            "alternate_selected": 2,
+            "full_run_comparison": {
+              "same_text": 50,
+              "same_em": 64,
+              "same_retry_decision": 61,
+              "same_secondary_accepted": 63,
+              "live_correct": 31,
+              "replay_correct": 31
+            }
+          },
+          "adaptive_retry": {
+            "n": 64,
+            "p50_s": 1.9178610810195096,
+            "p95_s": 3.287386205152142,
+            "mean_ttft_s": 0.8777926753909924,
+            "mean_model_tokens": 54.015625,
+            "requests_per_second": 1.4179592151185203,
+            "mean_source_s": 0.001779704532964388,
+            "correct": 31,
+            "extra_requests": 15,
+            "alternate_selected": 2,
+            "full_run_comparison": {
+              "same_text": 55,
+              "same_em": 63,
+              "same_retry_decision": 63,
+              "same_secondary_accepted": 64,
+              "live_correct": 31,
+              "replay_correct": 30
+            }
+          }
+        }
+      },
+      "cross_matched_original_scorer": {
+        "n": 2665,
+        "native_em": 28.105065666041277,
+        "always_em": 33.02063789868668,
+        "gated_em": 33.99624765478424,
+        "gain_vs_native_repo_ci95": {
+          "always": [
+            3.087690407575134,
+            6.682659355723098
+          ],
+          "gated": [
+            4.259718775847808,
+            7.526475037821482
+          ]
+        }
+      },
+      "cross_matched": {
+        "n": 2665,
+        "control_em": 27.992495309568483,
+        "our_em": 32.870544090056285,
+        "gain_pp": 4.878048780487805,
+        "repo_ci95": [
+          3.0923694779116464,
+          6.622050017611835
+        ],
+        "selected_gain_pp": 5.853658536585364,
+        "selected_paired_repo_ci95": [
+          4.267815191855912,
+          7.470870459218643
+        ]
+      },
+      "cross_auxiliary_hint_gate_trial": {
+        "full": {
+          "n": 2665,
+          "metrics": {
+            "native_air": {
+              "EM": 27.99249530956848,
+              "ES": 63.33434567425321,
+              "identifier_EM": 37.448405253283305,
+              "identifier_F1": 62.18613457476966
+            },
+            "always_source": {
+              "EM": 32.870544090056285,
+              "ES": 65.1680425372341,
+              "identifier_EM": 43.03939962476548,
+              "identifier_F1": 65.48711083324197
+            },
+            "gated": {
+              "EM": 33.84615384615385,
+              "ES": 66.91618147170998,
+              "identifier_EM": 44.20262664165103,
+              "identifier_F1": 67.46914301337596
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 225,
+              "losses": 69,
+              "gain": 5.853658536585366,
+              "repo_ci95": [
+                4.267815191855912,
+                7.470870459218643
+              ]
+            },
+            "always_source": {
+              "wins": 42,
+              "losses": 16,
+              "gain": 0.975609756097561,
+              "repo_ci95": [
+                0.3993610223642173,
+                1.579720793534166
+              ]
+            }
+          }
+        },
+        "outside_development_repos": {
+          "n": 727,
+          "metrics": {
+            "native_air": {
+              "EM": 31.361760660247594,
+              "ES": 64.67212343655157,
+              "identifier_EM": 41.12792297111417,
+              "identifier_F1": 64.83314067058708
+            },
+            "always_source": {
+              "EM": 32.874828060522695,
+              "ES": 65.21590541453484,
+              "identifier_EM": 44.29160935350757,
+              "identifier_F1": 66.86430032554317
+            },
+            "gated": {
+              "EM": 34.80055020632737,
+              "ES": 67.3829671016337,
+              "identifier_EM": 45.667125171939475,
+              "identifier_F1": 69.04160607757179
+            }
+          },
+          "comparison": {
+            "native_air": {
+              "wins": 43,
+              "losses": 18,
+              "gain": 3.43878954607978,
+              "repo_ci95": [
+                1.187335092348285,
+                5.750350631136045
+              ]
+            },
+            "always_source": {
+              "wins": 18,
+              "losses": 4,
+              "gain": 1.9257221458046767,
+              "repo_ci95": [
+                0.5706134094151213,
+                3.5509736540664374
+              ]
+            }
+          }
+        }
+      },
+      "cross_control_archive_sha256": "c9b052856fbf2914f16d16de9964b8150846023516cb55d3572724cb253f23a4",
+      "cross_selected": {
+        "EM": 33.84615384615385,
+        "ES": 66.91618147170998,
+        "identifier_EM": 44.20262664165103,
+        "identifier_F1": 67.46914301337596
+      },
+      "cross_ours": {
+        "EM": 33.84615384615385,
+        "ES": 66.91618147170998,
+        "identifier_EM": 44.20262664165103,
+        "identifier_F1": 67.46914301337596
+      },
+      "cross_selected_predictions": {
+        "path": "air_cross_matched_backbones/deepseek-coder-1.3b-base/selected_predictions.jsonl.gz",
+        "sha256": "2dcc585b47ad83c00606a669c2a71cce870d3654d2ef54a52b9a3c1665dd96bd"
+      },
+      "cross_selected_original_scorer_EM": 33.99624765478424,
+      "cross_ours_publisher_scorer": 33.99624765478424
+    }
+  },
+  "macro": {
+    "cross_paper": 34.362500000000004,
+    "cross_always_supply_definitions": 36.95121947748593,
+    "repo_paper": 47.6575,
+    "repo_release_prompt_fixed96_source": 48.390625,
+    "repo_our_prompt_fixed48_extracted": 48.09375,
+    "repo_our_prompt_fixed48_suggestion48": 48.265625,
+    "repo_our_prompt_fixed48_source": 49.59375,
+    "repo_our_prompt_fixed96_source": 51.359375,
+    "repo_our_prompt_adaptive_source": 51.203125,
+    "repo_our_prompt_adaptive_suggestion96": 50.75,
+    "repo_adaptive_retry": 51.5625,
+    "repo_single48_main": 48.578125,
+    "repo_fixed96_same_retry": 51.71875,
+    "repo_fixed48_same_retry_and_source": 50.078125,
+    "cross_selected": 37.410881801125704,
+    "cross_ours": 37.410881801125704,
+    "mean_model_output_tokens": {
+      "fixed48": 45.13296875,
+      "fixed96": 85.564375,
+      "adaptive": 30.279375
+    },
+    "mean_model_tokens_including_retry": {
+      "fixed48_source": 54.34671875,
+      "adaptive": 37.17984375,
+      "fixed96": 92.22437500000001
+    },
+    "cross_equal_cursor_and_length_gain_pp": 5.70355595684803,
+    "cross_selected_equal_cursor_and_length_gain_pp": 6.163223780487805,
+    "equal_extension_slots": {
+      "uniform_expected": {
+        "source": 49.995202882122456,
+        "tokens": 50.37561938209567,
+        "open_minus_policy_paired_repo_ci95": [
+          0.5494346615717642,
+          2.7304979080461287
+        ]
+      },
+      "longest_line": {
+        "source": 50.390625,
+        "tokens": 50.260625,
+        "open_minus_policy_paired_repo_ci95": [
+          0.4375,
+          1.859375
+        ]
+      },
+      "bracket_count": {
+        "source": 50.53125,
+        "tokens": 50.26734375,
+        "open_minus_policy_paired_repo_ci95": [
+          0.34375,
+          1.578125
+        ]
+      },
+      "literal_open_paren": {
+        "source": 50.515625,
+        "tokens": 50.28125,
+        "open_minus_policy_paired_repo_ci95": [
+          0.484375,
+          1.40625
+        ]
+      },
+      "first_statement_open": {
+        "source": 51.375,
+        "tokens": 50.355000000000004,
+        "open_minus_policy_paired_repo_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "open_call": {
+        "source": 51.375,
+        "tokens": 50.355000000000004
+      }
+    }
+  },
+  "cross_member_attribution": {
+    "all": {
+      "n": 10660,
+      "em_net": 608,
+      "member_net": 876,
+      "gated_em_net": 657,
+      "gated_member_net": 922,
+      "paired_repo_ci95": [
+        4.051546391752577,
+        7.323891166604547
+      ],
+      "gated_vs_retrieval_repo_ci95": [
+        4.595588235294118,
+        7.6834045584045585
+      ],
+      "gated_vs_always_source_repo_ci95": [
+        0.06865437426441742,
+        0.8837908988341482
+      ]
+    },
+    "gold_in_declarations": {
+      "n": 7476,
+      "em_net": 597,
+      "member_net": 896,
+      "gated_em_net": 634,
+      "gated_member_net": 916
+    },
+    "gold_outside_declarations": {
+      "n": 3184,
+      "em_net": 11,
+      "member_net": -20,
+      "gated_em_net": 23,
+      "gated_member_net": 6
+    },
+    "outside_development_repos": {
+      "n": 2908,
+      "em_net": 101,
+      "member_net": 189,
+      "gated_em_net": 124,
+      "gated_member_net": 205
+    }
+  },
+  "cross_selection": {
+    "method": "require_auxiliary_cross_file_hint",
+    "criterion": "No negative full-model EM difference, at least five net fixes for three backbones, positive pooled lower paired repository bound and net improvement outside development repositories.",
+    "evaluation_scope": "This refinement was evaluated on public benchmarks inspected during development."
+  },
+  "full_test_counts": {
+    "CrossCodeEval_Python": 2665,
+    "RepoEval_API": 1600
+  },
+  "original_benchmark_qwen7b": {
+    "correct": {
+      "cceval/ours/cursor_source/raw": 681,
+      "cceval/air_2k/raw": 158,
+      "repoapi/ours/cursor_rg1/repo_call": 757,
+      "repoapi/air_2k/raw": 618,
+      "repoapi/air_2k/repo_call": 734
+    },
+    "denominators": {
+      "cceval/ours/cursor_source/raw": 2665,
+      "cceval/air_2k/raw": 2665,
+      "repoapi/ours/cursor_rg1/repo_call": 1600,
+      "repoapi/air_2k/raw": 1600,
+      "repoapi/air_2k/repo_call": 1600
+    }
+  },
+  "repo_retry_paired_macro": {
+    "fixed48": {
+      "gain_pp": 2.859375,
+      "repo_ci95": [
+        1.046875,
+        5.515625
+      ],
+      "repositories": 8
+    },
+    "fixed48_source": {
+      "gain_pp": 1.484375,
+      "repo_ci95": [
+        0.40625,
+        3.359375
+      ],
+      "repositories": 8
+    },
+    "fixed96": {
+      "gain_pp": -0.15625,
+      "repo_ci95": [
+        -0.34375,
+        0.03125
+      ],
+      "repositories": 8
+    }
+  },
+  "scoring_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "paper_reference": "https://aclanthology.org/2026.acl-long.1166.pdf#page=6",
+  "protocol": {
+    "max_input_tokens": 8000,
+    "decode_temperature": 0,
+    "member_decode_cap": 48,
+    "default_statement_cap": 48,
+    "unfinished_call_decode_cap": 96,
+    "source_may_extend_returned_suggestion": true,
+    "default_model_generations_per_query": 1,
+    "optional_source_validated_retry_cap": 48
+  },
+  "evaluation": {
+    "paper_values": "Reported Table 1, no paired predictions.",
+    "alternate_scorers": "Original benchmark scorers on the same predictions; generation inputs remain paper-aligned.",
+    "matched_control": "Identical backbone, per-task prompt hash, 96-token maximum, extraction and repository source eligibility.",
+    "generic_claim": "Published same-cap numbers for repository retrieval and local controlled inference are separate comparisons.",
+    "data_use": "Full public benchmarks were inspected during method development. The two cursor categories coincide with the two benchmark subsets.",
+    "adaptive_execution": "Policy replay on recorded genuine requests for full accuracy; live paired measurements on 64 tasks for each of two models."
+  },
+  "paper_table_csv_sha256": "de6b025a4656bca4336293d7d56cdffefdb68d07410c0661cb3bfd858b530015"
+}

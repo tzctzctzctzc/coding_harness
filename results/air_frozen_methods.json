@@ -1,0 +1,172 @@
+{
+  "cceval": {
+    "arms": [
+      "air",
+      "resolved_source_control",
+      "source_native",
+      "native_joint",
+      "native_air"
+    ],
+    "development": {
+      "air": {
+        "correct": 82,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "compact_fim_air": {
+        "correct": 124,
+        "n": 504,
+        "tokens": 1502.4246031746031
+      },
+      "compact_fim_joint": {
+        "correct": 178,
+        "n": 504,
+        "tokens": 1559.2400793650793
+      },
+      "cursor_air": {
+        "correct": 199,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "evidence": {
+        "correct": 95,
+        "n": 504,
+        "tokens": 5233.023809523809
+      },
+      "gate": {
+        "correct": 87,
+        "n": 504,
+        "tokens": 5372.007936507936
+      },
+      "matched_compact_air": {
+        "correct": 127,
+        "n": 504,
+        "tokens": 1559.2400793650793
+      },
+      "native_air": {
+        "correct": 199,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "native_joint": {
+        "correct": 226,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "resolved_source": {
+        "correct": 219,
+        "n": 504,
+        "tokens": 4493.055555555556
+      },
+      "resolved_source_control": {
+        "correct": 211,
+        "n": 504,
+        "tokens": 4493.055555555556
+      },
+      "small_receiver": {
+        "correct": 176,
+        "n": 504,
+        "tokens": 1559.2400793650793
+      },
+      "source_native": {
+        "correct": 231,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "typed_air": {
+        "correct": 154,
+        "n": 504,
+        "tokens": 5411.174603174603
+      },
+      "typed_fim_joint": {
+        "correct": 174,
+        "n": 504,
+        "tokens": 1559.2400793650793
+      }
+    },
+    "matched_control": "native_joint",
+    "primary": "source_native",
+    "strongest_control": "resolved_source_control"
+  },
+  "repoapi": {
+    "arms": [
+      "air",
+      "boundary"
+    ],
+    "development": {
+      "air": {
+        "correct": 253,
+        "n": 512,
+        "tokens": 6347.796875
+      },
+      "analogy_boundary": {
+        "correct": 261,
+        "n": 512,
+        "tokens": 6983.201171875
+      },
+      "boundary": {
+        "correct": 264,
+        "n": 512,
+        "tokens": 6983.201171875
+      },
+      "compact_fim_air": {
+        "correct": 238,
+        "n": 512,
+        "tokens": 1951.0703125
+      },
+      "compact_fim_joint": {
+        "correct": 249,
+        "n": 512,
+        "tokens": 1965.544921875
+      },
+      "compact_plain_air": {
+        "correct": 241,
+        "n": 512,
+        "tokens": 1949.505859375
+      },
+      "compact_plain_joint": {
+        "correct": 244,
+        "n": 512,
+        "tokens": 1964.083984375
+      },
+      "copy_air": {
+        "correct": 243,
+        "n": 512,
+        "tokens": 6347.796875
+      },
+      "copy_boundary": {
+        "correct": 253,
+        "n": 512,
+        "tokens": 6983.201171875
+      },
+      "evidence": {
+        "correct": 242,
+        "n": 512,
+        "tokens": 6004.5
+      },
+      "gate": {
+        "correct": 253,
+        "n": 512,
+        "tokens": 6347.796875
+      },
+      "matched_compact_air": {
+        "correct": 240,
+        "n": 512,
+        "tokens": 1965.544921875
+      },
+      "restore_long": {
+        "correct": 262,
+        "n": 512,
+        "tokens": 7017.953125
+      },
+      "reuse_or_restore": {
+        "correct": 251,
+        "n": 512,
+        "tokens": 7005.974609375
+      }
+    },
+    "matched_control": "air",
+    "primary": "boundary",
+    "strongest_control": "air"
+  }
+}

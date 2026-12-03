@@ -1,0 +1,54 @@
+{
+  "split": "dev",
+  "official_metric": "CrossCodeEval Python exact match",
+  "primary": {
+    "n": 512,
+    "repositories": 244,
+    "methods": {
+      "baseline": {
+        "correct": 169,
+        "em": 33.0078,
+        "es": 75.8887
+      },
+      "budget_only": {
+        "correct": 170,
+        "em": 33.2031,
+        "es": 75.752
+      },
+      "anchor": {
+        "correct": 210,
+        "em": 41.0156,
+        "es": 79.6641
+      }
+    },
+    "paired_vs_baseline": {
+      "budget_only": {
+        "delta_pp": 0.1953,
+        "gained": 9,
+        "lost": 8,
+        "cluster_ci95": [
+          -1.42,
+          1.8
+        ]
+      },
+      "anchor": {
+        "delta_pp": 8.0078,
+        "gained": 57,
+        "lost": 16,
+        "cluster_ci95": [
+          4.91,
+          11.26
+        ]
+      }
+    }
+  },
+  "vs_same_budget_only": {
+    "delta_pp": 7.8125,
+    "gained": 51,
+    "lost": 11,
+    "cluster_ci95": [
+      4.99,
+      10.73
+    ]
+  }
+}

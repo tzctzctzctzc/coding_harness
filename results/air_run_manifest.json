@@ -1,0 +1,197 @@
+{
+  "paper": "https://aclanthology.org/2026.acl-long.1166/",
+  "upstream": "https://github.com/chuanky/AIRCoder",
+  "upstream_checkout": "c3c344d674ba4c913c173c1c63c49309a49b1bba",
+  "data": {
+    "crosscodeeval_python": {
+      "n": 2665,
+      "sha256": "83bf1c627fa8b91d78425aa679417ed9ec02f9731ec1db54f585c65f61fa509c",
+      "canonical_member": "python/line_completion.jsonl",
+      "canonical_archive_sha256": "d65c0316f63df3434deac3b67ae95478cbe00c706c14ff1a91e1173619962b88"
+    },
+    "repoeval_api": {
+      "n": 1600,
+      "prompted_inputs_sha256": "95ff6d817a1901bd3ef7c634efb0e45bef01b99fbefb9909342fb8eb18399a0c",
+      "source_zip_sha256": "a8ecbf4a7414024f7f2e2f9def3c3a7a36cf713548bb9e606dcf710b3f3e59c6"
+    }
+  },
+  "paired_candidate_protocol": {
+    "generation_model": "Qwen/Qwen2.5-Coder-7B",
+    "dependency_model": "Qwen/Qwen3-8B",
+    "retrieval_encoder": "microsoft/unixcoder-base",
+    "dtype": "bfloat16",
+    "temperature": 0,
+    "maximum_input_tokens": 8000,
+    "maximum_generated_tokens": 48,
+    "num_outputs_per_query": 1,
+    "target_file_suffix_tokens": 0,
+    "max_model_len": 10000,
+    "analysis_unit": "paired benchmark task",
+    "scorer": "evaluation.compute_EM"
+  },
+  "packages": {
+    "vllm": "0.11.0",
+    "torch": "2.8.0",
+    "transformers": "4.56.0",
+    "sentence-transformers": "5.3.0",
+    "tokenizers": "0.22.2",
+    "xgrammar": "0.1.25"
+  },
+  "python": "3.10.8",
+  "gpu": "NVIDIA GeForce RTX 3090, 49152 MiB, 595.91.07",
+  "author_sources": {
+    "database.py": "e76f110f17c906ef7174599171a10fe5b1574a7c40b1e603e378d636610b66c0",
+    "retriever.py": "292165fd9a9f4dd651a670c1261df2cbfde7d4374c8a32f6587f3bae778e68b6",
+    "prompts.py": "6d207fe364c5bb907d02a7a81f2b68f5b1a6580744914f092d3df4a0081f0804",
+    "generator.py": "656f28ce6319c3bee6250d2b3d933df0d7eaf3530fb8dde1cc40fde5b4763e77",
+    "llm_dep_ext.py": "1f34f15fb5391afa1362385aae145d36322ed8a34dfb56c08ac8741f5578286a",
+    "evaluation.py": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41"
+  },
+  "model_manifests": {
+    "Qwen2.5-Coder-7B_air_files.json": "90f96bad072d343135db9a2a0c55f76804c1a54a2adcfe226eb41bb2716d276f",
+    "Qwen3-8B_air_files.json": "0528fe35f432b3b6b6e11ccb3c2f473146a58edcc402b20834fbd79d42375d59",
+    "unixcoder-base_air_files.json": "0c27abb7a90f76571b72e3e0370fc6c72e819773a224a11049e3dfe2455122fd"
+  },
+  "experiment_sources": {
+    "air_adapt_calls.py": "db8c1f0f0eebfac10e583961ab2ce1d8c2519b3eae2ae903ec1cad29314d30e2",
+    "air_analogy.py": "593b910cd0223d56d0b049103da588606138f68137cf0aadfbe320f2d8c5859e",
+    "air_benchmark_score.py": "43941241f65522ebf75cabaaf54ab6d7a2143be0777c7c7ff2a5b5a0118a86f5",
+    "air_bundle.py": "a9ca694c4fe33146c09b278e06a42e96e1fb110b329b2250923d56849a2968f2",
+    "air_call_tail.py": "ab8445c143c05b5154cbcf05b8949bfc24ab298316cd3bb9a4f53e784dcfa272",
+    "air_check_publisher_labels.py": "eb98c6c47f67630b74c50e9a4e236200af973bf1143060044782686c1e8c65dc",
+    "air_chunks.py": "777da5974ab507860a693c9fc5156ba5a800c8485df006b8899925462e020d86",
+    "air_compact.py": "5b38535c3c7a0f017245907bd021b02bd22e38b84b249e4834933a285a1c73a2",
+    "air_compact_score.py": "028cc1de385304169a2f9d17f8b0a04b3a966e404ad51db145114dbae4f56fdd",
+    "air_compare.py": "8ce9cbc9832212974ff9792569bcf0db212e9bb4bb7c53cdea463afdc8462d78",
+    "air_context_stats.py": "83f568d929420583d742583cce31fd08cc8e890b4a77f0123e4b37d67b4f81e8",
+    "air_cursor_alignment.py": "2c67b70d0f04d28fa4a73643b4fab51540ba322ee3947b9d26d4f75b216ce47e",
+    "air_cursor_audit.py": "242f3162d405a7572cb919bef0ce52d657a47a3932dc76ee608df9ee9c1ecc38",
+    "air_cursor_heal.py": "9011a0f5f4df39933a6872a7c12c2c5ed1ef5cab70c490e51e6e5479947af253",
+    "air_cursor_router.py": "d8a5fb44016fadf452594b0a284cf9a09c795a44067b9c17ad8bfa5c57f81559",
+    "air_decode.py": "f0c86c3971238216a0fc11fc5d1ecd6e97eb26a302b8a8007ebf390f43d3655b",
+    "air_decode_queue.py": "1c370eda684449a663c952e3fd5db3bdd027920fe141d9cc4dd052ef546df537",
+    "air_dependencies.py": "140368565fa7668aad5bca00fe6889587bdaa122e072ed2c0cf15ab35ae337c9",
+    "air_diagnose.py": "bc945123efdd6a2cfa31d4a50439d9a7ac0d47e6993004a148611c01ede87aaa",
+    "air_diff.py": "d51892e03432011b4841e03633af802c270224145357f818ea045d72854f1c08",
+    "air_dual_summary.py": "3f63b838638af694f55ef5a7a658a145c5a99588ddbb7066a3a93e4286d1d74e",
+    "air_equal_compact.py": "3861bceb6b7da89ecca5c98683c3c9a3b60329d7152b60bb1ca727413b7e3d13",
+    "air_fetch_env.py": "8009be9dd15113d2b98957f68ec868b2a1f96b6ef6abc5b3ea32137dc21c10b4",
+    "air_fetch_env_v2.py": "5dd6d2e45a7ef4680db1d392024353d230636210bbc697b2c71ccf80a40ff675",
+    "air_finish.py": "535bf5f8f5eca2487ffdf01703c0840c4ea0c5e24d9e365922f805ccc0c38479",
+    "air_finish_dual.py": "f07ad676be3f587abab468ca92c0160c2c63b6daa68f4d606672f3d7d17af578",
+    "air_followthrough.py": "37444805b12e0604499490a16154b76133de5ff8da97a0606da3c21e3f088538",
+    "air_freeze.py": "978f8358af8faddc12302043f37db05303476416e390cdfbd66bc8f9e526f899",
+    "air_line_ablation.py": "89b24d43d32836ffcbc6d96dd8da7362fec7ffcb71843d21cdb5b9d26517f070",
+    "air_mechanism.py": "23f1fe13de8de2601c36e52076117d3a90e9bdfd49132e9a751c65c7757b39f6",
+    "air_member_calls.py": "ab996ca8250685fccf26eeb09eca5652b9b3b97107d83126f13f5e3a13398cde",
+    "air_member_policy.py": "14119e2bbb1dfe20937a0f429c4bcb58c752f573bdd486aef03b0806fe1f4403",
+    "air_mirror_probe.py": "c0a4abab7f9661be1141f0b36d0085d1c83ef7412d482348ec776931c55f03c8",
+    "air_missing.py": "53a97eeb3559f8b57bddce58a1fbb262bd12a26636d804abbb6859fd5d278471",
+    "air_native.py": "2fff0a9cf04e3c72880bac2aa5b336e57ab64a313fc010c59d552ad43fab503b",
+    "air_native_repo_cursor.py": "64f5876e8690a876a287e140f2cf4752086af7306e47d64efc827e920bfd3b03",
+    "air_next_stage.py": "9253bc0af43b1a7a5adc22bc88e1d41de9ecf87111cc7cd25c233d5533dd0af8",
+    "air_official_assets.py": "e09156a61d4920aad8fabcf71d5313dcab077e87dee52e8ddf7256bbb3aeaeb7",
+    "air_official_continue.py": "7d57ffd52b373072d8831a68a05743eecc39880eb8fa589cd8f83509bca1d381",
+    "air_official_cross_input.py": "c09aba47bf81b43fd7e04f1ec5860e936220bcfad3a2520c5047346308ebf2b3",
+    "air_official_eval.py": "ca4f273acb42eb3606f64033ba96f6c6996f83355bb09ccf5d23458b2e20114f",
+    "air_official_pack.py": "51366a6925a8486aac4a5dc9a9728334cdeb1855598b2725d905fb3344079548",
+    "air_official_previous.py": "9c7c0089bdb2c22cadd83c42984ae798a027c9ca320091ddcaf368850953746e",
+    "air_official_rival.py": "f2b846c20ea8c6851904f9e9e16574b37362ab8969428d662f2ea9ecfacc56b6",
+    "air_output_policy.py": "d4cfb7b08fa0fef77eb453fae58147ca97fadbe02a658e912d0c6792d820c9e8",
+    "air_paper_priority.py": "a3d4a77df7f010f9fc8ddb15f86dca5ab8afff3c870cd574ed780a73b4a0515b",
+    "air_parity.py": "34f971d2e833a1d15cf062a62c7ae95adff1637cb4224a791fd72a8146934efa",
+    "air_preembed.py": "cb7bfc52446cbce11f4d3e32090cb59e3596bebd2c41000c47afbf57492ba507",
+    "air_prefix_gain.py": "45938d86e9dae57419a2e2e4ff1c65eab6e0d0cad0dc662f8c12b158989d00b1",
+    "air_prepare_frozen_inputs.py": "bf22254f9f636d50e6645a37a08e88c5ca8c22d1a53aa3d865887b9e23deb10f",
+    "air_rank.py": "23e6f09156abafa075e639c6faaa1c79531c7007a0c06ca88f0ddca26ec42c1a",
+    "air_reachable_calls.py": "aff0aa9dc43dccc9e70370d9c4619c4d75fce0ff503443b0e3fd7c65898080af",
+    "air_refresh_pilot.py": "a1861f1fd5c816bac1a627f9ed191ee52989ecf68cd06246652489b2737cb956",
+    "air_remaining_inputs.py": "01eabaffd7394a6aff95e378af4e595ecb24a1dbc04fac635ae3d1c0c61852ed",
+    "air_results.py": "78cb706d68d29b2116b9529f1a6fd3e1630b363ac5f217b7f48b045904099a02",
+    "air_resume_main.py": "8261e8aa7a8daf5c2fbc9a6cd5bfeaed615ba34da15e0aca6370a987f25eb277",
+    "air_routes.py": "8af1c37d8ce7bae34d5de4e5bead46af4aabee93219e766a6832f441fea26314",
+    "air_run_manifest.py": "02d43492b28eaf89141f52cd6844dcabdf29f212dbef48501e15647eda3b6e41",
+    "air_score.py": "a6e93b84f6cbfd52ab957334c72c2e8262b12c1b2b75aac8d9b3d6ceff93945c",
+    "air_screen_cursor.py": "ac676fe423ad30eaeaa5ff1b452d9f889b1da1518f0442fca4d36cd385e01ab0",
+    "air_selected_harness.py": "4a965755bc25b15e03598e7e783fda73ffeafb30291d3f827da8478a245895fc",
+    "air_source_parity.py": "d0e85bc205ce996b43f49321f5d99776c272d2aa8001b8e94dfb96afd01dd8b9",
+    "air_source_validation.py": "8d0513d9367592c3db3b36cf7a5c953be7eea365321341b617f400983e2a0fae",
+    "air_study.py": "5c34640ad9981a80d76569f0f2ace44c10bedf95f9c0e66c9c43cc16f1e3bfb2",
+    "air_symbol_coverage.py": "7d1bbcddd9142061d40971f68a7365a914a33e18c44220e91e86607e0fce0cd0",
+    "air_trial_runner.py": "d04fad3cf986321b33439d55dda44aa8502bd5bb2290230b0da52e83e0b16037",
+    "air_types.py": "beea76cfeb1329b01b483204d196b1d6ba6efaf08c8f025b2cfd46f0bd0efda5",
+    "air_upstream_decode.py": "a14da76259b0412fc1bf37fd765a9a4a25f42b16b2083ebd8cfcbb6653313b4e",
+    "air_verify_generator.py": "9142e090b77978ab23d16a974e7409a2881814a5e7bf96f128d115740ec90b00",
+    "air_verify_inputs.py": "06858a6ad8e6c557945a14842d1e726bb6a0ac95c23644f1514064b5c12a0d3a",
+    "air_weights.py": "4f1787b0a90b30bd98307b130933e6a1618dee6d326b84221fa3ce7d3fdc82e5",
+    "air_witness.py": "85c8206c6481323831418d74ff542cd77ad138fb13a0cab2019be083854d4f02"
+  },
+  "development_and_confirmation_ids_sha256": "e74ccfa165dcf64f3dfea251c2a22f0b5714487142d3f4604bcb47d9b5edda7b",
+  "execution_by_panel": {
+    "cceval_confirm": [
+      "upstream"
+    ],
+    "cceval_dev": [
+      "eager"
+    ],
+    "cceval_full": [
+      "upstream"
+    ],
+    "repoapi_confirm": [
+      "upstream"
+    ],
+    "repoapi_dev": [
+      "eager"
+    ],
+    "repoapi_full": [
+      "upstream"
+    ]
+  },
+  "execution_settings": {
+    "eager": {
+      "enforce_eager": true,
+      "dtype": "bfloat16",
+      "max_model_len": 10000
+    },
+    "upstream": {
+      "constructor": "generator.Generator(local_model_path)",
+      "gpu_memory_utilization": 0.5,
+      "dtype": "bfloat16",
+      "max_model_len": 10000
+    },
+    "expanded_development_and_official": {
+      "enforce_eager": true,
+      "gpu_memory_utilization": 0.39,
+      "max_num_seqs": 20,
+      "max_model_len": 10000
+    },
+    "official_short_query_dependencies": {
+      "model": "Qwen/Qwen3-8B",
+      "enforce_eager": true,
+      "gpu_memory_utilization": 0.39,
+      "max_num_seqs": 20,
+      "max_model_len": 4300,
+      "max_generated_tokens": 100
+    }
+  },
+  "official_2k_protocol": {
+    "budget_source": "original benchmark CodeGen setting transferred to Qwen2.5-Coder-7B",
+    "total_tokens_including_output": 2048,
+    "temperature": 0,
+    "outputs_per_query": 1,
+    "target_file_suffix_tokens": 0,
+    "cceval": {
+      "crossfile_tokens": 512,
+      "generation_tokens": 50,
+      "publisher_truncation_buffer": 100,
+      "archive_member": "python/line_completion_rg1_unixcoder_cosine_sim.jsonl"
+    },
+    "repoapi": {
+      "released_retrieval_query": "api_level_completion_1k_context_codegen.test.jsonl",
+      "retrieval_tokens_codegen": 1000,
+      "generation_tokens": 100,
+      "publisher_window_lines": 20,
+      "publisher_stride_lines": 10
+    }
+  }
+}

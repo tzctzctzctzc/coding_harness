@@ -1,0 +1,41 @@
+{
+  "n": 1600,
+  "metrics": {
+    "fim_raw": {
+      "EM": 49.3125,
+      "ES": 74.22402245764215,
+      "identifier_EM": 53.0625,
+      "identifier_F1": 76.17306447713389,
+      "original_scorer_EM": 49.0
+    },
+    "fim_source": {
+      "EM": 49.375,
+      "ES": 74.22732922727738,
+      "identifier_EM": 53.0625,
+      "identifier_F1": 76.17931447713389,
+      "original_scorer_EM": 49.0625
+    },
+    "plain_raw": {
+      "EM": 50.18749999999999,
+      "ES": 75.27045786769966,
+      "identifier_EM": 53.8125,
+      "identifier_F1": 77.52202720063484,
+      "original_scorer_EM": 49.8125
+    },
+    "plain_source": {
+      "EM": 50.31250000000001,
+      "ES": 75.2758472876052,
+      "identifier_EM": 53.87499999999999,
+      "identifier_F1": 77.52860614800325,
+      "original_scorer_EM": 49.9375
+    }
+  },
+  "paired_ci95": [
+    0.4375,
+    1.5
+  ],
+  "max_input": 8000,
+  "max_generated": 48,
+  "max_returned": 48,
+  "model_calls": 1
+}

@@ -1,0 +1,4468 @@
+{
+ "turboderp-exllama-a544085": {
+  "official_files": 21,
+  "export_files": 21,
+  "common": 18,
+  "same_text": 18,
+  "conflicts": []
+ },
+ "bswck-configzen-42ed40f": {
+  "official_files": 0,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "conftest.py"
+  ]
+ },
+ "diohabara-pychd-b1d0a38": {
+  "official_files": 27,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "hynnsk-HP-cd48934": {
+  "official_files": 23,
+  "export_files": 19,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": []
+ },
+ "appsignal-appsignal-python-5a0cfa9": {
+  "official_files": 28,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "agent.py"
+  ]
+ },
+ "filipporomani-whatsapp-b2c7ba4": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "Jason-Qiu-MultiSum_model-c4c58dd": {
+  "official_files": 20,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "yarrow-id-diagrams-9cbd653": {
+  "official_files": 33,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "cupy.py",
+   "finite_function.py"
+  ]
+ },
+ "traas-stack-holoinsight-ai-b235643": {
+  "official_files": 40,
+  "export_files": 32,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "rule_checker.py"
+  ]
+ },
+ "Spawning-Inc-datadiligence-9e949d2": {
+  "official_files": 29,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "http.py"
+  ]
+ },
+ "kabeer11000-autollm-53e7404": {
+  "official_files": 27,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "philtabor-ProtoRL-31f81e7": {
+  "official_files": 45,
+  "export_files": 31,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "base.py",
+   "common.py",
+   "ddpg.py",
+   "dqn.py",
+   "sac.py",
+   "td3.py"
+  ]
+ },
+ "Quantomatic-zxlive-c7b5c28": {
+  "official_files": 20,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "reko-beep-hsr-data-c73208a": {
+  "official_files": 0,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "character.py",
+   "constants.py",
+   "eidolon.py",
+   "lightcone.py",
+   "material.py",
+   "routes.py",
+   "searchItem.py",
+   "trace.py"
+  ]
+ },
+ "beidongjiedeguang-openai-forward-c2c2757": {
+  "official_files": 23,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "chat.py",
+   "whisper.py"
+  ]
+ },
+ "ddPn08-rvc-webui-c4a12a8": {
+  "official_files": 35,
+  "export_files": 30,
+  "common": 4,
+  "same_text": 3,
+  "conflicts": [
+   "merge.py",
+   "models.py",
+   "server.py",
+   "split.py",
+   "utils.py"
+  ]
+ },
+ "OUIsolutions-CWebStudio-633d7c6": {
+  "official_files": 28,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "jiangjiechen-uncommongen-7d1c76e": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": []
+ },
+ "amazon-science-random-tma-43df305": {
+  "official_files": 22,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ashi-ta-speechGLUE-724cf40": {
+  "official_files": 25,
+  "export_files": 9,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "dataset.py",
+   "expert.py",
+   "hubconf.py",
+   "model.py"
+  ]
+ },
+ "ini-multigrid-01ee811": {
+  "official_files": 30,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "rmihaylov-falcontune-6bd029e": {
+  "official_files": 27,
+  "export_files": 18,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "autograd.py",
+   "quantlinear.py"
+  ]
+ },
+ "peach-db-peachdb-0fb089b": {
+  "official_files": 29,
+  "export_files": 20,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "multimodal_imagebind.py",
+   "sentence_transformer.py",
+   "utils.py"
+  ]
+ },
+ "davidmaamoaix-singleline-311d35f": {
+  "official_files": 25,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "context.py"
+  ]
+ },
+ "pnkraemer-matfree-9b88279": {
+  "official_files": 44,
+  "export_files": 37,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "geoffwhittington-meshtastic-matrix-relay-ffe969f": {
+  "official_files": 20,
+  "export_files": 20,
+  "common": 7,
+  "same_text": 7,
+  "conflicts": []
+ },
+ "probcomp-LLaMPPL-56ef219": {
+  "official_files": 20,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "jtext-103-jddb-077b729": {
+  "official_files": 26,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "smpanaro-more-ane-transformers-d5aec6f": {
+  "official_files": 44,
+  "export_files": 37,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "dummy_layer_norm.py",
+   "kahan_layer_norm.py"
+  ]
+ },
+ "SilicalNZ-TapTitans2py-0d5409d": {
+  "official_files": 34,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "public_api.py",
+   "raid_rest.py"
+  ]
+ },
+ "EmbedInAI-EmbedInDB-b2d7852": {
+  "official_files": 40,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "microsoft-deep-language-networks-e7accd0": {
+  "official_files": 30,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "vsiegel-thoughttree-84b1498": {
+  "official_files": 46,
+  "export_files": 45,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "taptorestart-forms-40b1a91": {
+  "official_files": 41,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "admin.py",
+   "api.py",
+   "conftest.py",
+   "urls.py"
+  ]
+ },
+ "BrianPugh-tamp-85634f4": {
+  "official_files": 39,
+  "export_files": 29,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "__main__.py"
+  ]
+ },
+ "xrcyz-dpg-swisscontrols-9412ad4": {
+  "official_files": 25,
+  "export_files": 17,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "shijiuchen-Nodens-5589567": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "distributed_pb2_grpc.py"
+  ]
+ },
+ "gitguesser-gitguesser-297d633": {
+  "official_files": 31,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "conftest.py",
+   "game.py",
+   "repository.py"
+  ]
+ },
+ "nobu-g-JGLUE-evaluation-scripts-2a39b31": {
+  "official_files": 25,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "jcqa.py",
+   "jnli.py",
+   "jsquad.py",
+   "jsts.py",
+   "marc_ja.py"
+  ]
+ },
+ "gorarakelyan-langchain-chatbot-72a8678": {
+  "official_files": 20,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "analytics.py",
+   "setup.py"
+  ]
+ },
+ "diptanu-indexify-216ecf2": {
+  "official_files": 0,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "babylm-baseline-pretraining-43acf2a": {
+  "official_files": 24,
+  "export_files": 16,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "Open-Swarm-Net-GPT-Swarm-edfddce": {
+  "official_files": 0,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Zhang-Zhiyuan-zzy-hotpot-3a13089": {
+  "official_files": 30,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "FrancescoSaverioZuppichini-LinkedInGPT-e0c1552": {
+  "official_files": 27,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "base.py"
+  ]
+ },
+ "zmzhang2000-HybRank-b68bd2f": {
+  "official_files": 22,
+  "export_files": 14,
+  "common": 5,
+  "same_text": 4,
+  "conflicts": [
+   "generate_embeddings.py",
+   "rerank.py",
+   "retrieval.py",
+   "utils.py"
+  ]
+ },
+ "techonomydev-django-crispy-tableselect-e2e7016": {
+  "official_files": 28,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "isayahc-Semi-Automated-Youtube-Channel-80b0201": {
+  "official_files": 33,
+  "export_files": 25,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "thb1314-maskrcnn-tensorrt-1bafff6": {
+  "official_files": 20,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "jfamestad-TexasHoldemAgents-a171a13": {
+  "official_files": 31,
+  "export_files": 29,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "virtualzx-nad-easy_llm_agents-8a29505": {
+  "official_files": 32,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "open-mmlab-Multimodal-GPT-9c73e47": {
+  "official_files": 37,
+  "export_files": 29,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "builder.py"
+  ]
+ },
+ "manoskary-vocsep_ijcai2023-ae7bef9": {
+  "official_files": 48,
+  "export_files": 38,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "general.py"
+  ]
+ },
+ "finopsfoundation-focus-spec-validator-7efbac5": {
+  "official_files": 46,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "prophecy-io-spark-ai-fd52ad1": {
+  "official_files": 0,
+  "export_files": 13,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "microsoft-DPSDA-79f0868": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "lskyset-priconne-asset-extractor-3d54812": {
+  "official_files": 25,
+  "export_files": 22,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "sshh12-llm_oracle-79c8b59": {
+  "official_files": 20,
+  "export_files": 14,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "base.py"
+  ]
+ },
+ "OpenGVLab-VideoMAEv2-9492db0": {
+  "official_files": 22,
+  "export_files": 20,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "OHDSI-Apollo-57fa612": {
+  "official_files": 25,
+  "export_files": 21,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "Kubenew-ChaosGPT-2c40353": {
+  "official_files": 38,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "irgolic-AutoPR-10e2891": {
+  "official_files": 42,
+  "export_files": 34,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "base.py"
+  ]
+ },
+ "aws-samples-amazon-codewhisperer-immersion-day-7b3dc66": {
+  "official_files": 27,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "example3.py"
+  ]
+ },
+ "netorc-community-netorc-324512e": {
+  "official_files": 0,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "last-war-photoshare-fastapi-67888ff": {
+  "official_files": 45,
+  "export_files": 33,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "auth.py",
+   "comments.py",
+   "images.py",
+   "ratings.py",
+   "tags.py",
+   "users.py"
+  ]
+ },
+ "xbpeng-rl_assignments-cdb92a8": {
+  "official_files": 39,
+  "export_files": 39,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "heng840-All_pipeline_Information_Extraction-e94dd96": {
+  "official_files": 36,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "dataset.py",
+   "eval.py",
+   "model.py",
+   "utils.py"
+  ]
+ },
+ "david-a-jetter-pydantic-dynamo-ff0aa6d": {
+  "official_files": 28,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "models.py",
+   "repository.py",
+   "test_repository.py",
+   "test_write_once.py"
+  ]
+ },
+ "fbdp1202-tts_data_engine-02353ab": {
+  "official_files": 30,
+  "export_files": 27,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "neo4j-NaLLM-ca04662": {
+  "official_files": 22,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "openai.py"
+  ]
+ },
+ "continuum-llms-acad-gpt-9513178": {
+  "official_files": 45,
+  "export_files": 33,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py",
+   "config.py"
+  ]
+ },
+ "quarkslab-tritondse-9805288": {
+  "official_files": 39,
+  "export_files": 37,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "obahamonde-aiofauna-67993d2": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ml-research-SLASH-8d0f42d": {
+  "official_files": 49,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "dataGen.py",
+   "slash_attention_clevr.py",
+   "train.py"
+  ]
+ },
+ "maybelinot-yamx-5e304a5": {
+  "official_files": 31,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "HelsinkiUniCollab-WeatherBasedRecommender-cfd21fd": {
+  "official_files": 29,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "camenduru-minigpt4-439e050": {
+  "official_files": 40,
+  "export_files": 31,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "EdwardLeeLPZ-PowerBEV-7ead4ce": {
+  "official_files": 21,
+  "export_files": 21,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "PatrickKalkman-python-di-2230ea4": {
+  "official_files": 31,
+  "export_files": 25,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "KyGao-ABGNN-1832ca7": {
+  "official_files": 33,
+  "export_files": 29,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py",
+   "protein_features.py",
+   "utils.py"
+  ]
+ },
+ "3dlg-hcvc-M3DRef-CLIP-420419e": {
+  "official_files": 35,
+  "export_files": 33,
+  "common": 4,
+  "same_text": 3,
+  "conflicts": [
+   "add_evaluation_labels.py",
+   "setup.py"
+  ]
+ },
+ "log10-io-log10-d605f37": {
+  "official_files": 39,
+  "export_files": 37,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "scrape_summarizer.py"
+  ]
+ },
+ "BlueBrain-Currentscape-29753e8": {
+  "official_files": 32,
+  "export_files": 29,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "amazon-science-ope-learn-action-embeddings-4ff26bf": {
+  "official_files": 30,
+  "export_files": 23,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "imaginationtech-constrainedrandom-db5b49a": {
+  "official_files": 30,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__main__.py",
+   "basic.py",
+   "bits.py",
+   "ldinstr.py"
+  ]
+ },
+ "iryna-kondr-scikit-llm-38ad5e9": {
+  "official_files": 38,
+  "export_files": 31,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "completions.py"
+  ]
+ },
+ "alex-zaikman-fastapi-postgres-tmpl-cc200aa": {
+  "official_files": 21,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "users.py"
+  ]
+ },
+ "K024-chatglm-q-eab6472": {
+  "official_files": 28,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "int4g32.py",
+   "int8.py",
+   "qlinear.py",
+   "quantizer.py",
+   "triton_ops.py"
+  ]
+ },
+ "swan-utokyo-deir-385d351": {
+  "official_files": 26,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": {
+  "official_files": 34,
+  "export_files": 32,
+  "common": 19,
+  "same_text": 19,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "oriyor-reasoning-on-cots-9ae01ce": {
+  "official_files": 36,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "minyoungg-vqtorch-d0022ea": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "opensean-kedro-graphql-75c7dae": {
+  "official_files": 41,
+  "export_files": 32,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "GenBench-genbench_cbt-caa63fb": {
+  "official_files": 0,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "task.py"
+  ]
+ },
+ "Josh-XT-AGiXT-828a01d": {
+  "official_files": 20,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "Agent.py",
+   "Chain.py",
+   "History.py",
+   "Prompts.py"
+  ]
+ },
+ "griffinbholt-decisionmaking-code-py-e08645e": {
+  "official_files": 47,
+  "export_files": 47,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "JerryYLi-svitt-c8806b3": {
+  "official_files": 32,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "jiggy-ai-jiggybase-068b82b": {
+  "official_files": 30,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "collection.py",
+   "org.py"
+  ]
+ },
+ "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": {
+  "official_files": 24,
+  "export_files": 18,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "doccano-doccano-mini-0ef6c33": {
+  "official_files": 20,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "entity.py",
+   "stepper.py"
+  ]
+ },
+ "Cybereason-eztw-94a0ae9": {
+  "official_files": 22,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "heshuting555-PAP-FZS3D-e3fc6cb": {
+  "official_files": 31,
+  "export_files": 27,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "OvO1111-EfficientSubclassLearning-afdd90e": {
+  "official_files": 27,
+  "export_files": 24,
+  "common": 5,
+  "same_text": 4,
+  "conflicts": [
+   "train_plain_unet.py",
+   "utils.py"
+  ]
+ },
+ "chainstacklabs-chainbench-177c49e": {
+  "official_files": 30,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "base.py",
+   "general.py",
+   "solana.py"
+  ]
+ },
+ "Donkie-Spoolman-2fcfc38": {
+  "official_files": 36,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "env.py",
+   "filament.py",
+   "models.py",
+   "spool.py",
+   "vendor.py"
+  ]
+ },
+ "dSupertramp-PubGPT-253ec52": {
+  "official_files": 25,
+  "export_files": 13,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "openai.py",
+   "starcoder.py",
+   "utils.py"
+  ]
+ },
+ "Fsoft-AIC-Class-Based-Influence-Functions-b957b78": {
+  "official_files": 34,
+  "export_files": 33,
+  "common": 10,
+  "same_text": 10,
+  "conflicts": []
+ },
+ "FabienRoger-concistency-lenses-6500b44": {
+  "official_files": 45,
+  "export_files": 37,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "utils.py"
+  ]
+ },
+ "aiplan4eu-UP4ROS-59c1358": {
+  "official_files": 23,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "setup.py"
+  ]
+ },
+ "flatironinstitute-mountainsort5-3e85076": {
+  "official_files": 42,
+  "export_files": 28,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "generate_visualization_output.py",
+   "paired_english.py",
+   "toy_example.py"
+  ]
+ },
+ "crypto-jobs-fyi-crawler-b0596e6": {
+  "official_files": 34,
+  "export_files": 33,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": []
+ },
+ "UKPLab-nlpeer-f81f4bb": {
+  "official_files": 35,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "TransformerBased.py",
+   "__init__.py",
+   "data.py",
+   "evaluate.py",
+   "train.py",
+   "utils.py"
+  ]
+ },
+ "ingra14m-mipnerf360-pytorch-bfc1e77": {
+  "official_files": 27,
+  "export_files": 26,
+  "common": 3,
+  "same_text": 2,
+  "conflicts": [
+   "render.py"
+  ]
+ },
+ "willleeney-ugle-7cfe1b3": {
+  "official_files": 24,
+  "export_files": 23,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": []
+ },
+ "memew1se-OpenRSS-f7b766b": {
+  "official_files": 22,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "urls.py"
+  ]
+ },
+ "IBM-auto-contrastive-generation-4874a25": {
+  "official_files": 24,
+  "export_files": 17,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "freddyaboulton-gradio-tools-f0297df": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "document_qa.py",
+   "example.py"
+  ]
+ },
+ "OpenAccess-AI-Collective-axolotl-2c37bf6": {
+  "official_files": 38,
+  "export_files": 35,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "mobarski-aidapter-48fd7a8": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "deepmatterltd-rdfreader-a811645": {
+  "official_files": 22,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "adobe-aepp-0e23c55": {
+  "official_files": 35,
+  "export_files": 34,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ZhengPeng7-CoSOD_fps_collection-bee3764": {
+  "official_files": 38,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "GCoNet.py",
+   "__init__.py",
+   "config.py",
+   "modules.py",
+   "network.py",
+   "vgg.py"
+  ]
+ },
+ "colindecourt-darod-ab4878e": {
+  "official_files": 31,
+  "export_files": 23,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "dropreg-ChatMLM-273477a": {
+  "official_files": 25,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "UMEssen-matrix-scala-bd97a56": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "data.py"
+  ]
+ },
+ "usecakework-async-backend-c288d0b": {
+  "official_files": 23,
+  "export_files": 11,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "bake.py",
+   "main.py"
+  ]
+ },
+ "NVIDIA-ISAAC-ROS-ros2_benchmark-d7725da": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "salesforce-AuditNLG-c473044": {
+  "official_files": 42,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "classifier.py",
+   "constants.py",
+   "evaluator.py",
+   "exam.py",
+   "modeling.py",
+   "utils.py"
+  ]
+ },
+ "theneonwhale-frt-photo-share-6659afb": {
+  "official_files": 32,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "auth.py",
+   "comments.py",
+   "images.py",
+   "ratings.py",
+   "users.py"
+  ]
+ },
+ "pro470-Live-Save-for-Blender-3b5c1c2": {
+  "official_files": 34,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "tarsil-databasez-01b23b0": {
+  "official_files": 35,
+  "export_files": 28,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "mssql.py",
+   "psycopg.py"
+  ]
+ },
+ "Materials-Data-Science-and-Informatics-somesy-a47ca93": {
+  "official_files": 45,
+  "export_files": 32,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "models.py",
+   "sync.py",
+   "writer.py"
+  ]
+ },
+ "JunbongJang-contour-tracking-1219b66": {
+  "official_files": 21,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "GoogleCloudPlatform-alloydb-python-connector-a397ea7": {
+  "official_files": 23,
+  "export_files": 20,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Typing-Monkeys-complex-network-link-prediction-cf69190": {
+  "official_files": 21,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "awslabs-decode-answer-logical-form-08d5790": {
+  "official_files": 20,
+  "export_files": 12,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "preprocess_QA.py",
+   "preprocess_SP.py",
+   "utils.py"
+  ]
+ },
+ "algorand-conduit-bcb54fd": {
+  "official_files": 22,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "eimenhmdt-autoresearcher-5235ee7": {
+  "official_files": 21,
+  "export_files": 14,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "deep-diver-TFX-WandB-05c63c4": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "knexer-ai-storyteller-86da1d3": {
+  "official_files": 26,
+  "export_files": 25,
+  "common": 6,
+  "same_text": 5,
+  "conflicts": [
+   "ideation.py"
+  ]
+ },
+ "husisy-arxiv-gpt-ef98efb": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 4,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py",
+   "draft00.py"
+  ]
+ },
+ "SindiLab-scANNA-b65b3d8": {
+  "official_files": 27,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "leandl-wvalidate-8cb9603": {
+  "official_files": 33,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "yangbang18-ZeroNLG-bbd3f33": {
+  "official_files": 37,
+  "export_files": 32,
+  "common": 7,
+  "same_text": 7,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "build-aau-lcabyg_web_api_doc-b001c5d": {
+  "official_files": 23,
+  "export_files": 17,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py",
+   "new_job.py",
+   "type_hinting.py",
+   "utils.py"
+  ]
+ },
+ "ortursucceeh-Project-PhotoShare-1942d61": {
+  "official_files": 45,
+  "export_files": 36,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "auth.py",
+   "comments.py",
+   "hashtags.py",
+   "posts.py",
+   "ratings.py",
+   "transform_post.py",
+   "users.py"
+  ]
+ },
+ "bharatsubedi-PARseq_torch-8ffcb95": {
+  "official_files": 0,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "ieasybooks-tafrigh-4aece79": {
+  "official_files": 22,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "file_utils.py"
+  ]
+ },
+ "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": {
+  "official_files": 41,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "BasicOptions.py",
+   "Options.py",
+   "common.py",
+   "dataset_lits_test.py",
+   "dataset_lits_train.py",
+   "dataset_lits_val.py",
+   "logger.py",
+   "metrics.py",
+   "networks.py",
+   "test.py",
+   "train.py",
+   "util.py",
+   "weights_init.py"
+  ]
+ },
+ "bazingagin-npc_gzip-928659e": {
+  "official_files": 27,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "viper-framework-viper2-bd8aa34": {
+  "official_files": 33,
+  "export_files": 27,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "projects.py",
+   "sessions.py"
+  ]
+ },
+ "omron-sinicx-action-constrained-RL-benchmark-47b85fb": {
+  "official_files": 49,
+  "export_files": 47,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "logging_gradient.py"
+  ]
+ },
+ "ml-opt-lab-sdmgrad-86963c6": {
+  "official_files": 0,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "create_dataset.py",
+   "evaluate.py",
+   "min_norm_solvers.py",
+   "model_segnet_cross.py",
+   "model_segnet_mt.py",
+   "model_segnet_mtan.py",
+   "model_segnet_single.py",
+   "model_segnet_split.py",
+   "model_segnet_stan.py",
+   "utils.py"
+  ]
+ },
+ "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": {
+  "official_files": 40,
+  "export_files": 35,
+  "common": 8,
+  "same_text": 8,
+  "conflicts": []
+ },
+ "Adeon18-Mori-Bazius-Backend-f33b8ba": {
+  "official_files": 41,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "Ying1123-llm-caching-multiplexing-2dc7e69": {
+  "official_files": 22,
+  "export_files": 21,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "stats.py"
+  ]
+ },
+ "vectara-vectara-ingest-0a867f1": {
+  "official_files": 25,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "ChuloAI-BrainChulo-cacf3ac": {
+  "official_files": 35,
+  "export_files": 27,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "base.py"
+  ]
+ },
+ "Textualize-frogmouth-965b92e": {
+  "official_files": 32,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "bookmarks.py",
+   "history.py"
+  ]
+ },
+ "roboflow-cvevals-4d29537": {
+  "official_files": 39,
+  "export_files": 33,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "classification.py",
+   "roboflow.py",
+   "run_evaluator.py",
+   "segmentation.py"
+  ]
+ },
+ "pycob-pyvibe-1c1c138": {
+  "official_files": 20,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "metalbobinou-python-ListComparator-00b6794": {
+  "official_files": 24,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "Stardust-hyx-Instruction_Tuning-62e36d0": {
+  "official_files": 27,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "marcpage-pylavi-90a3e81": {
+  "official_files": 26,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "CPJKU-paow-c8ead3d": {
+  "official_files": 28,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "merge_midis.py",
+   "run.py"
+  ]
+ },
+ "fuzzylabs-matcha-examples-c780c2e": {
+  "official_files": 42,
+  "export_files": 36,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "run.py"
+  ]
+ },
+ "HiPer0-HiPer-48a2f6e": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "kabachuha-sd-webui-text2video-20ead10": {
+  "official_files": 42,
+  "export_files": 41,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "sampler.py"
+  ]
+ },
+ "facebookresearch-AudioDec-9b49838": {
+  "official_files": 38,
+  "export_files": 35,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "__init__.py",
+   "utils.py"
+  ]
+ },
+ "tigrisdata-tigris-client-python-667d484": {
+  "official_files": 0,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "search.py"
+  ]
+ },
+ "Stevenic-promptrix-py-6ed7059": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "StigLidu-AutoTruss-ffb5707": {
+  "official_files": 43,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "dynamic.py",
+   "utils.py"
+  ]
+ },
+ "fivexl-terraform-aws-sso-elevator-fd46f09": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "tungduongbk-airflow-custom-plugins-f0f571d": {
+  "official_files": 38,
+  "export_files": 31,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "amplitude.py",
+   "appsflyer.py",
+   "hdfs.py",
+   "ms_teams_webhook.py",
+   "postgres.py"
+  ]
+ },
+ "rgbkrk-chatlab-c126c9f": {
+  "official_files": 30,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ezhang7423-language-control-diffusion-63cdafb": {
+  "official_files": 25,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "krishnaik06-Text-Summarization-NLP-Project-3308112": {
+  "official_files": 26,
+  "export_files": 17,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "graphcore-PopTransformer-1314598": {
+  "official_files": 0,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "attention.py",
+   "embedding.py",
+   "inference.py",
+   "lm_head.py",
+   "mlp.py",
+   "model.py"
+  ]
+ },
+ "kraemer-lab-GRAPEVNE-1d241a8": {
+  "official_files": 23,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "setup.py"
+  ]
+ },
+ "nvidia-holoscan-holoscan-test-suite-e7a809d": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "AdaptChat-adapt.py-9e079c0": {
+  "official_files": 30,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "channel.py",
+   "guild.py",
+   "message.py",
+   "user.py"
+  ]
+ },
+ "brown-ivl-Cafi-Net-6171499": {
+  "official_files": 31,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "eloimoliner-BABE-777b624": {
+  "official_files": 29,
+  "export_files": 28,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "lhenault-simpleAI-1ac4954": {
+  "official_files": 41,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "client.py",
+   "get_models.py",
+   "model.py",
+   "server.py"
+  ]
+ },
+ "Srameo-DNF-974080a": {
+  "official_files": 31,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "s41m0n-enid-227634a": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "CERT-EDF-generaptor-e71eb4c": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "jdum-asciinema-scene-82f586d": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "sauljabin-kayak-9fc4a65": {
+  "official_files": 0,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "0xDebabrata-citrus-3621143": {
+  "official_files": 22,
+  "export_files": 12,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "db.py",
+   "queries.py",
+   "query_builder.py"
+  ]
+ },
+ "Co1Li1La1-yoshino-bot-5fe202f": {
+  "official_files": 0,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ch3njust1n-generative-api-a2ac928": {
+  "official_files": 26,
+  "export_files": 13,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "asgi.py",
+   "manage.py",
+   "settings.py",
+   "urls.py",
+   "wsgi.py"
+  ]
+ },
+ "bxdoan-venom-auto-da0fcfa": {
+  "official_files": 21,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "bytedance-uss-0c15a08": {
+  "official_files": 27,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "base.py",
+   "config.py",
+   "evaluate.py"
+  ]
+ },
+ "stac-utils-stac-asset-a83c660": {
+  "official_files": 25,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "vetka925-llms-lora-8bit-4bit-finetuning-lit-eb1b149": {
+  "official_files": 20,
+  "export_files": 17,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "v-mikhaylov-tfold-release-e2bae1f": {
+  "official_files": 29,
+  "export_files": 22,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": []
+ },
+ "livekit-client-sdk-python-b14fa6c": {
+  "official_files": 26,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Herta-villa-Herta-villa-SDK-c862c3b": {
+  "official_files": 34,
+  "export_files": 29,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "internal.py"
+  ]
+ },
+ "langchain-ai-kork-3ff7137": {
+  "official_files": 27,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "Thetacz-nautobot-plugin-device-resources-4caef01": {
+  "official_files": 27,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "forms.py",
+   "urls.py",
+   "views.py"
+  ]
+ },
+ "cupidbow20000-cosmos20000-049e193": {
+  "official_files": 33,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "radar-research-lab-MFGLib-7f12f9d": {
+  "official_files": 40,
+  "export_files": 37,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "f-inc-dynamic-e4036a7": {
+  "official_files": 36,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "agent.py",
+   "callable.py",
+   "chain.py"
+  ]
+ },
+ "pygfx-gfxmorph-0a3a9d9": {
+  "official_files": 20,
+  "export_files": 20,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "nyaarium-blender-nyaatools-4fc69af": {
+  "official_files": 49,
+  "export_files": 48,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "SuperpoweredAI-task-tree-agent-45b0a49": {
+  "official_files": 24,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "celyes-checkr-dabd705": {
+  "official_files": 50,
+  "export_files": 47,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "vladkens-twscrape-4f2ee7f": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "hcmlab-GANonymization-a917aba": {
+  "official_files": 20,
+  "export_files": 17,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Donnype-xtdb-py-fc89588": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "Innocentsax-AirBnB_clone-a48e44b": {
+  "official_files": 24,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "Zhendong-Wang-Patch-Diffusion-929b0c0": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": {
+  "official_files": 50,
+  "export_files": 28,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "candidates.py",
+   "inference.py",
+   "inference_full.py",
+   "inference_impl.py",
+   "main.py",
+   "metrics.py",
+   "model.py",
+   "postproc.py",
+   "test_packages.py",
+   "tta.py",
+   "validation.py"
+  ]
+ },
+ "pitaya1001-hta-c83dc5c": {
+  "official_files": 0,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "client.py",
+   "common.py",
+   "player.py",
+   "query.py",
+   "server.py",
+   "vehicle.py"
+  ]
+ },
+ "fritzsedlazeck-Spectre-01b8ed5": {
+  "official_files": 21,
+  "export_files": 16,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "TheStageAI-TorchIntegral-baf578b": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "twopointone-stripe-integrations-ec992eb": {
+  "official_files": 35,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "coupons.py",
+   "models.py",
+   "prices.py",
+   "products.py",
+   "sources.py",
+   "subscriptions.py",
+   "webhooks.py"
+  ]
+ },
+ "jamescalam-ask-lex-plugin-3769174": {
+  "official_files": 28,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "wheretrue-biobear-5be051c": {
+  "official_files": 24,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "weaweawe01-luajit_decompile-2b32d4b": {
+  "official_files": 38,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "constants.py",
+   "debuginfo.py",
+   "helpers.py",
+   "instructions.py",
+   "prototype.py",
+   "writer.py"
+  ]
+ },
+ "CircuitSacul-io-775ac7c": {
+  "official_files": 24,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "gabrielmbmb-kaflow-1c5ec86": {
+  "official_files": 26,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "iqmo-org-magic_duckdb-62e6fcc": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "ZX-Yin-ms-nerf-9009137": {
+  "official_files": 30,
+  "export_files": 29,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "render.py"
+  ]
+ },
+ "RangiLyu-llama.mmengine-1887d56": {
+  "official_files": 20,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "huanranchen-EnergyBasedGenerativeModel-ad5989a": {
+  "official_files": 32,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "YangXiaocui1215-GMP-d3cb04f": {
+  "official_files": 28,
+  "export_files": 26,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "evalplus-evalplus-8b713cd": {
+  "official_files": 41,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "utils.py"
+  ]
+ },
+ "danilonumeroso-dar-64e8631": {
+  "official_files": 32,
+  "export_files": 23,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "thismlguy-code-genie-58f789c": {
+  "official_files": 42,
+  "export_files": 40,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Cerlancism-faster-whisper-webui-884f5fd": {
+  "official_files": 28,
+  "export_files": 27,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": []
+ },
+ "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8": {
+  "official_files": 22,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "leggedrobotics-rayen-2ac7086": {
+  "official_files": 20,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "chrisdewa-ardilla-312a373": {
+  "official_files": 24,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "crud.py",
+   "engine.py"
+  ]
+ },
+ "blurgyy-jaxngp-adbe49e": {
+  "official_files": 44,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "__main__.py",
+   "abstract.py",
+   "imagefit.py",
+   "impl.py",
+   "lowering.py",
+   "setup.py"
+  ]
+ },
+ "gabacode-chatGPDP-4701532": {
+  "official_files": 32,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "settings.py"
+  ]
+ },
+ "dpasse-extr-f695d3c": {
+  "official_files": 35,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "annotator.py",
+   "extractor.py",
+   "html.py"
+  ]
+ },
+ "continue-revolution-sd-webui-segment-anything-5df716b": {
+  "official_files": 38,
+  "export_files": 33,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "utils.py"
+  ]
+ },
+ "BioMag-mtbi_meeg-b757aa8": {
+  "official_files": 34,
+  "export_files": 31,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "run_files.py"
+  ]
+ },
+ "lucmos-powermanim-1bcf62a": {
+  "official_files": 25,
+  "export_files": 12,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "arrangedbullets.py",
+   "bulletlist.py",
+   "chartbars.py",
+   "numberslider.py",
+   "sectiontitle.py"
+  ]
+ },
+ "bufbuild-protovalidate-python-2eee9ba": {
+  "official_files": 36,
+  "export_files": 33,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "sonic-net-sonic-platform-vpp-e8483f4": {
+  "official_files": 24,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "jborean93-dpapi-ng-57143c3": {
+  "official_files": 35,
+  "export_files": 31,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "_client.py"
+  ]
+ },
+ "ZikangXiong-STL-Mobile-Robot-eecd396": {
+  "official_files": 32,
+  "export_files": 17,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "stl.py",
+   "utils.py",
+   "wrapper.py"
+  ]
+ },
+ "gdsfactory-gf180-3407e7a": {
+  "official_files": 31,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "cap_mim.py",
+   "cap_mos.py",
+   "diode.py",
+   "fet.py",
+   "res.py",
+   "via_generator.py"
+  ]
+ },
+ "happen2me-subgraph-retrieval-toolkit-5655cb3": {
+  "official_files": 36,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "dbpedia.py",
+   "utils.py",
+   "wikidata.py"
+  ]
+ },
+ "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 12,
+  "same_text": 11,
+  "conflicts": [
+   "Tfunc.py"
+  ]
+ },
+ "operand-agency-07b1076": {
+  "official_files": 37,
+  "export_files": 29,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "KimmiShi-TorchDistPackage-cc385cc": {
+  "official_files": 35,
+  "export_files": 28,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "mlp.py",
+   "utils.py"
+  ]
+ },
+ "opticore-netbox-nornir-3cd275e": {
+  "official_files": 25,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ironwoodcall-TagTracker-bb1e3d9": {
+  "official_files": 28,
+  "export_files": 27,
+  "common": 24,
+  "same_text": 24,
+  "conflicts": []
+ },
+ "google-research-precondition-861d2da": {
+  "official_files": 25,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "pp-mo-ncdata-555ff35": {
+  "official_files": 31,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Tlntin-ChatGLM2-6B-TensorRT-bd55117": {
+  "official_files": 36,
+  "export_files": 35,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "canpool-QxRibbon-4bbd7f5": {
+  "official_files": 21,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "penvm-penvm-1846b0f": {
+  "official_files": 44,
+  "export_files": 34,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "client.py",
+   "machine.py",
+   "server.py",
+   "session.py"
+  ]
+ },
+ "Jackory-RPBT-dbf3696": {
+  "official_files": 29,
+  "export_files": 28,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": {
+  "official_files": 26,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "francoismdj-netbox-kea-dhcp-f53d9df": {
+  "official_files": 25,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "phac-nml-rebar-aef5b97": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "edarchimbaud-systematic-trading-a9fec02": {
+  "official_files": 37,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "__main__.py",
+   "momentum.py"
+  ]
+ },
+ "yanqingmen-ask-api-69926aa": {
+  "official_files": 23,
+  "export_files": 15,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "lxjmaster-ja3requests-90a33e6": {
+  "official_files": 24,
+  "export_files": 21,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "exceptions.py"
+  ]
+ },
+ "dishb-hive-f0bf4b5": {
+  "official_files": 0,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "inWeb3ai-chatWeb3-cf1c933": {
+  "official_files": 35,
+  "export_files": 21,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "prompt.py"
+  ]
+ },
+ "kadirnar-segment-anything-video-039392c": {
+  "official_files": 32,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "amg.py"
+  ]
+ },
+ "voneiden-ocp-freecad-cam-4813dc9": {
+  "official_files": 26,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "LeoMo-27-FastAPI-template-f19c7aa": {
+  "official_files": 0,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "auth.py",
+   "base.py",
+   "conftest.py",
+   "users.py"
+  ]
+ },
+ "orsinium-labs-pytypest-80c40ed": {
+  "official_files": 35,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "test_parametrize.py"
+  ]
+ },
+ "devchat-ai-devchat-a8c53d2": {
+  "official_files": 21,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "ppoitier-sign-language-tools-46eadf9": {
+  "official_files": 42,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "edges.py",
+   "landmarks.py",
+   "segments.py",
+   "utils.py"
+  ]
+ },
+ "hugofloresgarcia-vampnet-6de4eeb": {
+  "official_files": 24,
+  "export_files": 23,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Lightning-AI-lit-llama-da71ade": {
+  "official_files": 47,
+  "export_files": 36,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "adapter.py",
+   "adapter_v2.py",
+   "full.py",
+   "lora.py"
+  ]
+ },
+ "hq0709-Depth-NeuS-49d93d4": {
+  "official_files": 22,
+  "export_files": 21,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "renderer.py"
+  ]
+ },
+ "profcomff-social-api-d0b645b": {
+  "official_files": 26,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "base.py"
+  ]
+ },
+ "dmlc-tl2cgen-9d135f4": {
+  "official_files": 43,
+  "export_files": 36,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "create_shared.py",
+   "util.py"
+  ]
+ },
+ "chunbolang-R2Net-856e1cc": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "transform.py"
+  ]
+ },
+ "patio-python-patio-f65bd65": {
+  "official_files": 31,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "client.py",
+   "conftest.py",
+   "server.py"
+  ]
+ },
+ "chrisli-kw-AutoTradingPlatform-e59fcfe": {
+  "official_files": 34,
+  "export_files": 29,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "hbqjzx-wxxiaozhi-dfc4a65": {
+  "official_files": 41,
+  "export_files": 41,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "RTIInternational-teehr-2bd727d": {
+  "official_files": 29,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "convert.py"
+  ]
+ },
+ "tongyuantongyu-cycmunet-3c34dbe": {
+  "official_files": 30,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "model.py",
+   "part.py",
+   "train.py",
+   "util.py",
+   "video.py"
+  ]
+ },
+ "kaiko-ai-typedspark-cf5bc65": {
+  "official_files": 42,
+  "export_files": 38,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "microsoft-gpt-review-b0b9842": {
+  "official_files": 29,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Arbol-Project-gridded-etl-tools-320efc1": {
+  "official_files": 21,
+  "export_files": 14,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "conftest.py"
+  ]
+ },
+ "maxvanspengler-hyperbolic_learning_library-f6cfca3": {
+  "official_files": 47,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "manifold.py"
+  ]
+ },
+ "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": {
+  "official_files": 31,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "model.py",
+   "predict.py",
+   "train.py",
+   "utils.py"
+  ]
+ },
+ "EleutherAI-concept-erasure-0d4dbcb": {
+  "official_files": 22,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "yairl-r1xbot-5323f61": {
+  "official_files": 30,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "odtuyzt-chrono-kit-923b505": {
+  "official_files": 23,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "OpenGSL-OpenGSL-b40738c": {
+  "official_files": 47,
+  "export_files": 39,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "entbappy-cnnClassifier-acadb8a": {
+  "official_files": 25,
+  "export_files": 18,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "yoheinakajima-babyagi-d10b08c": {
+  "official_files": 29,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "babyagi.py"
+  ]
+ },
+ "Gage-Technologies-embedding-server-6b66d47": {
+  "official_files": 42,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "conftest.py",
+   "types.py"
+  ]
+ },
+ "nccgroup-libslub-7732a54": {
+  "official_files": 41,
+  "export_files": 34,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "SAIC-iSmart-API-saic-python-client-29b99ad": {
+  "official_files": 23,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "Message.py",
+   "data_model.py"
+  ]
+ },
+ "jannerm-ddpo-f0b6ca7": {
+  "official_files": 32,
+  "export_files": 27,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "policy_gradient.py"
+  ]
+ },
+ "continuum-llms-chatgpt-memory-ee08ccc": {
+  "official_files": 30,
+  "export_files": 21,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "config.py"
+  ]
+ },
+ "gdsfactory-kplugins-7a5f7b4": {
+  "official_files": 27,
+  "export_files": 25,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "wm-pxel-langchain-testbench-53701f9": {
+  "official_files": 0,
+  "export_files": 36,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "ergodicio-adept-2c7eee5": {
+  "official_files": 20,
+  "export_files": 16,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": []
+ },
+ "DAMO-NLP-SG-MT-LLaMA-c72f7db": {
+  "official_files": 20,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "data_clm.py",
+   "utils.py"
+  ]
+ },
+ "brdav-cma-fdae11a": {
+  "official_files": 31,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "tricktreat-DiffusionNER-cb095cd": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "drubinstein-python-compose-f3ab44c": {
+  "official_files": 30,
+  "export_files": 10,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "create_file.py",
+   "example.py"
+  ]
+ },
+ "Mikanwolfe-Kuro-55d0744": {
+  "official_files": 48,
+  "export_files": 41,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "main.py"
+  ]
+ },
+ "light1726-BetaVAE_VC-08902f2": {
+  "official_files": 24,
+  "export_files": 19,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "__init__.py",
+   "utils.py"
+  ]
+ },
+ "NoFish-528-encodec-pytorch-9c2f4a0": {
+  "official_files": 26,
+  "export_files": 24,
+  "common": 14,
+  "same_text": 14,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "opticore-netbox-celery-553cbe6": {
+  "official_files": 33,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "forms.py",
+   "navigation.py",
+   "tasks.py",
+   "urls.py",
+   "views.py"
+  ]
+ },
+ "entangled-entangled.py-4dcbb63": {
+  "official_files": 46,
+  "export_files": 37,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "status.py",
+   "tangle.py",
+   "version.py"
+  ]
+ },
+ "clear-nus-NCDSSM-7212bba": {
+  "official_files": 35,
+  "export_files": 26,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py",
+   "bouncing_ball.py",
+   "climate.py",
+   "mocap.py",
+   "pymunk.py",
+   "utils.py"
+  ]
+ },
+ "Adam-Vandervorst-PyBHV-ff5dcca": {
+  "official_files": 45,
+  "export_files": 42,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "embedding.py",
+   "lookup.py",
+   "symbolic.py"
+  ]
+ },
+ "melMass-comfy_mtb-3b07984": {
+  "official_files": 28,
+  "export_files": 27,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": []
+ },
+ "decodableco-dbt-decodable-8ef941c": {
+  "official_files": 31,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "mp3guy-SymE3-445731e": {
+  "official_files": 24,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "deadblue-py115-ecdcb93": {
+  "official_files": 28,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "m115.py"
+  ]
+ },
+ "liuzuxin-OSRL-6ede2c2": {
+  "official_files": 35,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "34j-boost-loss-ff08630": {
+  "official_files": 20,
+  "export_files": 13,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "sklearn.py"
+  ]
+ },
+ "OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e": {
+  "official_files": 40,
+  "export_files": 28,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "edsaav-nail-64acdc6": {
+  "official_files": 43,
+  "export_files": 35,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "AlphaDinosaur89-glang-de75a3e": {
+  "official_files": 24,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "consts.py",
+   "lexer.py",
+   "nodes.py"
+  ]
+ },
+ "congtuong-docile-44e4fce": {
+  "official_files": 45,
+  "export_files": 36,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "evaluate.py"
+  ]
+ },
+ "david-stan-dagfed-chain-0a60a23": {
+  "official_files": 23,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "AlexGidiotis-gpt-light-ae75a5e": {
+  "official_files": 33,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "RobertoCorti-gptravel-bcf49dd": {
+  "official_files": 47,
+  "export_files": 41,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "conftest.py",
+   "utils.py"
+  ]
+ },
+ "dichem-django-excel-report-686e1da": {
+  "official_files": 23,
+  "export_files": 20,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "paulpanwang-Cas6D-245489d": {
+  "official_files": 37,
+  "export_files": 37,
+  "common": 8,
+  "same_text": 8,
+  "conflicts": []
+ },
+ "sprite-neu-SPREAD-API-a2ee03a": {
+  "official_files": 27,
+  "export_files": 26,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "apple-ml-tract-ad25296": {
+  "official_files": 30,
+  "export_files": 24,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "cibere-kick.py-03541c0": {
+  "official_files": 37,
+  "export_files": 28,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "assets.py",
+   "badges.py",
+   "categories.py",
+   "chatroom.py",
+   "emotes.py",
+   "leaderboard.py",
+   "message.py",
+   "videos.py",
+   "ws.py"
+  ]
+ },
+ "CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37": {
+  "official_files": 49,
+  "export_files": 27,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "model.py"
+  ]
+ },
+ "NKI-AI-STAPLER-bf072e9": {
+  "official_files": 28,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "chrisrude-oobabot-fa234d6": {
+  "official_files": 32,
+  "export_files": 32,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "adrienbrignon-mkdocs-exporter-bdbd7b5": {
+  "official_files": 28,
+  "export_files": 11,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "config.py",
+   "plugin.py",
+   "renderer.py",
+   "theme.py"
+  ]
+ },
+ "leonelhs-face-shine-8f21b90": {
+  "official_files": 31,
+  "export_files": 19,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "model.py"
+  ]
+ },
+ "tconbeer-textual-textarea-24fab5a": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "conftest.py"
+  ]
+ },
+ "uezo-aiavatarkit-37d28f7": {
+  "official_files": 22,
+  "export_files": 16,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "knrdl-acme-ca-server-53598ad": {
+  "official_files": 28,
+  "export_files": 10,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "cronjob.py",
+   "middleware.py",
+   "router.py",
+   "service.py"
+  ]
+ },
+ "IntelLabs-GraVi-T-08d95be": {
+  "official_files": 30,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "AntonOsika-gpt-engineer-fc80507": {
+  "official_files": 26,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "doublewinter0-auto-dns-d9e3a40": {
+  "official_files": 37,
+  "export_files": 11,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "http.py",
+   "main.py"
+  ]
+ },
+ "yangalan123-Amortized-Interpretability-13e3500": {
+  "official_files": 23,
+  "export_files": 22,
+  "common": 20,
+  "same_text": 20,
+  "conflicts": []
+ },
+ "google-lineax-4e8a44a": {
+  "official_files": 38,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "graphcore-research-unit-scaling-demo-9d9daed": {
+  "official_files": 29,
+  "export_files": 20,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "layers.py",
+   "test_layers.py",
+   "test_utility.py",
+   "utility.py"
+  ]
+ },
+ "IntelligenzaArtificiale-Free-Auto-GPT-095e991": {
+  "official_files": 27,
+  "export_files": 18,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "BingChatAPI.py",
+   "HuggingChatAPI.py"
+  ]
+ },
+ "iuiaoin-wechat-gptbot-b379085": {
+  "official_files": 29,
+  "export_files": 29,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "JuniusLuo-VecLucene-8a47c91": {
+  "official_files": 25,
+  "export_files": 19,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "factory.py",
+   "test_index.py"
+  ]
+ },
+ "eurobios-scb-acrocord-94aeb5e": {
+  "official_files": 25,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "piercefreeman-vectordb-orm-0b7fe7d": {
+  "official_files": 26,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "indexes.py"
+  ]
+ },
+ "mlfoundations-dataset2metadata-a673a83": {
+  "official_files": 20,
+  "export_files": 18,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "utils.py"
+  ]
+ },
+ "egrinstein-gnn_ssl-74c7b5a": {
+  "official_files": 28,
+  "export_files": 23,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "gnn_ssl.py",
+   "neural_srp.py"
+  ]
+ },
+ "bytewax-rt-embed-7069fc6": {
+  "official_files": 0,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "remixer-dec-botality-ii-f8402d5": {
+  "official_files": 50,
+  "export_files": 49,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "somaonishi-MTR-33b87b3": {
+  "official_files": 40,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "fttrans.py",
+   "fttrans_w_hidden_mix.py",
+   "fttrans_w_mask_token.py",
+   "fttrans_w_mixup.py",
+   "fttrans_w_scarf.py",
+   "utils.py"
+  ]
+ },
+ "pomponchik-instld-1df14ba": {
+  "official_files": 37,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "sweetice-PEER-CVPR23-142442f": {
+  "official_files": 23,
+  "export_files": 11,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py",
+   "peer.py",
+   "utils.py"
+  ]
+ },
+ "janghyuk-choi-slot-attention-lightning-2993443": {
+  "official_files": 48,
+  "export_files": 40,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "kyegomez-Blockwise-Parallel-Transformer-f849b04": {
+  "official_files": 21,
+  "export_files": 17,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "blurry-dev-blurry-1d20aad": {
+  "official_files": 29,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "dmemsys-SMART-dc4de6f": {
+  "official_files": 30,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "stn-tap-jquants-336373c": {
+  "official_files": 25,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Sygil-Dev-muse-maskgit-pytorch-7d7c00c": {
+  "official_files": 30,
+  "export_files": 26,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "steklyashka33-Minecraft-Mod-Translator-92de64d": {
+  "official_files": 29,
+  "export_files": 24,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "IBM-domain-adaptive-attribution-robustness-b4c2bee": {
+  "official_files": 38,
+  "export_files": 24,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "biolinkbert.py",
+   "clinicallongformer.py",
+   "roberta.py"
+  ]
+ },
+ "questdb-questdb-connect-459ecb6": {
+  "official_files": 24,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "medley56-space_packet_parser-d94290c": {
+  "official_files": 21,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "dbt-labs-dbt-meshify-a11e507": {
+  "official_files": 38,
+  "export_files": 33,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "ZJUM3-LLMEval_RCC-a731888": {
+  "official_files": 22,
+  "export_files": 21,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": []
+ },
+ "microsoft-seqrecord-55c8d91": {
+  "official_files": 27,
+  "export_files": 23,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "datapipes.py",
+   "seqrecord.py"
+  ]
+ },
+ "uripeled2-llm-client-sdk-66af541": {
+  "official_files": 41,
+  "export_files": 22,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "conftest.py"
+  ]
+ },
+ "shug2k-content-review-tool-93305bb": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "urls.py"
+  ]
+ },
+ "SKbarbon-swoopyui-a4fb25d": {
+  "official_files": 49,
+  "export_files": 42,
+  "common": 2,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Significant-Gravitas-Auto-GPT-Plugins-3975893": {
+  "official_files": 41,
+  "export_files": 26,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "slewie-HypONIC-5b95063": {
+  "official_files": 32,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Priesemann-Group-nninfo-8289154": {
+  "official_files": 45,
+  "export_files": 43,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "crowdgames-sturgeon-pub-a235e6d": {
+  "official_files": 27,
+  "export_files": 27,
+  "common": 27,
+  "same_text": 27,
+  "conflicts": []
+ },
+ "ches-001-metatune-278c315": {
+  "official_files": 25,
+  "export_files": 20,
+  "common": 2,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "wolfhoundgelert-xman-1da4d2d": {
+  "official_files": 28,
+  "export_files": 28,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "deep-diver-PingPong-7ace26b": {
+  "official_files": 33,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "solo-spice-sospice-64c941b": {
+  "official_files": 31,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "scottjiao-SlotGAT_ICML23-4aa4583": {
+  "official_files": 30,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "GNN.py",
+   "conv.py",
+   "data.py",
+   "data_loader.py",
+   "pipeline_utils.py",
+   "pytorchtools.py",
+   "run_train_slotGAT_on_all_dataset.py",
+   "run_use_slotGAT_on_all_dataset.py",
+   "tools.py"
+  ]
+ },
+ "MatteoSalvatori-INCE-23e589c": {
+  "official_files": 20,
+  "export_files": 19,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "SolarisNeko-suger-python-67383eb": {
+  "official_files": 35,
+  "export_files": 28,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "amd-Open-Field-Health-Check-415e8a6": {
+  "official_files": 28,
+  "export_files": 23,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "lambrou-SemTerm-b57ef90": {
+  "official_files": 40,
+  "export_files": 27,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "libsql-libsql-client-py-484c7d3": {
+  "official_files": 49,
+  "export_files": 42,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "client.py",
+   "dbapi2.py"
+  ]
+ },
+ "callowayproject-bump-my-version-0cf1cb5": {
+  "official_files": 31,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ansys-pyaedt-toolkit-template-73b2fc9": {
+  "official_files": 0,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "logger_handler.py",
+   "thread_manager.py"
+  ]
+ },
+ "JohnnyIrvin-shell-craft-26a7af7": {
+  "official_files": 26,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "prompt.py",
+   "service.py"
+  ]
+ },
+ "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": {
+  "official_files": 26,
+  "export_files": 24,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "RowVariable.py",
+   "__init__.py"
+  ]
+ },
+ "utiasDSL-fmpc_socp-de13764": {
+  "official_files": 42,
+  "export_files": 34,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "gp_utils.py"
+  ]
+ },
+ "epfml-landmark-attention-111ee30": {
+  "official_files": 45,
+  "export_files": 32,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "llama_mem.py",
+   "prepare.py",
+   "rotary.py",
+   "run_test.py",
+   "train.py",
+   "utils.py",
+   "weight_diff.py"
+  ]
+ },
+ "yuvalkirstain-PickScore-5fa69e8": {
+  "official_files": 35,
+  "export_files": 25,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "xsfa-pointstorm-ede28ec": {
+  "official_files": 20,
+  "export_files": 9,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "elementsinteractive-twyn-4517d87": {
+  "official_files": 42,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "conftest.py",
+   "constants.py",
+   "exceptions.py"
+  ]
+ },
+ "kit-cel-mokka-8a555d9": {
+  "official_files": 42,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "numpy.py",
+   "torch.py"
+  ]
+ },
+ "hyp3rd-telegram-discord-bridge-24fa2fb": {
+  "official_files": 38,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "config.py",
+   "core.py",
+   "health.py"
+  ]
+ },
+ "danyi1212-celery-insights-a742653": {
+  "official_files": 33,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "models.py",
+   "router.py"
+  ]
+ },
+ "llmapi-io-llmapi-server-cdae9ca": {
+  "official_files": 23,
+  "export_files": 21,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "satyapravin-Deribit-Option-Arb-c6fead7": {
+  "official_files": 21,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "program.py"
+  ]
+ },
+ "anarchy-ai-LLM-VM-83da960": {
+  "official_files": 50,
+  "export_files": 46,
+  "common": 5,
+  "same_text": 5,
+  "conflicts": [
+   "agent.py",
+   "bothandler.py",
+   "tools.py",
+   "utils.py"
+  ]
+ },
+ "DFilyushin-habr-project-inn-0465f4f": {
+  "official_files": 37,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "Genentech-walk-jump-3cfaa37": {
+  "official_files": 39,
+  "export_files": 28,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "teelinsan-parallel-decoding-b16a009": {
+  "official_files": 27,
+  "export_files": 21,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "beam_search.py"
+  ]
+ },
+ "chatnoir-eu-web-content-extraction-benchmark-221b650": {
+  "official_files": 28,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "complexity.py",
+   "eval.py",
+   "extract.py",
+   "util.py"
+  ]
+ },
+ "czczup-GPTrans-1f6f651": {
+  "official_files": 25,
+  "export_files": 20,
+  "common": 7,
+  "same_text": 7,
+  "conflicts": [
+   "__init__.py",
+   "build.py"
+  ]
+ },
+ "mihirh19-todo_web_app-fed9043": {
+  "official_files": 27,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "airdot-io-airdot-deployer-4897777": {
+  "official_files": 35,
+  "export_files": 27,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "ycc140-fastapi_messaging-bed8c86": {
+  "official_files": 44,
+  "export_files": 24,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "api.py",
+   "db.py",
+   "documentation.py",
+   "health_manager.py",
+   "main.py",
+   "models.py",
+   "run.py",
+   "schemas.py"
+  ]
+ },
+ "celluloseai-sdk-9bb71fb": {
+  "official_files": 50,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "benchmark.py",
+   "checker.py",
+   "export.py",
+   "loader.py"
+  ]
+ },
+ "lwb2099-stable_diffusion_pytorch-dbdb663": {
+  "official_files": 26,
+  "export_files": 21,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "SEIAROTg-autobean-format-2a51179": {
+  "official_files": 32,
+  "export_files": 28,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "base.py"
+  ]
+ },
+ "ryongithub-GatedPromptTuning-1de14b5": {
+  "official_files": 50,
+  "export_files": 48,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "vit_mae.py",
+   "vit_moco.py"
+  ]
+ },
+ "20171130-llmux-249dcdb": {
+  "official_files": 0,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "run-llama-llama-lab-3364c9e": {
+  "official_files": 28,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "utils.py"
+  ]
+ },
+ "quarkslab-pastis-d790def": {
+  "official_files": 42,
+  "export_files": 27,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "driver.py",
+   "replay.py",
+   "utils.py",
+   "workspace.py"
+  ]
+ },
+ "valentingol-cliconfig-c772180": {
+  "official_files": 34,
+  "export_files": 30,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "base.py"
+  ]
+ },
+ "davisyoshida-qax-34f0905": {
+  "official_files": 24,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "primitives.py",
+   "symbols.py",
+   "utils.py"
+  ]
+ },
+ "chunmeifeng-FedPR-f5c3e67": {
+  "official_files": 29,
+  "export_files": 24,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Mattie-chatsnack-94305b2": {
+  "official_files": 34,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "app.py"
+  ]
+ },
+ "ycyy-faster-whisper-webui-fe432f8": {
+  "official_files": 27,
+  "export_files": 26,
+  "common": 6,
+  "same_text": 6,
+  "conflicts": []
+ },
+ "mraniki-dxsp-71b0c1e": {
+  "official_files": 24,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "argus-hdps-rico-426daa0": {
+  "official_files": 25,
+  "export_files": 21,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "FizzleDorf-AIT-ad34668": {
+  "official_files": 41,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "clip.py",
+   "controlnet.py",
+   "unet.py",
+   "vae.py"
+  ]
+ },
+ "sebastienrousseau-pain001-86a271f": {
+  "official_files": 33,
+  "export_files": 28,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "mecene-studio-debugGpt-20e9b61": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "nicolasebastianelli-speech-ai-323473b": {
+  "official_files": 0,
+  "export_files": 15,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "kumitterer-matrix-gptbot-d2c6682": {
+  "official_files": 45,
+  "export_files": 40,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Facico-Chinese-Vicuna-1c4cbfc": {
+  "official_files": 28,
+  "export_files": 28,
+  "common": 11,
+  "same_text": 11,
+  "conflicts": []
+ },
+ "wxian3-NeuroLens-380d68c": {
+  "official_files": 25,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "pimoroni-badger2040-24d6eb6": {
+  "official_files": 22,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "badger2040.py",
+   "manifest.py"
+  ]
+ },
+ "tmori-generative-agents-81cabfd": {
+  "official_files": 34,
+  "export_files": 34,
+  "common": 18,
+  "same_text": 18,
+  "conflicts": []
+ },
+ "GChristensen-deepfloyd_if_lab-4644b93": {
+  "official_files": 25,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "dream.py",
+   "inpainting.py",
+   "pipeline.py",
+   "settings.py",
+   "style_transfer.py",
+   "super_resolution.py"
+  ]
+ },
+ "esnya-lm-talkbot-f072b85": {
+  "official_files": 23,
+  "export_files": 20,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "dory111111-Pengenuity-297d9ee": {
+  "official_files": 22,
+  "export_files": 11,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "base.py",
+   "prompt.py",
+   "schema.py"
+  ]
+ },
+ "CassioML-cassio-7953897": {
+  "official_files": 33,
+  "export_files": 24,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "thuliu-yt16-dualvector-e5ae56e": {
+  "official_files": 30,
+  "export_files": 26,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "tools.py"
+  ]
+ },
+ "havenhq-haven-fa692f2": {
+  "official_files": 46,
+  "export_files": 35,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "setup.py"
+  ]
+ },
+ "kaiokendev-superbig-be5500b": {
+  "official_files": 30,
+  "export_files": 19,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "generic.py"
+  ]
+ },
+ "bond-anton-BDPotentiometer-872a7e2": {
+  "official_files": 35,
+  "export_files": 34,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "gnbonney-SymLogos-08a26af": {
+  "official_files": 31,
+  "export_files": 28,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": []
+ },
+ "caniko-pydantic-numpy-abcfd59": {
+  "official_files": 24,
+  "export_files": 13,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "i_dimensional.py",
+   "ii_dimensional.py",
+   "iii_dimensional.py",
+   "n_dimensional.py"
+  ]
+ },
+ "jfc43-stratified-adv-rej-bfdc043": {
+  "official_files": 32,
+  "export_files": 32,
+  "common": 10,
+  "same_text": 10,
+  "conflicts": []
+ },
+ "slonogram-slonogram-9f86552": {
+  "official_files": 50,
+  "export_files": 38,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "AICPS-RS2G-b4e985f": {
+  "official_files": 36,
+  "export_files": 26,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "LLukas22-llm-rs-python-90e5e70": {
+  "official_files": 22,
+  "export_files": 18,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "DMSintalor-OJ-Be-f04ae6e": {
+  "official_files": 34,
+  "export_files": 26,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "speedb-io-log-parser-d600b0e": {
+  "official_files": 43,
+  "export_files": 42,
+  "common": 22,
+  "same_text": 22,
+  "conflicts": []
+ },
+ "axelmunch-laser-tag-38f6fc0": {
+  "official_files": 50,
+  "export_files": 39,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "World.py",
+   "__init__.py"
+  ]
+ },
+ "pawelkn-xapi-python-788a721": {
+  "official_files": 20,
+  "export_files": 19,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "paulromano-endf-python-745bbb5": {
+  "official_files": 33,
+  "export_files": 33,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": []
+ },
+ "motherofcoconuts-async-dramatiq-b9512a1": {
+  "official_files": 23,
+  "export_files": 16,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "async_stub.py",
+   "worker.py"
+  ]
+ },
+ "LineIndent-material_design_flet-bca5bd8": {
+  "official_files": 25,
+  "export_files": 22,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "slawekradzyminski-personal-ai-assistant-2736d10": {
+  "official_files": 30,
+  "export_files": 23,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "janvarev-OneRingTranslator-e4dab8d": {
+  "official_files": 21,
+  "export_files": 20,
+  "common": 4,
+  "same_text": 4,
+  "conflicts": []
+ },
+ "briandelmsft-STAT-Function-f91d421": {
+  "official_files": 23,
+  "export_files": 21,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "tricktreat-PromptNER-3857235": {
+  "official_files": 20,
+  "export_files": 19,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": []
+ },
+ "PatrickKalkman-python-eda-e98886c": {
+  "official_files": 28,
+  "export_files": 6,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "main.py",
+   "message_helper.py",
+   "message_parser.py",
+   "mqtt_topic_helper.py"
+  ]
+ },
+ "rosemary666-chatgpt-3adfb2d": {
+  "official_files": 28,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "export.py",
+   "image_gpt.py"
+  ]
+ },
+ "mboot-github-WhoisDomain-0b5dbb3": {
+  "official_files": 23,
+  "export_files": 21,
+  "common": 2,
+  "same_text": 1,
+  "conflicts": [
+   "test.py",
+   "test3.py"
+  ]
+ },
+ "Hxyou-IdealGPT-54f5acf": {
+  "official_files": 21,
+  "export_files": 18,
+  "common": 3,
+  "same_text": 3,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "NREL-BuildingsBench-cc4b03d": {
+  "official_files": 38,
+  "export_files": 34,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "kiran94-prfiesta-c37e012": {
+  "official_files": 20,
+  "export_files": 14,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": []
+ },
+ "yotakayama-STLCCP-edcfad4": {
+  "official_files": 32,
+  "export_files": 21,
+  "common": 2,
+  "same_text": 2,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "door_puzzle.py",
+   "either_or.py",
+   "narrow_passage.py",
+   "reach_avoid.py",
+   "stepping_stones.py"
+  ]
+ },
+ "meh9-game-of-life-8767f07": {
+  "official_files": 20,
+  "export_files": 17,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": {
+  "official_files": 0,
+  "export_files": 30,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "sa_db_settings.py"
+  ]
+ },
+ "javiber-scrat-748926a": {
+  "official_files": 32,
+  "export_files": 23,
+  "common": 0,
+  "same_text": 0,
+  "conflicts": [
+   "__init__.py",
+   "base.py",
+   "numpy.py",
+   "pandas.py",
+   "run.py"
+  ]
+ },
+ "datasig-ac-uk-RoughPy-fbd9016": {
+  "official_files": 37,
+  "export_files": 31,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py"
+  ]
+ },
+ "alteryx-locust-grasshopper-632db06": {
+  "official_files": 50,
+  "export_files": 39,
+  "common": 1,
+  "same_text": 1,
+  "conflicts": [
+   "__init__.py",
+   "conftest.py"
+  ]
+ }
+}

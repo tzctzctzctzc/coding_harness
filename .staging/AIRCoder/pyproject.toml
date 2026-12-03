@@ -1,0 +1,29 @@
+[project]
+name = "aircoder"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "editdistance>=0.8.1",
+    "fire>=0.7.1",
+    "jsonlines>=4.0.0",
+    "loguru>=0.7.3",
+    "nltk>=3.9.4",
+    "omegaconf>=2.3.0",
+    "pyrsistent>=0.20.0",
+    "sentence-transformers>=5.3.0",
+    "tree-sitter>=0.25.2",
+    "tree-sitter-c-sharp>=0.23.1",
+    "tree-sitter-java>=0.23.5",
+    "tree-sitter-python>=0.25.0",
+    "tree-sitter-typescript>=0.23.2",
+    "vllm==0.11.0",
+    "transformers==4.56.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple/"

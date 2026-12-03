@@ -1,0 +1,26 @@
+{
+  "split": "dev",
+  "model": "1.5B",
+  "baseline": "left_newline",
+  "method": "left_newline_uses",
+  "literal_gold_in_visible_prompt": {
+    "absent_from_both": {
+      "n": 199,
+      "baseline_correct": 49,
+      "method_correct": 62,
+      "gained": 16,
+      "lost": 3
+    },
+    "present_in_both": {
+      "n": 1,
+      "baseline_correct": 1,
+      "method_correct": 1,
+      "gained": 0,
+      "lost": 0
+    }
+  },
+  "controls": {
+    "identical_prompts": 52,
+    "identical_prompt_disagreements": 3
+  }
+}

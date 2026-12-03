@@ -1,0 +1,13 @@
+{
+ "method": "panel_verifier.py --wide",
+ "sha256": "b02ef198ed6d2309acfeaa09860b43a8d9853a428b42f38bb4322e57bec3f22e",
+ "primary_test": [
+  "exact match",
+  "baseline-correct regressions"
+ ],
+ "controls": [
+  "single-pass anchor",
+  "exact majority of same four candidates"
+ ],
+ "status": "secondary post-development check. Single-pass replication aggregate already reported before this secondary analysis."
+}

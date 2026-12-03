@@ -1,0 +1,27 @@
+{
+ "n": 126,
+ "repositories": 80,
+ "methods": {
+  "baseline": {
+   "correct": 30,
+   "em": 23.8095,
+   "es": 68.8175
+  },
+  "protocol": {
+   "correct": 27,
+   "em": 21.4286,
+   "es": 69.0317
+  }
+ },
+ "paired_vs_baseline": {
+  "protocol": {
+   "delta_pp": -2.3809,
+   "gained": 3,
+   "lost": 6,
+   "cluster_ci95": [
+    -6.43,
+    1.61
+   ]
+  }
+ }
+}

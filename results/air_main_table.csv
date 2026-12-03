@@ -1,0 +1,9 @@
+﻿benchmark,n,model,main_generation,paper_EM,strict_single48_EM,main_EM,delta_EM_pp,paper_ES,main_ES,paper_ID_EM,main_ID_EM,paper_ID_F1,main_ID_F1,matched_control,matched_control_EM
+CrossCodeEval-Python,2665,Qwen2.5-Coder-7B,one generation <=48,37.97,41.20075,41.20075,3.23075,71.35,72.99105,48.67,52.1576,71.28,73.28247,"same cursor and input length, retrieval only",34.8593
+CrossCodeEval-Python,2665,Qwen2.5-Coder-3B,one generation <=48,34.45,37.44841,37.44841,2.99841,68.83,70.36772,45.74,48.33021,69.05,71.05454,"same cursor and input length, retrieval only",31.5197
+CrossCodeEval-Python,2665,starcoder2-3b,one generation <=48,33.77,37.14822,37.14822,3.37822,68.12,70.12832,43.75,48.06754,68.06,71.25127,"same cursor and input length, retrieval only",30.61914
+CrossCodeEval-Python,2665,deepseek-coder-1.3b-base,one generation <=48,31.26,33.84615,33.84615,2.58615,66.63,66.91618,41.84,44.20263,66.63,67.46914,"same cursor and input length, retrieval only",27.9925
+RepoEval-API,1600,Qwen2.5-Coder-7B,"48 to 96, optional 48 retry, source suffix eligible",50.69,52.4375,55.0625,4.3725,74.91,79.04569,54.69,59.625,76.85,80.62511,"fixed 96 with same prompts, retry and source suffix",55.1875
+RepoEval-API,1600,Qwen2.5-Coder-3B,"48 to 96, optional 48 retry, source suffix eligible",49.62,50.3125,51.8125,2.1925,74.03,75.86737,54.0,55.8125,75.84,77.47663,"fixed 96 with same prompts, retry and source suffix",52.375
+RepoEval-API,1600,starcoder2-3b,"48 to 96, optional 48 retry, source suffix eligible",46.38,47.0625,50.0,3.62,72.14,75.85769,50.88,54.375,74.48,77.34245,"fixed 96 with same prompts, retry and source suffix",49.9375
+RepoEval-API,1600,deepseek-coder-1.3b-base,"48 to 96, optional 48 retry, source suffix eligible",43.94,44.5,49.375,5.435,70.41,74.84111,48.25,53.5,72.7,76.26823,"fixed 96 with same prompts, retry and source suffix",49.375

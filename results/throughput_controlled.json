@@ -1,0 +1,29 @@
+[
+  {
+    "layout": "6",
+    "n": 72,
+    "elapsed": 43.6451676840079,
+    "items_per_min": 98.98002984607385,
+    "median_util_pct": 76.0,
+    "peak_mib": 32871.0,
+    "identical_to_six": 72
+  },
+  {
+    "layout": "24",
+    "n": 72,
+    "elapsed": 74.98104803299066,
+    "items_per_min": 57.614558789565834,
+    "median_util_pct": 79.0,
+    "peak_mib": 32871.0,
+    "identical_to_six": 71
+  },
+  {
+    "layout": "dual",
+    "n": 72,
+    "elapsed": 62.32753989400226,
+    "items_per_min": 69.31125482165406,
+    "median_util_pct": 100.0,
+    "peak_mib": 32871.0,
+    "identical_to_six": 70
+  }
+]

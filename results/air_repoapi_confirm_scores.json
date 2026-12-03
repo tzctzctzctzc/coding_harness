@@ -1,0 +1,86 @@
+{
+  "tag": "repoapi",
+  "split": "confirm",
+  "n": 256,
+  "expected": 256,
+  "missing": [],
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "candidates": {
+    "air": {
+      "correct": 128,
+      "em": 50.0,
+      "base_correct": 128,
+      "wins": 0,
+      "losses": 0,
+      "delta": 0.0,
+      "repo_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "absolute_coverage_bounds": [
+        50.0,
+        50.0
+      ],
+      "delta_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "by_repo": {
+        "alibaba_FederatedScope": [
+          64,
+          0
+        ],
+        "huggingface_evaluate": [
+          64,
+          0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          64,
+          0
+        ],
+        "opendilab_ACE": [
+          64,
+          0
+        ]
+      }
+    },
+    "boundary": {
+      "correct": 132,
+      "em": 51.5625,
+      "base_correct": 128,
+      "wins": 13,
+      "losses": 9,
+      "delta": 1.5625,
+      "repo_bootstrap_95": [
+        -1.5625,
+        3.90625
+      ],
+      "absolute_coverage_bounds": [
+        51.5625,
+        51.5625
+      ],
+      "delta_coverage_bounds": [
+        1.5625,
+        1.5625
+      ],
+      "by_repo": {
+        "alibaba_FederatedScope": [
+          64,
+          1
+        ],
+        "huggingface_evaluate": [
+          64,
+          -2
+        ],
+        "nerfstudio-project_nerfstudio": [
+          64,
+          2
+        ],
+        "opendilab_ACE": [
+          64,
+          3
+        ]
+      }
+    }
+  }
+}

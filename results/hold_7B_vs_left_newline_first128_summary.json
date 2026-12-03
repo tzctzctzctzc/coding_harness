@@ -1,0 +1,32 @@
+{
+  "split": "hold",
+  "model": "7B",
+  "n": 128,
+  "repositories": 89,
+  "metrics": {
+    "left_newline": {
+      "correct": 50,
+      "em": 39.06,
+      "member_correct": 86,
+      "comment_stripped_correct": 51
+    },
+    "left_newline_uses": {
+      "correct": 52,
+      "em": 40.62,
+      "member_correct": 96,
+      "comment_stripped_correct": 53
+    }
+  },
+  "paired": {
+    "left_newline_uses": {
+      "baseline": "left_newline",
+      "gained": 6,
+      "lost": 4,
+      "delta_pp": 1.56,
+      "cluster_ci95": [
+        -3.12,
+        6.67
+      ]
+    }
+  }
+}

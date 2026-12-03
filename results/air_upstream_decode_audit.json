@@ -1,0 +1,980 @@
+{
+  "summary": {
+    "cceval": {
+      "n": 48,
+      "same_text": 38,
+      "same_em": 48,
+      "eager_correct": 7,
+      "upstream_correct": 7
+    },
+    "repoapi": {
+      "n": 48,
+      "same_text": 47,
+      "same_em": 48,
+      "eager_correct": 25,
+      "upstream_correct": 25
+    }
+  },
+  "details": [
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/6217",
+      "prompt_sha256": "bbb9448842477c4ab8e25af585f053b3e5c8ae52ccdab13db33357435fdbbad9",
+      "eager": "upsample_inputs(inputs)\n        x = self.convs(x)\n        return x\n'''\n# models/heads/segformer.py\nimport torch.nn as nn\n\nfrom .base import BaseHead\nfrom .modules import ConvBNReLU\n\n\n",
+      "upstream_default": "upsample_inputs(inputs)\n        x = self.convs(x)\n        return x\n'''\n# models/heads/segformer.py\nimport torch\nimport torch.nn as nn\n\nfrom .base import BaseHead\nfrom .modules import Conv",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/3765",
+      "prompt_sha256": "b184e2c887394f16397059e571a325f81a5646aa762025325176b671d18bfaab",
+      "eager": "eltwiseAdd(graph, input_embeds, pos_embeds)\n        return embeds\n\n\nclass TPTransformerEmbedding(BaseTransformerEmbedding):\n\n    def __call__(self, graph, input_ids, position_ids, sequence_length):\n        with",
+      "upstream_default": "eltwiseAdd(graph, input_embeds, pos_embeds)\n        return embeds\n\n\nclass TPTransformerEmbedding(BaseTransformerEmbedding):\n\n    def __call__(self, graph, input_ids, position_ids, sequence_length):\n        with",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8328",
+      "prompt_sha256": "edcfd59e617e488f571abdf71f6f7c3c95928e91ddfa9568c5f8f849602dd0dd",
+      "eager": "rint(gen.random(N))\n    return symbols * np.sqrt(P_in)\n\n\ndef generate_QPSK(N, P_in_dbm):\n    \"\"\"Generate QPSK symbols with a given power.\n\n    :param N: Number of QPSK",
+      "upstream_default": "rint(gen.random(N))\n    return symbols * np.sqrt(P_in)\n\n\ndef generate_QPSK(N, P_in_dbm):\n    \"\"\"Generate QPSK symbols with a given power.\n\n    :param N: Number of QPSK",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1632",
+      "prompt_sha256": "6bdb697aa65a6d636c35bdc0c79af5e1126a1db491459dc492e4e04ee2f130c3",
+      "eager": "structured_input(inp))\n\ninp = \"What is the capital of France?\"\nprint(chain.structured_input(inp))\n\ninp = \"What is the capital of France?\"\nprint(chain.structured_input(inp))\n\ninp = \"What is the capital of France?\"\n",
+      "upstream_default": "structured_input(inp))\n\ninp = \"What is the capital of France?\"\nprint(chain.structured_input(inp))\n\ninp = \"What is the capital of France?\"\nprint(chain.structured_input(inp))\n\ninp = \"What is the capital of France?\"\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1437",
+      "prompt_sha256": "56beb65a8a24e5e2359f008556d2d65f9cdb4eea101155c5e19bacae8073fcf2",
+      "eager": "assistant_messages(conversation_id=\"1\")\n\n        # assert that the message was added to the conversation\n        assert len(messages) == 1\n        assert messages[0].text == \"Hello. How are you?\"\n\n    def test_get",
+      "upstream_default": "assistant_messages(conversation_id=\"1\")\n\n        # assert that the message was added to the conversation\n        assert len(messages) == 1\n        assert messages[0].text == \"Hello. How are you?\"\n\n    def test_get",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/2656",
+      "prompt_sha256": "a23291e9ab157b944487bfe52b1a7ef3bb85b204fd0d05a3608ad57681514461",
+      "eager": "encoded == \"postgresql+asyncpg://username:********@localhost:123/mydatabase\"\n    assert u.driver == \"asyncpg\"\n    assert u.host == \"localhost\"\n    assert u.password == \"password\"\n    assert u",
+      "upstream_default": "encoded == \"postgresql+asyncpg://username:********@localhost:123/mydatabase\"\n    assert u.driver == \"asyncpg\"\n    assert u.host == \"localhost\"\n    assert u.password == \"password\"\n    assert u",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/732",
+      "prompt_sha256": "f04f64015ec2f109a84759cc9ce8a6937560f18be323ac2ddbf19e0d92c4fdf3",
+      "eager": "relative_to(Path(\"..\").absolute())\n    start, end = lines[1], lines[1] + len(lines[0]) - 1\n    return f\"{code_url}/{file}#L{start}-L{end}\"",
+      "upstream_default": "relative_to(Path(\"../..\").absolute())\n    start, end = lines[1], lines[1] + len(lines[0]) - 1\n    return f\"{code_url}/{file}#L{start}-L{end",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8686",
+      "prompt_sha256": "48be916698b5d81152a54a640b4476dfec87c44242313c7af83fbfe4c48aff51",
+      "eager": "legacy_open(filename, \"r\")\n\n    def merge_from_file(self, cfg_filename, allow_unsafe=False):\n        \"\"\"\n        Args:\n            cfg_filename (str): name of the file to read\n            allow_unsafe (bool): whether",
+      "upstream_default": "legacy_open(filename, \"r\")\n\n    def merge_from_file(self, cfg_filename, allow_unsafe=False):\n        \"\"\"\n        Args:\n            cfg_filename (str): name of the file to read\n            allow_unsafe (bool): whether",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8865",
+      "prompt_sha256": "33b4790a1067e661de4ab8b1fe65dd59c3672ab39bb7fcf830a96512cc856303",
+      "eager": "assistant(\"RecipeSuggestion\")\n    recipe_chat.user(\"I want to make a chocolate cake.\")\n    recipe_chat.user(\"Can you suggest a recipe?\")\n    recipe_chat.user(\"Can you suggest a recipe that is easy to make?\")\n    recipe",
+      "upstream_default": "assistant(\"RecipeSuggestion\")\n    recipe_chat.user(\"I want to make a chocolate cake.\")\n    recipe_chat.user(\"Can you suggest a recipe?\")\n    recipe_chat.user(\"Can you suggest a recipe that is easy to make?\")\n    recipe",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1861",
+      "prompt_sha256": "032be0ddcde7282b1e6afc5dbe010149ccd6f5a22c1c891ef18b4af0abf484e1",
+      "eager": "estimate_stats(self.intrinsic_rewards)\n        self.intrinsic_rewards = self.int_rew_stats.normalize(self.intrinsic_rewards)\n\n    def compute_returns_and_advantage(self, last_values: th.Tensor, dones: np.ndarray) -> None:\n",
+      "upstream_default": "estimate_stats(self.intrinsic_rewards)\n        self.intrinsic_rewards = self.int_rew_stats.normalize(self.intrinsic_rewards)\n\n    def compute_returns_and_advantage(self, last_values: th.Tensor, dones: np.ndarray) -> None:\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/9440",
+      "prompt_sha256": "a8253c729c6a2df77a7d44638e11e0cf21f0b49b257da67a33be995ba1b4476b",
+      "eager": "ace.get_table(filename_or_table)\n\n        # Get metadata\n        name, element, Z, mass_number, metastable = ace.ace.get_metadata(\n            table.zaid, metastable_scheme)\n\n        # Get atomic weight\n        aw",
+      "upstream_default": "ace.get_table(filename_or_table)\n\n        # Get name, Z, A, and metastable state\n        name, element, Z, A, metastable = ace.ace.get_metadata(\n            table.zaid, metastable_scheme=",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1648",
+      "prompt_sha256": "107d9867dd6e2c55997300d7a9add3e5748f908a75b6061ab71180dcdcc8e2b3",
+      "eager": " neg_sum, [2, 1, 5])\n    assert np.array_equal(currs.pos_norm, [[0.5, 1, 0.5], [0.5, 0, 0.5],",
+      "upstream_default": " neg_sum, [2, 1, 5])\n    assert np.array_equal(currs.pos_norm, [[0.5, 1, 0.5], [0.5, 0, 0.5],",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/2488",
+      "prompt_sha256": "228c4bcb14a58cf54e80be2f053b157f9f39a9a7af0793fdc9b7ffb67cb475dd",
+      "eager": "to_polymorphic() if not is_required else t\n    return wrapped\n\ndef is_reserved(name: str) -> bool:\n    return name in [\"type\", \"id\", \"name\", \"description\", \"value\", \"data\",",
+      "upstream_default": "to_polymorphic() if not is_required else t\n    return wrapped\n\ndef is_reserved(name: str) -> bool:\n    return name in [\"type\", \"id\", \"name\", \"description\", \"value\", \"data\",",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/7932",
+      "prompt_sha256": "28de0f822f1e0574dc58b72e5b31298c6b910ff20d3ae5382df600e3a9502c40",
+      "eager": "\\\n            change_num_in_path(dir_path, new_num, child_dir_pattern)\n        filesystem.rename_or_move_dir(dir_path, new_path)\n        child._change_location_dir(new_path)\n        self._remove_child(child)\n        self._add",
+      "upstream_default": "\\\n            change_num_in_path(dir_path, new_num, child_dir_pattern)\n        filesystem.rename_or_move_dir(dir_path, new_path)\n        child._change_location_dir(new_path)\n        self._remove_child(child)\n        self._add",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/510",
+      "prompt_sha256": "6f434eb09fed7478e6d481e03998d2b517a970062d2f43f1532e8363f8323272",
+      "eager": " stack(v) for k, v in out.items()}\n        return out\n\n    def prepare_data(self) -> None:\n        dataset = load_dataset(\"json\", data_files=self.dataset, split=\"train\")\n        dataset = dataset.map(self.tokenize",
+      "upstream_default": " stack(v) for k, v in out.items()}\n        return out\n\n    def prepare_data(self) -> None:\n        dataset = load_dataset(\"json\", data_files=self.dataset, split=\"train\")\n        dataset = dataset.map(self.tokenize",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1036",
+      "prompt_sha256": "a7707c916d3c156e093b97165bf4e379d6573c267f6c5c8d6da16d17e153b42a",
+      "eager": "both_freeze()\n\n    # TODO: add support for LoRA\n    if tuning_config is not None:\n        print(\"tuning with LoRA\")\n        lora_config = LoraConfig(**tuning_config)\n        model = get",
+      "upstream_default": "both_freeze()\n\n    # TODO: support LoRA\n    if tuning_config is not None:\n        print(\"tuning with LoRA\")\n        lora_config = LoraConfig(\n            r=tuning_config.lora_rank,\n           ",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1423",
+      "prompt_sha256": "6316fe858c2052f95e745132d0031ee815ccfce5b03557b5f677f6515bd2fc10",
+      "eager": "\\\n                get_tqdm(device, shuffle=True):\n            sentences_s, mask_s, sentences_t, mask_t, event1, event1_mask, event2, event2_mask, data_y = batch\n            opt = model(sent",
+      "upstream_default": "\\\n                get_tqdm(device, shuffle=True):\n            sentences_s, mask_s, sentences_t, mask_t, event1, event1_mask, event2, event2_mask, data_y = batch\n            opt = model(sent",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1949",
+      "prompt_sha256": "6edcd121b1b61218ac5cfad227f01deaaa6075c63e7005e93de0cdf8c86d9727",
+      "eager": " Vendor] = None\n    if vendor_id is not None:\n        vendor_item = await vendor.get_by_id(db, vendor_id)\n\n    db_item = models.Filament(\n        name=name,\n        vendor=vendor_item,\n        material",
+      "upstream_default": " Vendor] = None\n    if vendor_id is not None:\n        vendor_item = await vendor.get_by_id(db, vendor_id)\n\n    db_item = models.Filament(\n        name=name,\n        vendor=vendor_item,\n        material",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8345",
+      "prompt_sha256": "39f26c48375c14f89a867816f94e5fe13c1b11a16497df4955cafb343b994857",
+      "eager": " tensor(all_bits))\n    assert one_hot.shape == (2**m, m)\n\n\ndef test_bits_to_onehot():\n    m = 4\n    all_bits = generators.numpy.generate_all_bits(m)\n    one_hot = bitops.t",
+      "upstream_default": " tensor(all_bits))\n    assert one_hot.shape == (2**m, m)\n\n\ndef test_bits_to_onehot():\n    m = 4\n    all_bits = generators.numpy.generate_all_bits(m)\n    one_hot = bitops.t",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/873",
+      "prompt_sha256": "5756c079b4d2516f9e855c13c40bcccabed7541b3329f7a65e73d6b26822ab8f",
+      "eager": " get_table(\"foo\", [])\n    assert not table.orderable\n\n\ndef test_helper_always_disables_orderable_option_with_table_kwargs():\n    \"\"\"Check that the helper always returns a table with the orderable option disabled, even when orderable",
+      "upstream_default": " get_table(\"foo\", [])\n    assert not table.orderable\n\n\ndef test_helper_always_disables_orderable_option_with_table_kwargs():\n    \"\"\"Check that the helper always returns a table with the orderable option disabled, even when orderable",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/3963",
+      "prompt_sha256": "078f9713bbec223a685c81a25c6c592e63889e377c5afe537638d1c53a5a6323",
+      "eager": "important(\"generated private key secret: %s\", private_key_secret)\n    return private_key_secret\n\n\ndef _generate_private_key(\n    private_key_secret: str, private_key_path: Path\n) -> RSAPrivateKey:\n   ",
+      "upstream_default": "important(\"generated private key secret: %s\", private_key_secret)\n    return private_key_secret\n\n\ndef _generate_private_key(\n    private_key_secret: str, private_key_path: Path\n) -> RSAPrivateKey:\n   ",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8680",
+      "prompt_sha256": "6ca5bcfcfd200e4022c6957c0ebda8dc8a5fd9c8b8cf1072aa0b339d0a2ae973",
+      "eager": "\\\n            get(\"data.{}\".format(vtab_dataname)).get(\"class\")\n        data = data_cls(data_dir=data_dir, train_split_percent=100)\n    else:\n        raise ValueError(\"The input pipeline supports only VT",
+      "upstream_default": "\\\n            get(\"data.{}\".format(vtab_dataname)).get(\"class\")\n        data = data_cls(data_dir=data_dir, train_split_percent=100)\n    else:\n        raise ValueError(\"The input pipeline supports `train",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/5767",
+      "prompt_sha256": "fa1717da4d76058792d9d0120f8d6e8c4d5440112eea64fbc1e2dc838774d0d5",
+      "eager": "\n                          columns), 3)\n\n    def test_transform_data(self):\n        # Test data transformation function\n        transformed_data = transform_data(self.raw_data)\n        self.assertIsInstance(transformed_data, pd.DataFrame)\n        self.assertEqual(len(transformed_data",
+      "upstream_default": "\n                          columns), 3)\n\n    def test_transform_data(self):\n        # Test data transformation function\n        transformed_data = transform_data(self.raw_data)\n        self.assertIsInstance(transformed_data, pd.DataFrame)\n        self.assertEqual(len(transformed_data",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/4646",
+      "prompt_sha256": "9ec570c10b33ce7382e7e0a1b61de82af7c390e746ad5545d8b76319c4aa056e",
+      "eager": "clip_gradient(optimizer, args.clip)\n        optimizer.step()\n\n        if logger is not None and i % log_interval == 0:\n            logger.info('Epoch [{}/{}], Step [{}/{}], Loss: {:.4f}'.format(\n",
+      "upstream_default": "clip_gradient(optimizer, args.clip)\n        optimizer.step()\n\n        if logger is not None and i % log_interval == 0:\n            logger.info('Epoch [{}/{}], Step [{}/{}], Loss: {:.4f}'.format(\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1022",
+      "prompt_sha256": "aad0ece1d455588409003004f2817675b5488d643bd8aaae824a81ad89c0fc6b",
+      "eager": "need_fix = True\n                self.send_message(info='Multiple scripts in one command.  Will try to fix it.')\n            self.content = self.content[0]\n        if not isinstance(self.content, dict):\n            self.content = {'code",
+      "upstream_default": "need_fix = True\n                self.send_message(info='Multiple scripts in one command')\n            self.content = self.content[0]\n        if not isinstance(self.content, dict):\n            self.content = {'code': self.content}\n        code =",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/6957",
+      "prompt_sha256": "0d675932f1ffdefcd1c263367d073f408f0484a5a83db4e21e35831494268b84",
+      "eager": "important(\"Config loaded successfully\")\n\n\ndef read_file(path):\n    with open(path, \"r\", encoding=\"utf-8\") as f:\n        return f.read()\n\n\ndef conf():\n    return config\n\n\n# utils/const.py\nimport os",
+      "upstream_default": "important(\"Config loaded successfully\")\n\n\ndef read_file(path):\n    with open(path, \"r\", encoding=\"utf-8\") as f:\n        return f.read()\n\n\ndef conf():\n    return config\n\n\n# utils/check.py\nimport re\n",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1903",
+      "prompt_sha256": "f73d0bc6143c59354617a4b7d1294a382eadc55641bdceffb52abd99a116fd90",
+      "eager": "accumulate(data_loader, header)\n    for i, (image, idx) in enumerate(iterator):\n        image = image.to(device, non_blocking=True)\n        idx = idx.to(device, non_blocking=True)\n\n        # frame sampling\n        if",
+      "upstream_default": "accumulate(data_loader, header)\n    for i, (image, idx) in enumerate(iterator):\n        image = image.to(device, non_blocking=True)\n        idx = idx.to(device, non_blocking=True)\n\n        # frame sampling\n        if",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1558",
+      "prompt_sha256": "ed0bbb16fe602ffc20b179d166034135a7e67d8e98822dbf46e95a45c639d955",
+      "eager": "\\\n            get_model_class(model.get(\"arch\", \"blip2\"))\n        model_config = model_cls.build_model_config(model, **kwargs)\n\n        return model_config\n\n    @staticmethod\n    def build_dataset_config(config):\n        datasets",
+      "upstream_default": "\\\n            get_model_class(model.get(\"arch\", \"blip2\"))\n        model_config = model_cls.build_model_config(model, **kwargs)\n\n        return model_config\n\n    @staticmethod\n    def build_dataset_config(config):\n        datasets",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/2941",
+      "prompt_sha256": "9e28d2f9e48c4ff3344ea62a3b7f4c7551a645ea2a515ee07c1537f48be3d2aa",
+      "eager": "ckpt = torch.load(ckpt_path, map_location=device)\nmodel.load_state_dict(model.ckpt['model'])\nmodel.eval()\nmodel.to(device)\n\n# input\nh, w = config.model.img_size\ninput = torch.randn(1,",
+      "upstream_default": "ckpt = torch.load(ckpt_path, map_location=device)\nmodel.load_state_dict(model.ckpt['model'])\nmodel.eval()\nmodel.to(device)\n\n# model save\ntorch.onnx.export(model, torch.randn(1, 3, ",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/24",
+      "prompt_sha256": "0999cae66e86b38d7b98aa29e1843ec0d65f0e30856b4d1e5a10c4fb65284e66",
+      "eager": "ENVIRON.keys())\n\n\ndef test_environment_source():\n    os.environ[\"APPSIGNAL_HOSTNAME\"] = \"env name\"\n    config = Config()\n\n    assert list(config.sources[\"environment\"].keys()) == [\"hostname\"]\n    assert config.sources[\"",
+      "upstream_default": "ENVIRON.keys())\n\n\ndef test_environment_source():\n    os.environ[\"APPSIGNAL_ACTIVE\"] = \"true\"\n    os.environ[\"APPSIGNAL_APP_ENV\"] = \"production\"\n    os.environ[\"APPSIGNAL_APP_NAME\"] = \"",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/4887",
+      "prompt_sha256": "1253fa854bd76caffbcb89fbf3bfa8cec863e403ec025c145a5a50c8b302110d",
+      "eager": " replace('run-01', '')\n        run = 1\n    elif '2' in task:\n        task_wo_run = task. replace('run-02', '')\n        run = 2\n    else:\n        task",
+      "upstream_default": " replace('run-01', '')\n        run = 1\n    elif '2' in task:\n        task_wo_run = task. replace('run-02', '')\n        run = 2\n    else:\n        task",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8773",
+      "prompt_sha256": "7b3edaed87f687b73f953fb08411add0b55c4901adfbe327abf90274511287dc",
+      "eager": " get_response()\n        print_pretty(response)\n        if response.command.action == \"exit\":\n            break\n        command = response.command.action\n        args = response.command.args\n        result = run_command(user_query, command, args, open",
+      "upstream_default": " get_response()\n        print_pretty(response)\n        if response.command.action == \"exit\":\n            break\n        command = response.command.action\n        args = response.command.args\n        result = run_command(user_query, command, args, open",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/9317",
+      "prompt_sha256": "3085efa6a2e2cb56b1b1746f353121f43728f2196d8d96b862397235a619d9f1",
+      "eager": " evaluate_transfer_learning(current_epoch=0)\n    else:\n        raise ValueError(\"Task unrecognized\")\n\n    trainer.save_model()\n\nif __name__ == \"__main__\":\n    # the entry of dynkg pipeline training\n    learning_config = configuration(sys.argv",
+      "upstream_default": " evaluate_transfer_learning(current_epoch=0)\n    else:\n        raise ValueError(\"Task unrecognized\")\n\n    trainer.save_model()\n\nif __name__ == \"__main__\":\n    # the entry of dynkg pipeline training\n    learning_config = configuration(sys.argv",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/6293",
+      "prompt_sha256": "e6cdd5ef57279cd6492d5db50adac739cb5ad59e49522bda2bfb24934e1bfaea",
+      "eager": "(\n            tf.range(0, max_time, dtype=tf.float32) / tf.cast(dim, tf.float32))\n        pos = tf.tile(tf.expand_dims(pos, axis=0), [tf.shape(prenet_outs",
+      "upstream_default": "(\n            tf.range(0, max_time, dtype=tf.float32) / tf.cast(dim, tf.float32))\n        pos = tf.tile(tf.expand_dims(pos, axis=0), [tf.shape(prenet_outs",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/3443",
+      "prompt_sha256": "005875cb00297c5ec1a915e1afa38859a3b25aff9eba1321dad9a9a94ce2ba92",
+      "eager": "EMBEDDING_DEVICE)\n        ids = ids.to(torch.int64)\n        ids = ids.to(devices.EMBEDDING_DEVICE)\n        ids = ids.unsqueeze(0)\n        ids = ids.to(torch.int64)\n",
+      "upstream_default": "EMBEDDING_DEVICE)\n        ids = ids.to(torch.int64)\n        ids = ids.to(devices.EMBEDDING_DEVICE)\n        ids = ids.unsqueeze(0)\n        ids = ids.to(torch.int64)\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/4914",
+      "prompt_sha256": "fe449bbab1ea3f313a5aae05b8aebf4ce83ae523fe8a0e2c236d1fda1799e385",
+      "eager": " async_ncrypt_unprotect_secret(enc_blob)\n    assert actual == data\n\n\ndef test_decrypt_sync_with_dh() -> None:\n    data = os.urandom(64)\n\n    wsman = psrp.WSManInfo(DC",
+      "upstream_default": " async_ncrypt_unprotect_secret(enc_blob)\n    assert actual == data\n\n\ndef test_decrypt_sync_with_dh() -> None:\n    data = os.urandom(64)\n\n    wsman = psrp.WSManInfo(DC",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/827",
+      "prompt_sha256": "cb95b70e469b12ec36ecc25d9c0a370f46739ff14b870a8204273c62fcb0669c",
+      "eager": "ROOT_DIR) / 'data' / 'solvents'\n        self._data = {}\n        for solvent in dir_solvents.iterdir():\n            if solvent.suffix == '.json':\n                solvent_name = solvent.stem\n                solvent_data =",
+      "upstream_default": "ROOT_DIR) / 'data' / 'solvents'\n        self._data = {}\n        for solvent in dir_solvents.iterdir():\n            if solvent.suffix == '.json':\n                solvent_name = solvent.stem\n                solvent_data =",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/1474",
+      "prompt_sha256": "f19e001d0a564f42d3c3d8be484edb5f3bb824a0875fe24bc5ddc3c7267f2c59",
+      "eager": "estimate_score(seg_waveform, chunk_time=sc_chunk_time, step_ratio=sc_step_ratio)\n            sc_results = sc_results.numpy()\n\n            topk_results = self.sc_manager.pred_topk_with_label(seg_waveform, topk=topk)\n",
+      "upstream_default": "estimate_score(seg_waveform, chunk_time=sc_chunk_time, step_ratio=sc_step_ratio)\n            sc_results = sc_results.numpy()\n\n            topk_results = self.sc_manager.pred_topk_with_label(seg_waveform, topk=topk)\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/3764",
+      "prompt_sha256": "3c5e014a511b5e63fff81031f08a0644aa9051ef5d41b3f216a94a8ce9b81e41",
+      "eager": " context, None, self.vocab_size, self.embd_size)\n        self.wpe = Embedding(self.context, None, self.max_position, self.embd_size)\n\n    def __call__(self, graph, input_ids,",
+      "upstream_default": " context, None, self.vocab_size, self.embd_size)\n        self.wpe = Embedding(self.context, None, self.max_position, self.embd_size)\n\n    def __call__(self, graph, input_ids,",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/6672",
+      "prompt_sha256": "e342e888dd0fa3fdac64b25e56d623afc0273a40e8b72ffe56544ccfab5ba1ae",
+      "eager": " save_metadata(dir_path=\"data/tinyshakespeare\")\n\n\nif __name__ == \"__main__\":\n    main()\n'''",
+      "upstream_default": " save_metadata(dir_path=\"data/tinyshakespeare\")\n\n\nif __name__ == \"__main__\":\n    main()\n'''",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8625",
+      "prompt_sha256": "0957675d064ff51bbde15dd143a17fbeda371c92777922fef97dd51483bc2fb0",
+      "eager": "\\\n            db.payments.insert_one(payload.to_mongo())\n\n        return response.acknowledged\n\n    # ---------------------------------------------------------\n    #\n    @staticmethod\n    async def read(key: UUID4) -> PaymentModel:\n        \"\"\" Read Payment for",
+      "upstream_default": "\\\n            db.payments.insert_one(payload.to_mongo())\n\n        return response.acknowledged\n\n    # ---------------------------------------------------------\n    #\n    @staticmethod\n    async def read(key: UUID4) -> PaymentModel:\n        \"\"\" Read Payment for",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/6909",
+      "prompt_sha256": "0060a05b512738dc171759c8bebf908bc6912553b6f6f1d3782b11386d8e497b",
+      "eager": "\\\n        np_box_list.BoxList(detected_boxes)\n    detected_boxlist.add_field('scores', detected_scores)\n    groundtruth_boxlist = np_box_list.\\\n        np_box_list.BoxList(groundtruth_boxes)\n    groundtruth",
+      "upstream_default": "\\\n        BoxList(detected_boxes).get_center_coordinates_and_sizes()\n    detected_boxlist.add_field('scores', detected_scores)\n    groundtruth_boxlist = np_box_list.BoxList(groundtruth_boxes)\n    groundtruth_is_group_of",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8819",
+      "prompt_sha256": "391150e7205b1dff64853dfbd604e395a1a849f15a041f4a58568033dca6cc34",
+      "eager": "assistant(f\"Loading snackpack from {filename}\")\n        xchat.load(filename)\n        default_packs[pack_name] = xchat\n        # default_packs[pack_name] = ChatPromptProxy(default_system_message=Chatsn",
+      "upstream_default": "assistant(f\"Loading snackpack from {filename}\")\n        xchat.load(filename)\n        default_packs[pack_name] = xchat\n        # default_packs[pack_name] = ChatPromptProxy(default_system_message=Chatsn",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/9212",
+      "prompt_sha256": "7c5912a8de565f50d03167e979dcd281158886faaae494cf468b04205fab1a03",
+      "eager": " metadata.add('inferred_injection_point_name', injection_point_name)\n            inferred_source.metadata.add('inferred_from', 'url')\n            inferred_source.metadata.add('description', descriptions[0])\n            return inferred_source\n        \n        if len(string",
+      "upstream_default": " metadata.add('inferred_injection_point_name', injection_point_name)\n            inferred_source.metadata.add('inferred_from', 'url')\n            inferred_source.metadata.add('description', descriptions[0])\n            return inferred_source\n        \n        if len(string",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/2247",
+      "prompt_sha256": "4033aa3a2fead2ed6a7450c3bcf1da8aec8a91b7e342885b5d91f76bc3e57b29",
+      "eager": " add_CakeworkServicer_to_server(Cakework(), server)\n    server.add_insecure_port('[::]:' + port)\n    server.start()\n    logging.info(\"Server started, listening on \" + port)\n    server.wait_for",
+      "upstream_default": " add_CakeworkServicer_to_server(Cakework(), server)\n    server.add_insecure_port('[::]:' + port)\n    server.start()\n    logging.info(\"Server started, listening on \" + port)\n    server.wait_for",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8970",
+      "prompt_sha256": "4aefdfb84515761e9ec7b1508e027234d211a322bfe42ff06d36769c6e2f25fe",
+      "eager": "our_logger(args.output_path, 'train')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\n",
+      "upstream_default": "our_logger(args.output_path, 'train')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\nlogger.info(f'>>> resume from {args.resume_from_checkpoint}')\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/8452",
+      "prompt_sha256": "9817c4838a1b4c3c129138ccfbc30c7f28808833cec276e7939a2244ee0358f0",
+      "eager": "acknowledge_message(message)\n            await self.rabbitmq_connection.send_data_in_queue(json_message, result_queue)\n        else:\n            self.logger.warning(f'No reply_to queue for request {request_id}')\n\n        return True\n\n\n# src/inn",
+      "upstream_default": "acknowledge_message(message)\n            await self.rabbitmq_connection.send_data_in_queue(json_message, result_queue)\n        else:\n            self.logger.warning(f'No reply_to queue for request {request_id}')\n\n        return True\n\n\n# src/inn",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "cceval",
+      "id": "project_cc_python/3547",
+      "prompt_sha256": "31c5cdeb7a8e3975dbbc479ea0a52a4c7a5ead00d57e9dcc1fa2026aac8f4a61",
+      "eager": " \\\n            run(points, edges)\n        if not is_struct:\n            ret[3] = False  # Not a structure\n        if max(dis_value, stress_value, buckle_value, slenderness_value, longer_value, shorter_value",
+      "upstream_default": " \\\n            run(points, edges)\n        if not is_struct:\n            ret[3] = False  # Not a structure\n        if max(dis_value, stress_value, buckle_value, slenderness_value, longer_value, shorter_value",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/169",
+      "prompt_sha256": "62eae8124e9fc76da13f97dc0f91ff3befe97a0736e89ee190dbeb375a5b2653",
+      "eager": "  # type: ignore\n            state = ADVIState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model",
+      "upstream_default": "  # type: ignore\n            state = ADVIState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/196",
+      "prompt_sha256": "8a67a28c7ff3630d21fc2c2083c59d574e85bdd92f02985d08c0f9bc6929f0a8",
+      "eager": "\n        tensordict = tensordict.to(device)\n        world_model(tensordict)\n\n    if use_decoder_in_env:\n        model_based_env = ModelBasedEnv(\n            world_model,\n            obs_encoder,\n            obs_decoder,\n",
+      "upstream_default": "\n        tensordict = tensordict.to(device)\n        world_model(tensordict)\n\n    if use_decoder_in_env:\n        model_based_env = ModelBasedEnv(\n            world_model,\n            obs_encoder,\n            obs_decoder,\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/135",
+      "prompt_sha256": "1d5b7b193e30bfb7fe7bbaae6111feb86c82e652e6938d15c3f9addeee015d88",
+      "eager": "\n        s = self.joint.init(input_shape)\n        outputs = self.model_manager.apply(\n            params=s.params, inputs=np.zeros((1,) + input_shape), mutable=s.mutable\n        )\n        if outputs.shape[1] !=",
+      "upstream_default": "\n        s = self.joint.init(input_shape)\n        outputs = self.model_manager.apply(\n            params=s.params, inputs=np.zeros((1,) + input_shape), mutable=s.mutable\n        )\n        if outputs.shape[1] !=",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/51",
+      "prompt_sha256": "2840edadb8c65fad97ee37cab7d02de0c2bfc2838934f4d80dfbb1b2a953c289",
+      "eager": "\n        idx, _ = sampler.sample(storage, samples)\n        assert len(idx) == samples\n        assert len(set(idx)) == samples\n        assert len(idx) == _n_left\n        assert len(set(idx)) == _n",
+      "upstream_default": "\n        idx, _ = sampler.sample(storage, samples)\n        assert len(idx) == samples\n        assert len(set(idx)) == samples\n        assert len(idx) == _n_left\n        assert len(set(idx)) == _n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/184",
+      "prompt_sha256": "6427263704d4e9652e592b9549288f5ba44297283101e3094ead269005001941",
+      "eager": "\n        self.state = DeepEnsemblePosteriorStateRepository(\n            ensemble_size=self.posterior_approximator.ensemble_size,\n            checkpoint_dir=checkpoint_dir,\n        )\n\n    def save_state(\n        self, checkpoint_dir: Path, keep",
+      "upstream_default": "\n        self.state = DeepEnsemblePosteriorStateRepository(\n            ensemble_size=self.posterior_approximator.ensemble_size,\n            checkpoint_dir=checkpoint_dir,\n        )\n\n    def save_state(\n        self, checkpoint_dir: Path, keep",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/121",
+      "prompt_sha256": "848eb383408fdb2fd4c2a4e87da237c41162e5e385cbd6e0245ad89941bd0cd0",
+      "eager": "\n        self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )\n        super().__init__(seed=seed)\n\n    def calibrate(\n        self",
+      "upstream_default": "\n        self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )\n        super().__init__(seed=seed)\n\n    def calibrate(\n        self",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/43",
+      "prompt_sha256": "16fb36dfb8a2114a1ca88464f4decddd157feb964b51a50fbfe2554bd54b46d2",
+      "eager": " and Decoder\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block",
+      "upstream_default": " and Decoder\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/182",
+      "prompt_sha256": "db73162a87e648b9ad645b12466d3397c81ca8c570ff7709d17108af939f7785",
+      "eager": "\n        return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )\n\n    def calibrate(\n        self,\n       ",
+      "upstream_default": "\n        return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )\n\n    def calibrate(\n        self,\n       ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/179",
+      "prompt_sha256": "ebbd47fb0237097dfa4df5535c62969d3cc8aa990d3099717653d5f2f01c3092",
+      "eager": "[:, 0]\n    actual = converter.to_metrics(ys)\n    expected = [\n        pyvizier.Metric(1.1 * (-1 if flip_sign else 1)),\n        pyvizier.Metric(2.1 *",
+      "upstream_default": "[:, 0]\n    actual = converter.to_metrics(ys)\n    expected = [\n        pyvizier.Metric(1.1 * (-1 if flip_sign else 1)),\n        pyvizier.Metric(2.1 *",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/32",
+      "prompt_sha256": "5ce316e18f332b057aa078becbcfa74ff5d233b4ee7a3d1e8a60fc3db82ac342",
+      "eager": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def get_inputs(self, device, generator_device=\"cpu\", dtype=torch.float32, seed=0):\n        generator = torch.Generator(device=generator",
+      "upstream_default": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def get_inputs(self, device, generator_device=\"cpu\", dtype=torch.float32, seed=0):\n        generator = torch.Generator(device=generator",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/136",
+      "prompt_sha256": "776c001096e44d6c7fbd20926b149bd37de1386770405d91a68ce0c923cca14e",
+      "eager": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n# src/diffusers",
+      "upstream_default": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n# src/diffusers",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/84",
+      "prompt_sha256": "9e21e8ab02e95c6dc56dffcd8078a69b2eabd75ea726459fdd75f9e8576a5138",
+      "eager": "  # noqa: E501\n            optimizer=FitOptimizer(n_epochs=3), monitor=FitMonitor(metrics=(accuracy,))\n        )\n        self.class_fit_config_dir_nodump = lambda directory, metric: FitConfig(\n           ",
+      "upstream_default": "  # noqa: E501\n            optimizer=FitOptimizer(n_epochs=3), monitor=FitMonitor(metrics=(accuracy,))\n        )\n        self.class_fit_config_dir_nodump = lambda directory, metric: FitConfig(\n           ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/145",
+      "prompt_sha256": "163c21bb8d1c23546d03b0e36687b7471e0fe134344b8e62c002b684ccfc5ccb",
+      "eager": "\n            image = self.numpy_to_pil(image)\n\n        if not return_dict:\n            return (image,)\n\n        return ImagePipelineOutput(images=image)\n\n# src/diffusers/pipelines/pndm/pipeline_pndm.py\n",
+      "upstream_default": "\n            image = self.numpy_to_pil(image)\n\n        if not return_dict:\n            return (image,)\n\n        return ImagePipelineOutput(images=image)\n\n# src/diffusers/pipelines/pndm/pipeline_pndm.py\n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/56",
+      "prompt_sha256": "bc6eec542c4d13e7c0f0deae22768c687adc2325d9042c9f9c0876ba78148730",
+      "eager": "  # pragma: no cover\n            return self.model_manager.apply(params, _inputs, mutable, **kwargs)\n\n        if distribute:\n            fun = pmap(fun)\n            return jnp.concatenate(\n                [self._unshard_array",
+      "upstream_default": "  # pragma: no cover\n            return self.model_manager.apply(params, _inputs, mutable, **kwargs)\n\n        if distribute:\n            fun = pmap(fun)\n            return jnp.concatenate(\n                [self._unshard_array",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/90",
+      "prompt_sha256": "ebceac8377c48c98b0d26c3d684a24c8afa4f6b6460f56c5617fb27b6476a4cf",
+      "eager": "\n                status = prob_reg.train(\n                    train_data_loader=self.reg_train_data_loader,\n                    calib_data_loader=self.reg_val_data_loader,\n                    val_data_loader=self.reg_val_data_loader,\n                    fit_config=self.reg_fit_config_nod",
+      "upstream_default": "\n                status = prob_reg.train(\n                    train_data_loader=self.reg_train_data_loader,\n                    calib_data_loader=self.reg_val_data_loader,\n                    val_data_loader=self.reg_val_data_loader,\n                    fit_config=self.reg_fit_config_nod",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/78",
+      "prompt_sha256": "ebfc230a68ed05a09ed21035429fa42f920d23b648e50cb06af9f31b4ef40abe",
+      "eager": "\n        return cls.init(\n            params=map_state.params,\n            mutable=map_state.mutable,\n            optimizer=optimizer,\n            calib_params=map_state.calib_params,\n            calib_mutable=map_state.calib_mutable",
+      "upstream_default": "\n        return cls.init(\n            params=map_state.params,\n            mutable=map_state.mutable,\n            optimizer=optimizer,\n            calib_params=map_state.calib_params,\n            calib_mutable=map_state.calib_mutable",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/113",
+      "prompt_sha256": "d39d6e8e2dde79cf868b0d035938e82cd264170b0742f3769d62681270f2daf6",
+      "eager": "\n\n    parameters = py_study_config.trial_parameters(trial_proto)\n    expected = {\n        '_gin.ambient_net_exp_from_vec.block_type': [\n            'block_3x3', 'block_4x4', '",
+      "upstream_default": "\n\n    parameters = py_study_config.trial_parameters(trial_proto)\n    expected = {\n        '_gin.ambient_net_exp_from_vec.block_type': [\n            'block_3x3', 'block_4x4', '",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/167",
+      "prompt_sha256": "c71895a190ac314a19d85f53fb9c5690646c459ed937592e51dd39ac0ca1114d",
+      "eager": "\n\n    trials = self.GetTrials(status_matches=vz.TrialStatus.COMPLETED)\n    if not trials:\n      return []\n\n    if len(self.study_config.metric_information) == 1:\n      # Single-objective study.\n     ",
+      "upstream_default": "\n\n    # TODO: Support multi-objective.\n    if len(self.study_config.metric_information.objective_metrics) > 1:\n      raise NotImplementedError('Multi-objective is not supported yet.')\n\n    # TODO: Support multi-objective.\n",
+      "same_text": false,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/22",
+      "prompt_sha256": "d772d21636a4aa46e8821f62b94a5f685d0641f6c7a884b628dfe77d83ef4ddb",
+      "eager": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n    # Copied from",
+      "upstream_default": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n    # Copied from",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/157",
+      "prompt_sha256": "2e6e1614dc3c69764d0d8bdd763781530878224a154a522d5f8521e4e50ed809",
+      "eager": "\n        self.reg_inputs_loader = InputsLoader.from_data_loader(self.reg_data_loader)\n\n        self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n",
+      "upstream_default": "\n        self.reg_inputs_loader = InputsLoader.from_data_loader(self.reg_data_loader)\n\n        self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/67",
+      "prompt_sha256": "ebf9f89d621a69fe2d3ab3d57a76e1224858fd13e493e0e2d83405b6d540243d",
+      "eager": "\n        actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )\n        # Value\n        value = ValueOperator(\n",
+      "upstream_default": "\n        actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )\n        # Value\n        value = ValueOperator(\n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/64",
+      "prompt_sha256": "e94589e98abef190632159ecd32e5dbd9154f86d365363315fc708b399d84f2c",
+      "eager": "\n        self.register_buffer(\"gamma\", torch.tensor(gamma))\n        self.priority_key = priority_key\n        self.loss_function = loss_function\n\n    def forward(self, tensordict: TensorDictBase) -> TensorDictBase:\n       ",
+      "upstream_default": "\n        self.register_buffer(\"gamma\", torch.tensor(gamma))\n        self.priority_key = priority_key\n        self.loss_function = loss_function\n\n    def forward(self, tensordict: TensorDictBase) -> TensorDictBase:\n       ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/86",
+      "prompt_sha256": "b9b570206acaebfe327188271907274462425913934edc1b9ecd72f4068b131b",
+      "eager": "  # pytype: disable=unsupported-operands\n        if not new_trials:\n          # Pythia has under-delivered. We need to put the remaining trials into\n          # the REQUESTED pool for future use.\n          for",
+      "upstream_default": "  # pytype: disable=unsupported-operands\n        if not new_trials:\n          # Pythia has under-delivered. We need to put the remaining trials into\n          # the REQUESTED pool for future use.\n          for",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/190",
+      "prompt_sha256": "0501140ce2a224a7a919ff8a4d70dabcfcbc968c2e53c1954b4ef74e8fb84608",
+      "eager": "\n\n        ms = MultiStep(gamma=gamma, n_steps_max=n).to(device)\n        ms_td = ms(td.clone())\n\n        with _check_td_steady(ms_td):\n            loss_ms = loss_fn(ms_td)\n",
+      "upstream_default": "\n\n        ms = MultiStep(gamma=gamma, n_steps_max=n).to(device)\n        ms_td = ms(td.clone())\n\n        with _check_td_steady(ms_td):\n            loss_ms = loss_fn(ms_td)\n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/116",
+      "prompt_sha256": "016af21c0ddec9bad997f02c64bbcd725722c0b7e59fe3e6fc5cd4dc5c7becf9",
+      "eager": ", _tree_unflatten\n\n        env = JumanjiEnv(envname, batch_size=batch_size)\n        env.set_seed(0)\n        tdreset = env.reset()\n        tdrollout = env.rollout(max_steps=50",
+      "upstream_default": ", _tree_unflatten\n\n        env = JumanjiEnv(envname, batch_size=batch_size)\n        env.set_seed(0)\n        tdreset = env.reset()\n        tdrollout = env.rollout(max_steps=50",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/144",
+      "prompt_sha256": "418d355cbda1a342de24810a32692ca0bea386dc4ce89e010f03d671b8b1533d",
+      "eager": "\n\n            # Validate that the scheduler config is saved as a json file\n            scheduler_path = os.path.join(tmpdirname, SCHEDULER_CONFIG_NAME)\n            assert os.path.exists(scheduler_path), f\"Could not find {scheduler",
+      "upstream_default": "\n\n            # Validate that the scheduler config is saved as a json file\n            scheduler_path = os.path.join(tmpdirname, SCHEDULER_CONFIG_NAME)\n            assert os.path.exists(scheduler_path), f\"Could not find {scheduler",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/158",
+      "prompt_sha256": "6f26534ea558144b0afada6d1e072a85691402ff7adc5b28f4d50b4a61147a7d",
+      "eager": "\n              candidate_statement.metric_information.item()).convert(\n                  candidate_state.algorithm.supporter.GetTrials()))\n\n    baseline_curves = np.array(baseline_curves)\n    candidate_curves = np.array(candidate_curves)\n\n    # TODO: Consider",
+      "upstream_default": "\n              candidate_statement.metric_information.item()).convert(\n                  candidate_state.algorithm.supporter.GetTrials()))\n\n    baseline_curves = np.array(baseline_curves)\n    candidate_curves = np.array(candidate_curves)\n\n    # TODO: Consider",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/97",
+      "prompt_sha256": "8ace9aed24c1e3a06f95c721b7fe9c5512713d4ceb3b573a62a74795bc45fdc6",
+      "eager": "\n\n        self._test_inference_batch_single_identical(\n            test_max_difference=test_max_difference, relax_max_difference=relax_max_difference\n        )\n\n    def test_inference_batch_consistent(self):\n        if torch_device == \"mps",
+      "upstream_default": "\n\n        self._test_inference_batch_single_identical(\n            test_max_difference=test_max_difference, relax_max_difference=relax_max_difference\n        )\n\n    def test_inference_batch_consistent(self):\n        if torch_device == \"mps",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/105",
+      "prompt_sha256": "e44f364fb405c4e36a9c83ba402f8e9b1e8fcc11b7bcafcf7a1fbc78a1711a55",
+      "eager": "\n            observed = trainer.validation_epoch_end(losses_and_metrics, fake_out)\n        m[\"_get_mean_losses_and_metrics\"].assert_called_once_with(losses_and_metrics)\n        m[\"early_stopping_update\"].assert_called_once_with(fake_out",
+      "upstream_default": "\n            observed = trainer.validation_epoch_end(losses_and_metrics, fake_out)\n        m[\"_get_mean_losses_and_metrics\"].assert_called_once_with(losses_and_metrics)\n        m[\"early_stopping_update\"].assert_called_once_with(fake_out",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/7",
+      "prompt_sha256": "b16223d409e8f07a4110d0b889363fd5f25fd98fd730106e2b944d8092a3c28b",
+      "eager": "  # pragma: no cover\n        \"\"\"\n        Compute the outputs and their calibrated version.\n\n        Parameters\n        ----------\n        params : Params\n            The random parameters of the probabilistic model.\n        inputs : Array\n            The inputs.\n       ",
+      "upstream_default": "  # pragma: no cover\n        \"\"\"\n        Compute the outputs and their calibrated version.\n\n        Parameters\n        ----------\n        params : Params\n            The random parameters of the probabilistic model.\n        inputs : Array\n            The inputs.\n       ",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/122",
+      "prompt_sha256": "3c9585ffa44031ac597ce128172e990fc79ffdfee0a7af44e029159df5db633b",
+      "eager": "\n    root.add_float_param('learning-rate', 1e-4, 1e-2)\n    root.add_categorical_param('optimizer', ['adagrad', 'adam', 'experimental'])\n    return ss\n\n  def test",
+      "upstream_default": "\n    root.add_float_param('learning-rate', 1e-4, 1e-2)\n    root.add_categorical_param('optimizer', ['adagrad', 'adam', 'experimental'])\n    return ss\n\n  def test",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/199",
+      "prompt_sha256": "f117209c44bf3a4536332fcf1a88160d24145e054c8e6b7c532b8700966abef2",
+      "eager": "  # reward is the default key\n                    tensordict[out_key] = torch.zeros(\n                        *tensordict.batch_size,\n                        device=tensordict.device,\n                    )\n                else:\n                    raise KeyError(\n                        f\"",
+      "upstream_default": "  # reward is the default key\n                    tensordict[out_key] = torch.zeros(\n                        *tensordict.batch_size,\n                        device=tensordict.device,\n                    )\n                else:\n                    raise KeyError(\n                        f\"",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/129",
+      "prompt_sha256": "4cfdd42e6e8b1a2409b704e454dc56579e5dee35bcffae47809b99a059a736ac",
+      "eager": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n",
+      "upstream_default": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/107",
+      "prompt_sha256": "10280e61010585e158e21f4b0022ed57f83ae7e297513b91961192d87b34d16b",
+      "eager": "\n            safety_checker_input = self.feature_extractor(self.numpy_to_pil(image), return_tensors=\"pt\").to(device)\n            image, has_nsfw_concept = self.safety_checker(\n                images=image, clip_input=safety_checker",
+      "upstream_default": "\n            safety_checker_input = self.feature_extractor(self.numpy_to_pil(image), return_tensors=\"pt\").to(device)\n            image, has_nsfw_concept = self.safety_checker(\n                images=image, clip_input=safety_checker",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/160",
+      "prompt_sha256": "aeffe3d963831465e049691bb3ef8bc76b9c565974bf97045f3c367aa959ae69",
+      "eager": "\n        trials[0], pyvizier.TrialConverter.from_proto(self.active_trials[0])\n    )\n    self.assertEqual(\n        trials[1], pyvizier.TrialConverter.from_proto(self.active_trials[1])\n    )\n   ",
+      "upstream_default": "\n        trials[0], pyvizier.TrialConverter.from_proto(self.active_trials[0])\n    )\n    self.assertEqual(\n        trials[1], pyvizier.TrialConverter.from_proto(self.active_trials[1])\n    )\n   ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/43",
+      "prompt_sha256": "42751611eddaa330dae5c9d5baa642d7087d0f2faa577d67d59878db28810612",
+      "eager": ".value\n      suggestion.parameters = pyvizier.ParameterDict(new_parameter_dict)\n\n    self._exptr.evaluate(suggestions)\n\n    for suggestion, old_parameters in zip(suggestions, old_parameters):\n      suggestion.parameters = old_parameters\n\n  def __",
+      "upstream_default": ".value\n      suggestion.parameters = pyvizier.ParameterDict(new_parameter_dict)\n\n    self._exptr.evaluate(suggestions)\n\n    for suggestion, old_parameters in zip(suggestions, old_parameters):\n      suggestion.parameters = old_parameters\n\n  def __",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/124",
+      "prompt_sha256": "2fa202fae64bc1c3147f7c2cb3a5a31f3486e32bc5ebcda22f147df42f6e6190",
+      "eager": "\n        assert local_path is not None\n        assert os.path.exists(local_path)\n        assert os.path.exists(os.path.join(local_path, \"scheduler.safetensors\"))\n        assert os.path.exists(os.path.join(local_path, \"un",
+      "upstream_default": "\n        assert local_path is not None\n        assert os.path.exists(local_path)\n        assert os.path.exists(os.path.join(local_path, \"scheduler.safetensors\"))\n        assert os.path.exists(os.path.join(local_path, \"un",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/140",
+      "prompt_sha256": "fc0abe6cd2fee00dac7b07b8be12710e220d64a2555ae29993dfa51ca5ec1dcd",
+      "eager": "  # pylint: disable=unused-variable\n            ) = self.likelihood_log_variance_model.apply(\n                lik_log_var_variables,\n                inputs,\n                train=train,\n                mutable=lik_log_var_mutable,\n                rngs=lik_log",
+      "upstream_default": "  # pylint: disable=unused-variable\n            ) = self.likelihood_log_variance_model.apply(\n                lik_log_var_variables,\n                inputs,\n                train=train,\n                mutable=lik_log_var_mutable,\n                rngs=lik_log",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/64",
+      "prompt_sha256": "c45c70e683e8201f1fe0ec35647d06466b0b333d7ace162ab0a0cc6c1f6f9769",
+      "eager": "  # type: ignore\n    converter = converters.TrialToArrayConverter.from_study_config(problem)\n    score_fn = score_fn\n    optimizer = vb.VectorizedOptimizer(\n        strategy_factory=fake_increment_strategy_factory,\n        max_evaluations=",
+      "upstream_default": "  # type: ignore\n    converter = converters.TrialToArrayConverter.from_study_config(problem)\n    score_fn = score_fn\n    optimizer = vb.VectorizedOptimizer(\n        strategy_factory=fake_increment_strategy_factory,\n        max_evaluations=",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/150",
+      "prompt_sha256": "6601b163bef82e73084f7666641083809aa81ac9a42c8ba783b71de5ed0bda37",
+      "eager": "  # , batcher=BatchedTensorDictFromLazyStack)\n        with _check_td_steady(td):\n            loss = loss_fn(td)\n        assert loss_fn.priority_key in td.keys()\n\n        sum([item for _, item",
+      "upstream_default": "  # , batcher=BatchedTensorDictFromLazyStack)\n        with _check_td_steady(td):\n            loss = loss_fn(td)\n        assert loss_fn.priority_key in td.keys()\n\n        sum([item for _, item",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/113",
+      "prompt_sha256": "f2636c819401d79099414f52309256967a10d73d09c317210c8c2421f3fdcfd3",
+      "eager": "\n            trainer.training_step_end(1, state, {\"loss\": 1}, batch, (), {})\n        msc.assert_called_once_with(state, \"tmp_dir\", keep=3)\n\n    def test_training_step_end_ok_with_training_metrics",
+      "upstream_default": "\n            trainer.training_step_end(1, state, {\"loss\": 1}, batch, (), {})\n        msc.assert_called_once_with(state, \"tmp_dir\", keep=3)\n\n    def test_training_step_end_ok_with_training_metrics",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/153",
+      "prompt_sha256": "7034479a15f0d934800b9dcdedc1812d85ee3425aec584cb5c88b84a6b9f762f",
+      "eager": "\n            self.upsamplers = nn.ModuleList([Upsample2D(out_channels, use_conv=True, out_channels=out_channels)])\n        else:\n            self.upsamplers = None\n\n    def forward(self, hidden_states):\n",
+      "upstream_default": "\n            self.upsamplers = nn.ModuleList([Upsample2D(out_channels, use_conv=True, out_channels=out_channels)])\n        else:\n            self.upsamplers = None\n\n    def forward(self, hidden_states):\n",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/140",
+      "prompt_sha256": "2cce6204788e3fa6819f56ac0c3298dc4f1ec3c5a7ec6e7e3e9000d77d9795f0",
+      "eager": "\n        assert (ts.encode(np_r) == r).all()\n        assert (ts.encode(ts.to_numpy(r)) == r).all()\n\n\n@pytest.mark.parametrize(\n    \"ns\",\n    [\n        [\n            5,\n        ],\n       ",
+      "upstream_default": "\n        assert (ts.encode(np_r) == r).all()\n        assert (ts.encode(ts.to_numpy(r)) == r).all()\n\n\n@pytest.mark.parametrize(\n    \"ns\",\n    [\n        [\n            5,\n        ],\n       ",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "awslabs_fortuna/139",
+      "prompt_sha256": "9d0a941c7b38902f878d4458e5d4b8b005408a94d6470c57296162b6fcf98e9a",
+      "eager": "\n                rng=self.rng.get(),\n                state=state,\n                fun=self.predictive._log_joint_prob,\n                n_epochs=calib_config.optimizer.n_epochs,\n                metrics=calib_config.monitor.metrics,\n                verbose=calib",
+      "upstream_default": "\n                rng=self.rng.get(),\n                state=state,\n                fun=self.predictive._log_joint_prob,\n                n_epochs=calib_config.optimizer.n_epochs,\n                metrics=calib_config.monitor.metrics,\n                verbose=calib",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "google_vizier/155",
+      "prompt_sha256": "8f0f484dd033c72893e48a6a1dd2106abf84f4679f632145d4cf4da15bff0d70",
+      "eager": "\n    _ = vz.StudyConfig.from_problem(sc.to_problem())  # smoke test.\n\n  def testCreationFromAndToProtoStudyWithObservationNoise(self):\n    study_config_proto = study_pb2.StudySpec(\n        metrics",
+      "upstream_default": "\n    _ = vz.StudyConfig.from_problem(sc.to_problem())  # smoke test.\n\n  def testCreationFromAndToProtoStudyWithObservationNoise(self):\n    study_config_proto = study_pb2.StudySpec(\n        metrics",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "pytorch_rl/85",
+      "prompt_sha256": "4ebec7374475997a4209e17719e733572923294250f05b1ed59bcd94d0ff14f2",
+      "eager": "  # , log_interval=1)\n        count_frames.register(trainer)\n\n        td = TensorDict(\n            {\n                \"collector\": {\n                    \"frame_count\": torch.zeros(batch, dtype=torch.int64),\n                },\n            },\n           ",
+      "upstream_default": "  # , log_interval=1)\n        count_frames.register(trainer)\n\n        td = TensorDict(\n            {\n                \"collector\": {\n                    \"frame_count\": torch.zeros(batch, dtype=torch.int64),\n                },\n            },\n           ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/59",
+      "prompt_sha256": "14075aba0288a848be1f00ffa83d3811f40510970321c9ea4b5699b8a87ea441",
+      "eager": "\n\n            output = scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n            new_output = new_scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n\n            assert",
+      "upstream_default": "\n\n            output = scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n            new_output = new_scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n\n            assert",
+      "same_text": true,
+      "eager_em": 0,
+      "upstream_em": 0
+    },
+    {
+      "tag": "repoapi",
+      "id": "huggingface_diffusers/81",
+      "prompt_sha256": "c67cc72868cae1c796e6f687e7d59fa8f862104500a398b0ff0d71fe7e3c3347",
+      "eager": "\n        super().test_outputs_equivalence()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_from_save_pretrained(self):\n        super().test_from_save_pretrained()\n\n   ",
+      "upstream_default": "\n        super().test_outputs_equivalence()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_from_save_pretrained(self):\n        super().test_from_save_pretrained()\n\n   ",
+      "same_text": true,
+      "eager_em": 1,
+      "upstream_em": 1
+    }
+  ]
+}

@@ -1,0 +1,1196 @@
+{
+  "benchmark": "RepoEval API",
+  "full_size": 1600,
+  "frozen_48_token_main_table_sha256": "1292d5dc23309dc1b0ee2a24600d68fb3d343aa11ee75d6c1780703686113519",
+  "streaming": {
+    "input_limit": 8000,
+    "output_limit_per_request": 96,
+    "fixed_output_baseline_limit": 48,
+    "decodes": 1,
+    "models": {
+      "deepseek-coder-1.3b-base": {
+        "stages": {
+          "confirmation": {
+            "n": 256,
+            "correct": 121,
+            "previous": 113,
+            "net": 8,
+            "gain_pp": 3.125,
+            "repo_ci95": [
+              0.390625,
+              7.421875
+            ],
+            "baseline_mean_emitted": 48,
+            "mean_emitted": 36.23828125,
+            "extended": 40,
+            "closed": 194,
+            "baseline_metrics": {
+              "EM": 44.140625,
+              "ES": 69.69394650562411,
+              "identifier_EM": 48.046875,
+              "identifier_F1": 72.28578426081795
+            },
+            "metrics": {
+              "EM": 47.265625,
+              "ES": 71.78937351872285,
+              "identifier_EM": 52.734375,
+              "identifier_F1": 73.6502174591911
+            }
+          },
+          "full": {
+            "n": 1600,
+            "correct": 769,
+            "previous": 706,
+            "net": 63,
+            "gain_pp": 3.9375,
+            "repo_ci95": [
+              1.8125,
+              6.3125
+            ],
+            "baseline_mean_emitted": 48,
+            "mean_emitted": 36.915,
+            "extended": 277,
+            "closed": 1221,
+            "baseline_metrics": {
+              "EM": 44.125,
+              "ES": 71.31290109309226,
+              "identifier_EM": 48.4375,
+              "identifier_F1": 73.8035981551037
+            },
+            "metrics": {
+              "EM": 48.0625,
+              "ES": 73.77997254107656,
+              "identifier_EM": 52.25,
+              "identifier_F1": 75.27772533503509
+            }
+          }
+        },
+        "independent_cpu": {
+          "confirmation": {
+            "n": 256,
+            "control": 113,
+            "method": 121,
+            "repo_ci95": [
+              0.390625,
+              7.421875
+            ],
+            "control_metrics": {
+              "EM": 44.140625,
+              "ES": 69.69394650562411,
+              "identifier_EM": 48.046875,
+              "identifier_F1": 72.28578426081795
+            },
+            "method_metrics": {
+              "EM": 47.265625,
+              "ES": 71.78937351872285,
+              "identifier_EM": 52.734375,
+              "identifier_F1": 73.6502174591911
+            },
+            "strict_repoeval_scoring": {
+              "control": 113,
+              "method": 121
+            }
+          },
+          "full": {
+            "n": 1600,
+            "control": 706,
+            "method": 769,
+            "repo_ci95": [
+              1.8125,
+              6.3125
+            ],
+            "control_metrics": {
+              "EM": 44.125,
+              "ES": 71.31290109309226,
+              "identifier_EM": 48.4375,
+              "identifier_F1": 73.8035981551037
+            },
+            "method_metrics": {
+              "EM": 48.0625,
+              "ES": 73.77997254107656,
+              "identifier_EM": 52.25,
+              "identifier_F1": 75.27772533503509
+            },
+            "strict_repoeval_scoring": {
+              "control": 700,
+              "method": 763
+            }
+          }
+        },
+        "prediction_sha256": "cefbe7045b6bd6d8f8e63f07031ac7327d83efe3170c6c2c0b4774c1edf4754a"
+      },
+      "starcoder2-3b": {
+        "stages": {
+          "confirmation": {
+            "n": 256,
+            "correct": 128,
+            "previous": 124,
+            "net": 4,
+            "gain_pp": 1.5625,
+            "repo_ci95": [
+              0.0,
+              4.6875
+            ],
+            "baseline_mean_emitted": 48,
+            "mean_emitted": 31.671875,
+            "extended": 28,
+            "closed": 202,
+            "baseline_metrics": {
+              "EM": 48.4375,
+              "ES": 72.80178453885789,
+              "identifier_EM": 52.734375,
+              "identifier_F1": 76.0008760199015
+            },
+            "metrics": {
+              "EM": 50.0,
+              "ES": 74.33863121644033,
+              "identifier_EM": 54.6875,
+              "identifier_F1": 77.03982738198299
+            }
+          },
+          "full": {
+            "n": 1600,
+            "correct": 785,
+            "previous": 749,
+            "net": 36,
+            "gain_pp": 2.25,
+            "repo_ci95": [
+              1.5625,
+              3.0625
+            ],
+            "baseline_mean_emitted": 48,
+            "mean_emitted": 32.546875,
+            "extended": 201,
+            "closed": 1280,
+            "baseline_metrics": {
+              "EM": 46.8125,
+              "ES": 73.47910521121909,
+              "identifier_EM": 50.74999999999999,
+              "identifier_F1": 75.70597360605184
+            },
+            "metrics": {
+              "EM": 49.0625,
+              "ES": 75.53638489672728,
+              "identifier_EM": 53.37499999999999,
+              "identifier_F1": 77.07174088784838
+            }
+          }
+        },
+        "independent_cpu": {
+          "confirmation": {
+            "n": 256,
+            "control": 124,
+            "method": 128,
+            "repo_ci95": [
+              0.0,
+              4.6875
+            ],
+            "control_metrics": {
+              "EM": 48.4375,
+              "ES": 72.80178453885789,
+              "identifier_EM": 52.734375,
+              "identifier_F1": 76.0008760199015
+            },
+            "method_metrics": {
+              "EM": 50.0,
+              "ES": 74.33863121644033,
+              "identifier_EM": 54.6875,
+              "identifier_F1": 77.03982738198299
+            },
+            "strict_repoeval_scoring": {
+              "control": 123,
+              "method": 127
+            }
+          },
+          "full": {
+            "n": 1600,
+            "control": 749,
+            "method": 785,
+            "repo_ci95": [
+              1.5625,
+              3.0625
+            ],
+            "control_metrics": {
+              "EM": 46.8125,
+              "ES": 73.47910521121909,
+              "identifier_EM": 50.74999999999999,
+              "identifier_F1": 75.70597360605184
+            },
+            "method_metrics": {
+              "EM": 49.0625,
+              "ES": 75.53638489672728,
+              "identifier_EM": 53.37499999999999,
+              "identifier_F1": 77.07174088784838
+            },
+            "strict_repoeval_scoring": {
+              "control": 743,
+              "method": 781
+            }
+          }
+        },
+        "prediction_sha256": "e2244c67e4a37ca1823ae130c7daf2654fd721905681f97453515f801e046432"
+      }
+    }
+  },
+  "conditional_redecode": {
+    "input_limit": 8000,
+    "output_limit_per_request": 96,
+    "fixed_output_baseline_limit": 48,
+    "models": {
+      "Qwen2.5-Coder-3B": {
+        "stages": {
+          "development": {
+            "n": 512,
+            "selected": 44,
+            "prefix_mismatch": 0,
+            "previous": 257,
+            "correct": 278,
+            "net": 21,
+            "gain_pp": 4.1015625,
+            "wins": 21,
+            "losses": 0,
+            "extra_decoded_tokens": 2067,
+            "simulated_mean_increment_tokens": 4.037109375,
+            "by_repo": {
+              "awslabs_fortuna": [
+                128,
+                57,
+                73
+              ],
+              "pytorch_rl": [
+                128,
+                64,
+                66
+              ],
+              "huggingface_diffusers": [
+                128,
+                90,
+                92
+              ],
+              "google_vizier": [
+                128,
+                46,
+                47
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 278,
+              "baseline_mean_decoded_tokens": 46.544921875,
+              "replay_mean_decoded_tokens": 25.740234375
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "selected": 18,
+            "prefix_mismatch": 0,
+            "previous": 127,
+            "correct": 129,
+            "net": 2,
+            "gain_pp": 0.78125,
+            "wins": 2,
+            "losses": 0,
+            "extra_decoded_tokens": 828,
+            "simulated_mean_increment_tokens": 3.234375,
+            "by_repo": {
+              "alibaba_FederatedScope": [
+                64,
+                26,
+                27
+              ],
+              "opendilab_ACE": [
+                64,
+                33,
+                33
+              ],
+              "huggingface_evaluate": [
+                64,
+                43,
+                44
+              ],
+              "nerfstudio-project_nerfstudio": [
+                64,
+                25,
+                25
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 129,
+              "baseline_mean_decoded_tokens": 44.93359375,
+              "replay_mean_decoded_tokens": 25.0546875
+            }
+          }
+        },
+        "independent_cpu": {
+          "development": {
+            "n": 512,
+            "control": 257,
+            "method": 278,
+            "repo_ci95": [
+              0.9765625,
+              9.765625
+            ],
+            "control_metrics": {
+              "EM": 50.1953125,
+              "ES": 75.95807895857074,
+              "identifier_EM": 54.6875,
+              "identifier_F1": 77.77187070732508
+            },
+            "method_metrics": {
+              "EM": 54.296875,
+              "ES": 77.42278134974976,
+              "identifier_EM": 58.7890625,
+              "identifier_F1": 78.7815346559895
+            },
+            "strict_repoeval_scoring": {
+              "control": 253,
+              "method": 274
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "control": 127,
+            "method": 129,
+            "repo_ci95": [
+              0.0,
+              1.5625
+            ],
+            "control_metrics": {
+              "EM": 49.609375,
+              "ES": 73.45169708683383,
+              "identifier_EM": 55.078125,
+              "identifier_F1": 76.23639981509321
+            },
+            "method_metrics": {
+              "EM": 50.390625,
+              "ES": 73.98120184438523,
+              "identifier_EM": 55.859375,
+              "identifier_F1": 76.51089679237421
+            },
+            "strict_repoeval_scoring": {
+              "control": 127,
+              "method": 129
+            }
+          }
+        },
+        "prediction_sha256": "d52bda160ab31f91eb62573cc8ec00fad290a1aca934813a5de93d797132e232"
+      },
+      "Qwen2.5-Coder-7B": {
+        "stages": {
+          "development": {
+            "n": 512,
+            "selected": 41,
+            "prefix_mismatch": 1,
+            "previous": 273,
+            "correct": 293,
+            "net": 20,
+            "gain_pp": 3.90625,
+            "wins": 20,
+            "losses": 0,
+            "extra_decoded_tokens": 1579,
+            "simulated_mean_increment_tokens": 3.083984375,
+            "by_repo": {
+              "awslabs_fortuna": [
+                128,
+                64,
+                79
+              ],
+              "pytorch_rl": [
+                128,
+                64,
+                66
+              ],
+              "huggingface_diffusers": [
+                128,
+                93,
+                95
+              ],
+              "google_vizier": [
+                128,
+                52,
+                53
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 293,
+              "baseline_mean_decoded_tokens": 39.228515625,
+              "replay_mean_decoded_tokens": 25.115234375
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "selected": 13,
+            "prefix_mismatch": 0,
+            "previous": 137,
+            "correct": 141,
+            "net": 4,
+            "gain_pp": 1.5625,
+            "wins": 4,
+            "losses": 0,
+            "extra_decoded_tokens": 461,
+            "simulated_mean_increment_tokens": 1.80078125,
+            "by_repo": {
+              "alibaba_FederatedScope": [
+                64,
+                33,
+                34
+              ],
+              "opendilab_ACE": [
+                64,
+                38,
+                38
+              ],
+              "huggingface_evaluate": [
+                64,
+                44,
+                45
+              ],
+              "nerfstudio-project_nerfstudio": [
+                64,
+                22,
+                24
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 141,
+              "baseline_mean_decoded_tokens": 37.77734375,
+              "replay_mean_decoded_tokens": 23.671875
+            }
+          },
+          "full": {
+            "n": 1600,
+            "selected": 113,
+            "prefix_mismatch": 4,
+            "previous": 834,
+            "correct": 875,
+            "net": 41,
+            "gain_pp": 2.5625,
+            "wins": 41,
+            "losses": 0,
+            "extra_decoded_tokens": 4324,
+            "simulated_mean_increment_tokens": 2.7025,
+            "by_repo": {
+              "huggingface_diffusers": [
+                200,
+                151,
+                156
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                77,
+                82
+              ],
+              "awslabs_fortuna": [
+                200,
+                94,
+                117
+              ],
+              "huggingface_evaluate": [
+                200,
+                127,
+                129
+              ],
+              "google_vizier": [
+                200,
+                75,
+                76
+              ],
+              "alibaba_FederatedScope": [
+                200,
+                92,
+                94
+              ],
+              "pytorch_rl": [
+                200,
+                101,
+                104
+              ],
+              "opendilab_ACE": [
+                200,
+                117,
+                117
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 875,
+              "baseline_mean_decoded_tokens": 38.5025,
+              "replay_mean_decoded_tokens": 24.518125
+            }
+          }
+        },
+        "independent_cpu": {
+          "development": {
+            "n": 512,
+            "control": 273,
+            "method": 293,
+            "repo_ci95": [
+              0.9765625,
+              9.1796875
+            ],
+            "control_metrics": {
+              "EM": 53.3203125,
+              "ES": 77.5404057067521,
+              "identifier_EM": 57.03125,
+              "identifier_F1": 79.65632401052612
+            },
+            "method_metrics": {
+              "EM": 57.2265625,
+              "ES": 79.06508094097433,
+              "identifier_EM": 61.1328125,
+              "identifier_F1": 80.61537676905563
+            },
+            "strict_repoeval_scoring": {
+              "control": 270,
+              "method": 290
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "control": 137,
+            "method": 141,
+            "repo_ci95": [
+              0.390625,
+              2.734375
+            ],
+            "control_metrics": {
+              "EM": 53.515625,
+              "ES": 75.77550606053745,
+              "identifier_EM": 57.8125,
+              "identifier_F1": 78.34341623830426
+            },
+            "method_metrics": {
+              "EM": 55.078125,
+              "ES": 76.39420977279389,
+              "identifier_EM": 59.375,
+              "identifier_F1": 78.69051717771605
+            },
+            "strict_repoeval_scoring": {
+              "control": 137,
+              "method": 141
+            }
+          },
+          "full": {
+            "n": 1600,
+            "control": 834,
+            "method": 875,
+            "repo_ci95": [
+              0.8125,
+              5.3125
+            ],
+            "control_metrics": {
+              "EM": 52.125,
+              "ES": 77.3279226841178,
+              "identifier_EM": 56.25,
+              "identifier_F1": 79.52232356367314
+            },
+            "method_metrics": {
+              "EM": 54.6875,
+              "ES": 78.36375267772601,
+              "identifier_EM": 58.75,
+              "identifier_F1": 80.14001411500334
+            },
+            "strict_repoeval_scoring": {
+              "control": 830,
+              "method": 871
+            }
+          }
+        },
+        "prediction_sha256": "e761922da557506e47a458d48a9ee51b39b3891b9d902a0f0d482d25fb81548e"
+      },
+      "deepseek-coder-1.3b-base": {
+        "stages": {
+          "development": {
+            "n": 512,
+            "selected": 94,
+            "prefix_mismatch": 10,
+            "previous": 226,
+            "correct": 251,
+            "net": 25,
+            "gain_pp": 4.8828125,
+            "wins": 25,
+            "losses": 0,
+            "extra_decoded_tokens": 4512,
+            "simulated_mean_increment_tokens": 8.8125,
+            "by_repo": {
+              "awslabs_fortuna": [
+                128,
+                48,
+                62
+              ],
+              "pytorch_rl": [
+                128,
+                55,
+                58
+              ],
+              "huggingface_diffusers": [
+                128,
+                78,
+                82
+              ],
+              "google_vizier": [
+                128,
+                45,
+                49
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 251,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 36.048828125
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "selected": 38,
+            "prefix_mismatch": 4,
+            "previous": 113,
+            "correct": 121,
+            "net": 8,
+            "gain_pp": 3.125,
+            "wins": 8,
+            "losses": 0,
+            "extra_decoded_tokens": 1824,
+            "simulated_mean_increment_tokens": 7.125,
+            "by_repo": {
+              "alibaba_FederatedScope": [
+                64,
+                21,
+                27
+              ],
+              "opendilab_ACE": [
+                64,
+                31,
+                31
+              ],
+              "huggingface_evaluate": [
+                64,
+                38,
+                39
+              ],
+              "nerfstudio-project_nerfstudio": [
+                64,
+                23,
+                24
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 121,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 34.54296875
+            }
+          },
+          "full": {
+            "n": 1600,
+            "selected": 278,
+            "prefix_mismatch": 29,
+            "previous": 706,
+            "correct": 771,
+            "net": 65,
+            "gain_pp": 4.0625,
+            "wins": 65,
+            "losses": 0,
+            "extra_decoded_tokens": 13344,
+            "simulated_mean_increment_tokens": 8.34,
+            "by_repo": {
+              "huggingface_diffusers": [
+                200,
+                125,
+                134
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                63,
+                67
+              ],
+              "awslabs_fortuna": [
+                200,
+                76,
+                97
+              ],
+              "huggingface_evaluate": [
+                200,
+                111,
+                121
+              ],
+              "google_vizier": [
+                200,
+                73,
+                77
+              ],
+              "alibaba_FederatedScope": [
+                200,
+                65,
+                77
+              ],
+              "pytorch_rl": [
+                200,
+                89,
+                93
+              ],
+              "opendilab_ACE": [
+                200,
+                104,
+                105
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 771,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 35.550625
+            }
+          }
+        },
+        "independent_cpu": {
+          "development": {
+            "n": 512,
+            "control": 226,
+            "method": 251,
+            "repo_ci95": [
+              2.5390625,
+              8.984375
+            ],
+            "control_metrics": {
+              "EM": 44.140625,
+              "ES": 71.41981687767323,
+              "identifier_EM": 49.8046875,
+              "identifier_F1": 73.99911610723682
+            },
+            "method_metrics": {
+              "EM": 49.0234375,
+              "ES": 74.37405866991227,
+              "identifier_EM": 54.1015625,
+              "identifier_F1": 75.65818417833404
+            },
+            "strict_repoeval_scoring": {
+              "control": 224,
+              "method": 249
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "control": 113,
+            "method": 121,
+            "repo_ci95": [
+              0.390625,
+              7.421875
+            ],
+            "control_metrics": {
+              "EM": 44.140625,
+              "ES": 69.69394650562411,
+              "identifier_EM": 48.046875,
+              "identifier_F1": 72.28578426081795
+            },
+            "method_metrics": {
+              "EM": 47.265625,
+              "ES": 71.58130957233055,
+              "identifier_EM": 52.34375,
+              "identifier_F1": 73.29007912513273
+            },
+            "strict_repoeval_scoring": {
+              "control": 113,
+              "method": 121
+            }
+          },
+          "full": {
+            "n": 1600,
+            "control": 706,
+            "method": 771,
+            "repo_ci95": [
+              2.25,
+              6.25
+            ],
+            "control_metrics": {
+              "EM": 44.125,
+              "ES": 71.31290109309226,
+              "identifier_EM": 48.4375,
+              "identifier_F1": 73.8035981551037
+            },
+            "method_metrics": {
+              "EM": 48.1875,
+              "ES": 73.63671377930878,
+              "identifier_EM": 52.1875,
+              "identifier_F1": 75.07171881903538
+            },
+            "strict_repoeval_scoring": {
+              "control": 700,
+              "method": 765
+            }
+          }
+        },
+        "prediction_sha256": "366b49654b0f95987a052ae97ba3703019a65aa85e7cd69d535f28a81327121c"
+      },
+      "starcoder2-3b": {
+        "stages": {
+          "development": {
+            "n": 512,
+            "selected": 71,
+            "prefix_mismatch": 2,
+            "previous": 236,
+            "correct": 250,
+            "net": 14,
+            "gain_pp": 2.734375,
+            "wins": 14,
+            "losses": 0,
+            "extra_decoded_tokens": 3408,
+            "simulated_mean_increment_tokens": 6.65625,
+            "by_repo": {
+              "awslabs_fortuna": [
+                128,
+                53,
+                58
+              ],
+              "pytorch_rl": [
+                128,
+                56,
+                57
+              ],
+              "huggingface_diffusers": [
+                128,
+                83,
+                87
+              ],
+              "google_vizier": [
+                128,
+                44,
+                48
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 250,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 32.07421875
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "selected": 28,
+            "prefix_mismatch": 1,
+            "previous": 124,
+            "correct": 129,
+            "net": 5,
+            "gain_pp": 1.953125,
+            "wins": 5,
+            "losses": 0,
+            "extra_decoded_tokens": 1344,
+            "simulated_mean_increment_tokens": 5.25,
+            "by_repo": {
+              "alibaba_FederatedScope": [
+                64,
+                24,
+                28
+              ],
+              "opendilab_ACE": [
+                64,
+                36,
+                36
+              ],
+              "huggingface_evaluate": [
+                64,
+                44,
+                44
+              ],
+              "nerfstudio-project_nerfstudio": [
+                64,
+                20,
+                21
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 129,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 30.3984375
+            }
+          },
+          "full": {
+            "n": 1600,
+            "selected": 204,
+            "prefix_mismatch": 5,
+            "previous": 749,
+            "correct": 784,
+            "net": 35,
+            "gain_pp": 2.1875,
+            "wins": 35,
+            "losses": 0,
+            "extra_decoded_tokens": 9792,
+            "simulated_mean_increment_tokens": 6.12,
+            "by_repo": {
+              "huggingface_diffusers": [
+                200,
+                134,
+                140
+              ],
+              "nerfstudio-project_nerfstudio": [
+                200,
+                65,
+                69
+              ],
+              "awslabs_fortuna": [
+                200,
+                81,
+                90
+              ],
+              "huggingface_evaluate": [
+                200,
+                118,
+                120
+              ],
+              "google_vizier": [
+                200,
+                68,
+                72
+              ],
+              "alibaba_FederatedScope": [
+                200,
+                80,
+                87
+              ],
+              "pytorch_rl": [
+                200,
+                95,
+                97
+              ],
+              "opendilab_ACE": [
+                200,
+                108,
+                109
+              ]
+            },
+            "offline_statement_stopping": {
+              "correct": 784,
+              "baseline_mean_decoded_tokens": 48.0,
+              "replay_mean_decoded_tokens": 31.596875
+            }
+          }
+        },
+        "independent_cpu": {
+          "development": {
+            "n": 512,
+            "control": 236,
+            "method": 250,
+            "repo_ci95": [
+              1.3671875,
+              3.7109375
+            ],
+            "control_metrics": {
+              "EM": 46.09375,
+              "ES": 73.68127016582152,
+              "identifier_EM": 50.9765625,
+              "identifier_F1": 76.23572238584762
+            },
+            "method_metrics": {
+              "EM": 48.828125,
+              "ES": 76.32546799745825,
+              "identifier_EM": 53.515625,
+              "identifier_F1": 77.74586566454322
+            },
+            "strict_repoeval_scoring": {
+              "control": 233,
+              "method": 247
+            }
+          },
+          "confirmation": {
+            "n": 256,
+            "control": 124,
+            "method": 129,
+            "repo_ci95": [
+              0.0,
+              4.6875
+            ],
+            "control_metrics": {
+              "EM": 48.4375,
+              "ES": 72.80178453885789,
+              "identifier_EM": 52.734375,
+              "identifier_F1": 76.0008760199015
+            },
+            "method_metrics": {
+              "EM": 50.390625,
+              "ES": 74.45036138824113,
+              "identifier_EM": 55.078125,
+              "identifier_F1": 77.05710339385918
+            },
+            "strict_repoeval_scoring": {
+              "control": 123,
+              "method": 128
+            }
+          },
+          "full": {
+            "n": 1600,
+            "control": 749,
+            "method": 784,
+            "repo_ci95": [
+              1.3125,
+              3.125
+            ],
+            "control_metrics": {
+              "EM": 46.8125,
+              "ES": 73.47910521121909,
+              "identifier_EM": 50.74999999999999,
+              "identifier_F1": 75.70597360605184
+            },
+            "method_metrics": {
+              "EM": 49.0,
+              "ES": 75.29693518297371,
+              "identifier_EM": 52.87500000000001,
+              "identifier_F1": 76.78421437265234
+            },
+            "strict_repoeval_scoring": {
+              "control": 743,
+              "method": 778
+            }
+          }
+        },
+        "prediction_sha256": "1a60507412a97ad15ec3e7c0ef7b171a55864c945614e4654227fcb1be964d11"
+      }
+    }
+  },
+  "aligned_call_evidence_48_token": {
+    "Qwen2.5-Coder-3B": {
+      "n": 512,
+      "correct": 257,
+      "v1_correct": 257,
+      "net": 0,
+      "gain_pp": 0.0,
+      "wins": 5,
+      "losses": 5,
+      "mean_input_tokens": 6347.796875,
+      "metrics": {
+        "EM": 50.1953125,
+        "ES": 75.76059347428836,
+        "identifier_EM": 53.90625,
+        "identifier_F1": 77.4271366392654
+      },
+      "repo_ci95": [
+        -0.5859375,
+        0.5859375
+      ],
+      "additional_controls_correct": {
+        "air_same_extractor": 173
+      },
+      "net_vs_strongest": 0
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 512,
+      "correct": 273,
+      "v1_correct": 273,
+      "net": 0,
+      "gain_pp": 0.0,
+      "wins": 4,
+      "losses": 4,
+      "mean_input_tokens": 6347.796875,
+      "metrics": {
+        "EM": 53.3203125,
+        "ES": 77.305166039822,
+        "identifier_EM": 56.640625,
+        "identifier_F1": 79.50482286749119
+      },
+      "repo_ci95": [
+        -0.78125,
+        0.9765625
+      ],
+      "additional_controls_correct": {
+        "air_same_extractor": 264,
+        "compact_same_extractor": 271
+      },
+      "net_vs_strongest": 0
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 512,
+      "correct": 228,
+      "v1_correct": 210,
+      "net": 18,
+      "gain_pp": 3.515625,
+      "wins": 30,
+      "losses": 12,
+      "mean_input_tokens": 6418.130859375,
+      "metrics": {
+        "EM": 44.53125,
+        "ES": 72.2862521655557,
+        "identifier_EM": 50.5859375,
+        "identifier_F1": 75.01059557969612
+      },
+      "repo_ci95": [
+        -0.78125,
+        9.375
+      ],
+      "additional_controls_correct": {
+        "air_same_extractor": 226
+      },
+      "net_vs_strongest": 2
+    },
+    "starcoder2-3b": {
+      "n": 512,
+      "correct": 239,
+      "v1_correct": 231,
+      "net": 8,
+      "gain_pp": 1.5625,
+      "wins": 23,
+      "losses": 15,
+      "mean_input_tokens": 6402.857421875,
+      "metrics": {
+        "EM": 46.6796875,
+        "ES": 73.47690133348884,
+        "identifier_EM": 51.171875,
+        "identifier_F1": 76.02679617068739
+      },
+      "repo_ci95": [
+        -0.390625,
+        4.1015625
+      ],
+      "additional_controls_correct": {
+        "air_same_extractor": 236
+      },
+      "net_vs_strongest": 3
+    }
+  },
+  "opencoder_4000_input_48_output": {
+    "development": {
+      "n": 256,
+      "net": 2,
+      "gain_pp": 0.78125,
+      "scores": {
+        "control": {
+          "correct": 96,
+          "metrics": {
+            "EM": 37.5,
+            "ES": 67.30631387411111,
+            "identifier_EM": 44.53125,
+            "identifier_F1": 69.67591983754672
+          }
+        },
+        "aligned_calls": {
+          "correct": 98,
+          "metrics": {
+            "EM": 38.28125,
+            "ES": 66.96670813613763,
+            "identifier_EM": 44.921875,
+            "identifier_F1": 70.0099186352585
+          }
+        }
+      },
+      "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41"
+    },
+    "cpu": {
+      "verified": {
+        "control": {
+          "correct": 96,
+          "metrics": {
+            "EM": 37.5,
+            "ES": 67.30631387411111,
+            "identifier_EM": 44.53125,
+            "identifier_F1": 69.67591983754672
+          }
+        },
+        "aligned_calls": {
+          "correct": 98,
+          "metrics": {
+            "EM": 38.28125,
+            "ES": 66.96670813613763,
+            "identifier_EM": 44.921875,
+            "identifier_F1": 70.0099186352585
+          }
+        }
+      },
+      "n": 256
+    },
+    "weight_revision": "32c4ba568028ffbacc81440697418304bac7f8e2"
+  }
+}

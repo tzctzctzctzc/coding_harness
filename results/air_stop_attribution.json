@@ -1,0 +1,118 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "closed_before_48": {
+      "n": 1205,
+      "control": 738,
+      "online": 736,
+      "wins": 2,
+      "losses": 4,
+      "original_tokens": 55222,
+      "emitted": 21501
+    },
+    "continued": {
+      "n": 133,
+      "control": 0,
+      "online": 35,
+      "wins": 35,
+      "losses": 0,
+      "original_tokens": 6384,
+      "emitted": 9181
+    },
+    "other": {
+      "n": 262,
+      "control": 51,
+      "online": 49,
+      "wins": 0,
+      "losses": 2,
+      "original_tokens": 12041,
+      "emitted": 11995
+    }
+  },
+  "starcoder2-3b": {
+    "closed_before_48": {
+      "n": 1148,
+      "control": 703,
+      "online": 705,
+      "wins": 3,
+      "losses": 1,
+      "original_tokens": 55104,
+      "emitted": 24818
+    },
+    "continued": {
+      "n": 201,
+      "control": 0,
+      "online": 35,
+      "wins": 35,
+      "losses": 0,
+      "original_tokens": 9648,
+      "emitted": 15209
+    },
+    "other": {
+      "n": 251,
+      "control": 46,
+      "online": 45,
+      "wins": 1,
+      "losses": 2,
+      "original_tokens": 12048,
+      "emitted": 12048
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "closed_before_48": {
+      "n": 1055,
+      "control": 659,
+      "online": 658,
+      "wins": 3,
+      "losses": 4,
+      "original_tokens": 50640,
+      "emitted": 24734
+    },
+    "continued": {
+      "n": 277,
+      "control": 3,
+      "online": 69,
+      "wins": 67,
+      "losses": 1,
+      "original_tokens": 13296,
+      "emitted": 21466
+    },
+    "other": {
+      "n": 268,
+      "control": 44,
+      "online": 42,
+      "wins": 0,
+      "losses": 2,
+      "original_tokens": 12864,
+      "emitted": 12864
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "closed_before_48": {
+      "n": 949,
+      "control": 615,
+      "online": 612,
+      "wins": 0,
+      "losses": 3,
+      "original_tokens": 41013,
+      "emitted": 16969
+    },
+    "continued": {
+      "n": 115,
+      "control": 0,
+      "online": 41,
+      "wins": 41,
+      "losses": 0,
+      "original_tokens": 5484,
+      "emitted": 8098
+    },
+    "other": {
+      "n": 536,
+      "control": 219,
+      "online": 219,
+      "wins": 2,
+      "losses": 2,
+      "original_tokens": 15107,
+      "emitted": 14905
+    }
+  }
+}

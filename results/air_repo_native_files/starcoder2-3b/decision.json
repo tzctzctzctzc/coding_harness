@@ -1,0 +1,7 @@
+{
+  "model": "starcoder2-3b",
+  "layout": "native_files",
+  "development_min_net": 6,
+  "confirmation_min_net": 3,
+  "status": "development"
+}

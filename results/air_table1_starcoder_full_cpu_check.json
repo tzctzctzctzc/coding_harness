@@ -1,0 +1,15 @@
+{
+  "model": "starcoder2-3b",
+  "phase": "full",
+  "predictions_sha256": "d26c415b704e7014efb3ef10b2070bccdd4dada3419dbf11f78734c33c6dbb0d",
+  "verified": {
+    "cceval": {
+      "n": 2665,
+      "validated_metric_rows": 5330
+    },
+    "repoapi": {
+      "n": 1600,
+      "validated_metric_rows": 6400
+    }
+  }
+}

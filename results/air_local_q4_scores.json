@@ -1,0 +1,29 @@
+{
+  "benchmark": "CrossCodeEval Python development",
+  "requested": 126,
+  "complete": 97,
+  "correct": {
+    "native_air": 38,
+    "native_joint": 45,
+    "source_native": 48
+  },
+  "primary": "source_native",
+  "paired_vs": {
+    "native_air": {
+      "wins": 13,
+      "losses": 3
+    },
+    "native_joint": {
+      "wins": 6,
+      "losses": 3
+    }
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "gpu_total_mib": 8188,
+  "sampled_device_peak_mib": 6568,
+  "measured_session_seconds": 1000.8,
+  "model_sha256": "06464f568e707c24e1decee3827a0fae01071734f054892a1f3ec071099f1794",
+  "quantization": "Q4_K_M",
+  "engine": "llama.cpp b5046",
+  "max_output_tokens": 48
+}

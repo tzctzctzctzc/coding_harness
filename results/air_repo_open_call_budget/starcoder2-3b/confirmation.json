@@ -1,0 +1,40 @@
+{
+  "n": 256,
+  "selected": 28,
+  "prefix_mismatch": 1,
+  "previous": 124,
+  "correct": 129,
+  "net": 5,
+  "gain_pp": 1.953125,
+  "wins": 5,
+  "losses": 0,
+  "extra_decoded_tokens": 1344,
+  "simulated_mean_increment_tokens": 5.25,
+  "by_repo": {
+    "alibaba_FederatedScope": [
+      64,
+      24,
+      28
+    ],
+    "opendilab_ACE": [
+      64,
+      36,
+      36
+    ],
+    "huggingface_evaluate": [
+      64,
+      44,
+      44
+    ],
+    "nerfstudio-project_nerfstudio": [
+      64,
+      20,
+      21
+    ]
+  },
+  "offline_statement_stopping": {
+    "correct": 129,
+    "baseline_mean_decoded_tokens": 48.0,
+    "replay_mean_decoded_tokens": 30.3984375
+  }
+}

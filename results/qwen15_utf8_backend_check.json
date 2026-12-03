@@ -1,0 +1,91 @@
+{
+  "decoder_strings": 4,
+  "greedy_matches": 12,
+  "n": 12,
+  "comparisons": [
+    {
+      "id": "project_cc_python/1245",
+      "mode": "left_newline",
+      "prediction": "candles_snapshot(",
+      "reference": "candles_snapshot(",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/1245",
+      "mode": "left_newline_uses",
+      "prediction": "candles_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)",
+      "reference": "candles_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/1245",
+      "mode": "fim",
+      "prediction": "candles_snapshot(coin=\"DYDX\", interval=\"1m\", startTime=1681923833000, endTime=1684811870000)",
+      "reference": "candles_snapshot(coin=\"DYDX\", interval=\"1m\", startTime=1681923833000, endTime=1684811870000)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/2021",
+      "mode": "left_newline",
+      "prediction": "set_state(\"step\", stepper.step)",
+      "reference": "set_state(\"step\", stepper.step)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/2021",
+      "mode": "left_newline_uses",
+      "prediction": "set_state(\"step\", stepper.step)",
+      "reference": "set_state(\"step\", stepper.step)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/2021",
+      "mode": "fim",
+      "prediction": "set_state(\"step\", stepper.step)",
+      "reference": "set_state(\"step\", stepper.step)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/9704",
+      "mode": "left_newline",
+      "prediction": "LatLonTransform().transform(np.array(building_latlon))",
+      "reference": "LatLonTransform().transform(np.array(building_latlon))",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/9704",
+      "mode": "left_newline_uses",
+      "prediction": "LatLonTransform().transform_latlon(building_latlon)",
+      "reference": "LatLonTransform().transform_latlon(building_latlon)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/9704",
+      "mode": "fim",
+      "prediction": "LatLonTransform(building_latlon=building_latlon)",
+      "reference": "LatLonTransform(building_latlon=building_latlon)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/6783",
+      "mode": "left_newline",
+      "prediction": "generate_activations_and_samples(self, fid_len)",
+      "reference": "generate_activations_and_samples(self, fid_len)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/6783",
+      "mode": "left_newline_uses",
+      "prediction": "generate_activations_and_samples(self, fid_len)",
+      "reference": "generate_activations_and_samples(self, fid_len)",
+      "exact": true
+    },
+    {
+      "id": "project_cc_python/6783",
+      "mode": "fim",
+      "prediction": "generate_activations_and_samples(self, fid_len)",
+      "reference": "generate_activations_and_samples(self, fid_len)",
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "all_w0_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 75,
+    "wins": 5,
+    "losses": 30,
+    "correct": 31
+  },
+  "all_w1_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 72,
+    "wins": 5,
+    "losses": 28,
+    "correct": 33
+  },
+  "all_w3_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 70,
+    "wins": 7,
+    "losses": 26,
+    "correct": 37
+  },
+  "all_w0_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 63,
+    "wins": 5,
+    "losses": 25,
+    "correct": 36
+  },
+  "all_w1_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 60,
+    "wins": 5,
+    "losses": 24,
+    "correct": 37
+  },
+  "all_w3_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 61,
+    "wins": 6,
+    "losses": 21,
+    "correct": 41
+  },
+  "all_w0_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 26,
+    "wins": 3,
+    "losses": 10,
+    "correct": 49
+  },
+  "all_w1_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 27,
+    "wins": 3,
+    "losses": 10,
+    "correct": 49
+  },
+  "all_w3_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 38,
+    "wins": 5,
+    "losses": 12,
+    "correct": 49
+  },
+  "source_only_w0_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 56,
+    "wins": 0,
+    "losses": 27,
+    "correct": 29
+  },
+  "source_only_w1_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 52,
+    "wins": 0,
+    "losses": 26,
+    "correct": 30
+  },
+  "source_only_w3_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 53,
+    "wins": 0,
+    "losses": 25,
+    "correct": 31
+  },
+  "source_only_w0_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 44,
+    "wins": 0,
+    "losses": 21,
+    "correct": 35
+  },
+  "source_only_w1_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 43,
+    "wins": 0,
+    "losses": 22,
+    "correct": 34
+  },
+  "source_only_w3_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 42,
+    "wins": 0,
+    "losses": 19,
+    "correct": 37
+  },
+  "source_only_w0_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 18,
+    "wins": 0,
+    "losses": 6,
+    "correct": 50
+  },
+  "source_only_w1_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 19,
+    "wins": 0,
+    "losses": 7,
+    "correct": 49
+  },
+  "source_only_w3_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 56,
+    "changed": 26,
+    "wins": 0,
+    "losses": 9,
+    "correct": 47
+  },
+  "two_prompts_w0_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 46,
+    "wins": 6,
+    "losses": 14,
+    "correct": 48
+  },
+  "two_prompts_w1_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 45,
+    "wins": 6,
+    "losses": 13,
+    "correct": 49
+  },
+  "two_prompts_w3_m0": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 41,
+    "wins": 7,
+    "losses": 11,
+    "correct": 52
+  },
+  "two_prompts_w0_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 34,
+    "wins": 6,
+    "losses": 9,
+    "correct": 53
+  },
+  "two_prompts_w1_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 34,
+    "wins": 6,
+    "losses": 9,
+    "correct": 53
+  },
+  "two_prompts_w3_m0.25": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 35,
+    "wins": 6,
+    "losses": 9,
+    "correct": 53
+  },
+  "two_prompts_w0_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 19,
+    "wins": 3,
+    "losses": 6,
+    "correct": 53
+  },
+  "two_prompts_w1_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 19,
+    "wins": 3,
+    "losses": 6,
+    "correct": 53
+  },
+  "two_prompts_w3_m0.75": {
+    "n": 160,
+    "baseline": 56,
+    "oracle": 65,
+    "changed": 24,
+    "wins": 5,
+    "losses": 7,
+    "correct": 54
+  }
+}

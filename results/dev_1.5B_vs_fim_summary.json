@@ -1,0 +1,48 @@
+{
+  "split": "dev",
+  "model": "1.5B",
+  "n": 200,
+  "repositories": 110,
+  "metrics": {
+    "fim": {
+      "correct": 71,
+      "em": 35.5,
+      "member_correct": 138,
+      "comment_stripped_correct": 71
+    },
+    "fim_uses": {
+      "correct": 82,
+      "em": 41.0,
+      "member_correct": 154,
+      "comment_stripped_correct": 82
+    },
+    "fim_native": {
+      "correct": 72,
+      "em": 36.0,
+      "member_correct": 137,
+      "comment_stripped_correct": 72
+    }
+  },
+  "paired": {
+    "fim_uses": {
+      "baseline": "fim",
+      "gained": 15,
+      "lost": 4,
+      "delta_pp": 5.5,
+      "cluster_ci95": [
+        1.53,
+        9.9
+      ]
+    },
+    "fim_native": {
+      "baseline": "fim",
+      "gained": 8,
+      "lost": 7,
+      "delta_pp": 0.5,
+      "cluster_ci95": [
+        -3.21,
+        3.83
+      ]
+    }
+  }
+}

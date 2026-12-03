@@ -1,0 +1,200 @@
+{"id": "project_cc_python/2021", "predictions": ["ingest_state(\"step\", stepper.step)"], "completion_tokens": 9}
+{"id": "project_cc_python/9704", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/6783", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/1245", "predictions": ["ohlc_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)"], "completion_tokens": 45}
+{"id": "project_cc_python/4882", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/7533", "predictions": ["EdgePath(path_edges)])"], "completion_tokens": 5}
+{"id": "project_cc_python/9738", "predictions": ["estimate_lambda_)"], "completion_tokens": 4}
+{"id": "project_cc_python/4176", "predictions": ["REGISTER_I"], "completion_tokens": 3}
+{"id": "project_cc_python/6016", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2252", "predictions": ["ROCKETCHAT_SESSION as session:"], "completion_tokens": 8}
+{"id": "project_cc_python/5984", "predictions": [""], "completion_tokens": 1}
+{"id": "project_cc_python/6085", "predictions": ["assistant_config.get(\"temperature\")"], "completion_tokens": 6}
+{"id": "project_cc_python/5550", "predictions": ["estimate_normals(self.dir_scan, i, self.input_width, self.input_height, self.dir_normal, self.dir_normal_pred, self.dir_normal_gt, self.dir_normal_pred_gt, self.dir_normal_pred_gt_inv, self.dir_normal_pred_gt_inv_inv, self.dir_normal_pred_gt_inv_inv_inv, self.dir_normal_pred"], "completion_tokens": 64}
+{"id": "project_cc_python/452", "predictions": ["vech(eigvals)"], "completion_tokens": 6}
+{"id": "project_cc_python/599", "predictions": ["raid_sub_cycle(**json.loads(_raid_sub_cycle))"], "completion_tokens": 11}
+{"id": "project_cc_python/9347", "predictions": ["ENTRY_START, line)"], "completion_tokens": 6}
+{"id": "project_cc_python/6516", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/3816", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2683", "predictions": ["upsample(flow, is_flow=True)"], "completion_tokens": 8}
+{"id": "project_cc_python/8046", "predictions": [" write(regAddr, regData)"], "completion_tokens": 7}
+{"id": "project_cc_python/8424", "predictions": ["bernoulli("], "completion_tokens": 4}
+{"id": "project_cc_python/5501", "predictions": ["encoded)"], "completion_tokens": 2}
+{"id": "project_cc_python/1099", "predictions": ["asserEqual(df_result.schema, expected_schema)"], "completion_tokens": 9}
+{"id": "project_cc_python/2301", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/1577", "predictions": ["erro(e)"], "completion_tokens": 3}
+{"id": "project_cc_python/9591", "predictions": ["versions_check(stat_version, available_version, version_check_type)"], "completion_tokens": 12}
+{"id": "project_cc_python/7567", "predictions": ["EDGE_DIR(ei, ej) else util_graph.EDGE_DIR(ei, ej))"], "completion_tokens": 18}
+{"id": "project_cc_python/8802", "predictions": ["implicit_array, lu.AbstractPrimitive))"], "completion_tokens": 7}
+{"id": "project_cc_python/7397", "predictions": ["ckpt.Saver(path)"], "completion_tokens": 5}
+{"id": "project_cc_python/1231", "predictions": ["rai(\"Context `issue` is not an Issue object\")"], "completion_tokens": 12}
+{"id": "project_cc_python/1335", "predictions": [" create_access_token(data={\"sub\": user.email})"], "completion_tokens": 10}
+{"id": "project_cc_python/3893", "predictions": ["estimate_filter(filter_params[0], filter_params[1], self.args.tester.blind_bwe.NFFT)"], "completion_tokens": 23}
+{"id": "project_cc_python/3347", "predictions": ["estimate_run_time()"], "completion_tokens": 4}
+{"id": "project_cc_python/8039", "predictions": ["ctl, 0)"], "completion_tokens": 5}
+{"id": "project_cc_python/1829", "predictions": ["likelihood(self.U1_vec, self.U1) == 0.0"], "completion_tokens": 16}
+{"id": "project_cc_python/8718", "predictions": ["using(self._parser, self._options).format(file.model, stream)"], "completion_tokens": 15}
+{"id": "project_cc_python/6087", "predictions": ["info(f\"User {ctx.user.name} tried to use the clear_convo command but was denied.\")"], "completion_tokens": 21}
+{"id": "project_cc_python/9169", "predictions": ["REFINE_SVG.path_d_from_control_points(curve_tensor, xy_flip=True))"], "completion_tokens": 17}
+{"id": "project_cc_python/8251", "predictions": ["REGISTERED_FORMATS[args.config_format].parse_args(parser, rem_args)"], "completion_tokens": 15}
+{"id": "project_cc_python/2799", "predictions": [" id == post_id).first()"], "completion_tokens": 7}
+{"id": "project_cc_python/5997", "predictions": ["ks.clear_existing_breakpoints(\"kmem_cache_alloc\")"], "completion_tokens": 11}
+{"id": "project_cc_python/1316", "predictions": [" edit_tag(body, db, tag_id)"], "completion_tokens": 9}
+{"id": "project_cc_python/1270", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/3657", "predictions": [" sqrt() + c * pred_noise + sigma * noise"], "completion_tokens": 12}
+{"id": "project_cc_python/1142", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/7606", "predictions": ["need_open_closed_from(move_template)"], "completion_tokens": 7}
+{"id": "project_cc_python/7630", "predictions": ["levenshtein_path(tli.tiles, tli.tags, tli.games, tli.meta)"], "completion_tokens": 21}
+{"id": "project_cc_python/5855", "predictions": ["actors.append(self.actor)"], "completion_tokens": 5}
+{"id": "project_cc_python/3289", "predictions": ["ingest_document(code_doc)"], "completion_tokens": 6}
+{"id": "project_cc_python/9635", "predictions": [" coalesce(None, 'test_value')"], "completion_tokens": 8}
+{"id": "project_cc_python/7540", "predictions": ["ReachabilitySetup()"], "completion_tokens": 4}
+{"id": "project_cc_python/571", "predictions": ["agg_data(packet[\"decoded\"][\"telemetry\"][\"deviceMetrics\"])"], "completion_tokens": 12}
+{"id": "project_cc_python/5791", "predictions": ["ETL_log_handler.stream.getvalue() == f\"{python_module_statement}\\n{manager_class_method_statement}\\n\""], "completion_tokens": 23}
+{"id": "project_cc_python/4898", "predictions": ["OnlyOneof()"], "completion_tokens": 4}
+{"id": "project_cc_python/1276", "predictions": ["approve_agent()"], "completion_tokens": 3}
+{"id": "project_cc_python/5073", "predictions": ["ego_train(buffer, params, hyper_params={'entropy':0.01})"], "completion_tokens": 16}
+{"id": "project_cc_python/5071", "predictions": ["entropy_coef, f'{save_dir}/entropy_coef.pt')"], "completion_tokens": 12}
+{"id": "project_cc_python/8244", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/8572", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/9628", "predictions": [" add_incident_task(base_object, req_body.get('QueryDescription', 'Review the KQL query results.'), req_body.get('IncidentTaskInstructions'))"], "completion_tokens": 32}
+{"id": "project_cc_python/3858", "predictions": [" print_greeting(test_message)"], "completion_tokens": 6}
+{"id": "project_cc_python/7629", "predictions": ["ogrs.append(util.TileSetInfo())"], "completion_tokens": 8}
+{"id": "project_cc_python/5491", "predictions": ["erro(\"Prompt %s not found while making prompt.\", reference_hash)"], "completion_tokens": 14}
+{"id": "project_cc_python/8697", "predictions": ["OUTPUT: self.LOG_DIR}"], "completion_tokens": 6}
+{"id": "project_cc_python/8548", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2558", "predictions": [" metadata.create_all(bind=engine)"], "completion_tokens": 7}
+{"id": "project_cc_python/2249", "predictions": [" from_dict(dateset)"], "completion_tokens": 6}
+{"id": "project_cc_python/5860", "predictions": ["actors"], "completion_tokens": 2}
+{"id": "project_cc_python/5683", "predictions": ["amp.set_level(\"O2\")"], "completion_tokens": 7}
+{"id": "project_cc_python/5561", "predictions": ["estimate_intrinsics_from_KRC(path_intrin, lines_K, intrin, stems_img_cal)"], "completion_tokens": 20}
+{"id": "project_cc_python/8282", "predictions": ["conditional_encoders.registered_encoders())  # distributed backend type"], "completion_tokens": 14}
+{"id": "project_cc_python/8012", "predictions": ["VERBOSE = False"], "completion_tokens": 4}
+{"id": "project_cc_python/848", "predictions": ["using_user(user['hash'])"], "completion_tokens": 6}
+{"id": "project_cc_python/655", "predictions": ["answering_date[0] == created_at.strftime(\"%Y-%m-%d\")"], "completion_tokens": 18}
+{"id": "project_cc_python/2258", "predictions": [" info(f\"Loading existing hpo results from {hpo_path}\")"], "completion_tokens": 14}
+{"id": "project_cc_python/2681", "predictions": ["upsample(flow_up, is_flow=True)"], "completion_tokens": 9}
+{"id": "project_cc_python/4942", "predictions": ["mention_to_id(question['question'], **extra_kwargs)"], "completion_tokens": 11}
+{"id": "project_cc_python/552", "predictions": ["defined.add(node.id)"], "completion_tokens": 5}
+{"id": "project_cc_python/7101", "predictions": [" enforce_tags(cfg)"], "completion_tokens": 4}
+{"id": "project_cc_python/5555", "predictions": ["estimate_mesh_scale(path_gt_mesh, path_point_cloud_scan, scale_bbox = 1.1)"], "completion_tokens": 20}
+{"id": "project_cc_python/7616", "predictions": ["STRATEGY_START_GOAL)"], "completion_tokens": 6}
+{"id": "project_cc_python/8014", "predictions": ["important(\"Clearing MCEs\")"], "completion_tokens": 8}
+{"id": "project_cc_python/4026", "predictions": ["footnote == \"before\""], "completion_tokens": 6}
+{"id": "project_cc_python/8519", "predictions": [" getpositions(curr, 'option')"], "completion_tokens": 7}
+{"id": "project_cc_python/5792", "predictions": ["VERBOSE not in python_module_line"], "completion_tokens": 7}
+{"id": "project_cc_python/7607", "predictions": ["need_open_path_delta, reach.need_open_aux_delta, reach.need_closed_delta, self._move_template)"], "completion_tokens": 23}
+{"id": "project_cc_python/4310", "predictions": ["verts2faces[0] = 10000000000000000000000000000000000000000000000000000000"], "completion_tokens": 64}
+{"id": "project_cc_python/7649", "predictions": ["VERBOSE and print('tag2game', tag, game)"], "completion_tokens": 12}
+{"id": "project_cc_python/5532", "predictions": ["pts_world2cam(pts_world, normals_world))[:,0,:]"], "completion_tokens": 14}
+{"id": "project_cc_python/2849", "predictions": ["verified_email(email, db)"], "completion_tokens": 6}
+{"id": "project_cc_python/1621", "predictions": ["long()"], "completion_tokens": 2}
+{"id": "project_cc_python/1831", "predictions": ["ite_policy_evaluation(policy)"], "completion_tokens": 5}
+{"id": "project_cc_python/4861", "predictions": ["amp = bars"], "completion_tokens": 4}
+{"id": "project_cc_python/4164", "predictions": ["reattach_pep(unrelaxed_pdb_renumbered,pep,pep_tails,pep_len)"], "completion_tokens": 26}
+{"id": "project_cc_python/3517", "predictions": ["**conf"], "completion_tokens": 3}
+{"id": "project_cc_python/2453", "predictions": ["estimate_dataset_size(dataset_info, config[\"data\"][\"dataset_version\"])"], "completion_tokens": 13}
+{"id": "project_cc_python/8247", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2383", "predictions": [" db_k_alpha)))"], "completion_tokens": 4}
+{"id": "project_cc_python/7554", "predictions": ["ReachInfo()"], "completion_tokens": 3}
+{"id": "project_cc_python/5720", "predictions": ["EMBEDDING):"], "completion_tokens": 5}
+{"id": "project_cc_python/6023", "predictions": ["threads() == []:"], "completion_tokens": 4}
+{"id": "project_cc_python/1774", "predictions": ["asserEqual(response.status_code, status.HTTP_200_OK)"], "completion_tokens": 14}
+{"id": "project_cc_python/3261", "predictions": ["QUERY, self.cl[request.qid][0]))"], "completion_tokens": 11}
+{"id": "project_cc_python/2904", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/4716", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/8152", "predictions": ["aliases.resolve_name(data, name) == expected"], "completion_tokens": 10}
+{"id": "project_cc_python/595", "predictions": ["raid_start(**json.loads(_raid_start))"], "completion_tokens": 9}
+{"id": "project_cc_python/5441", "predictions": ["ada.parameters(), lr=learning_rate, weight_decay=weight_decay)"], "completion_tokens": 14}
+{"id": "project_cc_python/8007", "predictions": ["early_stop:"], "completion_tokens": 3}
+{"id": "project_cc_python/7123", "predictions": ["egg if 'egg' in options else base_name"], "completion_tokens": 11}
+{"id": "project_cc_python/2463", "predictions": ["reshapedComplexToPolar(RAD_complex)"], "completion_tokens": 10}
+{"id": "project_cc_python/4829", "predictions": ["emb_dim"], "completion_tokens": 3}
+{"id": "project_cc_python/4022", "predictions": ["footprint == 7"], "completion_tokens": 6}
+{"id": "project_cc_python/4770", "predictions": ["ports = self.vpp_cfg['PLATFORM']['vpp']['vports']"], "completion_tokens": 15}
+{"id": "project_cc_python/3279", "predictions": ["ingest_file(file_path, file_metadata)"], "completion_tokens": 9}
+{"id": "project_cc_python/8022", "predictions": [" log_level_help_str()))"], "completion_tokens": 5}
+{"id": "project_cc_python/2523", "predictions": [" _log_file_path, 'a') as f:"], "completion_tokens": 11}
+{"id": "project_cc_python/9571", "predictions": ["associate_incident_with_alert(base_object, req_body['Body']['incidentId'])"], "completion_tokens": 16}
+{"id": "project_cc_python/3277", "predictions": ["ingest.index_segments(doc_id, parts, metadatas, title=title, doc_metadata = {'source': 'csv'})"], "completion_tokens": 25}
+{"id": "project_cc_python/2233", "predictions": ["orthogonalize(s_to_t(s))"], "completion_tokens": 8}
+{"id": "project_cc_python/5549", "predictions": [" get_pose_inv(pose), fmt='%f') # camera to world"], "completion_tokens": 15}
+{"id": "project_cc_python/7522", "predictions": ["STRATEGY_INFO"], "completion_tokens": 4}
+{"id": "project_cc_python/3346", "predictions": ["estimate_run_time()"], "completion_tokens": 4}
+{"id": "project_cc_python/6167", "predictions": ["leaf_chain_id == 3"], "completion_tokens": 7}
+{"id": "project_cc_python/3297", "predictions": ["ignored_extensions + self.pos_extensions + self.neg_extensions))"], "completion_tokens": 11}
+{"id": "project_cc_python/2409", "predictions": ["imsConnector("], "completion_tokens": 3}
+{"id": "project_cc_python/8418", "predictions": ["bernoulli(self.batch_tensor)"], "completion_tokens": 7}
+{"id": "project_cc_python/3885", "predictions": ["heatmap_loss_by_sigma(freq_sigma_means,freq_sigma_stds, self.freq_bins, self.sigma_bins)"], "completion_tokens": 21}
+{"id": "project_cc_python/1416", "predictions": [" PGModel(model_config, self._env)"], "completion_tokens": 9}
+{"id": "project_cc_python/4823", "predictions": ["ROWID == 'id'"], "completion_tokens": 6}
+{"id": "project_cc_python/9123", "predictions": ["upscale_button2.description = \"Stage III\""], "completion_tokens": 10}
+{"id": "project_cc_python/8048", "predictions": ["threads, 8)"], "completion_tokens": 5}
+{"id": "project_cc_python/4281", "predictions": ["errored_fields)"], "completion_tokens": 4}
+{"id": "project_cc_python/1326", "predictions": [" \\"], "completion_tokens": 1}
+{"id": "project_cc_python/6093", "predictions": [" set_channel_type(channel, type)"], "completion_tokens": 7}
+{"id": "project_cc_python/8137", "predictions": ["legacy_commit_and_tag(config, config_file=None, configured_files=[], ctx=mock_context, dry_run=False)"], "completion_tokens": 22}
+{"id": "project_cc_python/6257", "predictions": ["ordered_write(path, columns)"], "completion_tokens": 6}
+{"id": "project_cc_python/302", "predictions": ["assistant_prompt}\""], "completion_tokens": 3}
+{"id": "project_cc_python/1987", "predictions": ["ETH_CHAIN_ID)"], "completion_tokens": 4}
+{"id": "project_cc_python/6136", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/7618", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2789", "predictions": [" ping(self._api_base_url) == 'pong'"], "completion_tokens": 11}
+{"id": "project_cc_python/9883", "predictions": ["foobar = request.config.getoption(\"--foo\")"], "completion_tokens": 9}
+{"id": "project_cc_python/1146", "predictions": ["versions + manifests"], "completion_tokens": 4}
+{"id": "project_cc_python/8758", "predictions": ["whoami()} joined chat {chat.name}.\\n'"], "completion_tokens": 12}
+{"id": "project_cc_python/1340", "predictions": ["whoami(token)"], "completion_tokens": 4}
+{"id": "project_cc_python/5182", "predictions": ["assistant_desc)"], "completion_tokens": 3}
+{"id": "project_cc_python/6011", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/7641", "predictions": ["STR_META + ' ' + json.dumps({'type': 'path', 'shape': 'path', 'group': MGROUP_PATH, 'data': path}))"], "completion_tokens": 32}
+{"id": "project_cc_python/566", "predictions": ["ILM(self.ctx))"], "completion_tokens": 5}
+{"id": "project_cc_python/9683", "predictions": ["whoisQuery(sql)"], "completion_tokens": 5}
+{"id": "project_cc_python/1138", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2265", "predictions": ["important(f'Experiment {exp_num + 1} of {len(experiment_tracker)}')"], "completion_tokens": 19}
+{"id": "project_cc_python/9623", "predictions": [" execute_m365_query(base_object, query)"], "completion_tokens": 11}
+{"id": "project_cc_python/7555", "predictions": ["void_tile_level(self._rows, self._cols)"], "completion_tokens": 11}
+{"id": "project_cc_python/1228", "predictions": ["untokenize(prompt_message.splitlines()))"], "completion_tokens": 8}
+{"id": "project_cc_python/6075", "predictions": ["otaChrgMangDataResp.get_data(data)"], "completion_tokens": 11}
+{"id": "project_cc_python/9680", "predictions": ["whois(tld), tld, n)"], "completion_tokens": 10}
+{"id": "project_cc_python/9117", "predictions": ["upscale_button.description == self.UPSCALE_BUTTON_LABEL:"], "completion_tokens": 11}
+{"id": "project_cc_python/8125", "predictions": ["aliases:"], "completion_tokens": 2}
+{"id": "project_cc_python/5420", "predictions": [""], "completion_tokens": 1}
+{"id": "project_cc_python/6682", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/5079", "predictions": ["ego.act(ego_obs, ego_rnn_states, masks)"], "completion_tokens": 12}
+{"id": "project_cc_python/9634", "predictions": [" join_lists(left_list={'Tactic': ['T1003', 'T1004', 'T1005', 'T1006', 'T1007', 'T1008', 'T1009', 'T1010',"], "completion_tokens": 64}
+{"id": "project_cc_python/8633", "predictions": [" find_one(Todo.todo_id == todo_id, Todo.owner.id == current_user.id)"], "completion_tokens": 18}
+{"id": "project_cc_python/4305", "predictions": ["undone(state)"], "completion_tokens": 4}
+{"id": "project_cc_python/2268", "predictions": ["important(f'loading {dataset_name} dataset')"], "completion_tokens": 10}
+{"id": "project_cc_python/8090", "predictions": ["OPERATION_ERROR == cm.exception.args[0]:"], "completion_tokens": 10}
+{"id": "project_cc_python/1109", "predictions": ["asssertEqual(df_channels.count(), 100)"], "completion_tokens": 12}
+{"id": "project_cc_python/199", "predictions": ["agg_diff_fe_calc(v, Constants.WINDOW_LIST.value[0])"], "completion_tokens": 14}
+{"id": "project_cc_python/1876", "predictions": ["ordered_subtasks or sorted(config.subtasks.keys())"], "completion_tokens": 10}
+{"id": "project_cc_python/441", "predictions": ["amin(np.diag(init_vec))"], "completion_tokens": 6}
+{"id": "project_cc_python/3453", "predictions": [" config.get('encoder_type', 'symAudioDec')"], "completion_tokens": 11}
+{"id": "project_cc_python/6006", "predictions": ["kslub_free(self.sb)"], "completion_tokens": 7}
+{"id": "project_cc_python/4893", "predictions": ["ValidatorError]:"], "completion_tokens": 3}
+{"id": "project_cc_python/6888", "predictions": ["returns_valid(p)"], "completion_tokens": 4}
+{"id": "project_cc_python/5716", "predictions": ["pts, outputs.pts)"], "completion_tokens": 6}
+{"id": "project_cc_python/4938", "predictions": ["ordered_cells):"], "completion_tokens": 3}
+{"id": "project_cc_python/5600", "predictions": ["EMAI, 'host_email')"], "completion_tokens": 7}
+{"id": "project_cc_python/1331", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/1820", "predictions": ["conditional(bn, query, evidence)"], "completion_tokens": 8}
+{"id": "project_cc_python/2813", "predictions": [" admin, UserRoleEnum.moder] or comment.user_id == user.id:"], "completion_tokens": 15}
+{"id": "project_cc_python/4358", "predictions": ["estimate_mesh_boundaries([]) == []"], "completion_tokens": 8}
+{"id": "project_cc_python/6757", "predictions": ["UNIT_MAP[size_bytes[-1]] if size_bytes != '0' else 0"], "completion_tokens": 18}
+{"id": "project_cc_python/4166", "predictions": ["structures.StructureDataPipeline(template_featurizer=template_featurizer,"], "completion_tokens": 15}
+{"id": "project_cc_python/7623", "predictions": ["angles_to_edges(points):"], "completion_tokens": 5}
+{"id": "project_cc_python/1324", "predictions": ["uploads(file, public_id, overwrite=True)"], "completion_tokens": 9}
+{"id": "project_cc_python/5548", "predictions": ["estimate_fuse_depthmaps(depthmaps_fuse, self.intrinsics, self.extrinsics)"], "completion_tokens": 20}
+{"id": "project_cc_python/5662", "predictions": ["):"], "completion_tokens": 2}
+{"id": "project_cc_python/5473", "predictions": ["assistant_message.content == \"The 2020 World Series was played in Arlington, Texas.\""], "completion_tokens": 20}
+{"id": "project_cc_python/160", "predictions": ["acknowledge_message(data)"], "completion_tokens": 5}
+{"id": "project_cc_python/4788", "predictions": ["assistant"], "completion_tokens": 2}
+{"id": "project_cc_python/2274", "predictions": ["ugle_augmentations.Augmentations(method='gdc')"], "completion_tokens": 14}
+{"id": "project_cc_python/616", "predictions": [" to_dict())"], "completion_tokens": 3}
+{"id": "project_cc_python/1244", "predictions": ["liquidity_snapshot(coin=\"BTC\")"], "completion_tokens": 8}
+{"id": "project_cc_python/3217", "predictions": ["roboflow_dinov2_inference(model, file, class_names)"], "completion_tokens": 16}
+{"id": "project_cc_python/2004", "predictions": [" at(0, len(examples))"], "completion_tokens": 8}
+{"id": "project_cc_python/2748", "predictions": ["traits = {\"empathetic\": 1, \"patient\": 1, \"expert\": 1}"], "completion_tokens": 22}
+{"id": "project_cc_python/3483", "predictions": [""], "completion_tokens": 1}
+{"id": "project_cc_python/4561", "predictions": ["ckpt_to_state_dict(data['ema'], ema)"], "completion_tokens": 11}

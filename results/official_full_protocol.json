@@ -1,0 +1,27 @@
+{
+  "model": "Qwen2.5-Coder-7B base, FP16, llama.cpp b5046, 48 GiB RTX 3090",
+  "official_sets": {
+    "cceval": "all 2,665 official Python IDs, including 600 previously used for development or pilot evaluation; also report other 2,065",
+    "repoapi": "all 1,600 official RepoEval API IDs from both released shards, 8 repositories"
+  },
+  "input": "Only code before the cursor and other source files supplied by the released dataset. A constant newline serves as the synthetic FIM suffix. Generation never sees the true suffix or answer length.",
+  "limits": "2048 input tokens, 64 generated tokens, greedy. CrossCodeEval stops at first newline; RepoEval retains multiline generation.",
+  "frozen_primary": "baseline vs anchor_copy, per benchmark; same generator and input permissions",
+  "comparators": {
+    "baseline": "released RLCoder BM25 + RLRetriever and a matched newline-FIM generator",
+    "signatures_uses": "previously frozen signature and call-example method, on the member-completion benchmark",
+    "budget_only": "same adaptive cross-file token cap as anchor, original retrieved chunks",
+    "anchor": "signatures/calls at inline member cursors plus retrieved code around an earlier matching source context, with an adaptive cross-file budget",
+    "baseline_copy": "direct anchored continuation when confidence criterion fires, otherwise baseline",
+    "anchor_copy": "direct anchored continuation when confidence criterion fires, otherwise anchor"
+  },
+  "evaluation": "Released CrossCodeEval/RLCoder per-example statement EM and fuzzy edit similarity; released RepoEval compute_EM/compute_ES and repo macro aggregation. Classify gain from literal reuse and give per-repo counts.",
+  "time_of_freeze": "Before reading any new full-benchmark predictions or scores. Design has seen the earlier 200+400 CrossCodeEval pilot. RepoEval public metadata and sample schema inspected.",
+  "engine": "llama.cpp b5046 F16, Flash Attention, 6 slots of 2560 tokens, batch 2048, microbatch 512, port on loopback. Full runs decoded afresh; no pilot predictions reused.",
+  "speed_check": {
+    "same_prompts": 32,
+    "identical_outputs": 32,
+    "original_seconds": 58.67,
+    "chosen_seconds": 19.22
+  }
+}

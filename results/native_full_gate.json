@@ -1,0 +1,10 @@
+{
+  "candidate": "native_evidence",
+  "control": "anchor",
+  "frozen_time_utc": "2026-11-26T21:54:55.052694+00:00",
+  "code_sha256": "585c138c0fad62211bf0c3853baaab42e5b610a8aa2090528258d235fd00d64d",
+  "selection_evidence": "1.5B development 175 vs 163 out of 512",
+  "7b_full_rule": "Run the additional full CrossCodeEval pass if the frozen candidate gains at least 4 net correct tasks on the predefined 384-task 7B comparison. Keep and report original full results.",
+  "1p5_full_rule": "Run the additional full pass if at least 3 net correct tasks are gained on the repository-disjoint 256-task panel.",
+  "inputs": "official visible prefix and identical retrieved evidence source, cap 2038; no real suffix"
+}

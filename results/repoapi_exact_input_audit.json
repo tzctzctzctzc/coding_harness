@@ -1,0 +1,10 @@
+{
+  "repoapi_dev": {
+    "n": 512,
+    "additional_prompts": 24
+  },
+  "repoapi_confirm": {
+    "n": 256,
+    "additional_prompts": 29
+  }
+}

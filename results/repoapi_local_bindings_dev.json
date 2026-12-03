@@ -1,0 +1,54 @@
+{
+  "benchmark": "repoapi",
+  "split": "dev",
+  "sources": [
+    "qwen15_utf8_f16/panel_repoapi_dev_local_bindings.jsonl"
+  ],
+  "n": 512,
+  "repositories": 4,
+  "methods": {
+    "anchor": {
+      "correct": 227,
+      "em": 44.335,
+      "es": 69.5175
+    },
+    "local_bindings": {
+      "correct": 225,
+      "em": 43.945,
+      "es": 69.1975
+    }
+  },
+  "against_anchor": {
+    "local_bindings": {
+      "delta_pp": -0.39,
+      "gained": 1,
+      "lost": 3,
+      "cluster_ci95": [
+        -0.78,
+        0.0
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "awslabs_fortuna": {
+      "anchor": 59,
+      "local_bindings": 59,
+      "n": 128
+    },
+    "pytorch_rl": {
+      "anchor": 47,
+      "local_bindings": 46,
+      "n": 128
+    },
+    "huggingface_diffusers": {
+      "anchor": 83,
+      "local_bindings": 83,
+      "n": 128
+    },
+    "google_vizier": {
+      "anchor": 38,
+      "local_bindings": 37,
+      "n": 128
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{"id": "project_cc_python/1245", "mode": "left_newline_uses", "prediction": "candles_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)"}
+{"id": "project_cc_python/1245", "mode": "left_newline_scope", "prediction": "candles_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)"}
+{"id": "project_cc_python/5550", "mode": "left_newline_uses", "prediction": "calculate_normalmap_from_depthmap(self.depths_np[i], self.intrinsics_all[i], self.poses_all[i], num_nearest_neighbors=100)"}
+{"id": "project_cc_python/5550", "mode": "left_newline_scope", "prediction": "calculate_normalmap_from_depthmap(self.depths_np[i], self.intrinsics_all[i], self.exts_all[i], num_nearest_neighbors=100)"}
+{"id": "project_cc_python/6016", "mode": "left_newline_uses", "prediction": "clear_existing_breakpoints(\"kmem_cache_free\")"}
+{"id": "project_cc_python/6016", "mode": "left_newline_scope", "prediction": "clear_existing_breakpoints(\"kmem_cache_free\")"}
+{"id": "project_cc_python/2683", "mode": "left_newline_uses", "prediction": "upsample(flow, is_flow=True)"}
+{"id": "project_cc_python/2683", "mode": "left_newline_scope", "prediction": "upsample(flow, is_flow=True)"}
+{"id": "project_cc_python/8046", "mode": "left_newline_uses", "prediction": "write(regAddr, regData, 0)"}
+{"id": "project_cc_python/8046", "mode": "left_newline_scope", "prediction": "write(regAddr, regData, 0)"}
+{"id": "project_cc_python/5501", "mode": "left_newline_uses", "prediction": "content)"}
+{"id": "project_cc_python/5501", "mode": "left_newline_scope", "prediction": "content)"}
+{"id": "project_cc_python/2301", "mode": "left_newline_uses", "prediction": "from_pretrained("}
+{"id": "project_cc_python/2301", "mode": "left_newline_scope", "prediction": "from_pretrained(model_name_or_path, multi_exit_config).to(device)"}
+{"id": "project_cc_python/8718", "mode": "left_newline_uses", "prediction": "format(file.model, self._parser, self._options, stream)"}
+{"id": "project_cc_python/8718", "mode": "left_newline_scope", "prediction": "format(file.model, self._parser, self._options, stream)"}
+{"id": "project_cc_python/5997", "mode": "left_newline_uses", "prediction": "clear_existing_breakpoints(\"kmem_cache_alloc\")"}
+{"id": "project_cc_python/5997", "mode": "left_newline_scope", "prediction": "clear_existing_breakpoints(\"kmem_cache_alloc\")"}
+{"id": "project_cc_python/1316", "mode": "left_newline_uses", "prediction": "edit_tag(tag, body, db)"}
+{"id": "project_cc_python/1316", "mode": "left_newline_scope", "prediction": "edit_tag(await repository_tag.find_tag_by_id(tag_id, db), body, db)"}
+{"id": "project_cc_python/7630", "mode": "left_newline_uses", "prediction": "meta_path('custom-path', path_edges)"}
+{"id": "project_cc_python/7630", "mode": "left_newline_scope", "prediction": "meta_path('custom-path', path_edges)"}
+{"id": "project_cc_python/7606", "mode": "left_newline_uses", "prediction": "get_template_open_closed(self._move_template)"}
+{"id": "project_cc_python/7606", "mode": "left_newline_scope", "prediction": "get_template_open_closed(self._move_template)"}
+{"id": "project_cc_python/5073", "mode": "left_newline_uses", "prediction": "train(buffer, params, hyper_params={'entropy':0.01})"}
+{"id": "project_cc_python/5073", "mode": "left_newline_scope", "prediction": "train(buffer, params, hyper_params={'entropy':0.01})"}
+{"id": "project_cc_python/8572", "mode": "left_newline_uses", "prediction": "GetDGLDataset(dataset_spec, seed)"}
+{"id": "project_cc_python/8572", "mode": "left_newline_scope", "prediction": "GetDGLDataset(dataset_spec, seed)"}
+{"id": "project_cc_python/8244", "mode": "left_newline_uses", "prediction": "get_prompt(prompt) == getattr(prompts, f\"{prompt.upper()}_PROMPT\")"}
+{"id": "project_cc_python/8244", "mode": "left_newline_scope", "prediction": "get_prompt(prompt) == getattr(prompts, f\"{prompt.upper()}_PROMPT\")"}
+{"id": "project_cc_python/3858", "mode": "left_newline_uses", "prediction": "print_greeting(test_message)"}
+{"id": "project_cc_python/3858", "mode": "left_newline_scope", "prediction": "print_greeting(test_message)"}
+{"id": "project_cc_python/7629", "mode": "left_newline_uses", "prediction": "check(False, 'need to specify either text or image levels')"}
+{"id": "project_cc_python/7629", "mode": "left_newline_scope", "prediction": "check(False, 'need to specify either text or image levels')"}
+{"id": "project_cc_python/5561", "mode": "left_newline_uses", "prediction": "run_subprocess([path_intrin, path_imgs_cal, stems_img_cal])"}
+{"id": "project_cc_python/5561", "mode": "left_newline_scope", "prediction": "run_subprocess([path_intrin, path_imgs_cal, stems_img_cal])"}
+{"id": "project_cc_python/8012", "mode": "left_newline_uses", "prediction": "debug(f\"Starting {self.name} with count {self.count} max count: {self.maxCount}\")"}
+{"id": "project_cc_python/8012", "mode": "left_newline_scope", "prediction": "debug(f\"Getting current {self.name} with count {self.count} max count: {self.maxCount}\")"}
+{"id": "project_cc_python/2681", "mode": "left_newline_uses", "prediction": "flow_to_warp(flow_up)"}
+{"id": "project_cc_python/2681", "mode": "left_newline_scope", "prediction": "flow_to_warp(flow_up)"}
+{"id": "project_cc_python/7101", "mode": "left_newline_uses", "prediction": "enforce_tags(cfg=cfg)"}
+{"id": "project_cc_python/7101", "mode": "left_newline_scope", "prediction": "enforce_tags(cfg)"}
+{"id": "project_cc_python/5555", "mode": "left_newline_uses", "prediction": "add_file_name_suffix(path_gt_mesh, '_clean')"}
+{"id": "project_cc_python/5555", "mode": "left_newline_scope", "prediction": "add_file_name_suffix(path_gt_mesh, '_clean')"}
+{"id": "project_cc_python/8014", "mode": "left_newline_uses", "prediction": "debug(\"Clearing MCEs\")"}
+{"id": "project_cc_python/8014", "mode": "left_newline_scope", "prediction": "debug(\"Clearing MCEs\")"}
+{"id": "project_cc_python/8519", "mode": "left_newline_uses", "prediction": "getpositions(curr, 'option')"}
+{"id": "project_cc_python/8519", "mode": "left_newline_scope", "prediction": "getpositions(curr, 'option')"}
+{"id": "project_cc_python/5532", "mode": "left_newline_uses", "prediction": "convert_to_homo(pts_world).T).T"}
+{"id": "project_cc_python/5532", "mode": "left_newline_scope", "prediction": "convert_to_homo(pts_world).T).T"}
+{"id": "project_cc_python/2849", "mode": "left_newline_uses", "prediction": "confirmed_email(email, db)"}
+{"id": "project_cc_python/2849", "mode": "left_newline_scope", "prediction": "confirmed_email(email, db)"}
+{"id": "project_cc_python/4164", "mode": "left_newline_uses", "prediction": "renumber_pep(unrelaxed_pdb_renumbered)"}
+{"id": "project_cc_python/4164", "mode": "left_newline_scope", "prediction": "renumber_pep(unrelaxed_pdb_renumbered)"}
+{"id": "project_cc_python/2453", "mode": "left_newline_uses", "prediction": "get_total_item_size(dataset_info, \"train\")"}
+{"id": "project_cc_python/2453", "mode": "left_newline_scope", "prediction": "get_total_item_size(dataset_info, \"train\")"}
+{"id": "project_cc_python/7554", "mode": "left_newline_uses", "prediction": "ReachabilityInfo()"}
+{"id": "project_cc_python/7554", "mode": "left_newline_scope", "prediction": "ReachabilityInfo()"}
+{"id": "project_cc_python/2904", "mode": "left_newline_uses", "prediction": "create_post(request, title, descr, hashtags, file, session, current_user)"}
+{"id": "project_cc_python/2904", "mode": "left_newline_scope", "prediction": "create_post(request, title, descr, hashtags, file, session, current_user)"}
+{"id": "project_cc_python/4716", "mode": "left_newline_uses", "prediction": "postprocess(raw_preds, self._spec)"}
+{"id": "project_cc_python/4716", "mode": "left_newline_scope", "prediction": "postprocess(raw_preds, self.spec)"}
+{"id": "project_cc_python/8152", "mode": "left_newline_uses", "prediction": "resolve_name(data, name) == expected"}
+{"id": "project_cc_python/8152", "mode": "left_newline_scope", "prediction": "resolve_name(data, name) == expected"}
+{"id": "project_cc_python/7123", "mode": "left_newline_uses", "prediction": "get('package_name')"}
+{"id": "project_cc_python/7123", "mode": "left_newline_scope", "prediction": "get('package_name')"}
+{"id": "project_cc_python/4022", "mode": "left_newline_uses", "prediction": "duration == 1.13"}
+{"id": "project_cc_python/4022", "mode": "left_newline_scope", "prediction": "duration == 1.13"}
+{"id": "project_cc_python/8022", "mode": "left_newline_uses", "prediction": "log_level_help_str()))"}
+{"id": "project_cc_python/8022", "mode": "left_newline_scope", "prediction": "log_level_help_str()))"}
+{"id": "project_cc_python/2233", "mode": "left_newline_uses", "prediction": "contract(s_to_t(s))"}
+{"id": "project_cc_python/2233", "mode": "left_newline_scope", "prediction": "contract(s_to_t(s))"}
+{"id": "project_cc_python/5549", "mode": "left_newline_uses", "prediction": "get_pose_inv(pose), fmt='%f') # camera to world"}
+{"id": "project_cc_python/5549", "mode": "left_newline_scope", "prediction": "get_pose_inv(pose), fmt='%f') # camera to world"}
+{"id": "project_cc_python/7522", "mode": "left_newline_uses", "prediction": "SchemeInfo(ti.tileset, ti.tile_image_size, ti.tile_to_image, ti.tile_to_text, ti.tile_to_tag, ti.tile_to_game, ti.tile_to_move, ti.tile_to_reach, ti.tile_to_reach_move, ti.tile_to_reach_move, ti.tile_to_reach_move, ti"}
+{"id": "project_cc_python/7522", "mode": "left_newline_scope", "prediction": "SchemeInfo()"}
+{"id": "project_cc_python/3885", "mode": "left_newline_uses", "prediction": "plot_loss_by_sigma_and_freq(freq_sigma_means,freq_sigma_stds, self.freq_bins, self.sigma_bins)"}
+{"id": "project_cc_python/3885", "mode": "left_newline_scope", "prediction": "plot_loss_by_sigma_and_freq(freq_sigma_means, freq_sigma_stds, self.sigma_bins, self.freq_bins)"}
+{"id": "project_cc_python/6093", "mode": "left_newline_uses", "prediction": "set_channel_type(channel, type)"}
+{"id": "project_cc_python/6093", "mode": "left_newline_scope", "prediction": "set_channel_type(channel, type)"}
+{"id": "project_cc_python/6257", "mode": "left_newline_uses", "prediction": "create_csv(path, *columns)"}
+{"id": "project_cc_python/6257", "mode": "left_newline_scope", "prediction": "create_csv(path, *columns)"}
+{"id": "project_cc_python/6011", "mode": "left_newline_uses", "prediction": "clear_existing_breakpoints(\"new_slab\")"}
+{"id": "project_cc_python/6011", "mode": "left_newline_scope", "prediction": "clear_existing_breakpoints(\"new_slab\")"}
+{"id": "project_cc_python/7641", "mode": "left_newline_uses", "prediction": "meta_line('game', game_level))"}
+{"id": "project_cc_python/7641", "mode": "left_newline_scope", "prediction": "meta_rect('custom', [(0, 0, rows, cols)]))"}
+{"id": "project_cc_python/9683", "mode": "left_newline_uses", "prediction": "selectSql(sql)"}
+{"id": "project_cc_python/9683", "mode": "left_newline_scope", "prediction": "selectSql(sql)"}
+{"id": "project_cc_python/7555", "mode": "left_newline_uses", "prediction": "TileLevelInfo()"}
+{"id": "project_cc_python/7555", "mode": "left_newline_scope", "prediction": "TileLevelInfo()"}
+{"id": "project_cc_python/5079", "mode": "left_newline_uses", "prediction": "act(ego_obs, ego_rnn_states, masks, deterministic=False)"}
+{"id": "project_cc_python/5079", "mode": "left_newline_scope", "prediction": "act(ego_obs, ego_rnn_states, masks)"}
+{"id": "project_cc_python/8633", "mode": "left_newline_uses", "prediction": "find_one(Todo.todo_id == todo_id, Todo.owner.id == current_user.id)"}
+{"id": "project_cc_python/8633", "mode": "left_newline_scope", "prediction": "find_one(Todo.todo_id == todo_id, Todo.owner.id == current_user.id)"}
+{"id": "project_cc_python/4305", "mode": "left_newline_uses", "prediction": "apply_version(self.dynamic_mesh, state)"}
+{"id": "project_cc_python/4305", "mode": "left_newline_scope", "prediction": "init(self.dynamic_mesh)"}
+{"id": "project_cc_python/1331", "mode": "left_newline_uses", "prediction": "get_user_profile(login, db)"}
+{"id": "project_cc_python/1331", "mode": "left_newline_scope", "prediction": "get_user_profile(login, db)"}
+{"id": "project_cc_python/4358", "mode": "left_newline_uses", "prediction": "mesh_get_boundaries([]) == []"}
+{"id": "project_cc_python/4358", "mode": "left_newline_scope", "prediction": "mesh_get_boundaries([]) == []"}
+{"id": "project_cc_python/7623", "mode": "left_newline_uses", "prediction": "get_path_open_closed(points, self._template_open_closed):"}
+{"id": "project_cc_python/7623", "mode": "left_newline_scope", "prediction": "get_nexts_from((mr, mc), self._ex.rows, self._ex.cols, self._ex.template_open_closed, self._path_open, self._path_closed, self._path):"}
+{"id": "project_cc_python/1324", "mode": "left_newline_uses", "prediction": "upload(file.file, public_id, overwrite=True)"}
+{"id": "project_cc_python/1324", "mode": "left_newline_scope", "prediction": "upload(file.file, public_id, overwrite=True)"}
+{"id": "project_cc_python/5548", "mode": "left_newline_uses", "prediction": "fuse_depthmaps(depthmaps_fuse, self.intrinsics_all, self.poses_all)"}
+{"id": "project_cc_python/5548", "mode": "left_newline_scope", "prediction": "fuse_depthmaps(depthmaps_fuse, self.intrinsics_all, self.poses_w2c)"}
+{"id": "project_cc_python/5473", "mode": "left_newline_uses", "prediction": "request == \"Where was the 2020 World Series played?\""}
+{"id": "project_cc_python/5473", "mode": "left_newline_scope", "prediction": "request == \"Where was the 2020 World Series played?\""}
+{"id": "project_cc_python/1244", "mode": "left_newline_uses", "prediction": "l2_snapshot(coin=\"BTC\")"}
+{"id": "project_cc_python/1244", "mode": "left_newline_scope", "prediction": "l2_snapshot(coin=\"BTC\")"}
+{"id": "project_cc_python/3217", "mode": "left_newline_uses", "prediction": "run_dinov2_inference(model, file, class_names)"}
+{"id": "project_cc_python/3217", "mode": "left_newline_scope", "prediction": "run_dinov2_inference(model, file, class_names)"}
+{"id": "project_cc_python/4561", "mode": "left_newline_uses", "prediction": "copy_params_and_buffers(data['ema'], ema, require_all=True)"}
+{"id": "project_cc_python/4561", "mode": "left_newline_scope", "prediction": "copy_params_and_buffers(data['ema'], ema, require_all=True)"}

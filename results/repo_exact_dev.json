@@ -1,0 +1,54 @@
+{
+  "benchmark": "repoapi",
+  "split": "dev",
+  "sources": [
+    "panel_repoapi_dev_exact.jsonl"
+  ],
+  "n": 512,
+  "repositories": 4,
+  "methods": {
+    "budget_only": {
+      "correct": 251,
+      "em": 49.0225,
+      "es": 74.2975
+    },
+    "exact_anchor": {
+      "correct": 260,
+      "em": 50.78,
+      "es": 75.0375
+    }
+  },
+  "against_budget_only": {
+    "exact_anchor": {
+      "delta_pp": 1.7575,
+      "gained": 18,
+      "lost": 9,
+      "cluster_ci95": [
+        0.59,
+        2.73
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "awslabs_fortuna": {
+      "budget_only": 66,
+      "exact_anchor": 68,
+      "n": 128
+    },
+    "pytorch_rl": {
+      "budget_only": 50,
+      "exact_anchor": 50,
+      "n": 128
+    },
+    "huggingface_diffusers": {
+      "budget_only": 86,
+      "exact_anchor": 89,
+      "n": 128
+    },
+    "google_vizier": {
+      "budget_only": 49,
+      "exact_anchor": 53,
+      "n": 128
+    }
+  }
+}

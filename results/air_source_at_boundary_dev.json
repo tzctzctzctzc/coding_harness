@@ -1,0 +1,2500 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "7": {
+      "summary": {
+        "n": 512,
+        "prior": 276,
+        "correct": 274,
+        "wins": 0,
+        "losses": 2,
+        "strict": 270,
+        "source_ended": 24,
+        "avoided_positions": 509
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            norm_num_groups=norm_num_groups,\n            act_fn=act_fn,\n        )",
+          "matched": 9,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4595
+          }
+        },
+        "awslabs_fortuna/7": {
+          "prediction": "outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output_calibrator\"]\n                if calib_mutable is not None\n                else None,\n                outputs=outputs,\n                **kwargs\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "fortuna/prob_model/likelihood/base.py",
+            "local": true,
+            "offset": 15439
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "awslabs_fortuna/31": {
+          "prediction": "self.class_data_arr = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_data,\n                shape_inputs=self.input_shape,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 11,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 3347
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "google_vizier/157": {
+          "prediction": "self._problem_statement.search_space.add(\n          pyvizier.ParameterConfig.factory(\n              name=parameter.name,\n              bounds=(min_value, max_value),\n              scale_type=parameter.scale_type,\n              default_value=parameter.default_value,\n                external_type=parameter.external_type))",
+          "matched": 11,
+          "evidence": {
+            "file": "vizier/_src/benchmarks/experimenters/shifting_experimenter.py",
+            "local": false,
+            "offset": 3691
+          }
+        },
+        "pytorch_rl/56": {
+          "prediction": "observation_spec = CompositeSpec(\n                pixels=UnboundedContinuousTensorSpec(\n                    shape=torch.Size([*batch_size, 1, 7, 7])\n                ),\n                observation_orig=UnboundedContinuousTensorSpec(\n                    shape=torch.Size([*batch_size, size])\n                ),\n                shape=batch_size,\n            )",
+          "matched": 8,
+          "evidence": {
+            "file": "test/mocking_classes.py",
+            "local": true,
+            "offset": 10750
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 1020
+          }
+        },
+        "awslabs_fortuna/79": {
+          "prediction": "self.base = DiagGaussian(\n                mean=jnp.zeros(n_params),\n                std=self.posterior_approximator.std_base * jnp.ones(n_params),\n            )",
+          "matched": 29,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/normalizing_flow/advi/advi_posterior.py",
+            "local": true,
+            "offset": 7573
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "awslabs_fortuna/83": {
+          "prediction": "class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "tests/fortuna/test_predictive.py",
+            "local": false,
+            "offset": 1378
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        },
+        "awslabs_fortuna/77": {
+          "prediction": "return cls.init(\n            params=map_state.params,\n            mutable=map_state.mutable,\n            tx=map_state.tx,\n            calib_params=map_state.calib_params,\n            calib_mutable=map_state.calib_mutable,\n        )",
+          "matched": 11,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/swag/swag_state.py",
+            "local": false,
+            "offset": 1641
+          }
+        }
+      }
+    },
+    "12": {
+      "summary": {
+        "n": 512,
+        "prior": 276,
+        "correct": 274,
+        "wins": 0,
+        "losses": 2,
+        "strict": 270,
+        "source_ended": 19,
+        "avoided_positions": 441
+      },
+      "edits": {
+        "awslabs_fortuna/7": {
+          "prediction": "outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output_calibrator\"]\n                if calib_mutable is not None\n                else None,\n                outputs=outputs,\n                **kwargs\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "fortuna/prob_model/likelihood/base.py",
+            "local": true,
+            "offset": 15439
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 1020
+          }
+        },
+        "awslabs_fortuna/79": {
+          "prediction": "self.base = DiagGaussian(\n                mean=jnp.zeros(n_params),\n                std=self.posterior_approximator.std_base * jnp.ones(n_params),\n            )",
+          "matched": 29,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/normalizing_flow/advi/advi_posterior.py",
+            "local": true,
+            "offset": 7573
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "awslabs_fortuna/83": {
+          "prediction": "class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "tests/fortuna/test_predictive.py",
+            "local": false,
+            "offset": 1378
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        }
+      }
+    },
+    "20": {
+      "summary": {
+        "n": 512,
+        "prior": 276,
+        "correct": 274,
+        "wins": 0,
+        "losses": 2,
+        "strict": 270,
+        "source_ended": 19,
+        "avoided_positions": 441
+      },
+      "edits": {
+        "awslabs_fortuna/7": {
+          "prediction": "outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output_calibrator\"]\n                if calib_mutable is not None\n                else None,\n                outputs=outputs,\n                **kwargs\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "fortuna/prob_model/likelihood/base.py",
+            "local": true,
+            "offset": 15439
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 1020
+          }
+        },
+        "awslabs_fortuna/79": {
+          "prediction": "self.base = DiagGaussian(\n                mean=jnp.zeros(n_params),\n                std=self.posterior_approximator.std_base * jnp.ones(n_params),\n            )",
+          "matched": 29,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/normalizing_flow/advi/advi_posterior.py",
+            "local": true,
+            "offset": 7573
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "awslabs_fortuna/83": {
+          "prediction": "class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "tests/fortuna/test_predictive.py",
+            "local": false,
+            "offset": 1378
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        }
+      }
+    }
+  },
+  "starcoder2-3b": {
+    "7": {
+      "summary": {
+        "n": 512,
+        "prior": 259,
+        "correct": 258,
+        "wins": 0,
+        "losses": 1,
+        "strict": 257,
+        "source_ended": 29,
+        "avoided_positions": 676
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4116
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54348
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23486
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4269
+          }
+        },
+        "awslabs_fortuna/59": {
+          "prediction": "prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 15,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 18825
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25707
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50936
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48158
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 14,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1674
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1614
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4568
+          }
+        },
+        "pytorch_rl/194": {
+          "prediction": "self.convert_to_functional(\n            actor_network,\n            \"actor_network\",\n            create_target_params=self.delay_value,\n            funs_to_decorate=[\"forward\", \"get_dist\"],\n        )",
+          "matched": 8,
+          "evidence": {
+            "file": "torchrl/objectives/sac.py",
+            "local": false,
+            "offset": 4354
+          }
+        },
+        "awslabs_fortuna/152": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=LaplacePosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 24,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 30339
+          }
+        },
+        "huggingface_diffusers/41": {
+          "prediction": "Downsample2D(\n                        out_channels, use_conv=True, out_channels=out_channels, padding=downsample_padding, name=\"op\"\n                    )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24465
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 922
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50936
+          }
+        },
+        "awslabs_fortuna/57": {
+          "prediction": "state = MAPState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model_state.calib_params,\n                calib_mutable=init_prob_model_state.calib_mutable,\n            )",
+          "matched": 15,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/map/map_posterior.py",
+            "local": false,
+            "offset": 3544
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13189
+          }
+        },
+        "google_vizier/117": {
+          "prediction": "proto.parameters.add(\n        parameter_id='learning_rate', value=struct_pb2.Value(number_value=0.5))",
+          "matched": 18,
+          "evidence": {
+            "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+            "local": false,
+            "offset": 11955
+          }
+        },
+        "huggingface_diffusers/62": {
+          "prediction": "pipeline = DiffusionPipeline.from_pretrained(\n                    args.pretrained_model_name_or_path,\n                    torch_dtype=torch_dtype,\n                    safety_checker=None,\n                    revision=args.revision,\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "examples/dreambooth/train_dreambooth.py",
+            "local": false,
+            "offset": 20786
+          }
+        },
+        "pytorch_rl/30": {
+          "prediction": "env = TransformedEnv(\n        MockBatchedLockedEnv(device),\n        Compose(\n            ObservationNorm(in_keys=[(\"next\", \"observation\")], loc=0.5, scale=1.1),\n            RewardClipping(0, 0.1),\n        ),\n    )",
+          "matched": 31,
+          "evidence": {
+            "file": "test/test_transforms.py",
+            "local": false,
+            "offset": 87169
+          }
+        },
+        "awslabs_fortuna/175": {
+          "prediction": "state = LaplaceState.init_from_dict(\n                dict(\n                    params=state.params,\n                    mutable=state.mutable,\n                    calib_params=state.calib_params,\n                    calib_mutable=state.calib_mutable,\n            )\n        )(v)",
+          "matched": 8,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/normalizing_flow/normalizing_flow_trainer.py",
+            "local": false,
+            "offset": 8283
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30715
+          }
+        },
+        "google_vizier/100": {
+          "prediction": "study_config.search_space.root.add_float_param(\n        'learning_rate', min_value=0.0, max_value=1.0, default_value=0.5\n    )",
+          "matched": 17,
+          "evidence": {
+            "file": "vizier/client/client_abc_testing.py",
+            "local": false,
+            "offset": 12405
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 14,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31532
+          }
+        },
+        "awslabs_fortuna/75": {
+          "prediction": "return self._loop_fun_through_inputs_loader(\n                self._sample_batched_calibrated_outputs,\n                inputs_loader,\n            n_output_samples,\n            rng,\n            distribute,\n        )",
+          "matched": 9,
+          "evidence": {
+            "file": "fortuna/prob_model/predictive/base.py",
+            "local": false,
+            "offset": 12263
+          }
+        },
+        "huggingface_diffusers/196": {
+          "prediction": "AttentionBlock(\n                    out_channels,\n                    num_head_channels=attn_num_head_channels,\n                    rescale_output_factor=output_scale_factor,\n                    eps=resnet_eps,\n                    norm_num_groups=resnet_groups,\n                )",
+          "matched": 16,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24066
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1205
+          }
+        },
+        "awslabs_fortuna/33": {
+          "prediction": "self.reg_inputs = DataLoader.from_array_data(\n            make_array_random_data(\n                self.n_data, self.input_shape, self.output_dim, \"continuous\"\n            )\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 1079
+          }
+        }
+      }
+    },
+    "12": {
+      "summary": {
+        "n": 512,
+        "prior": 259,
+        "correct": 258,
+        "wins": 0,
+        "losses": 1,
+        "strict": 257,
+        "source_ended": 26,
+        "avoided_positions": 631
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4116
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54348
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23486
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4269
+          }
+        },
+        "awslabs_fortuna/59": {
+          "prediction": "prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 15,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 18825
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25707
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50936
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48158
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 14,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1674
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1614
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4568
+          }
+        },
+        "awslabs_fortuna/152": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=LaplacePosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 24,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 30339
+          }
+        },
+        "huggingface_diffusers/41": {
+          "prediction": "Downsample2D(\n                        out_channels, use_conv=True, out_channels=out_channels, padding=downsample_padding, name=\"op\"\n                    )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24465
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 922
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 18,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50936
+          }
+        },
+        "awslabs_fortuna/57": {
+          "prediction": "state = MAPState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model_state.calib_params,\n                calib_mutable=init_prob_model_state.calib_mutable,\n            )",
+          "matched": 15,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/map/map_posterior.py",
+            "local": false,
+            "offset": 3544
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13189
+          }
+        },
+        "google_vizier/117": {
+          "prediction": "proto.parameters.add(\n        parameter_id='learning_rate', value=struct_pb2.Value(number_value=0.5))",
+          "matched": 18,
+          "evidence": {
+            "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+            "local": false,
+            "offset": 11955
+          }
+        },
+        "huggingface_diffusers/62": {
+          "prediction": "pipeline = DiffusionPipeline.from_pretrained(\n                    args.pretrained_model_name_or_path,\n                    torch_dtype=torch_dtype,\n                    safety_checker=None,\n                    revision=args.revision,\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "examples/dreambooth/train_dreambooth.py",
+            "local": false,
+            "offset": 20786
+          }
+        },
+        "pytorch_rl/30": {
+          "prediction": "env = TransformedEnv(\n        MockBatchedLockedEnv(device),\n        Compose(\n            ObservationNorm(in_keys=[(\"next\", \"observation\")], loc=0.5, scale=1.1),\n            RewardClipping(0, 0.1),\n        ),\n    )",
+          "matched": 31,
+          "evidence": {
+            "file": "test/test_transforms.py",
+            "local": false,
+            "offset": 87169
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30715
+          }
+        },
+        "google_vizier/100": {
+          "prediction": "study_config.search_space.root.add_float_param(\n        'learning_rate', min_value=0.0, max_value=1.0, default_value=0.5\n    )",
+          "matched": 17,
+          "evidence": {
+            "file": "vizier/client/client_abc_testing.py",
+            "local": false,
+            "offset": 12405
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 14,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31532
+          }
+        },
+        "huggingface_diffusers/196": {
+          "prediction": "AttentionBlock(\n                    out_channels,\n                    num_head_channels=attn_num_head_channels,\n                    rescale_output_factor=output_scale_factor,\n                    eps=resnet_eps,\n                    norm_num_groups=resnet_groups,\n                )",
+          "matched": 16,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24066
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1205
+          }
+        },
+        "awslabs_fortuna/33": {
+          "prediction": "self.reg_inputs = DataLoader.from_array_data(\n            make_array_random_data(\n                self.n_data, self.input_shape, self.output_dim, \"continuous\"\n            )\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 1079
+          }
+        }
+      }
+    },
+    "20": {
+      "summary": {
+        "n": 512,
+        "prior": 259,
+        "correct": 258,
+        "wins": 0,
+        "losses": 1,
+        "strict": 257,
+        "source_ended": 15,
+        "avoided_positions": 350
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4116
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54348
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23486
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4269
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48158
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1614
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4568
+          }
+        },
+        "awslabs_fortuna/152": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=LaplacePosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 24,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 30339
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 922
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13189
+          }
+        },
+        "huggingface_diffusers/62": {
+          "prediction": "pipeline = DiffusionPipeline.from_pretrained(\n                    args.pretrained_model_name_or_path,\n                    torch_dtype=torch_dtype,\n                    safety_checker=None,\n                    revision=args.revision,\n            )",
+          "matched": 23,
+          "evidence": {
+            "file": "examples/dreambooth/train_dreambooth.py",
+            "local": false,
+            "offset": 20786
+          }
+        },
+        "pytorch_rl/30": {
+          "prediction": "env = TransformedEnv(\n        MockBatchedLockedEnv(device),\n        Compose(\n            ObservationNorm(in_keys=[(\"next\", \"observation\")], loc=0.5, scale=1.1),\n            RewardClipping(0, 0.1),\n        ),\n    )",
+          "matched": 31,
+          "evidence": {
+            "file": "test/test_transforms.py",
+            "local": false,
+            "offset": 87169
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30715
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1205
+          }
+        },
+        "awslabs_fortuna/33": {
+          "prediction": "self.reg_inputs = DataLoader.from_array_data(\n            make_array_random_data(\n                self.n_data, self.input_shape, self.output_dim, \"continuous\"\n            )\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 1079
+          }
+        }
+      }
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "7": {
+      "summary": {
+        "n": 512,
+        "prior": 260,
+        "correct": 257,
+        "wins": 0,
+        "losses": 3,
+        "strict": 255,
+        "source_ended": 34,
+        "avoided_positions": 748
+      },
+      "edits": {
+        "awslabs_fortuna/121": {
+          "prediction": "self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )",
+          "matched": 12,
+          "evidence": {
+            "file": "fortuna/calib_model/classification.py",
+            "local": false,
+            "offset": 2240
+          }
+        },
+        "awslabs_fortuna/182": {
+          "prediction": "return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/classification.py",
+            "local": false,
+            "offset": 7132
+          }
+        },
+        "pytorch_rl/67": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 66674
+          }
+        },
+        "huggingface_diffusers/97": {
+          "prediction": "self._test_inference_batch_single_identical(\n            test_max_difference=test_max_difference, relax_max_difference=relax_max_difference\n        )",
+          "matched": 10,
+          "evidence": {
+            "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+            "local": false,
+            "offset": 15601
+          }
+        },
+        "awslabs_fortuna/7": {
+          "prediction": "outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output_calibrator\"]\n                if calib_mutable is not None\n                else None,\n                outputs=outputs,\n                **kwargs\n            )",
+          "matched": 13,
+          "evidence": {
+            "file": "fortuna/prob_model/likelihood/base.py",
+            "local": true,
+            "offset": 15343
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54321
+          }
+        },
+        "huggingface_diffusers/124": {
+          "prediction": "_, local_path_2 = StableDiffusionPipeline.from_pretrained(\n            \"hf-internal-testing/tiny-stable-diffusion-torch\", safety_checker=None, return_cached_folder=True\n        )",
+          "matched": 10,
+          "evidence": {
+            "file": "tests/test_pipelines.py",
+            "local": true,
+            "offset": 3077
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4227
+          }
+        },
+        "awslabs_fortuna/59": {
+          "prediction": "prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 18876
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25668
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 12,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50884
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48115
+          }
+        },
+        "awslabs_fortuna/85": {
+          "prediction": "self.state.put(\n                state=self.state.get(i=i),\n                i=i,\n                checkpoint_path=os.path.join(checkpoint_dir, str(i))\n                if checkpoint_dir\n                else None\n            )",
+          "matched": 10,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_repositories.py",
+            "local": false,
+            "offset": 663
+          }
+        },
+        "pytorch_rl/53": {
+          "prediction": "ts_other = MultiOneHotDiscreteTensorSpec(\n            nvec=other_nvec, device=device, dtype=dtype\n        )",
+          "matched": 10,
+          "evidence": {
+            "file": "test/test_specs.py",
+            "local": true,
+            "offset": 27051
+          }
+        },
+        "huggingface_diffusers/123": {
+          "prediction": "img_out_2 = pipe(\n            **pipeline_inputs,\n            decoder_latents=decoder_latents,\n            super_res_latents=super_res_latents\n        ).images",
+          "matched": 12,
+          "evidence": {
+            "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+            "local": true,
+            "offset": 14100
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4561
+          }
+        },
+        "awslabs_fortuna/152": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=SWAGPosteriorApproximator(rank=2),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 10,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 34727
+          }
+        },
+        "huggingface_diffusers/41": {
+          "prediction": "Downsample2D(\n                        out_channels, use_conv=True, out_channels=out_channels, padding=downsample_padding, name=\"op\"\n                    )",
+          "matched": 11,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24430
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 902
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 12,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50884
+          }
+        },
+        "awslabs_fortuna/44": {
+          "prediction": "lik_log_var=self.joint.likelihood.model_manager.likelihood_log_variance_model.init(\n                    self.rng, jnp.zeros((1,) + self.shape_inputs)\n                ),",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 4293
+          }
+        },
+        "awslabs_fortuna/41": {
+          "prediction": "calib_prob_class = ProbClassifier(\n            model=self.model,\n            prior=IsotropicGaussianPrior(),\n            output_calibrator=ClassificationTemperatureScaler(),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 2924
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 20,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13143
+          }
+        },
+        "pytorch_rl/166": {
+          "prediction": "self._tensordict.set(\n                        (\"collector\", \"step_count\"),\n                        torch.ones(\n                            self.env.batch_size,\n                            dtype=torch.int64,\n                device=tensordict.device,\n            ),\n        )",
+          "matched": 7,
+          "evidence": {
+            "file": "torchrl/envs/transforms/transforms.py",
+            "local": false,
+            "offset": 99824
+          }
+        },
+        "huggingface_diffusers/62": {
+          "prediction": "pipeline = DiffusionPipeline.from_pretrained(\n                    args.pretrained_model_name_or_path,\n                    torch_dtype=torch_dtype,\n                    safety_checker=None,\n                revision=args.revision,\n            )",
+          "matched": 14,
+          "evidence": {
+            "file": "examples/dreambooth/train_dreambooth.py",
+            "local": false,
+            "offset": 20738
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = MultiaSyncDataCollector(\n        create_env_fn=[\n            env_fn,\n        ],\n        create_env_kwargs=[\n            {\"seed\": 0},\n        ],\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        devices=[\n            device,\n        ],\n        passing_devices=[\n            passing_device,\n        ],\n        pin_memory=False,\n    )",
+          "matched": 16,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 31128
+          }
+        },
+        "awslabs_fortuna/192": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 9455
+          }
+        },
+        "awslabs_fortuna/98": {
+          "prediction": "return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/regression.py",
+            "local": false,
+            "offset": 7749
+          }
+        },
+        "pytorch_rl/82": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n            distribution_class=TanhNormal,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 34383
+          }
+        },
+        "huggingface_diffusers/196": {
+          "prediction": "AttentionBlock(\n                    out_channels,\n                    num_head_channels=attn_num_head_channels,\n                    rescale_output_factor=output_scale_factor,\n                    eps=resnet_eps,\n                    norm_num_groups=resnet_groups,\n                )",
+          "matched": 11,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 24005
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 22,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1193
+          }
+        },
+        "awslabs_fortuna/172": {
+          "prediction": "self.state.put(\n                state=self.state.get(i=i),\n                i=i,\n                checkpoint_path=os.path.join(checkpoint_dir, str(i))\n                if checkpoint_dir\n                else None\n            )",
+          "matched": 10,
+          "evidence": {
+            "file": "fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_repositories.py",
+            "local": false,
+            "offset": 663
+          }
+        },
+        "awslabs_fortuna/154": {
+          "prediction": "return self.mean(\n                inputs_loader=inputs_loader,\n                n_posterior_samples=n_posterior_samples,\n                rng=rng,\n                distribute=distribute,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/predictive/regression.py",
+            "local": false,
+            "offset": 1137
+          }
+        },
+        "awslabs_fortuna/33": {
+          "prediction": "self.class_data = DataLoader.from_array_data(\n            make_array_random_data(\n                self.n_data, self.input_shape, self.output_dim, \"continuous\"\n            )\n        )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 1054
+          }
+        }
+      }
+    },
+    "12": {
+      "summary": {
+        "n": 512,
+        "prior": 260,
+        "correct": 258,
+        "wins": 0,
+        "losses": 2,
+        "strict": 256,
+        "source_ended": 25,
+        "avoided_positions": 607
+      },
+      "edits": {
+        "awslabs_fortuna/121": {
+          "prediction": "self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )",
+          "matched": 12,
+          "evidence": {
+            "file": "fortuna/calib_model/classification.py",
+            "local": false,
+            "offset": 2240
+          }
+        },
+        "awslabs_fortuna/182": {
+          "prediction": "return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/classification.py",
+            "local": false,
+            "offset": 7132
+          }
+        },
+        "pytorch_rl/67": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 66674
+          }
+        },
+        "awslabs_fortuna/7": {
+          "prediction": "outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output_calibrator\"]\n                if calib_mutable is not None\n                else None,\n                outputs=outputs,\n                **kwargs\n            )",
+          "matched": 13,
+          "evidence": {
+            "file": "fortuna/prob_model/likelihood/base.py",
+            "local": true,
+            "offset": 15343
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54321
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4227
+          }
+        },
+        "awslabs_fortuna/59": {
+          "prediction": "prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 18876
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25668
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 12,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50884
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48115
+          }
+        },
+        "huggingface_diffusers/123": {
+          "prediction": "img_out_2 = pipe(\n            **pipeline_inputs,\n            decoder_latents=decoder_latents,\n            super_res_latents=super_res_latents\n        ).images",
+          "matched": 12,
+          "evidence": {
+            "file": "tests/pipelines/unclip/test_unclip_image_variation.py",
+            "local": true,
+            "offset": 14100
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4561
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+          "matched": 16,
+          "evidence": {
+            "file": "tests/fortuna/test_temp_scaling.py",
+            "local": false,
+            "offset": 902
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 12,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 50884
+          }
+        },
+        "awslabs_fortuna/44": {
+          "prediction": "lik_log_var=self.joint.likelihood.model_manager.likelihood_log_variance_model.init(\n                    self.rng, jnp.zeros((1,) + self.shape_inputs)\n                ),",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 4293
+          }
+        },
+        "awslabs_fortuna/41": {
+          "prediction": "calib_prob_class = ProbClassifier(\n            model=self.model,\n            prior=IsotropicGaussianPrior(),\n            output_calibrator=ClassificationTemperatureScaler(),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 2924
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 20,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13143
+          }
+        },
+        "huggingface_diffusers/62": {
+          "prediction": "pipeline = DiffusionPipeline.from_pretrained(\n                    args.pretrained_model_name_or_path,\n                    torch_dtype=torch_dtype,\n                    safety_checker=None,\n                revision=args.revision,\n            )",
+          "matched": 14,
+          "evidence": {
+            "file": "examples/dreambooth/train_dreambooth.py",
+            "local": false,
+            "offset": 20738
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = MultiaSyncDataCollector(\n        create_env_fn=[\n            env_fn,\n        ],\n        create_env_kwargs=[\n            {\"seed\": 0},\n        ],\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        devices=[\n            device,\n        ],\n        passing_devices=[\n            passing_device,\n        ],\n        pin_memory=False,\n    )",
+          "matched": 16,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 31128
+          }
+        },
+        "awslabs_fortuna/192": {
+          "prediction": "prob_class = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 9455
+          }
+        },
+        "awslabs_fortuna/98": {
+          "prediction": "return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/regression.py",
+            "local": false,
+            "offset": 7749
+          }
+        },
+        "pytorch_rl/82": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n            distribution_class=TanhNormal,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 34383
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 22,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1193
+          }
+        },
+        "awslabs_fortuna/154": {
+          "prediction": "return self.mean(\n                inputs_loader=inputs_loader,\n                n_posterior_samples=n_posterior_samples,\n                rng=rng,\n                distribute=distribute,\n        )",
+          "matched": 18,
+          "evidence": {
+            "file": "fortuna/prob_model/predictive/regression.py",
+            "local": false,
+            "offset": 1137
+          }
+        },
+        "awslabs_fortuna/33": {
+          "prediction": "self.class_data = DataLoader.from_array_data(\n            make_array_random_data(\n                self.n_data, self.input_shape, self.output_dim, \"continuous\"\n            )\n        )",
+          "matched": 19,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 1054
+          }
+        }
+      }
+    },
+    "20": {
+      "summary": {
+        "n": 512,
+        "prior": 260,
+        "correct": 259,
+        "wins": 0,
+        "losses": 1,
+        "strict": 257,
+        "source_ended": 9,
+        "avoided_positions": 163
+      },
+      "edits": {
+        "pytorch_rl/67": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 66674
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54321
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 20,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48115
+          }
+        },
+        "huggingface_diffusers/190": {
+          "prediction": "self.time_proj = GaussianFourierProjection(\n                embedding_size=8, set_W_to_weight=False, log=False, flip_sin_to_cos=flip_sin_to_cos\n            )",
+          "matched": 20,
+          "evidence": {
+            "file": "src/diffusers/models/unet_1d.py",
+            "local": false,
+            "offset": 4561
+          }
+        },
+        "awslabs_fortuna/44": {
+          "prediction": "lik_log_var=self.joint.likelihood.model_manager.likelihood_log_variance_model.init(\n                    self.rng, jnp.zeros((1,) + self.shape_inputs)\n                ),",
+          "matched": 20,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 4293
+          }
+        },
+        "awslabs_fortuna/41": {
+          "prediction": "calib_prob_class = ProbClassifier(\n            model=self.model,\n            prior=IsotropicGaussianPrior(),\n            output_calibrator=ClassificationTemperatureScaler(),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_prob_model.py",
+            "local": true,
+            "offset": 2924
+          }
+        },
+        "google_vizier/173": {
+          "prediction": "converter = core.DefaultModelOutputConverter(\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetricGoal.MINIMIZE\n        ),\n        flip_sign_for_minimization_metrics=True,\n    )",
+          "matched": 20,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 13143
+          }
+        },
+        "pytorch_rl/82": {
+          "prediction": "actor = ProbabilisticActor(\n            module=module,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n            distribution_class=TanhNormal,\n        )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_cost.py",
+            "local": true,
+            "offset": 34383
+          }
+        },
+        "awslabs_fortuna/99": {
+          "prediction": "model_manager=RegressionModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),",
+          "matched": 22,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_joint.py",
+            "local": false,
+            "offset": 1193
+          }
+        }
+      }
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "7": {
+      "summary": {
+        "n": 512,
+        "prior": 291,
+        "correct": 288,
+        "wins": 0,
+        "losses": 3,
+        "strict": 285,
+        "source_ended": 21,
+        "avoided_positions": 523
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4193
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/16": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim)\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 11,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1723
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "google_vizier/157": {
+          "prediction": "self._problem_statement.search_space.add(\n          pyvizier.ParameterConfig.factory(\n              name=parameter.name,\n              feasible_values=discretization[parameter.name],\n              scale_type=parameter.scale_type,\n              default_value=parameter.default_value,\n                external_type=parameter.external_type))",
+          "matched": 11,
+          "evidence": {
+            "file": "vizier/_src/benchmarks/experimenters/shifting_experimenter.py",
+            "local": false,
+            "offset": 3685
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.reg_data_gen_fun = DataLoader.from_callable_iterable(\n            make_generator_fun_random_data(\n                n_batches=self.n_batches,\n                batch_size=self.batch_size,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"continuous\",\n            )\n        )",
+          "matched": 33,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 2915
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=min(out_channels // 4, 32),\n                dropout=dropout,\n                time_embedding_norm=resnet_time_scale_shift,\n                non_linearity=resnet_act_fn,\n                output_scale_factor=output_scale_factor,\n                pre_norm=resnet_pre_norm,\n                use_in_shortcut=True,\n                down=True,\n                kernel=\"fir\",\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 38806
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/129": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30735
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        }
+      }
+    },
+    "12": {
+      "summary": {
+        "n": 512,
+        "prior": 291,
+        "correct": 289,
+        "wins": 0,
+        "losses": 2,
+        "strict": 286,
+        "source_ended": 19,
+        "avoided_positions": 503
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4193
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.reg_data_gen_fun = DataLoader.from_callable_iterable(\n            make_generator_fun_random_data(\n                n_batches=self.n_batches,\n                batch_size=self.batch_size,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"continuous\",\n            )\n        )",
+          "matched": 33,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 2915
+          }
+        },
+        "huggingface_diffusers/121": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=min(out_channels // 4, 32),\n                dropout=dropout,\n                time_embedding_norm=resnet_time_scale_shift,\n                non_linearity=resnet_act_fn,\n                output_scale_factor=output_scale_factor,\n                pre_norm=resnet_pre_norm,\n                use_in_shortcut=True,\n                down=True,\n                kernel=\"fir\",\n            )",
+          "matched": 19,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 38806
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/129": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30735
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        }
+      }
+    },
+    "20": {
+      "summary": {
+        "n": 512,
+        "prior": 291,
+        "correct": 289,
+        "wins": 0,
+        "losses": 2,
+        "strict": 286,
+        "source_ended": 18,
+        "avoided_positions": 455
+      },
+      "edits": {
+        "huggingface_diffusers/43": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/autoencoder_kl.py",
+            "local": false,
+            "offset": 4193
+          }
+        },
+        "huggingface_diffusers/129": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 28,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 54391
+          }
+        },
+        "huggingface_diffusers/105": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 23565
+          }
+        },
+        "huggingface_diffusers/174": {
+          "prediction": "self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )",
+          "matched": 26,
+          "evidence": {
+            "file": "src/diffusers/models/vq_model.py",
+            "local": false,
+            "offset": 4342
+          }
+        },
+        "pytorch_rl/118": {
+          "prediction": "policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )",
+          "matched": 24,
+          "evidence": {
+            "file": "torchrl/trainers/helpers/models.py",
+            "local": true,
+            "offset": 25768
+          }
+        },
+        "huggingface_diffusers/181": {
+          "prediction": "ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                    pre_norm=resnet_pre_norm,\n                )",
+          "matched": 24,
+          "evidence": {
+            "file": "src/diffusers/models/unet_2d_blocks.py",
+            "local": true,
+            "offset": 51011
+          }
+        },
+        "huggingface_diffusers/113": {
+          "prediction": "return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n            output_type=output_type,\n            return_dict=return_dict,\n            callback=callback,\n            callback_steps=callback_steps,\n            **kwargs,\n        )",
+          "matched": 29,
+          "evidence": {
+            "file": "examples/community/lpw_stable_diffusion_onnx.py",
+            "local": false,
+            "offset": 48212
+          }
+        },
+        "awslabs_fortuna/39": {
+          "prediction": "status = prob_reg.train(\n                train_data_loader=self.reg_train_data_loader,\n                calib_data_loader=self.reg_val_data_loader,\n                val_data_loader=self.reg_val_data_loader,\n                fit_config=self.reg_fit_config_dir_dump(tmp_dir),\n                calib_config=self.reg_calib_config_nodir_nodump,\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 8444
+          }
+        },
+        "awslabs_fortuna/198": {
+          "prediction": "likelihood=RegressionLikelihood(\n                model_manager=RegressionModelManager(\n                    model=MLP(output_dim=self.output_dim),\n                    likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n                ),\n                output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 32,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 1663
+          }
+        },
+        "awslabs_fortuna/171": {
+          "prediction": "self.reg_data_gen_fun = DataLoader.from_callable_iterable(\n            make_generator_fun_random_data(\n                n_batches=self.n_batches,\n                batch_size=self.batch_size,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"continuous\",\n            )\n        )",
+          "matched": 33,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": false,
+            "offset": 2915
+          }
+        },
+        "awslabs_fortuna/156": {
+          "prediction": "prob_reg = ProbRegressor(\n                model=MLP(self.reg_output_dim),\n                likelihood_log_variance_model=MyModel(self.reg_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=RegressionTemperatureScaler(),\n            )",
+          "matched": 30,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": false,
+            "offset": 6706
+          }
+        },
+        "awslabs_fortuna/117": {
+          "prediction": "status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_dir_dump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 33624
+          }
+        },
+        "awslabs_fortuna/129": {
+          "prediction": "self.class_lik = ClassificationLikelihood(\n            model_manager=ClassificationModelManager(\n                model=MLP(output_dim=self.output_dim),\n                likelihood_log_variance_model=MLP(output_dim=self.output_dim),\n            ),\n            output_calib_manager=OutputCalibManager(output_calibrator=None),\n            prob_output_layer=reg_prob_output_layer,\n        )",
+          "matched": 25,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_likelihood.py",
+            "local": true,
+            "offset": 1652
+          }
+        },
+        "awslabs_fortuna/25": {
+          "prediction": "status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                fit_config=self.class_fit_config_dir_nodump(tmp_dir),\n                calib_config=self.class_calib_config_nodir_nodump,\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/prob_model/test_train.py",
+            "local": true,
+            "offset": 10757
+          }
+        },
+        "pytorch_rl/77": {
+          "prediction": "collector = aSyncDataCollector(\n        create_env_fn=env_fn,\n        create_env_kwargs={\"seed\": 0},\n        policy=policy,\n        frames_per_batch=20,\n        max_frames_per_traj=2000,\n        total_frames=20000,\n        device=device,\n        passing_device=passing_device,\n        pin_memory=False,\n    )",
+          "matched": 23,
+          "evidence": {
+            "file": "test/test_collector.py",
+            "local": true,
+            "offset": 30735
+          }
+        },
+        "awslabs_fortuna/194": {
+          "prediction": "calib_status = calib_model.calibrate(\n                calib_outputs=outputs,\n                calib_targets=targets,\n                val_outputs=outputs,\n                val_targets=targets,\n                calib_config=self.calib_config_restore(tmp_dir, standard_error),\n            )",
+          "matched": 28,
+          "evidence": {
+            "file": "tests/fortuna/calib_model/test_calibrate.py",
+            "local": true,
+            "offset": 6572
+          }
+        },
+        "pytorch_rl/79": {
+          "prediction": "module = SafeSequential(\n        SafeModule(model, in_keys=in_keys, out_keys=[\"action\"]),\n        SafeModule(\n            LazygSDEModule(device=device),\n                in_keys=[\"action\", \"observation\", \"_eps_gSDE\"],\n                out_keys=[\"loc\", \"scale\", \"action\", \"_eps_gSDE\"],\n            ),\n        )",
+          "matched": 21,
+          "evidence": {
+            "file": "test/test_exploration.py",
+            "local": true,
+            "offset": 8940
+          }
+        },
+        "google_vizier/123": {
+          "prediction": "converter = core.DefaultModelInputConverter(\n        pyvizier.ParameterConfig.factory('x1', feasible_values=(1, 2, 3)),\n        max_discrete_indices=10,\n    )",
+          "matched": 24,
+          "evidence": {
+            "file": "vizier/pyvizier/converters/core_test.py",
+            "local": true,
+            "offset": 31551
+          }
+        }
+      }
+    }
+  }
+}

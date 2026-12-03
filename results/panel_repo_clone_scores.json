@@ -1,0 +1,172 @@
+{
+  "benchmark": "repoapi",
+  "split": "dev",
+  "overall": {
+    "n": 512,
+    "repositories": 4,
+    "methods": {
+      "baseline": {
+        "correct": 230,
+        "em": 44.92,
+        "es": 70.8825
+      },
+      "baseline_copy": {
+        "correct": 220,
+        "em": 42.965,
+        "es": 69.48
+      },
+      "clone_structural": {
+        "correct": 219,
+        "em": 42.775,
+        "es": 69.14
+      },
+      "clone_supported": {
+        "correct": 218,
+        "em": 42.58,
+        "es": 69.0925
+      },
+      "clone_model_agreement": {
+        "correct": 225,
+        "em": 43.945,
+        "es": 70.86
+      }
+    },
+    "paired_vs_baseline": {
+      "baseline_copy": {
+        "delta_pp": -1.955,
+        "gained": 3,
+        "lost": 13,
+        "cluster_ci95": [
+          -3.71,
+          -0.39
+        ]
+      },
+      "clone_structural": {
+        "delta_pp": -2.145,
+        "gained": 15,
+        "lost": 26,
+        "cluster_ci95": [
+          -6.25,
+          1.17
+        ]
+      },
+      "clone_supported": {
+        "delta_pp": -2.34,
+        "gained": 16,
+        "lost": 28,
+        "cluster_ci95": [
+          -6.64,
+          1.56
+        ]
+      },
+      "clone_model_agreement": {
+        "delta_pp": -0.975,
+        "gained": 10,
+        "lost": 15,
+        "cluster_ci95": [
+          -3.91,
+          1.95
+        ]
+      }
+    }
+  },
+  "away_from_literal_copies": {
+    "n": 371,
+    "repositories": 4,
+    "methods": {
+      "baseline": {
+        "correct": 118,
+        "em": 32.45,
+        "es": 64.99
+      },
+      "baseline_copy": {
+        "correct": 108,
+        "em": 28.845,
+        "es": 62.7825
+      },
+      "clone_structural": {
+        "correct": 112,
+        "em": 29.9675,
+        "es": 63.4075
+      },
+      "clone_supported": {
+        "correct": 112,
+        "em": 29.93,
+        "es": 63.3775
+      },
+      "clone_model_agreement": {
+        "correct": 113,
+        "em": 30.245,
+        "es": 64.81
+      }
+    },
+    "paired_vs_baseline": {
+      "baseline_copy": {
+        "delta_pp": -3.605,
+        "gained": 0,
+        "lost": 10,
+        "cluster_ci95": [
+          -6.78,
+          -0.43
+        ]
+      },
+      "clone_structural": {
+        "delta_pp": -2.4825,
+        "gained": 12,
+        "lost": 18,
+        "cluster_ci95": [
+          -7.23,
+          2.27
+        ]
+      },
+      "clone_supported": {
+        "delta_pp": -2.52,
+        "gained": 13,
+        "lost": 19,
+        "cluster_ci95": [
+          -7.74,
+          2.7
+        ]
+      },
+      "clone_model_agreement": {
+        "delta_pp": -2.205,
+        "gained": 7,
+        "lost": 12,
+        "cluster_ci95": [
+          -6.22,
+          1.81
+        ]
+      }
+    }
+  },
+  "per_repo_correct": {
+    "awslabs_fortuna": {
+      "baseline": 58,
+      "baseline_copy": 52,
+      "clone_structural": 47,
+      "clone_supported": 46,
+      "clone_model_agreement": 51
+    },
+    "pytorch_rl": {
+      "baseline": 43,
+      "baseline_copy": 43,
+      "clone_structural": 45,
+      "clone_supported": 45,
+      "clone_model_agreement": 47
+    },
+    "huggingface_diffusers": {
+      "baseline": 86,
+      "baseline_copy": 83,
+      "clone_structural": 83,
+      "clone_supported": 82,
+      "clone_model_agreement": 83
+    },
+    "google_vizier": {
+      "baseline": 43,
+      "baseline_copy": 42,
+      "clone_structural": 44,
+      "clone_supported": 45,
+      "clone_model_agreement": 44
+    }
+  }
+}

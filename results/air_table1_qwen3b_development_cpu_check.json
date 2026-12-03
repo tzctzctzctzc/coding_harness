@@ -1,0 +1,15 @@
+{
+  "model": "Qwen2.5-Coder-3B",
+  "phase": "development",
+  "predictions_sha256": "307ef53c0cc5fcd070b34fd225920796570c192ba1951694c8195e3575310aea",
+  "verified": {
+    "cceval": {
+      "n": 512,
+      "validated_metric_rows": 1024
+    },
+    "repoapi": {
+      "n": 512,
+      "validated_metric_rows": 2048
+    }
+  }
+}

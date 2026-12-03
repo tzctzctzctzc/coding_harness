@@ -1,0 +1,64 @@
+{"id": "project_cc_python/1245", "predictions": ["candles_snapshot("]}
+{"id": "project_cc_python/2021", "predictions": ["set_state(\"step\", stepper.step)"]}
+{"id": "project_cc_python/9704", "predictions": ["LatLonTransform()"]}
+{"id": "project_cc_python/6783", "predictions": ["generate_activations_and_samples(self, fid_len)"]}
+{"id": "project_cc_python/4882", "predictions": ["highlight(indices=self.highlighted)"]}
+{"id": "project_cc_python/4176", "predictions": ["generate_registers_I(len(pep))"]}
+{"id": "project_cc_python/7533", "predictions": ["meta_tile('custom-path', path_edges)])"]}
+{"id": "project_cc_python/9738", "predictions": ["lambda_)"]}
+{"id": "project_cc_python/5550", "predictions": ["get_world_normal(self.normal_pred_camera[i], np.linalg.inv(self.pose_norm[i]))"]}
+{"id": "project_cc_python/6016", "predictions": ["clear_existing_breakpoints(\"kmem_cache_free\")"]}
+{"id": "project_cc_python/2252", "predictions": ["AIOHTTP_SESSION.get(feed.url) as resp:"]}
+{"id": "project_cc_python/5984", "predictions": ["sbcache(sb))"]}
+{"id": "project_cc_python/6085", "predictions": ["get_channel_setting(ctx.channel.id, \"config_temp\", default=config['default_temp'])"]}
+{"id": "project_cc_python/452", "predictions": ["partial(func, v0)"]}
+{"id": "project_cc_python/599", "predictions": ["ClanAddedRaidCycleReset(**json.loads(_raid_sub_cycle))"]}
+{"id": "project_cc_python/9347", "predictions": ["COUNTERS_STATS_LINE_START, line)"]}
+{"id": "project_cc_python/6516", "predictions": ["IvimModelBiExp(gtab, bounds=bounds_mm, initial_guess=initial_guess_mm, rescale_units=rescale_units)"]}
+{"id": "project_cc_python/3816", "predictions": ["Chat("]}
+{"id": "project_cc_python/2683", "predictions": ["upsample(flow, is_flow=True)"]}
+{"id": "project_cc_python/8046", "predictions": ["write(regAddr, regData, 0)"]}
+{"id": "project_cc_python/8424", "predictions": ["one_hot(random_seeds, n_tokens)"]}
+{"id": "project_cc_python/5501", "predictions": ["to_dict(), self.model)"]}
+{"id": "project_cc_python/1099", "predictions": ["assertEqual(df_result.schema, expected_schema)"]}
+{"id": "project_cc_python/2301", "predictions": ["from_pretrained(model_name_or_path, multi_exit_config).to(device)"]}
+{"id": "project_cc_python/1577", "predictions": ["info(e.__class__.__name__)"]}
+{"id": "project_cc_python/9591", "predictions": ["version_check(stat_version, available_version, version_check_type)"]}
+{"id": "project_cc_python/7567", "predictions": ["is_directed else None)"]}
+{"id": "project_cc_python/8802", "predictions": ["ImplicitArray, EmptyNode))"]}
+{"id": "project_cc_python/7397", "predictions": ["file_io.FileManager(path, write=True)"]}
+{"id": "project_cc_python/1231", "predictions": ["log.error(f\"Expected issue to be of type Issue, got {type(issue)}\")"]}
+{"id": "project_cc_python/1335", "predictions": ["create_access_token(data={\"sub\": user.email})"]}
+{"id": "project_cc_python/3893", "predictions": ["design_filter(filter_params[0],filter_params[1], self.freqs)"]}
+{"id": "project_cc_python/3347", "predictions": ["run(config_path=\"pipelines/config_llm_deploy_pipeline.yaml\")"]}
+{"id": "project_cc_python/8039", "predictions": ["_fd, None)"]}
+{"id": "project_cc_python/1829", "predictions": ["lookahead(TestMDP.U1, s=1, a=\"east\") == 0.0"]}
+{"id": "project_cc_python/8718", "predictions": ["format(file.model, self._parser, self._options, stream)"]}
+{"id": "project_cc_python/6087", "predictions": ["info(f\"{ctx.user}: User does not have permissions\")"]}
+{"id": "project_cc_python/9169", "predictions": ["gutils.path_d_from_control_points(curve_tensor, xy_flip=True))"]}
+{"id": "project_cc_python/8251", "predictions": ["parse_args_with_format(args.config_format, parser, rem_args, argparse.Namespace())"]}
+{"id": "project_cc_python/2799", "predictions": ["id == post_id).first()"]}
+{"id": "project_cc_python/5997", "predictions": ["clear_existing_breakpoints(\"kmem_cache_alloc\")"]}
+{"id": "project_cc_python/1316", "predictions": ["find_tag(tag_id, db)"]}
+{"id": "project_cc_python/1270", "predictions": ["cancel(coin, status[\"resting\"][\"oid\"])"]}
+{"id": "project_cc_python/3657", "predictions": ["clamp(0.0, 1.0) + sigma * noise"]}
+{"id": "project_cc_python/1142", "predictions": ["get_latest_version(Config.host)"]}
+{"id": "project_cc_python/7630", "predictions": ["get_path_from(tli.tiles, rows, cols, template_open_closed, path_open, path_closed, path)"]}
+{"id": "project_cc_python/7606", "predictions": ["get_template_open_closed(move_template)"]}
+{"id": "project_cc_python/3289", "predictions": ["indexer.index_document(code_doc)"]}
+{"id": "project_cc_python/5855", "predictions": ["actor.append.remote(self.name)"]}
+{"id": "project_cc_python/9635", "predictions": ["coalesce('test', None, None)"]}
+{"id": "project_cc_python/7540", "predictions": ["ReachabilitySetup()"]}
+{"id": "project_cc_python/5791", "predictions": ["log_to_file(level=level)"]}
+{"id": "project_cc_python/571", "predictions": ["get_node_data(meshtastic_id=packet[\"fromId\"])"]}
+{"id": "project_cc_python/4898", "predictions": ["Oneof()"]}
+{"id": "project_cc_python/5073", "predictions": ["train(buffer=buffer, params=params)"]}
+{"id": "project_cc_python/1276", "predictions": ["approve_agent()"]}
+{"id": "project_cc_python/5071", "predictions": ["actor.state_dict(), f\"{str(save_dir)}/actor.pt\")"]}
+{"id": "project_cc_python/8572", "predictions": ["GetDGLDataset(dataset_spec, seed=seed)"]}
+{"id": "project_cc_python/8244", "predictions": ["get_prompt(prompt) is not None"]}
+{"id": "project_cc_python/9628", "predictions": ["add_incident_task(base_object, req_body.get(f'QueryDescription', 'Review results'), req_body.get('IncidentTaskInstructions'))"]}
+{"id": "project_cc_python/5491", "predictions": ["error(\"Reference %s not retrievable while making prompt.\", reference_hash)"]}
+{"id": "project_cc_python/3858", "predictions": ["print_greeting(test_message)"]}
+{"id": "project_cc_python/7629", "predictions": ["check(False, 'tile missing in base tile info')"]}
+{"id": "project_cc_python/8697", "predictions": ["INPUT_CRASH: self.INPUT_CRASH_DIR}"]}

@@ -1,0 +1,22 @@
+{
+  "native_files": {
+    "n": 512,
+    "correct": 223,
+    "v1_correct": 231,
+    "net": -8,
+    "gain_pp": -1.5625,
+    "wins": 5,
+    "losses": 13,
+    "mean_input_tokens": 6400.83984375,
+    "metrics": {
+      "EM": 43.5546875,
+      "ES": 71.04715228484919,
+      "identifier_EM": 48.6328125,
+      "identifier_F1": 73.46585342507325
+    },
+    "repo_ci95": [
+      -3.125,
+      0.9765625
+    ]
+  }
+}

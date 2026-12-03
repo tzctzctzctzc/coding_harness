@@ -1,0 +1,73 @@
+{
+  "benchmark": "repoapi",
+  "split": "confirm",
+  "sources": [
+    "panel_repoapi_confirm_local_only.jsonl",
+    "panel_repoapi_confirm_baseline_budget_only_anchor.jsonl"
+  ],
+  "n": 256,
+  "repositories": 4,
+  "methods": {
+    "local_only": {
+      "correct": 89,
+      "em": 34.7675,
+      "es": 61.8
+    },
+    "baseline": {
+      "correct": 112,
+      "em": 43.75,
+      "es": 69.22
+    },
+    "anchor": {
+      "correct": 128,
+      "em": 50.0,
+      "es": 73.25
+    }
+  },
+  "against_local_only": {
+    "baseline": {
+      "delta_pp": 8.9825,
+      "gained": 41,
+      "lost": 18,
+      "cluster_ci95": [
+        1.56,
+        16.41
+      ]
+    },
+    "anchor": {
+      "delta_pp": 15.2325,
+      "gained": 47,
+      "lost": 8,
+      "cluster_ci95": [
+        10.55,
+        18.75
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "alibaba_FederatedScope": {
+      "local_only": 19,
+      "baseline": 31,
+      "anchor": 31,
+      "n": 64
+    },
+    "opendilab_ACE": {
+      "local_only": 23,
+      "baseline": 24,
+      "anchor": 33,
+      "n": 64
+    },
+    "huggingface_evaluate": {
+      "local_only": 30,
+      "baseline": 39,
+      "anchor": 42,
+      "n": 64
+    },
+    "nerfstudio-project_nerfstudio": {
+      "local_only": 17,
+      "baseline": 18,
+      "anchor": 22,
+      "n": 64
+    }
+  }
+}

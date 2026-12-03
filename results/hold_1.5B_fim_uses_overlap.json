@@ -1,0 +1,27 @@
+{
+  "split": "hold",
+  "model": "1.5B",
+  "baseline": "fim",
+  "method": "fim_uses",
+  "literal_gold_in_visible_prompt": {
+    "absent_from_both": {
+      "n": 360,
+      "baseline_correct": 120,
+      "method_correct": 135,
+      "gained": 19,
+      "lost": 4
+    },
+    "present_in_both": {
+      "n": 40,
+      "baseline_correct": 35,
+      "method_correct": 34,
+      "gained": 1,
+      "lost": 2
+    }
+  },
+  "controls": {
+    "identical_prompts": 135,
+    "identical_prompt_disagreements": 0,
+    "identical_prompt_net_correct": 0
+  }
+}

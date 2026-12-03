@@ -1,0 +1,256 @@
+{"id": "project_cc_python/7291", "repo": "steklyashka33-Minecraft-Mod-Translator-92de64d", "predictions": {"native_evidence": "write_to_file(data)"}}
+{"id": "project_cc_python/6476", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "exp(v)"}}
+{"id": "project_cc_python/3830", "repo": "nvidia-holoscan-holoscan-test-suite-e7a809d", "predictions": {"native_evidence": "Hex(pci_device_id)"}}
+{"id": "project_cc_python/2087", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "get_events(event_ids)"}}
+{"id": "project_cc_python/7275", "repo": "IBM-domain-adaptive-attribution-robustness-b4c2bee", "predictions": {"native_evidence": "convert_to_lower(data_dict[\"input_tokens\"])"}}
+{"id": "project_cc_python/8948", "repo": "tmori-generative-agents-81cabfd", "predictions": {"native_evidence": "get_prompt("}}
+{"id": "project_cc_python/5187", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"native_evidence": "_run(table_names=table_names, mode=\"local\")"}}
+{"id": "project_cc_python/3660", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"native_evidence": "AddModule(rulename, c)"}}
+{"id": "project_cc_python/8324", "repo": "yuvalkirstain-PickScore-5fa69e8", "predictions": {"native_evidence": "accelerator.log(metrics)"}}
+{"id": "project_cc_python/7066", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"native_evidence": "log_dict({f\"rmse_step\": rmse_error})"}}
+{"id": "project_cc_python/9014", "repo": "havenhq-haven-fa692f2", "predictions": {"native_evidence": "generate_stream(prompt, stop_tokens=[], max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)"}}
+{"id": "project_cc_python/6649", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"native_evidence": "error(\"HuggingFace API error\")"}}
+{"id": "project_cc_python/4964", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"native_evidence": "proj.init_weight_from_full(blk.attn.proj.weight)"}}
+{"id": "project_cc_python/4976", "repo": "opticore-netbox-nornir-3cd275e", "predictions": {"native_evidence": "get(\"connection_options\", {})"}}
+{"id": "project_cc_python/7978", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"native_evidence": "dict_to_class(obj, clazz)"}}
+{"id": "project_cc_python/4767", "repo": "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8", "predictions": {"native_evidence": "DatasetFolder("}}
+{"id": "project_cc_python/9537", "repo": "PatrickKalkman-python-eda-e98886c", "predictions": {"native_evidence": "customer_departure(customer_id, product_ids)"}}
+{"id": "project_cc_python/4300", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"native_evidence": "update_action_set_object(Document(title=\"Legal Analysis of Business Idea\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))"}}
+{"id": "project_cc_python/6857", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"native_evidence": "external_url}/acme/directory>;rel=\"index\"'}"}}
+{"id": "project_cc_python/6467", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "__new__ = func.__new__"}}
+{"id": "project_cc_python/1759", "repo": "K024-chatglm-q-eab6472", "predictions": {"native_evidence": "apply_weights_(q_weight, scale)"}}
+{"id": "project_cc_python/1709", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_constraint(sum_lt_val, ('listvar',))"}}
+{"id": "project_cc_python/4704", "repo": "RangiLyu-llama.mmengine-1887d56", "predictions": {"native_evidence": "get_response(output)"}}
+{"id": "project_cc_python/1954", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"native_evidence": "predict()"}}
+{"id": "project_cc_python/2091", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "info(f\"Waiting for events... (runs forever, press Ctrl+C to stop)\")"}}
+{"id": "project_cc_python/4659", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"native_evidence": "dot(directions, normals)"}}
+{"id": "project_cc_python/9272", "repo": "caniko-pydantic-numpy-abcfd59", "predictions": {"native_evidence": "dump(tmp_dir_path, TEST_MODEL_OBJECT_ID)"}}
+{"id": "project_cc_python/1692", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_rand_var('a', bits=8)"}}
+{"id": "project_cc_python/6847", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "button('Download PDF', get_icon('download'), {'class': 'material-icons'})"}}
+{"id": "project_cc_python/7277", "repo": "IBM-domain-adaptive-attribution-robustness-b4c2bee", "predictions": {"native_evidence": "get_words(enc[\"input_words\"], word_ranges)"}}
+{"id": "project_cc_python/8458", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"native_evidence": "remove(stub)"}}
+{"id": "project_cc_python/1713", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "imm0 = vsc.rand_bit_t(11)"}}
+{"id": "project_cc_python/4994", "repo": "pp-mo-ncdata-555ff35", "predictions": {"native_evidence": "attributes == {}"}}
+{"id": "project_cc_python/9048", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "state_load(\"qrcode\", state)"}}
+{"id": "project_cc_python/8915", "repo": "mraniki-dxsp-71b0c1e", "predictions": {"native_evidence": "utils.utils, \"get\", return_value=mock_resp)"}}
+{"id": "project_cc_python/4945", "repo": "operand-agency-07b1076", "predictions": {"native_evidence": "_process()"}}
+{"id": "project_cc_python/6735", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"native_evidence": "cfg[\"name\"]}_{ref_split}_{que_split}_img_id2det_info.pkl')"}}
+{"id": "project_cc_python/5726", "repo": "microsoft-gpt-review-b0b9842", "predictions": {"native_evidence": "load_command_table(self)"}}
+{"id": "project_cc_python/8466", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"native_evidence": "input(prompt, **kwargs)"}}
+{"id": "project_cc_python/5274", "repo": "ppoitier-sign-language-tools-46eadf9", "predictions": {"native_evidence": "get_img(frame_nb)"}}
+{"id": "project_cc_python/1978", "repo": "FabienRoger-concistency-lenses-6500b44", "predictions": {"native_evidence": "flatten(0, -2)"}}
+{"id": "project_cc_python/2991", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"native_evidence": "a_dim, self.a_dim), device = self.device)"}}
+{"id": "project_cc_python/8793", "repo": "chunmeifeng-FedPR-f5c3e67", "predictions": {"native_evidence": "sqrt(bias_correction2) / bias_correction1"}}
+{"id": "project_cc_python/1955", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"native_evidence": "info(f\"{filename} download! with following info: \\n{headers}\")"}}
+{"id": "project_cc_python/5184", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"native_evidence": "debug(f\"Creating engine for database {database}\")"}}
+{"id": "project_cc_python/3838", "repo": "brown-ivl-Cafi-Net-6171499", "predictions": {"native_evidence": "compute(basis)"}}
+{"id": "project_cc_python/6652", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"native_evidence": "warning("}}
+{"id": "project_cc_python/6448", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "__explicit__()(x).tomatrix()"}}
+{"id": "project_cc_python/6471", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "POINTH:"}}
+{"id": "project_cc_python/9465", "repo": "motherofcoconuts-async-dramatiq-b9512a1", "predictions": {"native_evidence": "start()"}}
+{"id": "project_cc_python/9423", "repo": "LineIndent-material_design_flet-bca5bd8", "predictions": {"native_evidence": "get(type_).get(\"bgcolor\")"}}
+{"id": "project_cc_python/7016", "repo": "piercefreeman-vectordb-orm-0b7fe7d", "predictions": {"native_evidence": "EUCLIDEAN))"}}
+{"id": "project_cc_python/1714", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_constraint(wb_dst_src, ('wb', 'dst0', 'src0'))"}}
+{"id": "project_cc_python/9142", "repo": "dory111111-Pengenuity-297d9ee", "predictions": {"native_evidence": "memorize_tools(tools=[search_tool])"}}
+{"id": "project_cc_python/5626", "repo": "chunbolang-R2Net-856e1cc", "predictions": {"native_evidence": "vgg16_bn(pretrained=pretrained)"}}
+{"id": "project_cc_python/6746", "repo": "NKI-AI-STAPLER-bf072e9", "predictions": {"native_evidence": "info(f\"Initializing datamodule: {config.datamodule._target_}\")"}}
+{"id": "project_cc_python/9847", "repo": "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7", "predictions": {"native_evidence": "time(test_obj, \"UTC\")"}}
+{"id": "project_cc_python/9018", "repo": "havenhq-haven-fa692f2", "predictions": {"native_evidence": "generate_stream(prompt, stop_tokens=stop_tokens, max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)"}}
+{"id": "project_cc_python/6875", "repo": "doublewinter0-auto-dns-d9e3a40", "predictions": {"native_evidence": "ONE:]"}}
+{"id": "project_cc_python/6630", "repo": "34j-boost-loss-ff08630", "predictions": {"native_evidence": "predict_var(X_test)"}}
+{"id": "project_cc_python/1698", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_rand_var('x', domain=range(-10, 11), constraints=(eq_zero,))"}}
+{"id": "project_cc_python/4511", "repo": "pitaya1001-hta-c83dc5c", "predictions": {"native_evidence": "Client(('127.0.0.1', 7777))"}}
+{"id": "project_cc_python/5393", "repo": "orsinium-labs-pytypest-80c40ed", "predictions": {"native_evidence": "enter_scope(request._scope)"}}
+{"id": "project_cc_python/9223", "repo": "slonogram-slonogram-9f86552", "predictions": {"native_evidence": "isinstance(subtypes):"}}
+{"id": "project_cc_python/3659", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"native_evidence": "GetContentOfIndentBlock(block_index)"}}
+{"id": "project_cc_python/6860", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"native_evidence": "refresh(protected_data.nonce)"}}
+{"id": "project_cc_python/1764", "repo": "K024-chatglm-q-eab6472", "predictions": {"native_evidence": "cuda(), ab_q.cuda(), atol=1e-4, rtol=1e-4))"}}
+{"id": "project_cc_python/4240", "repo": "cupidbow20000-cosmos20000-049e193", "predictions": {"native_evidence": "json_dict_to_block(result) for result in results]"}}
+{"id": "project_cc_python/5394", "repo": "voneiden-ocp-freecad-cam-4813dc9", "predictions": {"native_evidence": "adaptive("}}
+{"id": "project_cc_python/9846", "repo": "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7", "predictions": {"native_evidence": "datetime(test_obj, \"Europe/Moscow\")"}}
+{"id": "project_cc_python/6851", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "button(**resolve(button))"}}
+{"id": "project_cc_python/9055", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "state_load(\"news\", state)"}}
+{"id": "project_cc_python/6865", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"native_evidence": "revoke_cert(serial_number, revocations)"}}
+{"id": "project_cc_python/3670", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"native_evidence": "nodes[0].name == name"}}
+{"id": "project_cc_python/9046", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "HEIGHT - size) / 2)"}}
+{"id": "project_cc_python/3990", "repo": "Co1Li1La1-yoshino-bot-5fe202f", "predictions": {"native_evidence": "insert_plugins_dir(\"./plugins\", [\"_debug\", ])"}}
+{"id": "project_cc_python/9026", "repo": "wxian3-NeuroLens-380d68c", "predictions": {"native_evidence": "get_rays_world(pt)"}}
+{"id": "project_cc_python/4233", "repo": "radar-research-lab-MFGLib-7f12f9d", "predictions": {"native_evidence": "stationary(lr), stationary)"}}
+{"id": "project_cc_python/1994", "repo": "Fsoft-AIC-Class-Based-Influence-Functions-b957b78", "predictions": {"native_evidence": "forward(ids, mask)"}}
+{"id": "project_cc_python/1693", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_constraint(lambda a, b, c, d: a < b, ('a', 'b', 'c', 'd'))"}}
+{"id": "project_cc_python/1916", "repo": "jiggy-ai-jiggybase-068b82b", "predictions": {"native_evidence": "post('/orgs', model=OrgPostRequest(name=name))"}}
+{"id": "project_cc_python/8739", "repo": "valentingol-cliconfig-c772180", "predictions": {"native_evidence": "process_list, [])"}}
+{"id": "project_cc_python/6329", "repo": "opticore-netbox-celery-553cbe6", "predictions": {"native_evidence": "task(bind=True, base=CeleryBaseTask)"}}
+{"id": "project_cc_python/3985", "repo": "0xDebabrata-citrus-3621143", "predictions": {"native_evidence": "Index(space=\"cosine\", dim=dim)"}}
+{"id": "project_cc_python/2977", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"native_evidence": "update(loss.item(), DCE.size(0))"}}
+{"id": "project_cc_python/5612", "repo": "patio-python-patio-f65bd65", "predictions": {"native_evidence": "get_name(foo)"}}
+{"id": "project_cc_python/9844", "repo": "kiran94-prfiesta-c37e012", "predictions": {"native_evidence": "_datetime_columns].columns.tolist():"}}
+{"id": "project_cc_python/891", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"native_evidence": "update(loss.item(), n=len(sim_matrix))"}}
+{"id": "project_cc_python/9530", "repo": "janvarev-OneRingTranslator-e4dab8d", "predictions": {"native_evidence": "print_blue(\"Try to setup model for translator plugin '{0}'...\".format(translator_plugin))"}}
+{"id": "project_cc_python/4778", "repo": "dpasse-extr-f695d3c", "predictions": {"native_evidence": "get_entities('Ted is a Pitcher.')"}}
+{"id": "project_cc_python/1977", "repo": "FabienRoger-concistency-lenses-6500b44", "predictions": {"native_evidence": "get_final_norm(model)"}}
+{"id": "project_cc_python/4298", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"native_evidence": "update_action_set_object(Document(title=\"Final Essay\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))"}}
+{"id": "project_cc_python/7067", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"native_evidence": "forward(x_ij, estimate_coords, mean))"}}
+{"id": "project_cc_python/6473", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "childrenOf(\"exp\")"}}
+{"id": "project_cc_python/2061", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "INTYPE_UINT32:"}}
+{"id": "project_cc_python/2086", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "info(f\"Consuming {config} - press Ctrl+C to stop\")"}}
+{"id": "project_cc_python/2085", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "verify(provider_guid):"}}
+{"id": "project_cc_python/8455", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"native_evidence": "set(stub,val)"}}
+{"id": "project_cc_python/776", "repo": "shijiuchen-Nodens-5589567", "predictions": {"native_evidence": "rpc_get_profile(v)"}}
+{"id": "project_cc_python/8591", "repo": "airdot-io-airdot-deployer-4897777", "predictions": {"native_evidence": "deploy_function("}}
+{"id": "project_cc_python/9540", "repo": "PatrickKalkman-python-eda-e98886c", "predictions": {"native_evidence": "product_id = product_id"}}
+{"id": "project_cc_python/6469", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "removeChildrenFrom(\"_LieAlgebraExpr\", \"Integer\")"}}
+{"id": "project_cc_python/9552", "repo": "tricktreat-PromptNER-3857235", "predictions": {"native_evidence": "create_eval_sample(doc, processor = self._processor)"}}
+{"id": "project_cc_python/1961", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"native_evidence": "save_score()"}}
+{"id": "project_cc_python/3069", "repo": "bazingagin-npc_gzip-928659e", "predictions": {"native_evidence": "_mse(self.float_a, self.float_b)"}}
+{"id": "project_cc_python/5025", "repo": "ironwoodcall-TagTracker-bb1e3d9", "predictions": {"native_evidence": "read_datafile(filename, err_msgs)"}}
+{"id": "project_cc_python/7214", "repo": "blurry-dev-blurry-1d20aad", "predictions": {"native_evidence": "startswith(\"<?xml version=\\\"1.0\\\" encoding=\\\"UTF-8\\\"?>\")"}}
+{"id": "project_cc_python/6331", "repo": "clear-nus-NCDSSM-7212bba", "predictions": {"native_evidence": "load_state_dict(ckpt[\"model\"])"}}
+{"id": "project_cc_python/4588", "repo": "evalplus-evalplus-8b713cd", "predictions": {"native_evidence": "seed_pool, 5)"}}
+{"id": "project_cc_python/6864", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"native_evidence": "hex2int(cert.serial_number)"}}
+{"id": "project_cc_python/4771", "repo": "dpasse-extr-f695d3c", "predictions": {"native_evidence": "apply_entities(entities)"}}
+{"id": "project_cc_python/780", "repo": "nobu-g-JGLUE-evaluation-scripts-2a39b31", "predictions": {"native_evidence": "setup(stage=TrainerFn.TESTING)"}}
+{"id": "project_cc_python/6930", "repo": "google-lineax-4e8a44a", "predictions": {"native_evidence": "linear_solve(A, b)"}}
+{"id": "project_cc_python/4949", "repo": "operand-agency-07b1076", "predictions": {"native_evidence": "get_message(content))"}}
+{"id": "project_cc_python/3864", "repo": "Srameo-DNF-974080a", "predictions": {"native_evidence": "step()"}}
+{"id": "project_cc_python/1635", "repo": "KyGao-ABGNN-1832ca7", "predictions": {"native_evidence": "sizes])"}}
+{"id": "project_cc_python/2934", "repo": "ieasybooks-tafrigh-4aece79", "predictions": {"native_evidence": "TXT in output_formats:"}}
+{"id": "project_cc_python/9085", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "get_gpio_state() & RTC_ALARM)"}}
+{"id": "project_cc_python/1507", "repo": "quarkslab-tritondse-9805288", "predictions": {"native_evidence": "add_input_seed(Seed(composite_data))"}}
+{"id": "project_cc_python/3306", "repo": "Stardust-hyx-Instruction_Tuning-62e36d0", "predictions": {"native_evidence": "ADALORA):"}}
+{"id": "project_cc_python/1846", "repo": "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a", "predictions": {"native_evidence": "sequence_mask(x_mask, x.size(2))"}}
+{"id": "project_cc_python/3331", "repo": "pycob-pyvibe-1c1c138", "predictions": {"native_evidence": "TableComponent()"}}
+{"id": "project_cc_python/4963", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"native_evidence": "qkv.init_weight_from_full(blk.attn.qkv.weight)"}}
+{"id": "project_cc_python/6834", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "warning(f'Element \"{element.name}\" with data-teleport=\"{selector}\" not found.')"}}
+{"id": "project_cc_python/9219", "repo": "slonogram-slonogram-9f86552", "predictions": {"native_evidence": "ChatCallGroup(u_session)"}}
+{"id": "project_cc_python/6844", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "remove(['.wy-nav-side', '.wy-menu', '.wy-menu-vertical', '.wy-menu-vertical > li', '.wy-menu-vertical > li > a', '.wy-menu-vertical > li > ul', '.wy-menu-vertical > li > ul > li', '.wy-menu-vertical > li > ul > li > a"}}
+{"id": "project_cc_python/1972", "repo": "heshuting555-PAP-FZS3D-e3fc6cb", "predictions": {"native_evidence": "cprint('=====[Train] Iter: %d | Loss: %.4f =====' % (i, train_loss))"}}
+{"id": "project_cc_python/8322", "repo": "yuvalkirstain-PickScore-5fa69e8", "predictions": {"native_evidence": "accelerator.gather(eval_dict)"}}
+{"id": "project_cc_python/1198", "repo": "sshh12-llm_oracle-79c8b59", "predictions": {"native_evidence": "hash_str(self.question)"}}
+{"id": "project_cc_python/7338", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "Text(\"0\", size=24)"}}
+{"id": "project_cc_python/7331", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "Text(\"1\", size=28)"}}
+{"id": "project_cc_python/7193", "repo": "somaonishi-MTR-33b87b3", "predictions": {"native_evidence": "datamodule.d_out)"}}
+{"id": "project_cc_python/5027", "repo": "ironwoodcall-TagTracker-bb1e3d9", "predictions": {"native_evidence": "DATE_FULL_RE, date)"}}
+{"id": "project_cc_python/1690", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_rand_var('a', domain=[1,2] + list(range(4,8)))"}}
+{"id": "project_cc_python/7014", "repo": "piercefreeman-vectordb-orm-0b7fe7d", "predictions": {"native_evidence": "delete_collection(PineconeMyObject)"}}
+{"id": "project_cc_python/2090", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "info(f\"Consuming events from {provider.name} with keywords {hex(keywords[provider.guid])} - press Ctrl+C to stop\")"}}
+{"id": "project_cc_python/7342", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "process_client_events(request.get_json())"}}
+{"id": "project_cc_python/4524", "repo": "twopointone-stripe-integrations-ec992eb", "predictions": {"native_evidence": "sync(self.event.customer)"}}
+{"id": "project_cc_python/9856", "repo": "meh9-game-of-life-8767f07", "predictions": {"native_evidence": "_filename, \"w\", encoding=\"UTF-8\")"}}
+{"id": "project_cc_python/7152", "repo": "somaonishi-MTR-33b87b3", "predictions": {"native_evidence": "OpenmlDataset(config.data, config)"}}
+{"id": "project_cc_python/6507", "repo": "liuzuxin-OSRL-6ede2c2", "predictions": {"native_evidence": "get_dataset_states()"}}
+{"id": "project_cc_python/2080", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"native_evidence": "info(f\"Closing trace session {self.session_name!r}\")"}}
+{"id": "project_cc_python/6838", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "info(f'Generating PDF for {page.file.src_path}...')"}}
+{"id": "project_cc_python/6283", "repo": "NoFish-528-encodec-pytorch-9c2f4a0", "predictions": {"native_evidence": "push(b1)"}}
+{"id": "project_cc_python/640", "repo": "microsoft-deep-language-networks-e7accd0", "predictions": {"native_evidence": "postproc == lambda x: x.upper()"}}
+{"id": "project_cc_python/5185", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"native_evidence": "info(f\"LLM Start: {class_name}\")"}}
+{"id": "project_cc_python/4130", "repo": "stac-utils-stac-asset-a83c660", "predictions": {"native_evidence": "from_config(Config()) as client:"}}
+{"id": "project_cc_python/6470", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "renameIdentifier(\"_LieGroupExpr\", \"_LieGroup\")"}}
+{"id": "project_cc_python/1884", "repo": "Josh-XT-AGiXT-828a01d", "predictions": {"native_evidence": "embed_text(query)"}}
+{"id": "project_cc_python/2982", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"native_evidence": "Test_Logger(save_result_path, \"results\")"}}
+{"id": "project_cc_python/4682", "repo": "thismlguy-code-genie-58f789c", "predictions": {"native_evidence": "plz(instructions=\"multiply all elements of input by {multiplier}\", additional_inputs={\"multiplier\": multiplier})"}}
+{"id": "project_cc_python/1688", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_rand_var('a', bits=8)"}}
+{"id": "project_cc_python/9566", "repo": "tricktreat-PromptNER-3857235", "predictions": {"native_evidence": "combine(tgt, inx4locator, self.pool_type)"}}
+{"id": "project_cc_python/8917", "repo": "mraniki-dxsp-71b0c1e", "predictions": {"native_evidence": "dex_block_explorer_url, params=params)"}}
+{"id": "project_cc_python/9217", "repo": "slonogram-slonogram-9f86552", "predictions": {"native_evidence": "read_from(config_path)"}}
+{"id": "project_cc_python/5609", "repo": "patio-python-patio-f65bd65", "predictions": {"native_evidence": "items()) == {\"foo\": foo}"}}
+{"id": "project_cc_python/9337", "repo": "DMSintalor-OJ-Be-f04ae6e", "predictions": {"native_evidence": "encrypt_data(self.id)"}}
+{"id": "project_cc_python/4575", "repo": "TheStageAI-TorchIntegral-baf578b", "predictions": {"native_evidence": "to(device)"}}
+{"id": "project_cc_python/4430", "repo": "Donnype-xtdb-py-fc89588", "predictions": {"native_evidence": "client.set_config({\"server\": {\"timeout\": 10}})"}}
+{"id": "project_cc_python/3995", "repo": "Co1Li1La1-yoshino-bot-5fe202f", "predictions": {"native_evidence": "bot_qq:"}}
+{"id": "project_cc_python/8367", "repo": "hyp3rd-telegram-discord-bridge-24fa2fb", "predictions": {"native_evidence": "ORPHANED, 0"}}
+{"id": "project_cc_python/8454", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"native_evidence": "has_val(val):"}}
+{"id": "project_cc_python/2983", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"native_evidence": "add_result(probility.detach().cpu())"}}
+{"id": "project_cc_python/6822", "repo": "leonelhs-face-shine-8f21b90", "predictions": {"native_evidence": "executeTask(image)"}}
+{"id": "project_cc_python/6646", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"native_evidence": "debug(\"Geocoder: Querying location = {}\".format(location_name))"}}
+{"id": "project_cc_python/7245", "repo": "kyegomez-Blockwise-Parallel-Transformer-f849b04", "predictions": {"native_evidence": "open_file(self.config.path, 'r') as fin:"}}
+{"id": "project_cc_python/6447", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "__explicit__()(ph[0], ph[1], ph[2])"}}
+{"id": "project_cc_python/4703", "repo": "RangiLyu-llama.mmengine-1887d56", "predictions": {"native_evidence": "generate_prompt(instruction, input)"}}
+{"id": "project_cc_python/3308", "repo": "CPJKU-paow-c8ead3d", "predictions": {"native_evidence": "run(note_array, e)"}}
+{"id": "project_cc_python/6883", "repo": "doublewinter0-auto-dns-d9e3a40", "predictions": {"native_evidence": "ZERO)))"}}
+{"id": "project_cc_python/7200", "repo": "somaonishi-MTR-33b87b3", "predictions": {"native_evidence": "forward(cont, cate)"}}
+{"id": "project_cc_python/9447", "repo": "slawekradzyminski-personal-ai-assistant-2736d10", "predictions": {"native_evidence": "GREEN}Answer:{bcolors.ENDC}\")"}}
+{"id": "project_cc_python/7063", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"native_evidence": "_step(batch, batch_idx, epoch_type)"}}
+{"id": "project_cc_python/5745", "repo": "OpenGSL-OpenGSL-b40738c", "predictions": {"native_evidence": "add_result(idx, result, graph)"}}
+{"id": "project_cc_python/3627", "repo": "fivexl-terraform-aws-sso-elevator-fd46f09", "predictions": {"native_evidence": "debug(f\"Posting audit entry to s3 at {now}\")"}}
+{"id": "project_cc_python/6941", "repo": "IntelligenzaArtificiale-Free-Auto-GPT-095e991", "predictions": {"native_evidence": "HfAgent("}}
+{"id": "project_cc_python/4144", "repo": "livekit-client-sdk-python-b14fa6c", "predictions": {"native_evidence": "Rotation, buffer: VideoFrameBuffer):"}}
+{"id": "project_cc_python/4589", "repo": "evalplus-evalplus-8b713cd", "predictions": {"native_evidence": "new_inputs) < num:"}}
+{"id": "project_cc_python/6835", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "cover(file.read())"}}
+{"id": "project_cc_python/4579", "repo": "evalplus-evalplus-8b713cd", "predictions": {"native_evidence": "new_inputs) < num and self.iteration >= 0:"}}
+{"id": "project_cc_python/4917", "repo": "ZikangXiong-STL-Mobile-Robot-eecd396", "predictions": {"native_evidence": "nu,), dtype=np.float32)"}}
+{"id": "project_cc_python/7333", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "ElevatedButton(t, on_click=on_operation, width=40, bgcolor=\"orange\")])"}}
+{"id": "project_cc_python/7337", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "ElevatedButton(\"+\", width=40, bgcolor=\"orange\", on_click=on_p)"}}
+{"id": "project_cc_python/4301", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"native_evidence": "update_action_set_object(SuperpoweredKnowledgeBase(kb_title=\"Investment Advisers Act of 1940\"))"}}
+{"id": "project_cc_python/6451", "repo": "mp3guy-SymE3-445731e", "predictions": {"native_evidence": "diff(d)"}}
+{"id": "project_cc_python/9739", "repo": "Hxyou-IdealGPT-54f5acf", "predictions": {"native_evidence": "caption(img_path, caption_prompt)"}}
+{"id": "project_cc_python/778", "repo": "shijiuchen-Nodens-5589567", "predictions": {"native_evidence": "add_GrpcServiceServicer_to_server(TestService(), server)"}}
+{"id": "project_cc_python/8954", "repo": "tmori-generative-agents-81cabfd", "predictions": {"native_evidence": "create_from_entry(entry, json_data.get(\"Plan\")[entry])"}}
+{"id": "project_cc_python/4387", "repo": "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098", "predictions": {"native_evidence": "validate_lengths(\"test\", submission)"}}
+{"id": "project_cc_python/8562", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"native_evidence": "artifact_manager.append(file=tmp_output_torchscript_file)"}}
+{"id": "project_cc_python/4593", "repo": "evalplus-evalplus-8b713cd", "predictions": {"native_evidence": "mean()"}}
+{"id": "project_cc_python/3336", "repo": "pycob-pyvibe-1c1c138", "predictions": {"native_evidence": "FormComponent()"}}
+{"id": "project_cc_python/2994", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"native_evidence": "a_dim -1, self.a_dim))"}}
+{"id": "project_cc_python/4979", "repo": "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6", "predictions": {"native_evidence": "get('obsGrid')"}}
+{"id": "project_cc_python/1689", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_constraint(c_lt_d, ('c', 'd'))"}}
+{"id": "project_cc_python/1763", "repo": "K024-chatglm-q-eab6472", "predictions": {"native_evidence": "apply_weights_(q_weight, scale)"}}
+{"id": "project_cc_python/7327", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"native_evidence": "Text(\"0\", size=24)"}}
+{"id": "project_cc_python/4919", "repo": "ZikangXiong-STL-Mobile-Robot-eecd396", "predictions": {"native_evidence": "sensor_dim[sensor]"}}
+{"id": "project_cc_python/4666", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"native_evidence": "any(jnp.isnan(de)))"}}
+{"id": "project_cc_python/6645", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"native_evidence": "debug(\"Check failed\")"}}
+{"id": "project_cc_python/9446", "repo": "slawekradzyminski-personal-ai-assistant-2736d10", "predictions": {"native_evidence": "encode(content)) < 4096:"}}
+{"id": "project_cc_python/643", "repo": "microsoft-deep-language-networks-e7accd0", "predictions": {"native_evidence": "render(input=\"Foo bar!\", prompt=\"Foo bar!\")"}}
+{"id": "project_cc_python/4431", "repo": "Donnype-xtdb-py-fc89588", "predictions": {"native_evidence": "put(country_entity)"}}
+{"id": "project_cc_python/4637", "repo": "huanranchen-EnergyBasedGenerativeModel-ad5989a", "predictions": {"native_evidence": "sample(x)"}}
+{"id": "project_cc_python/892", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"native_evidence": "item(), 1))"}}
+{"id": "project_cc_python/8226", "repo": "utiasDSL-fmpc_socp-de13764", "predictions": {"native_evidence": "train(train_in, train_tar.squeeze(), n_train=n_train, learning_rate=lr)"}}
+{"id": "project_cc_python/9100", "repo": "CassioML-cassio-7953897", "predictions": {"native_evidence": "put("}}
+{"id": "project_cc_python/6655", "repo": "AlphaDinosaur89-glang-de75a3e", "predictions": {"native_evidence": "errorp(f\"Test {filename} failed\")"}}
+{"id": "project_cc_python/8560", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"native_evidence": "generate_result("}}
+{"id": "project_cc_python/1590", "repo": "3dlg-hcvc-M3DRef-CLIP-420419e", "predictions": {"native_evidence": "metric_name: results}"}}
+{"id": "project_cc_python/4224", "repo": "celyes-checkr-dabd705", "predictions": {"native_evidence": "extract_rule_data(rule=\"foo:bar\")"}}
+{"id": "project_cc_python/8952", "repo": "tmori-generative-agents-81cabfd", "predictions": {"native_evidence": "set_strategy(new_strategy)"}}
+{"id": "project_cc_python/8561", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"native_evidence": "config_loader.export_config.enable_onnx:"}}
+{"id": "project_cc_python/2000", "repo": "flatironinstitute-mountainsort5-3e85076", "predictions": {"native_evidence": "reshape(L, T * M), npca=sorting_parameters.npca)"}}
+{"id": "project_cc_python/4229", "repo": "radar-research-lab-MFGLib-7f12f9d", "predictions": {"native_evidence": "reshape((T + 1, n_s, n_a))"}}
+{"id": "project_cc_python/7977", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"native_evidence": "is_class(clazz) and isinstance(obj, dict)) or (not ObjectUtils.is_class(clazz) and isinstance(obj, str)):"}}
+{"id": "project_cc_python/7294", "repo": "stn-tap-jquants-336373c", "predictions": {"native_evidence": "create_for_stream(self)"}}
+{"id": "project_cc_python/4683", "repo": "thismlguy-code-genie-58f789c", "predictions": {"native_evidence": "add(PipelineStep(genie_result=gr_grp, data=source))"}}
+{"id": "project_cc_python/8296", "repo": "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08", "predictions": {"native_evidence": "CreateRowStmtContext, LangParser.CreateColStmtContext, LangParser.CreateTablStmtContext)):"}}
+{"id": "project_cc_python/3625", "repo": "fivexl-terraform-aws-sso-elevator-fd46f09", "predictions": {"native_evidence": "parse_obj(values)"}}
+{"id": "project_cc_python/6653", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"native_evidence": "debug(\"ChatGptTokenManager: Start\")"}}
+{"id": "project_cc_python/4573", "repo": "fritzsedlazeck-Spectre-01b8ed5", "predictions": {"native_evidence": "gt = sample_id"}}
+{"id": "project_cc_python/4686", "repo": "thismlguy-code-genie-58f789c", "predictions": {"native_evidence": "custom(code=code).result) == {1, 2, 3}"}}
+{"id": "project_cc_python/533", "repo": "smpanaro-more-ane-transformers-d5aec6f", "predictions": {"native_evidence": "to(\"mps\", torch.half)"}}
+{"id": "project_cc_python/893", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"native_evidence": "meters['loss'].avg))"}}
+{"id": "project_cc_python/9051", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "BUTTON_A):"}}
+{"id": "project_cc_python/6925", "repo": "google-lineax-4e8a44a", "predictions": {"native_evidence": "MatrixLinearOperator(a, (lx.diagonal_tag,))"}}
+{"id": "project_cc_python/4961", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"native_evidence": "fc1.weight.copy_(blk.mlp.fc1.weight)"}}
+{"id": "project_cc_python/9271", "repo": "jfc43-stratified-adv-rej-bfdc043", "predictions": {"native_evidence": "array(range(init_dim)).reshape("}}
+{"id": "project_cc_python/4660", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"native_evidence": "uniform(key1, shape, minval=0, maxval=np.pi)"}}
+{"id": "project_cc_python/3067", "repo": "bazingagin-npc_gzip-928659e", "predictions": {"native_evidence": "_cdm(self.float_a, self.float_b, self.float_ab)"}}
+{"id": "project_cc_python/5735", "repo": "microsoft-gpt-review-b0b9842", "predictions": {"native_evidence": "BUG_PROMPT_YAML)))"}}
+{"id": "project_cc_python/1502", "repo": "quarkslab-tritondse-9805288", "predictions": {"native_evidence": "callback_manager.register_probe(NullDerefSanitizer())"}}
+{"id": "project_cc_python/3843", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"native_evidence": "local().api"}}
+{"id": "project_cc_python/4956", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"native_evidence": "get_world_size(\"pipe\")"}}
+{"id": "project_cc_python/9053", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "state_save(\"qrcodes\", state)"}}
+{"id": "project_cc_python/6922", "repo": "google-lineax-4e8a44a", "predictions": {"native_evidence": "linear_solve(op, b, solver=lx.GMRES).value"}}
+{"id": "project_cc_python/6849", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"native_evidence": "info('Launching browser...')"}}
+{"id": "project_cc_python/8298", "repo": "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08", "predictions": {"native_evidence": "CreateTablStmtContext)):"}}
+{"id": "project_cc_python/3184", "repo": "ChuloAI-BrainChulo-cacf3ac", "predictions": {"native_evidence": "build_tools(conversation_id, self.tool_context)"}}
+{"id": "project_cc_python/789", "repo": "nobu-g-JGLUE-evaluation-scripts-2a39b31", "predictions": {"native_evidence": "train_dataset if self.split == \"train\" else self.valid_dataset"}}
+{"id": "project_cc_python/2713", "repo": "eimenhmdt-autoresearcher-5235ee7", "predictions": {"native_evidence": "split(\"\\n\")"}}
+{"id": "project_cc_python/5265", "repo": "dishb-hive-f0bf4b5", "predictions": {"native_evidence": "icon = ctk.CTkImage(light_image = Image.open(icon_path),"}}
+{"id": "project_cc_python/3955", "repo": "s41m0n-enid-227634a", "predictions": {"native_evidence": "info(\"Loading packets from {}\".format(pcap))"}}
+{"id": "project_cc_python/8792", "repo": "chunmeifeng-FedPR-f5c3e67", "predictions": {"native_evidence": "shape[-3] == 2:"}}
+{"id": "project_cc_python/6736", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"native_evidence": "ref_info[\"name\"]}.pkl')"}}
+{"id": "project_cc_python/3303", "repo": "Stardust-hyx-Instruction_Tuning-62e36d0", "predictions": {"native_evidence": "dumps(output_dict, indent=2, sort_keys=True))"}}
+{"id": "project_cc_python/3855", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"native_evidence": "id} channel_id={self.channel.id} author_id={self.author.id}>'"}}
+{"id": "project_cc_python/6929", "repo": "google-lineax-4e8a44a", "predictions": {"native_evidence": "ZeroMatrix(2, 2)"}}
+{"id": "project_cc_python/6485", "repo": "liuzuxin-OSRL-6ede2c2", "predictions": {"native_evidence": "control(qc_val).detach()"}}
+{"id": "project_cc_python/1699", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"native_evidence": "add_constraint(sum_gt_10, ('a', 'b'))"}}
+{"id": "project_cc_python/9078", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"native_evidence": "state_load(\"ebook\", state)"}}
+{"id": "project_cc_python/9424", "repo": "LineIndent-material_design_flet-bca5bd8", "predictions": {"native_evidence": "get(\"admonitions_title\", {})"}}
+{"id": "project_cc_python/8229", "repo": "utiasDSL-fmpc_socp-de13764", "predictions": {"native_evidence": "model.mean_and_cov_from_gammas(test_x)"}}
+{"id": "project_cc_python/7993", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"native_evidence": "deserialize(csv_str, Person)"}}
+{"id": "project_cc_python/6742", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"native_evidence": "transpose([0,1,3,4,2])).cuda()"}}

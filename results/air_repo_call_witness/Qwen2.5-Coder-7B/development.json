@@ -1,0 +1,27 @@
+{
+  "aligned_calls": {
+    "n": 512,
+    "correct": 273,
+    "v1_correct": 273,
+    "net": 0,
+    "gain_pp": 0.0,
+    "wins": 4,
+    "losses": 4,
+    "mean_input_tokens": 6347.796875,
+    "metrics": {
+      "EM": 53.3203125,
+      "ES": 77.305166039822,
+      "identifier_EM": 56.640625,
+      "identifier_F1": 79.50482286749119
+    },
+    "repo_ci95": [
+      -0.78125,
+      0.9765625
+    ],
+    "additional_controls_correct": {
+      "air_same_extractor": 264,
+      "compact_same_extractor": 271
+    },
+    "net_vs_strongest": 0
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "benchmark": "repoapi",
+  "split": "dev",
+  "sources": [
+    "panel_repoapi_dev_anchor.jsonl",
+    "panel_repoapi_dev_draft_receiver.jsonl"
+  ],
+  "n": 512,
+  "repositories": 4,
+  "methods": {
+    "anchor": {
+      "correct": 259,
+      "em": 50.585,
+      "es": 74.93
+    },
+    "masked_receiver": {
+      "correct": 251,
+      "em": 49.0225,
+      "es": 73.7225
+    },
+    "member_contract": {
+      "correct": 257,
+      "em": 50.1925,
+      "es": 74.005
+    }
+  },
+  "against_anchor": {
+    "masked_receiver": {
+      "delta_pp": -1.5625,
+      "gained": 6,
+      "lost": 14,
+      "cluster_ci95": [
+        -2.73,
+        -0.39
+      ]
+    },
+    "member_contract": {
+      "delta_pp": -0.3925,
+      "gained": 6,
+      "lost": 8,
+      "cluster_ci95": [
+        -1.17,
+        0.39
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "awslabs_fortuna": {
+      "anchor": 67,
+      "masked_receiver": 66,
+      "member_contract": 67,
+      "n": 128
+    },
+    "pytorch_rl": {
+      "anchor": 50,
+      "masked_receiver": 46,
+      "member_contract": 49,
+      "n": 128
+    },
+    "huggingface_diffusers": {
+      "anchor": 89,
+      "masked_receiver": 89,
+      "member_contract": 90,
+      "n": 128
+    },
+    "google_vizier": {
+      "anchor": 53,
+      "masked_receiver": 50,
+      "member_contract": 51,
+      "n": 128
+    }
+  }
+}

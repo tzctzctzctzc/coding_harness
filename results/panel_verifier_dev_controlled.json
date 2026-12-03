@@ -1,0 +1,111 @@
+{
+  "split": "dev",
+  "overall": {
+    "n": 512,
+    "repositories": 244,
+    "methods": {
+      "baseline": {
+        "correct": 169,
+        "em": 33.0078,
+        "es": 75.8887
+      },
+      "anchor": {
+        "correct": 210,
+        "em": 41.0156,
+        "es": 79.6641
+      },
+      "scope_verifier": {
+        "correct": 212,
+        "em": 41.4062,
+        "es": 79.6309
+      },
+      "exact_vote": {
+        "correct": 209,
+        "em": 40.8203,
+        "es": 79.5273
+      },
+      "same_head_vote": {
+        "correct": 205,
+        "em": 40.0391,
+        "es": 79.4395
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 8.0078,
+        "gained": 57,
+        "lost": 16,
+        "cluster_ci95": [
+          4.91,
+          11.26
+        ]
+      },
+      "scope_verifier": {
+        "delta_pp": 8.3984,
+        "gained": 48,
+        "lost": 5,
+        "cluster_ci95": [
+          5.7,
+          11.09
+        ]
+      },
+      "exact_vote": {
+        "delta_pp": 7.8125,
+        "gained": 50,
+        "lost": 10,
+        "cluster_ci95": [
+          4.82,
+          10.87
+        ]
+      },
+      "same_head_vote": {
+        "delta_pp": 7.0313,
+        "gained": 44,
+        "lost": 8,
+        "cluster_ci95": [
+          4.47,
+          9.8
+        ]
+      }
+    }
+  },
+  "verifier_vs": {
+    "anchor": {
+      "delta_pp": 0.3906,
+      "gained": 13,
+      "lost": 11,
+      "cluster_ci95": [
+        -1.59,
+        2.27
+      ]
+    },
+    "exact_vote": {
+      "delta_pp": 0.5859,
+      "gained": 10,
+      "lost": 7,
+      "cluster_ci95": [
+        -1.02,
+        2.34
+      ]
+    },
+    "same_head_vote": {
+      "delta_pp": 1.3671,
+      "gained": 12,
+      "lost": 5,
+      "cluster_ci95": [
+        -0.19,
+        2.96
+      ]
+    }
+  },
+  "retained_baseline_correct_vs_anchor": {
+    "delta_pp": 6.5089,
+    "gained": 12,
+    "lost": 1,
+    "cluster_ci95": [
+      2.76,
+      11.04
+    ]
+  },
+  "originally_correct_n": 169
+}

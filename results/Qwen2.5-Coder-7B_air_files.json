@@ -1,0 +1,68 @@
+[
+ {
+  "name": "config.json",
+  "revision": "39601cb747269bdf4e93bf49babeb6950449836f",
+  "bytes": 668,
+  "sha256": "4e84bfb30ca9a8b765c1a13db4f7aa98be479a2315b1f0c24f53668f95239605"
+ },
+ {
+  "name": "generation_config.json",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 122,
+  "sha256": "b8c16d96d43de98c2758742dcafced3dfba74d9692d548467cbe944bab9d6262"
+ },
+ {
+  "name": "merges.txt",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 1671839,
+  "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+ },
+ {
+  "name": "model-00001-of-00004.safetensors",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 4877660776,
+  "sha256": "2296315c41ccc5e956a3800a30e9c32ce14f2228dc833f81e090891caa7d60d0"
+ },
+ {
+  "name": "model-00002-of-00004.safetensors",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 4932751008,
+  "sha256": "9db3a8f68a410e972e19e15f39fce99a22df8f3044311b9f09dd70d1646205e2"
+ },
+ {
+  "name": "model-00003-of-00004.safetensors",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 4330865200,
+  "sha256": "292de283f4dce64c46fa0a810e396e0c7d0f04b6896b14fe6197a978935a1890"
+ },
+ {
+  "name": "model-00004-of-00004.safetensors",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 1089994880,
+  "sha256": "0167e1c1b01ce71c87dd479157695cc1667342b9d2d75d2a64a648dfbaf04b8f"
+ },
+ {
+  "name": "model.safetensors.index.json",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 27752,
+  "sha256": "998a078123ffc97763690de7f2a677eb89168af5eaf8a5e12e6bc24d18e25bdb"
+ },
+ {
+  "name": "tokenizer.json",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 7031645,
+  "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+ },
+ {
+  "name": "tokenizer_config.json",
+  "revision": "16e4dc9d900af15eaea8582a0f3a361352f2f617",
+  "bytes": 7308,
+  "sha256": "4a917e4772d9b246ef600e1c5d7d81e3a81ae9f3f2d10d78ccb02c86e5fb184a"
+ },
+ {
+  "name": "vocab.json",
+  "revision": "fee9b940031426050a95d176bd04e130ea205042",
+  "bytes": 2776833,
+  "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+ }
+]

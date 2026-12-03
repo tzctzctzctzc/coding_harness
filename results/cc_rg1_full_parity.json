@@ -1,0 +1,11 @@
+{
+  "full_n": 2665,
+  "dev": {
+    "n": 512,
+    "identical": 512
+  },
+  "confirm": {
+    "n": 256,
+    "identical": 256
+  }
+}

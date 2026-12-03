@@ -1,0 +1,30 @@
+{
+  "benchmark": "CrossCodeEval-Python, released Data4RLCoder version",
+  "primary_model": "Qwen2.5-Coder-1.5B base, FP16 llama.cpp b5046",
+  "primary_holdout": 400,
+  "source_split": "results/manifest.json; repository-disjoint dev=200, held-out=400",
+  "score": "top-1 first physical line exact match after strip",
+  "primary": [
+    "left_newline",
+    "left_newline_uses"
+  ],
+  "ablation": [
+    "left_newline_api",
+    "left_newline_flat"
+  ],
+  "secondary": [
+    "fim",
+    "fim_uses"
+  ],
+  "seven_b_replication": {
+    "order": "first 128 held-out IDs from the same fixed manifest",
+    "contrast": [
+      "left_newline",
+      "left_newline_uses"
+    ]
+  },
+  "interval": "paired repository-cluster bootstrap, 3000 resamples, seed 619",
+  "candidate_reads": "left-only arms get a fixed literal newline as FIM suffix, no real right context; FIM arms get at most 256 actual right-context tokens",
+  "generation": "greedy, one generation, at most 2048 prompt tokens and 64 generated tokens, first newline stops",
+  "selection": "Chosen before evaluating any held-out answers; candidate reranking, rewind constraints, surrogate-return and evidence placement remain development-only probes."
+}

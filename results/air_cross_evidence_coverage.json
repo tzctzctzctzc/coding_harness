@@ -1,0 +1,250 @@
+{
+  "all": {
+    "source_and_hint": {
+      "n": 1621,
+      "correct": 729,
+      "baseline_correct": 571,
+      "em": 44.9722,
+      "baseline_em": 35.2252,
+      "gain_pp": 9.7471,
+      "wins": 222,
+      "losses": 64,
+      "repo_ci95": [
+        7.001239157372987,
+        12.320092112838227
+      ],
+      "repositories": 346
+    },
+    "source_only": {
+      "n": 408,
+      "correct": 133,
+      "baseline_correct": 147,
+      "em": 32.598,
+      "baseline_em": 36.0294,
+      "gain_pp": -3.4314,
+      "wins": 24,
+      "losses": 38,
+      "repo_ci95": [
+        -8.026030368763557,
+        0.6818181818181818
+      ],
+      "repositories": 151
+    },
+    "hint_only": {
+      "n": 383,
+      "correct": 147,
+      "baseline_correct": 136,
+      "em": 38.3812,
+      "baseline_em": 35.5091,
+      "gain_pp": 2.8721,
+      "wins": 18,
+      "losses": 7,
+      "repo_ci95": [
+        0.0,
+        6.10079575596817
+      ],
+      "repositories": 139
+    },
+    "neither": {
+      "n": 232,
+      "correct": 74,
+      "baseline_correct": 74,
+      "em": 31.8966,
+      "baseline_em": 31.8966,
+      "gain_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "repo_ci95": [
+        0.0,
+        0.0
+      ],
+      "repositories": 114
+    }
+  },
+  "development": {
+    "source_and_hint": {
+      "n": 302,
+      "correct": 156,
+      "baseline_correct": 122,
+      "em": 51.6556,
+      "baseline_em": 40.3974,
+      "gain_pp": 11.2583,
+      "wins": 45,
+      "losses": 11,
+      "repo_ci95": [
+        6.501547987616099,
+        16.0
+      ],
+      "repositories": 162
+    },
+    "source_only": {
+      "n": 73,
+      "correct": 27,
+      "baseline_correct": 33,
+      "em": 36.9863,
+      "baseline_em": 45.2055,
+      "gain_pp": -8.2192,
+      "wins": 2,
+      "losses": 8,
+      "repo_ci95": [
+        -15.730337078651685,
+        0.0
+      ],
+      "repositories": 49
+    },
+    "hint_only": {
+      "n": 75,
+      "correct": 29,
+      "baseline_correct": 25,
+      "em": 38.6667,
+      "baseline_em": 33.3333,
+      "gain_pp": 5.3333,
+      "wins": 4,
+      "losses": 0,
+      "repo_ci95": [
+        1.1764705882352942,
+        11.538461538461538
+      ],
+      "repositories": 49
+    },
+    "neither": {
+      "n": 54,
+      "correct": 18,
+      "baseline_correct": 18,
+      "em": 33.3333,
+      "baseline_em": 33.3333,
+      "gain_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "repo_ci95": [
+        0.0,
+        0.0
+      ],
+      "repositories": 33
+    }
+  },
+  "confirmation": {
+    "source_and_hint": {
+      "n": 145,
+      "correct": 63,
+      "baseline_correct": 54,
+      "em": 43.4483,
+      "baseline_em": 37.2414,
+      "gain_pp": 6.2069,
+      "wins": 13,
+      "losses": 4,
+      "repo_ci95": [
+        0.6493506493506493,
+        12.396694214876034
+      ],
+      "repositories": 87
+    },
+    "source_only": {
+      "n": 33,
+      "correct": 12,
+      "baseline_correct": 12,
+      "em": 36.3636,
+      "baseline_em": 36.3636,
+      "gain_pp": 0.0,
+      "wins": 2,
+      "losses": 2,
+      "repo_ci95": [
+        -12.121212121212121,
+        12.903225806451612
+      ],
+      "repositories": 22
+    },
+    "hint_only": {
+      "n": 48,
+      "correct": 12,
+      "baseline_correct": 10,
+      "em": 25.0,
+      "baseline_em": 20.8333,
+      "gain_pp": 4.1667,
+      "wins": 3,
+      "losses": 1,
+      "repo_ci95": [
+        -4.3478260869565215,
+        15.789473684210526
+      ],
+      "repositories": 29
+    },
+    "neither": {
+      "n": 30,
+      "correct": 13,
+      "baseline_correct": 13,
+      "em": 43.3333,
+      "baseline_em": 43.3333,
+      "gain_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "repo_ci95": [
+        0.0,
+        0.0
+      ],
+      "repositories": 26
+    }
+  },
+  "outside_development_repos": {
+    "source_and_hint": {
+      "n": 423,
+      "correct": 186,
+      "baseline_correct": 152,
+      "em": 43.9716,
+      "baseline_em": 35.9338,
+      "gain_pp": 8.0378,
+      "wins": 46,
+      "losses": 12,
+      "repo_ci95": [
+        4.017857142857143,
+        12.087912087912088
+      ],
+      "repositories": 151
+    },
+    "source_only": {
+      "n": 115,
+      "correct": 39,
+      "baseline_correct": 44,
+      "em": 33.913,
+      "baseline_em": 38.2609,
+      "gain_pp": -4.3478,
+      "wins": 8,
+      "losses": 13,
+      "repo_ci95": [
+        -13.385826771653543,
+        4.464285714285714
+      ],
+      "repositories": 56
+    },
+    "hint_only": {
+      "n": 123,
+      "correct": 47,
+      "baseline_correct": 41,
+      "em": 38.2114,
+      "baseline_em": 33.3333,
+      "gain_pp": 4.878,
+      "wins": 9,
+      "losses": 3,
+      "repo_ci95": [
+        -0.9259259259259259,
+        12.598425196850394
+      ],
+      "repositories": 57
+    },
+    "neither": {
+      "n": 63,
+      "correct": 28,
+      "baseline_correct": 28,
+      "em": 44.4444,
+      "baseline_em": 44.4444,
+      "gain_pp": 0.0,
+      "wins": 0,
+      "losses": 0,
+      "repo_ci95": [
+        0.0,
+        0.0
+      ],
+      "repositories": 42
+    }
+  }
+}

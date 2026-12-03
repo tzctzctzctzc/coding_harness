@@ -1,0 +1,18 @@
+{
+  "name": "README.md",
+  "path": "qwencoder-eval/base/benchmarks/fim-bench/README.md",
+  "sha": "900c7cf2b0d0cabe8d94ec03e9a55e5ca77629cb",
+  "size": 1265,
+  "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/README.md?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+  "html_url": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/README.md",
+  "git_url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/900c7cf2b0d0cabe8d94ec03e9a55e5ca77629cb",
+  "download_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/README.md",
+  "type": "file",
+  "content": "IyBGaWxsLUluLXRoZS1NaWRkbGUoRklNKSBiZW5jaG1hcmtzCiMjIENyb3Nz\nQ29kZUV2YWwKKiDmlbDmja7lh4blpIcKYGBgYmFzaApjZCBjY2V2YWwKYmFz\naCBiYXNoIHByZXBhcmVfZGF0YS5zaApgYGAKKiDkvb/nlKjmlrnms5UKYGBg\nYmFzaApiYXNoIC4vcnVuX2NjZXZhbC5zaCA85qih5Z6L6Lev5b6EPiA86L6T\n5Ye655uu5b2VPiA8dHA+CmBgYAoqIOWPguaVsOivtOaYjgotIGA85qih5Z6L\n6Lev5b6EPmA6IOmihOiuree7g+aooeWei+eahOi3r+W+hAotIGA86L6T5Ye6\n55uu5b2VPmA6IOivhOa1i+e7k+aenOeahOS/neWtmOebruW9lQotIGA8dHA+\nYDog5bm26KGMZ3B15pWw6YePCgoqIOaYr+WQpuS9v+eUqGNyb3NzLWZpbGUg\nY29udGV4dArohJrmnKzmlK/mjIHkuKTnp43kuIrkuIvmlofmqKHlvI/vvIzp\ngJrov4dgbW9kZWxfdHlwZWDlj4LmlbDmjqfliLbvvJoKLSBgY29kZWxtX3Jp\nZ2h0X2NmY19sZWZ0YDog5ZCv55So6Leo5paH5Lu25LiK5LiL5paH5qih5byP\nCi0gYGNvZGVsbV9sZWZ0cmlnaHRfY29udGV4dGA6IOemgeeUqOi3qOaWh+S7\ntuS4iuS4i+aWh+aooeW8jwoKKiDkuLvopoHlj4LmlbAKLSBgY2ZjX3NlcV9s\nZW5ndGhgOiDot6jmlofku7bkuIrkuIvmlofnmoTmnIDlpKfplb/luqbvvIjp\nu5jorqTvvJoyMDQ477yJCi0gYHJpZ2h0X2NvbnRleHRfbGVuZ3RoYDog5Y+z\n5L6n5LiK5LiL5paH55qE5pyA5aSn6ZW/5bqm77yI6buY6K6k77yaMjA0OO+8\niQotIGBnZW5fbGVuZ3RoYDog5Luj56CB6KGl5YWo55Sf5oiQ55qE6ZW/5bqm\n77yI6buY6K6k77yaNTDvvIkKLSBgbWF4X3NlcV9sZW5ndGhgOiDmgLvluo/l\niJfmnIDlpKfplb/luqbvvIjpu5jorqTvvJo4MTky77yJCgojIyBDcm9zc0Nv\nZGVMb25nRXZhbAoqIOaVsOaNruWHhuWkhwpgYGBiYXNoCmNkIGNjbG9uZ2V2\nYWwKYmFzaCBiYXNoIHByZXBhcmVfZGF0YS5zaApgYGAKKiDkvb/nlKjmlrnm\ns5UKYGBgYmFzaApiYXNoIC4vcnVuX2NjbG9uZ2V2YWwuc2ggPOaooeWei+i3\nr+W+hD4gPOi+k+WHuuebruW9lT4gPHRwPgpgYGAKCiMjIFJlcG9FdmFsCiog\n5L2/55So5pa55rOVCmBgYGJhc2gKYmFzaCAuL3J1bl9yZXBvZXZhbC5zaCA8\n5qih5Z6L6Lev5b6EPiA86L6T5Ye655uu5b2VPiA8dHA+CmBgYAoKIyMgaHVt\nYW5ldmFsLWluZmlpbGluZwoqIOS9v+eUqOaWueazlQpgYGBiYXNoCmJhc2gg\nLi9ydW5faG1fZmltLnNoIDzmqKHlnovot6/lvoQ+IDzovpPlh7rnm67lvZU+\nIDx0cD4KYGBgCgojIyDnjq/looPor7TmmI4KKnRyZWUtc2l0dGVyID09IDAu\nMjAuMSo=\n",
+  "encoding": "base64",
+  "_links": {
+    "self": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/README.md?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+    "git": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/900c7cf2b0d0cabe8d94ec03e9a55e5ca77629cb",
+    "html": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/README.md"
+  }
+}

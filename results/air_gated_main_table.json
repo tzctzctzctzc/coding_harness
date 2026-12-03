@@ -1,0 +1,548 @@
+{
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "table": {
+    "Qwen2.5-Coder-3B": {
+      "repoeval_published": {
+        "EM": 49.62,
+        "ES": 74.03,
+        "identifier_EM": 54.0,
+        "identifier_F1": 75.84
+      },
+      "repoeval": {
+        "fixed48": {
+          "EM": 50.0,
+          "ES": 74.84057383424411,
+          "identifier_EM": 53.6875,
+          "identifier_F1": 76.68776416804678,
+          "original_scorer_EM": 49.5
+        },
+        "fixed48_source": {
+          "EM": 51.0,
+          "ES": 75.47978019411939,
+          "identifier_EM": 54.625,
+          "identifier_F1": 77.12600088285524,
+          "original_scorer_EM": 50.5
+        },
+        "adaptive": {
+          "EM": 51.81249999999999,
+          "ES": 75.86737406930084,
+          "identifier_EM": 55.8125,
+          "identifier_F1": 77.47663008129226,
+          "original_scorer_EM": 51.4375
+        },
+        "fixed96": {
+          "EM": 52.37500000000001,
+          "ES": 75.84193831673278,
+          "identifier_EM": 56.00000000000001,
+          "identifier_F1": 77.36591325487322,
+          "original_scorer_EM": 52.0
+        }
+      },
+      "repoeval_cost": {
+        "fixed48": {
+          "extra_requests": 334,
+          "mean_emitted": 55.508125,
+          "mean_total_input": 7304.6725,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 285,
+          "mean_emitted": 54.185625,
+          "mean_total_input": 7111.525,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 226,
+          "mean_emitted": 33.13625,
+          "mean_total_input": 6872.69625,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 222,
+          "mean_emitted": 94.03125,
+          "mean_total_input": 6857.560625,
+          "max_total_model_tokens": 144
+        }
+      },
+      "paired_adaptive_vs": {
+        "fixed48": {
+          "wins": 38,
+          "losses": 9,
+          "gain_pp": 1.8125,
+          "repo_ci95": [
+            -0.0625,
+            4.8125
+          ]
+        },
+        "fixed48_source": {
+          "wins": 21,
+          "losses": 8,
+          "gain_pp": 0.8125,
+          "repo_ci95": [
+            -0.5625,
+            3.1875
+          ]
+        },
+        "fixed96": {
+          "wins": 1,
+          "losses": 10,
+          "gain_pp": -0.5625,
+          "repo_ci95": [
+            -1.0,
+            -0.125
+          ]
+        }
+      },
+      "crosscodeeval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 34.45,
+          "ES": 68.83,
+          "identifier_EM": 45.74,
+          "identifier_F1": 69.05
+        },
+        "method": {
+          "EM": 37.3358348968105,
+          "ES": 70.34401453054794,
+          "identifier_EM": 48.630393996247655,
+          "identifier_F1": 71.18929425331105
+        },
+        "gain_to_published": {
+          "EM": 2.8858348968105005,
+          "ES": 1.5140145305479393,
+          "identifier_EM": 2.890393996247653,
+          "identifier_F1": 2.13929425331105
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "predictions_sha256": {
+        "fixed48": "8b0f856081aa8a5676cced597d2c5086f643420e5db86fe4e7e211e35adc7005",
+        "fixed48_source": "2e9b8a0c7c2619a437bcdc88016a1bc87c0f2c3d79d148d4288337aa62cebdd9",
+        "adaptive": "74ee9cf57a9d4b3da273bdcc1c9b3187a8bdae87468b05de5256967139df7568",
+        "fixed96": "1764d996eee164a2ae8c9b94fa5849e566856e83ab18b7f02365ed4ecab69ba8"
+      },
+      "gain_to_paper": {
+        "EM": 2.1924999999999955,
+        "ES": 1.8373740693008358,
+        "identifier_EM": 1.8125,
+        "identifier_F1": 1.6366300812922532
+      }
+    },
+    "starcoder2-3b": {
+      "repoeval_published": {
+        "EM": 46.38,
+        "ES": 72.14,
+        "identifier_EM": 50.88,
+        "identifier_F1": 74.48
+      },
+      "repoeval": {
+        "fixed48": {
+          "EM": 47.125,
+          "ES": 73.6854140892408,
+          "identifier_EM": 51.125,
+          "identifier_F1": 76.02224721060868,
+          "original_scorer_EM": 46.8125
+        },
+        "fixed48_source": {
+          "EM": 48.625,
+          "ES": 74.72890946609297,
+          "identifier_EM": 52.5625,
+          "identifier_F1": 76.6454483017254,
+          "original_scorer_EM": 48.3125
+        },
+        "adaptive": {
+          "EM": 50.0,
+          "ES": 75.857691881196,
+          "identifier_EM": 54.37499999999999,
+          "identifier_F1": 77.34245118342199,
+          "original_scorer_EM": 49.8125
+        },
+        "fixed96": {
+          "EM": 49.9375,
+          "ES": 75.61848921451329,
+          "identifier_EM": 53.87499999999999,
+          "identifier_F1": 77.09318133456135,
+          "original_scorer_EM": 49.6875
+        }
+      },
+      "repoeval_cost": {
+        "fixed48": {
+          "extra_requests": 372,
+          "mean_emitted": 59.16,
+          "mean_total_input": 7566.6475,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 304,
+          "mean_emitted": 57.12,
+          "mean_total_input": 7297.07,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 221,
+          "mean_emitted": 39.176875,
+          "mean_total_input": 6969.0425,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 216,
+          "mean_emitted": 102.48,
+          "mean_total_input": 6951.199375,
+          "max_total_model_tokens": 144
+        }
+      },
+      "paired_adaptive_vs": {
+        "fixed48": {
+          "wins": 49,
+          "losses": 3,
+          "gain_pp": 2.875,
+          "repo_ci95": [
+            1.5625,
+            4.75
+          ]
+        },
+        "fixed48_source": {
+          "wins": 26,
+          "losses": 4,
+          "gain_pp": 1.375,
+          "repo_ci95": [
+            0.375,
+            2.9375
+          ]
+        },
+        "fixed96": {
+          "wins": 6,
+          "losses": 5,
+          "gain_pp": 0.0625,
+          "repo_ci95": [
+            -0.1875,
+            0.3125
+          ]
+        }
+      },
+      "crosscodeeval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 33.77,
+          "ES": 68.12,
+          "identifier_EM": 43.75,
+          "identifier_F1": 68.06
+        },
+        "method": {
+          "EM": 36.92307692307693,
+          "ES": 69.79788551462761,
+          "identifier_EM": 47.95497185741088,
+          "identifier_F1": 70.92441259773759
+        },
+        "gain_to_published": {
+          "EM": 3.1530769230769238,
+          "ES": 1.6778855146276044,
+          "identifier_EM": 4.204971857410882,
+          "identifier_F1": 2.8644125977375836
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "predictions_sha256": {
+        "fixed48": "bd4fa68c43b24b2ed21c6390c02cefa4a207464bf7671dad29cb33c65711e35e",
+        "fixed48_source": "c698e1746b06a395c24859bbe4f3a3f506d8818f85300316bb932323d356b65c",
+        "adaptive": "de033cf1cde4e4b029b5c7279fca72de45f54ba554446617847f0ecd20ee0e25",
+        "fixed96": "43531d12f59d62d71ef0f13a861c92ccc9c060c758e757ec3c61d99317a0fb2d"
+      },
+      "gain_to_paper": {
+        "EM": 3.6199999999999974,
+        "ES": 3.7176918811960036,
+        "identifier_EM": 3.4949999999999903,
+        "identifier_F1": 2.8624511834219817
+      }
+    },
+    "deepseek-coder-1.3b-base": {
+      "repoeval_published": {
+        "EM": 43.94,
+        "ES": 70.41,
+        "identifier_EM": 48.25,
+        "identifier_F1": 72.7
+      },
+      "repoeval": {
+        "fixed48": {
+          "EM": 45.125,
+          "ES": 72.02785961770077,
+          "identifier_EM": 49.125,
+          "identifier_F1": 74.63931233917258,
+          "original_scorer_EM": 44.75
+        },
+        "fixed48_source": {
+          "EM": 46.9375,
+          "ES": 73.2999294995369,
+          "identifier_EM": 50.9375,
+          "identifier_F1": 75.46341874651534,
+          "original_scorer_EM": 46.5625
+        },
+        "adaptive": {
+          "EM": 49.375,
+          "ES": 74.84110566428056,
+          "identifier_EM": 53.5,
+          "identifier_F1": 76.26823052079139,
+          "original_scorer_EM": 49.0625
+        },
+        "fixed96": {
+          "EM": 49.375,
+          "ES": 74.5092133636967,
+          "identifier_EM": 53.25,
+          "identifier_F1": 76.0482742083437,
+          "original_scorer_EM": 49.1875
+        }
+      },
+      "repoeval_cost": {
+        "fixed48": {
+          "extra_requests": 475,
+          "mean_emitted": 62.230625,
+          "mean_total_input": 8011.56625,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 397,
+          "mean_emitted": 59.890625,
+          "mean_total_input": 7702.7925,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 279,
+          "mean_emitted": 45.265625,
+          "mean_total_input": 7229.8825,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 258,
+          "mean_emitted": 103.649375,
+          "mean_total_input": 7143.97875,
+          "max_total_model_tokens": 144
+        }
+      },
+      "paired_adaptive_vs": {
+        "fixed48": {
+          "wins": 77,
+          "losses": 9,
+          "gain_pp": 4.25,
+          "repo_ci95": [
+            1.6875,
+            7.375
+          ]
+        },
+        "fixed48_source": {
+          "wins": 49,
+          "losses": 10,
+          "gain_pp": 2.4375,
+          "repo_ci95": [
+            0.9375,
+            4.1875
+          ]
+        },
+        "fixed96": {
+          "wins": 9,
+          "losses": 9,
+          "gain_pp": 0.0,
+          "repo_ci95": [
+            -0.3125,
+            0.25
+          ]
+        }
+      },
+      "crosscodeeval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 31.26,
+          "ES": 66.63,
+          "identifier_EM": 41.84,
+          "identifier_F1": 66.63
+        },
+        "method": {
+          "EM": 32.870544090056285,
+          "ES": 65.16804253723399,
+          "identifier_EM": 43.03939962476548,
+          "identifier_F1": 65.48711083324184
+        },
+        "gain_to_published": {
+          "EM": 1.6105440900562833,
+          "ES": -1.4619574627660086,
+          "identifier_EM": 1.1993996247654763,
+          "identifier_F1": -1.1428891667581524
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "predictions_sha256": {
+        "fixed48": "277424ed3b3742d588f6ecba1017f5efc260d2d6ffdc91bc356251cdeea06261",
+        "fixed48_source": "a763b7612d77b002ebbbbd438863514d82d17d88102c6c433a8c7bdb6b6ec075",
+        "adaptive": "a713ef4215197234f81565058671b4cc3de8b9d050f924f8caf75f8150c3e384",
+        "fixed96": "c000b456b6fe94c31ad12593a2d30b1cfe856209fbdd280b23892bc72ac1a2c4"
+      },
+      "gain_to_paper": {
+        "EM": 5.435000000000002,
+        "ES": 4.431105664280565,
+        "identifier_EM": 5.25,
+        "identifier_F1": 3.5682305207913885
+      }
+    },
+    "Qwen2.5-Coder-7B": {
+      "repoeval_published": {
+        "EM": 50.69,
+        "ES": 74.91,
+        "identifier_EM": 54.69,
+        "identifier_F1": 76.85
+      },
+      "repoeval": {
+        "fixed48": {
+          "EM": 52.5625,
+          "ES": 77.75076591747519,
+          "identifier_EM": 56.75,
+          "identifier_F1": 79.87256585967177,
+          "original_scorer_EM": 52.31249999999999
+        },
+        "fixed48_source": {
+          "EM": 53.75,
+          "ES": 78.42957289793169,
+          "identifier_EM": 57.8125,
+          "identifier_F1": 80.31848083311425,
+          "original_scorer_EM": 53.5
+        },
+        "adaptive": {
+          "EM": 55.0625,
+          "ES": 79.04568624773982,
+          "identifier_EM": 59.62499999999999,
+          "identifier_F1": 80.62511197523327,
+          "original_scorer_EM": 54.8125
+        },
+        "fixed96": {
+          "EM": 55.1875,
+          "ES": 78.82546950927667,
+          "identifier_EM": 59.25,
+          "identifier_F1": 80.56196863818674,
+          "original_scorer_EM": 54.93749999999999
+        }
+      },
+      "repoeval_cost": {
+        "fixed48": {
+          "extra_requests": 312,
+          "mean_emitted": 47.78125,
+          "mean_total_input": 7236.42875,
+          "max_total_model_tokens": 96
+        },
+        "fixed48_source": {
+          "extra_requests": 258,
+          "mean_emitted": 46.190625,
+          "mean_total_input": 7018.586875,
+          "max_total_model_tokens": 96
+        },
+        "adaptive": {
+          "extra_requests": 207,
+          "mean_emitted": 31.140625,
+          "mean_total_input": 6814.144375,
+          "max_total_model_tokens": 144
+        },
+        "fixed96": {
+          "extra_requests": 204,
+          "mean_emitted": 68.736875,
+          "mean_total_input": 6802.971875,
+          "max_total_model_tokens": 144
+        }
+      },
+      "paired_adaptive_vs": {
+        "fixed48": {
+          "wins": 44,
+          "losses": 4,
+          "gain_pp": 2.5,
+          "repo_ci95": [
+            0.6875,
+            5.25
+          ]
+        },
+        "fixed48_source": {
+          "wins": 25,
+          "losses": 4,
+          "gain_pp": 1.3125,
+          "repo_ci95": [
+            -0.0625,
+            3.5
+          ]
+        },
+        "fixed96": {
+          "wins": 3,
+          "losses": 5,
+          "gain_pp": -0.125,
+          "repo_ci95": [
+            -0.5,
+            0.1875
+          ]
+        }
+      },
+      "crosscodeeval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 37.97,
+          "ES": 71.35,
+          "identifier_EM": 48.67,
+          "identifier_F1": 71.28
+        },
+        "method": {
+          "n": 2665,
+          "correct": 1084,
+          "EM": 40.675422,
+          "ES": 72.64398,
+          "identifier_EM": 51.482176,
+          "identifier_F1": 72.89541
+        },
+        "gain_to_published": {
+          "EM": 2.7054219999999987,
+          "ES": 1.2939800000000048,
+          "identifier_EM": 2.812176000000001,
+          "identifier_F1": 1.6154099999999971
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "predictions_sha256": {
+        "fixed48": "43e44de6d8b1cc6767c07bbae32b2ecb444620a8da595daa79bf69e8971a80d8",
+        "fixed48_source": "b3eec14dd4df4400ba60551992df25561f104973b9d6867b21504162964ad1a8",
+        "adaptive": "78c1ce83d83fb1863a9cc748829732c842ae57db2cf7711e7ee9434dba48727b",
+        "fixed96": "3fcba8d077d7b16373452f7217c30f463844f44f6fa6bc3f77dec565aaa229ed"
+      },
+      "gain_to_paper": {
+        "EM": 4.372500000000002,
+        "ES": 4.135686247739827,
+        "identifier_EM": 4.934999999999995,
+        "identifier_F1": 3.7751119752332727
+      }
+    }
+  },
+  "paired_four_model_macro": {
+    "fixed48": {
+      "gain_pp": 2.859375,
+      "repo_ci95": [
+        1.046875,
+        5.515625
+      ],
+      "repositories": 8
+    },
+    "fixed48_source": {
+      "gain_pp": 1.484375,
+      "repo_ci95": [
+        0.40625,
+        3.359375
+      ],
+      "repositories": 8
+    },
+    "fixed96": {
+      "gain_pp": -0.15625,
+      "repo_ci95": [
+        -0.34375,
+        0.03125
+      ],
+      "repositories": 8
+    }
+  },
+  "inference": "No fitted ranker. When the first suggestion lacks a parseable call, try the alternative prompt and accept it only with source support.",
+  "budgets": {
+    "fixed48": "Up to two 48-token generations; per-suggestion cap 48.",
+    "fixed48_source": "Up to two 48-token generations with identical eligibility for source suffixes.",
+    "adaptive": "First generation 48 to 96, optional second up to 48; eligible source suffixes allowed.",
+    "fixed96": "First generation fixed at 96, same secondary up to 48, same source lookups."
+  }
+}

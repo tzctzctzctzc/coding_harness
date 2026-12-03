@@ -1,0 +1,1490 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 201,
+        "changed": 26,
+        "wins": 0,
+        "losses": 16,
+        "correct": 185
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1558",
+          "start": 16,
+          "old": "model",
+          "new": "model_config",
+          "file": "app.py",
+          "source_offset": 2060
+        },
+        {
+          "id": "project_cc_python/9317",
+          "start": 0,
+          "old": "evaluate_transfer_learning",
+          "new": "eval_model",
+          "file": "scripts/7_transfer_model.py",
+          "source_offset": 1247
+        },
+        {
+          "id": "project_cc_python/5116",
+          "start": 0,
+          "old": "sync_iprange",
+          "new": "sync_ipaddress",
+          "file": "tests/unit/test_connector.py",
+          "source_offset": 4087
+        },
+        {
+          "id": "project_cc_python/6726",
+          "start": 0,
+          "old": "_select_related",
+          "new": "_prefetch_related",
+          "file": "tests/test_base_report_attributes.py",
+          "source_offset": 1058
+        },
+        {
+          "id": "project_cc_python/3681",
+          "start": 0,
+          "old": "reduce_mean",
+          "new": "mul",
+          "file": "poptransformer/layers/rms_layer_norm.py",
+          "source_offset": 1205
+        },
+        {
+          "id": "project_cc_python/3365",
+          "start": 9,
+          "old": "super",
+          "new": "UInt32",
+          "file": "pylavi/data_types.py",
+          "source_offset": 13603
+        },
+        {
+          "id": "project_cc_python/7432",
+          "start": 0,
+          "old": "is_early_stopping",
+          "new": "update_history",
+          "file": "hyponic/optimizers/base_optimizer.py",
+          "source_offset": 6505
+        },
+        {
+          "id": "project_cc_python/3777",
+          "start": 20,
+          "old": "weight",
+          "new": "x",
+          "file": "poptransformer/ops/customized.py",
+          "source_offset": 3656
+        },
+        {
+          "id": "project_cc_python/5839",
+          "start": 7,
+          "old": "attn_norm_out",
+          "new": "x",
+          "file": "concept_erasure/scrubbing/llama.py",
+          "source_offset": 4387
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/4078",
+          "start": 0,
+          "old": "_auto",
+          "new": "auto",
+          "file": "app/base.py",
+          "source_offset": 14490
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/5055",
+          "start": 18,
+          "old": "group",
+          "new": "self",
+          "file": "pyqt/PyRibbon/QxRibbonButtonGroup.py",
+          "source_offset": 4998
+        },
+        {
+          "id": "project_cc_python/3739",
+          "start": 39,
+          "old": "attention_hidden_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/3723",
+          "start": 39,
+          "old": "intermediate_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/397",
+          "start": 33,
+          "old": "v",
+          "new": "s",
+          "file": "zxlive/graphscene.py",
+          "source_offset": 5160
+        },
+        {
+          "id": "project_cc_python/5041",
+          "start": 0,
+          "old": "setMinimumWidth",
+          "new": "setMaximumWidth",
+          "file": "pyqt/PyRibbon/QxRibbonGallery.py",
+          "source_offset": 15902
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 1,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/2592",
+          "start": 11,
+          "old": "SetupTools",
+          "new": "Poetry",
+          "file": "tests/pyproject/test_pyproject_misc.py",
+          "source_offset": 2405
+        },
+        {
+          "id": "project_cc_python/7936",
+          "start": 0,
+          "old": "SUCCESS",
+          "new": "ERROR",
+          "file": "src/xman/structbox.py",
+          "source_offset": 4768
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        },
+        {
+          "id": "project_cc_python/8046",
+          "start": 0,
+          "old": "write",
+          "new": "read",
+          "file": "unittests/test_msrregister.py",
+          "source_offset": 5832
+        },
+        {
+          "id": "project_cc_python/2849",
+          "start": 0,
+          "old": "confirmed_email",
+          "new": "get_user_by_email",
+          "file": "src/services/auth.py",
+          "source_offset": 4272
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 201,
+        "changed": 12,
+        "wins": 0,
+        "losses": 7,
+        "correct": 194
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/9317",
+          "start": 0,
+          "old": "evaluate_transfer_learning",
+          "new": "eval_model",
+          "file": "scripts/7_transfer_model.py",
+          "source_offset": 1247
+        },
+        {
+          "id": "project_cc_python/6726",
+          "start": 0,
+          "old": "_select_related",
+          "new": "_prefetch_related",
+          "file": "tests/test_base_report_attributes.py",
+          "source_offset": 1058
+        },
+        {
+          "id": "project_cc_python/3365",
+          "start": 9,
+          "old": "super",
+          "new": "UInt32",
+          "file": "pylavi/data_types.py",
+          "source_offset": 13603
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/3739",
+          "start": 39,
+          "old": "attention_hidden_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/3723",
+          "start": 39,
+          "old": "intermediate_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 1,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 201,
+        "changed": 3,
+        "wins": 0,
+        "losses": 2,
+        "correct": 199
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 201,
+        "changed": 2,
+        "wins": 0,
+        "losses": 1,
+        "correct": 200
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 201,
+        "correct": 201
+      },
+      "edits": []
+    }
+  },
+  "starcoder2-3b": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 195,
+        "changed": 22,
+        "wins": 0,
+        "losses": 10,
+        "correct": 185
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/5116",
+          "start": 0,
+          "old": "sync_iprange",
+          "new": "sync_ipaddress",
+          "file": "tests/unit/test_connector.py",
+          "source_offset": 4087
+        },
+        {
+          "id": "project_cc_python/3681",
+          "start": 0,
+          "old": "mean",
+          "new": "mul",
+          "file": "poptransformer/layers/rms_layer_norm.py",
+          "source_offset": 1205
+        },
+        {
+          "id": "project_cc_python/8168",
+          "start": 0,
+          "old": "get_installed_aedt_version",
+          "new": "get_properties",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 1057
+        },
+        {
+          "id": "project_cc_python/5040",
+          "start": 0,
+          "old": "setArrowType",
+          "new": "setToolButtonStyle",
+          "file": "pyqt/PyRibbon/QxRibbonGallery.py",
+          "source_offset": 15773
+        },
+        {
+          "id": "project_cc_python/7432",
+          "start": 0,
+          "old": "is_early_stopping",
+          "new": "update_history",
+          "file": "hyponic/optimizers/base_optimizer.py",
+          "source_offset": 6505
+        },
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/1649",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/5839",
+          "start": 7,
+          "old": "attn_norm_out",
+          "new": "x",
+          "file": "concept_erasure/scrubbing/llama.py",
+          "source_offset": 4387
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/3739",
+          "start": 39,
+          "old": "attention_hidden_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/3723",
+          "start": 39,
+          "old": "intermediate_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/5041",
+          "start": 0,
+          "old": "setFixedHeight",
+          "new": "setMaximumWidth",
+          "file": "pyqt/PyRibbon/QxRibbonGallery.py",
+          "source_offset": 15902
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/2592",
+          "start": 11,
+          "old": "SetupTools",
+          "new": "Poetry",
+          "file": "tests/pyproject/test_pyproject_misc.py",
+          "source_offset": 2405
+        },
+        {
+          "id": "project_cc_python/7936",
+          "start": 0,
+          "old": "SUCCESS",
+          "new": "ERROR",
+          "file": "src/xman/structbox.py",
+          "source_offset": 4768
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        },
+        {
+          "id": "project_cc_python/8046",
+          "start": 0,
+          "old": "write",
+          "new": "read",
+          "file": "unittests/test_msrregister.py",
+          "source_offset": 5832
+        },
+        {
+          "id": "project_cc_python/4310",
+          "start": 23,
+          "old": "randint",
+          "new": "normal",
+          "file": "example_undo.py",
+          "source_offset": 2636
+        },
+        {
+          "id": "project_cc_python/2849",
+          "start": 0,
+          "old": "confirmed_email",
+          "new": "get_user_by_email",
+          "file": "src/services/auth.py",
+          "source_offset": 4272
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 195,
+        "changed": 11,
+        "wins": 0,
+        "losses": 4,
+        "correct": 191
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/8168",
+          "start": 0,
+          "old": "get_installed_aedt_version",
+          "new": "get_properties",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 1057
+        },
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/1649",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/3739",
+          "start": 39,
+          "old": "attention_hidden_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/3723",
+          "start": 39,
+          "old": "intermediate_size",
+          "new": "hidden_size",
+          "file": "poptransformer/models/chatglm2/attention.py",
+          "source_offset": 2371
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 195,
+        "changed": 3,
+        "wins": 0,
+        "losses": 1,
+        "correct": 194
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 195,
+        "changed": 1,
+        "wins": 0,
+        "losses": 0,
+        "correct": 195
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 195,
+        "correct": 195
+      },
+      "edits": []
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 176,
+        "changed": 22,
+        "wins": 0,
+        "losses": 10,
+        "correct": 166
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/5116",
+          "start": 0,
+          "old": "sync_iprange",
+          "new": "sync_ipaddress",
+          "file": "tests/unit/test_connector.py",
+          "source_offset": 4087
+        },
+        {
+          "id": "project_cc_python/9514",
+          "start": 0,
+          "old": "getProfitCalculation",
+          "new": "getChartRangeRequest",
+          "file": "tests/test_socket.py",
+          "source_offset": 1611
+        },
+        {
+          "id": "project_cc_python/6726",
+          "start": 0,
+          "old": "_select_related",
+          "new": "_prefetch_related",
+          "file": "tests/test_base_report_attributes.py",
+          "source_offset": 1058
+        },
+        {
+          "id": "project_cc_python/3681",
+          "start": 0,
+          "old": "add",
+          "new": "mul",
+          "file": "poptransformer/layers/rms_layer_norm.py",
+          "source_offset": 1205
+        },
+        {
+          "id": "project_cc_python/8168",
+          "start": 0,
+          "old": "get_installed_aedt_version",
+          "new": "get_properties",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 1057
+        },
+        {
+          "id": "project_cc_python/7432",
+          "start": 0,
+          "old": "is_early_stopping",
+          "new": "update_history",
+          "file": "hyponic/optimizers/base_optimizer.py",
+          "source_offset": 6505
+        },
+        {
+          "id": "project_cc_python/5839",
+          "start": 7,
+          "old": "attn_norm_out",
+          "new": "x",
+          "file": "concept_erasure/scrubbing/llama.py",
+          "source_offset": 4387
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/9833",
+          "start": 24,
+          "old": "key1",
+          "new": "at_goal",
+          "file": "STLCCP/benchmarks/reach_avoid.py",
+          "source_offset": 1353
+        },
+        {
+          "id": "project_cc_python/3778",
+          "start": 20,
+          "old": "x",
+          "new": "weight",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 2753
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/8339",
+          "start": 8,
+          "old": "c",
+          "new": "scaling",
+          "file": "src/mokka/normalization/torch.py",
+          "source_offset": 625
+        },
+        {
+          "id": "project_cc_python/397",
+          "start": 33,
+          "old": "v",
+          "new": "s",
+          "file": "zxlive/graphscene.py",
+          "source_offset": 5160
+        },
+        {
+          "id": "project_cc_python/5041",
+          "start": 0,
+          "old": "setMaximumHeight",
+          "new": "setMaximumWidth",
+          "file": "pyqt/PyRibbon/QxRibbonGallery.py",
+          "source_offset": 15902
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/2592",
+          "start": 11,
+          "old": "SetupTools",
+          "new": "Poetry",
+          "file": "tests/pyproject/test_pyproject_misc.py",
+          "source_offset": 2405
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "UPTIME_STATS_LINE",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        },
+        {
+          "id": "project_cc_python/8046",
+          "start": 0,
+          "old": "write",
+          "new": "read",
+          "file": "unittests/test_msrregister.py",
+          "source_offset": 5832
+        },
+        {
+          "id": "project_cc_python/3893",
+          "start": 14,
+          "old": "filter_params",
+          "new": "params",
+          "file": "testing/blind_bwe_tester.py",
+          "source_offset": 32585
+        },
+        {
+          "id": "project_cc_python/2849",
+          "start": 0,
+          "old": "confirmed_email",
+          "new": "get_user_by_email",
+          "file": "src/services/auth.py",
+          "source_offset": 4272
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 176,
+        "changed": 11,
+        "wins": 0,
+        "losses": 2,
+        "correct": 174
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/9514",
+          "start": 0,
+          "old": "getProfitCalculation",
+          "new": "getChartRangeRequest",
+          "file": "tests/test_socket.py",
+          "source_offset": 1611
+        },
+        {
+          "id": "project_cc_python/6726",
+          "start": 0,
+          "old": "_select_related",
+          "new": "_prefetch_related",
+          "file": "tests/test_base_report_attributes.py",
+          "source_offset": 1058
+        },
+        {
+          "id": "project_cc_python/8168",
+          "start": 0,
+          "old": "get_installed_aedt_version",
+          "new": "get_properties",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 1057
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/9833",
+          "start": 24,
+          "old": "key1",
+          "new": "at_goal",
+          "file": "STLCCP/benchmarks/reach_avoid.py",
+          "source_offset": 1353
+        },
+        {
+          "id": "project_cc_python/3778",
+          "start": 20,
+          "old": "x",
+          "new": "weight",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 2753
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "UPTIME_STATS_LINE",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 176,
+        "changed": 3,
+        "wins": 0,
+        "losses": 1,
+        "correct": 175
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/9833",
+          "start": 24,
+          "old": "key1",
+          "new": "at_goal",
+          "file": "STLCCP/benchmarks/reach_avoid.py",
+          "source_offset": 1353
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 176,
+        "changed": 1,
+        "wins": 0,
+        "losses": 0,
+        "correct": 176
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 176,
+        "correct": 176
+      },
+      "edits": []
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 230,
+        "changed": 26,
+        "wins": 0,
+        "losses": 14,
+        "correct": 216
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1558",
+          "start": 16,
+          "old": "model",
+          "new": "model_config",
+          "file": "app.py",
+          "source_offset": 2060
+        },
+        {
+          "id": "project_cc_python/24",
+          "start": 18,
+          "old": "values",
+          "new": "keys",
+          "file": "tests/test_config.py",
+          "source_offset": 1307
+        },
+        {
+          "id": "project_cc_python/5116",
+          "start": 0,
+          "old": "sync_iprange",
+          "new": "sync_ipaddress",
+          "file": "tests/unit/test_connector.py",
+          "source_offset": 4087
+        },
+        {
+          "id": "project_cc_python/3681",
+          "start": 0,
+          "old": "reduce_mean",
+          "new": "mul",
+          "file": "poptransformer/layers/rms_layer_norm.py",
+          "source_offset": 1205
+        },
+        {
+          "id": "project_cc_python/5040",
+          "start": 26,
+          "old": "Fixed",
+          "new": "Expanding",
+          "file": "pyqt/demo/RibbonDemo.py",
+          "source_offset": 8373
+        },
+        {
+          "id": "project_cc_python/7432",
+          "start": 0,
+          "old": "is_early_stopping",
+          "new": "update_history",
+          "file": "hyponic/optimizers/base_optimizer.py",
+          "source_offset": 6505
+        },
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/4913",
+          "start": 24,
+          "old": "enc_blob",
+          "new": "data",
+          "file": "tests/test_client.py",
+          "source_offset": 7102
+        },
+        {
+          "id": "project_cc_python/5839",
+          "start": 7,
+          "old": "attn_norm_out",
+          "new": "x",
+          "file": "concept_erasure/scrubbing/llama.py",
+          "source_offset": 4387
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/5055",
+          "start": 18,
+          "old": "group",
+          "new": "self",
+          "file": "pyqt/PyRibbon/QxRibbonButtonGroup.py",
+          "source_offset": 4998
+        },
+        {
+          "id": "project_cc_python/2757",
+          "start": 0,
+          "old": "Image",
+          "new": "Textbox",
+          "file": "training_pipeline/huggingface/apps/gradio/app.py",
+          "source_offset": 1838
+        },
+        {
+          "id": "project_cc_python/397",
+          "start": 33,
+          "old": "v",
+          "new": "s",
+          "file": "zxlive/graphscene.py",
+          "source_offset": 5160
+        },
+        {
+          "id": "project_cc_python/5041",
+          "start": 0,
+          "old": "setMinimumWidth",
+          "new": "setMaximumWidth",
+          "file": "pyqt/PyRibbon/QxRibbonGallery.py",
+          "source_offset": 15902
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "ams_save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/2592",
+          "start": 11,
+          "old": "SetupTools",
+          "new": "Poetry",
+          "file": "tests/pyproject/test_pyproject_misc.py",
+          "source_offset": 2405
+        },
+        {
+          "id": "project_cc_python/7936",
+          "start": 0,
+          "old": "SUCCESS",
+          "new": "ERROR",
+          "file": "src/xman/structbox.py",
+          "source_offset": 4768
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        },
+        {
+          "id": "project_cc_python/8046",
+          "start": 0,
+          "old": "write",
+          "new": "read",
+          "file": "unittests/test_msrregister.py",
+          "source_offset": 5832
+        },
+        {
+          "id": "project_cc_python/3893",
+          "start": 14,
+          "old": "filter_params",
+          "new": "params",
+          "file": "testing/blind_bwe_tester.py",
+          "source_offset": 32585
+        },
+        {
+          "id": "project_cc_python/4310",
+          "start": 24,
+          "old": "randint",
+          "new": "normal",
+          "file": "example_undo.py",
+          "source_offset": 2636
+        },
+        {
+          "id": "project_cc_python/2849",
+          "start": 0,
+          "old": "confirmed_email",
+          "new": "get_user_by_email",
+          "file": "src/services/auth.py",
+          "source_offset": 4272
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 230,
+        "changed": 8,
+        "wins": 0,
+        "losses": 4,
+        "correct": 226
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/3780",
+          "start": 0,
+          "old": "fp8_matmul",
+          "new": "matmul",
+          "file": "poptransformer/utils/param_handler/precision_strategy.py",
+          "source_offset": 3131
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        },
+        {
+          "id": "project_cc_python/8174",
+          "start": 0,
+          "old": "ams_save_project",
+          "new": "connect_design",
+          "file": "src/ansys/aedt/toolkits/template/backend/common/rest_api_generic.py",
+          "source_offset": 3303
+        },
+        {
+          "id": "project_cc_python/1245",
+          "start": 0,
+          "old": "candles_snapshot",
+          "new": "l2_snapshot",
+          "file": "tests/info_test.py",
+          "source_offset": 1844
+        },
+        {
+          "id": "project_cc_python/9347",
+          "start": 0,
+          "old": "STATS_COUNTERS_AND_HISTOGRAMS",
+          "new": "BLOCK_CACHE_STATS_START",
+          "file": "stats_mngr.py",
+          "source_offset": 29415
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 230,
+        "changed": 4,
+        "wins": 0,
+        "losses": 3,
+        "correct": 227
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/1647",
+          "start": 0,
+          "old": "pos_norm",
+          "new": "data",
+          "file": "tests/test_currentscape_currents.py",
+          "source_offset": 757
+        },
+        {
+          "id": "project_cc_python/418",
+          "start": 0,
+          "old": "remove_id",
+          "new": "fuse",
+          "file": "zxlive/proof_actions.py",
+          "source_offset": 1841
+        },
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 230,
+        "changed": 2,
+        "wins": 0,
+        "losses": 2,
+        "correct": 228
+      },
+      "edits": [
+        {
+          "id": "project_cc_python/4677",
+          "start": 0,
+          "old": "make_integrating_backward_descriptor",
+          "new": "make_integrating_descriptor",
+          "file": "deps/volume-rendering-jax/src/volrendjax/integrating/lowering.py",
+          "source_offset": 1018
+        },
+        {
+          "id": "project_cc_python/1666",
+          "start": 0,
+          "old": "get_positive_data",
+          "new": "get_negative_data",
+          "file": "tests/test_currentscape_datasets.py",
+          "source_offset": 1154
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 230,
+        "correct": 230
+      },
+      "edits": []
+    }
+  }
+}

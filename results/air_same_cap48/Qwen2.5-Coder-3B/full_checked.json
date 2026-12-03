@@ -1,0 +1,119 @@
+{
+  "n": 1600,
+  "phase": "full",
+  "model_output_cap": 48,
+  "scoring_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "metrics": {
+    "air_raw": {
+      "EM": 34.8125,
+      "ES": 59.45137300179392,
+      "identifier_EM": 38.5625,
+      "identifier_F1": 60.065305732517395,
+      "official_EM": 9.9375
+    },
+    "air_extract": {
+      "EM": 37.4375,
+      "ES": 63.784857317822876,
+      "identifier_EM": 41.9375,
+      "identifier_F1": 64.7965523662667,
+      "official_EM": 34.5
+    },
+    "air_source": {
+      "EM": 38.1875,
+      "ES": 64.1692361766596,
+      "identifier_EM": 42.4375,
+      "identifier_F1": 65.00665038744327,
+      "official_EM": 35.25
+    },
+    "air_bounded": {
+      "EM": 37.8125,
+      "ES": 63.87317875654651,
+      "identifier_EM": 42.0625,
+      "identifier_F1": 64.84800058704204,
+      "official_EM": 34.875
+    },
+    "selected_raw": {
+      "EM": 46.4375,
+      "ES": 71.22234796278445,
+      "identifier_EM": 49.875,
+      "identifier_F1": 73.26183836482852,
+      "official_EM": 45.8125
+    },
+    "selected_extract": {
+      "EM": 49.3125,
+      "ES": 74.22402245764215,
+      "identifier_EM": 53.0625,
+      "identifier_F1": 76.17306447713389,
+      "official_EM": 49.0
+    },
+    "selected_source": {
+      "EM": 50.375,
+      "ES": 74.76532481077676,
+      "identifier_EM": 54.0,
+      "identifier_F1": 76.52193500257616,
+      "official_EM": 50.0625
+    },
+    "selected_bounded": {
+      "EM": 49.375,
+      "ES": 74.22732922727738,
+      "identifier_EM": 53.0625,
+      "identifier_F1": 76.17931447713389,
+      "official_EM": 49.0625
+    }
+  },
+  "average_emitted_tokens": {
+    "air": 45.44375,
+    "selected": 46.029375
+  },
+  "returned_suggestions_over_cap": {
+    "air": 27,
+    "selected": 49
+  },
+  "selected_source_vs": {
+    "air_raw": {
+      "wins": 293,
+      "losses": 44,
+      "gain": 15.5625,
+      "repo_ci95": [
+        10.625,
+        22.375
+      ]
+    },
+    "air_extract": {
+      "wins": 256,
+      "losses": 49,
+      "gain": 12.9375,
+      "repo_ci95": [
+        8.25,
+        19.5625
+      ]
+    },
+    "air_source": {
+      "wins": 245,
+      "losses": 50,
+      "gain": 12.1875,
+      "repo_ci95": [
+        7.6875,
+        18.4375
+      ]
+    },
+    "selected_extract": {
+      "wins": 17,
+      "losses": 0,
+      "gain": 1.0625,
+      "repo_ci95": [
+        0.375,
+        1.9375
+      ]
+    },
+    "selected_source": {
+      "wins": 0,
+      "losses": 0,
+      "gain": 0.0,
+      "repo_ci95": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

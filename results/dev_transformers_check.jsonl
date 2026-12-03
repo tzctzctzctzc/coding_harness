@@ -1,0 +1,36 @@
+{"id": "project_cc_python/1245", "mode": "left_newline", "prediction": "candles_snapshot("}
+{"id": "project_cc_python/1245", "mode": "left_newline_uses", "prediction": "candles_snapshot(coin=\"BTC\", interval=\"1m\", startTime=1684811870000, endTime=1684811870000)"}
+{"id": "project_cc_python/1245", "mode": "fim", "prediction": "candles_snapshot(coin=\"DYDX\", interval=\"1m\", startTime=1681923833000, endTime=1684811870000)"}
+{"id": "project_cc_python/2021", "mode": "left_newline", "prediction": "set_state(\"step\", stepper.step)"}
+{"id": "project_cc_python/2021", "mode": "left_newline_uses", "prediction": "set_state(\"step\", stepper.step)"}
+{"id": "project_cc_python/2021", "mode": "fim", "prediction": "set_state(\"step\", stepper.step)"}
+{"id": "project_cc_python/9704", "mode": "left_newline", "prediction": "LatLonTransform().transform(np.array(building_latlon))"}
+{"id": "project_cc_python/9704", "mode": "left_newline_uses", "prediction": "LatLonTransform().transform_latlon(building_latlon)"}
+{"id": "project_cc_python/9704", "mode": "fim", "prediction": "LatLonTransform(building_latlon=building_latlon)"}
+{"id": "project_cc_python/6783", "mode": "left_newline", "prediction": "generate_activations_and_samples(self, fid_len)"}
+{"id": "project_cc_python/6783", "mode": "left_newline_uses", "prediction": "generate_activations_and_samples(self, fid_len)"}
+{"id": "project_cc_python/6783", "mode": "fim", "prediction": "generate_activations_and_samples(self, fid_len)"}
+{"id": "project_cc_python/4882", "mode": "left_newline", "prediction": "highlight([self.highlighted - 1])"}
+{"id": "project_cc_python/4882", "mode": "left_newline_uses", "prediction": "highlight([self.highlighted - 1])"}
+{"id": "project_cc_python/4882", "mode": "fim", "prediction": "highlight(indices=self.highlighted)"}
+{"id": "project_cc_python/4176", "mode": "left_newline", "prediction": "generate_registers_I(len(pep))"}
+{"id": "project_cc_python/4176", "mode": "left_newline_uses", "prediction": "generate_registers_I(len(pep))"}
+{"id": "project_cc_python/4176", "mode": "fim", "prediction": "generate_registers_I(len(pep))"}
+{"id": "project_cc_python/7533", "mode": "left_newline", "prediction": "META_STR + ' ' + json.dumps({'type': 'geom', 'path': path_edges})])"}
+{"id": "project_cc_python/7533", "mode": "left_newline_uses", "prediction": "meta_path(util.MGROUP_PATH, path_edges)])"}
+{"id": "project_cc_python/7533", "mode": "fim", "prediction": "meta_tile('custom-path', path_edges)])"}
+{"id": "project_cc_python/9738", "mode": "left_newline", "prediction": "lambda_)"}
+{"id": "project_cc_python/9738", "mode": "left_newline_uses", "prediction": "boxcox_)"}
+{"id": "project_cc_python/9738", "mode": "fim", "prediction": "lambda_)"}
+{"id": "project_cc_python/5550", "mode": "left_newline", "prediction": "get_world_normal(self.dir_normal_pred, i, self.input_width, self.input_height)"}
+{"id": "project_cc_python/5550", "mode": "left_newline_uses", "prediction": "calculate_normalmap_from_depthmap(self.depths_np[i], self.intrinsics_all[i], self.poses_all[i], num_nearest_neighbors=100)"}
+{"id": "project_cc_python/5550", "mode": "fim", "prediction": "get_world_normal(self.normal_pred_camera[i], np.linalg.inv(self.pose_norm[i]))"}
+{"id": "project_cc_python/6016", "mode": "left_newline", "prediction": "clear_existing_breakpoints(\"kmem_cache_free\")"}
+{"id": "project_cc_python/6016", "mode": "left_newline_uses", "prediction": "clear_existing_breakpoints(\"kmem_cache_free\")"}
+{"id": "project_cc_python/6016", "mode": "fim", "prediction": "clear_existing_breakpoints(\"kmem_cache_free\")<|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|><|fim_pad|>"}
+{"id": "project_cc_python/2252", "mode": "left_newline", "prediction": "AIOHTTP_SESSION.get(feed.url) as response:"}
+{"id": "project_cc_python/2252", "mode": "left_newline_uses", "prediction": "AIOHTTP_SESSION.get(feed.url) as response:"}
+{"id": "project_cc_python/2252", "mode": "fim", "prediction": "AIOHTTP_SESSION.get(feed.url) as resp:"}
+{"id": "project_cc_python/5984", "mode": "left_newline", "prediction": "sbcache)"}
+{"id": "project_cc_python/5984", "mode": "left_newline_uses", "prediction": "sbcache)"}
+{"id": "project_cc_python/5984", "mode": "fim", "prediction": "sbcache(sb))<|file_sep|><|fim_prefix|>/libslub/frontend/commands/gdb/sbcrosscache.py"}

@@ -1,0 +1,17 @@
+{
+  "rows": 5330,
+  "identical_labels": 5330,
+  "correct": {
+    "cceval/rg1/raw": 133,
+    "cceval/cursor_source/raw": 681
+  },
+  "denominators": {
+    "cceval/rg1/raw": 2665,
+    "cceval/cursor_source/raw": 2665
+  },
+  "platform": "nt",
+  "observed_parser_times": {
+    "calls": 248438,
+    "max_seconds": 0.010934100000000058
+  }
+}

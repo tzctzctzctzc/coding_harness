@@ -1,0 +1,111 @@
+{
+  "split": "confirm",
+  "overall": {
+    "n": 256,
+    "repositories": 129,
+    "methods": {
+      "baseline": {
+        "correct": 75,
+        "em": 29.2969,
+        "es": 75.1797
+      },
+      "anchor": {
+        "correct": 90,
+        "em": 35.1562,
+        "es": 76.3711
+      },
+      "scope_verifier": {
+        "correct": 89,
+        "em": 34.7656,
+        "es": 76.7266
+      },
+      "exact_vote": {
+        "correct": 91,
+        "em": 35.5469,
+        "es": 77.1406
+      },
+      "same_head_vote": {
+        "correct": 89,
+        "em": 34.7656,
+        "es": 76.8477
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 5.8593,
+        "gained": 19,
+        "lost": 4,
+        "cluster_ci95": [
+          2.61,
+          9.31
+        ]
+      },
+      "scope_verifier": {
+        "delta_pp": 5.4687,
+        "gained": 17,
+        "lost": 3,
+        "cluster_ci95": [
+          2.34,
+          8.73
+        ]
+      },
+      "exact_vote": {
+        "delta_pp": 6.25,
+        "gained": 18,
+        "lost": 2,
+        "cluster_ci95": [
+          2.99,
+          9.75
+        ]
+      },
+      "same_head_vote": {
+        "delta_pp": 5.4687,
+        "gained": 16,
+        "lost": 2,
+        "cluster_ci95": [
+          2.28,
+          8.79
+        ]
+      }
+    }
+  },
+  "verifier_vs": {
+    "anchor": {
+      "delta_pp": -0.3906,
+      "gained": 2,
+      "lost": 3,
+      "cluster_ci95": [
+        -2.11,
+        1.24
+      ]
+    },
+    "exact_vote": {
+      "delta_pp": -0.7813,
+      "gained": 0,
+      "lost": 2,
+      "cluster_ci95": [
+        -2.08,
+        0.0
+      ]
+    },
+    "same_head_vote": {
+      "delta_pp": 0.0,
+      "gained": 2,
+      "lost": 2,
+      "cluster_ci95": [
+        -1.65,
+        1.53
+      ]
+    }
+  },
+  "retained_baseline_correct_vs_anchor": {
+    "delta_pp": 1.3333,
+    "gained": 2,
+    "lost": 1,
+    "cluster_ci95": [
+      -2.82,
+      5.8
+    ]
+  },
+  "originally_correct_n": 75
+}

@@ -1,0 +1,18 @@
+{
+  "name": "run_repoeval.sh",
+  "path": "qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh",
+  "sha": "551bbc368be3f775d58f560426e7450e522bff56",
+  "size": 699,
+  "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+  "html_url": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh",
+  "git_url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/551bbc368be3f775d58f560426e7450e522bff56",
+  "download_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh",
+  "type": "file",
+  "content": "ZXhwb3J0IExDX0FMTD0iUE9TSVgiCgoKSU5QVVRfTU9ERUw9JDEKT1VUUFVU\nX0RJUj0kMgpUUD0kMwoKCmV4cG9ydCBUT0tFTklaRVJTX1BBUkFMTEVMSVNN\nPWZhbHNlCmV4cG9ydCBWTExNX0FMTE9XX0xPTkdfTUFYX01PREVMX0xFTj0x\nCgoKZWNobyAiUnVubmluZyBSZXBvRXZhbCIKbWtkaXIgLXAgJHtPVVRQVVRf\nRElSfS9yZXBvZXZhbApweXRob24gcmVwb2V2YWwvcmVwb2V2YWwucHkgXAog\nICAgLS10YXNrcyBsaW5lX2NvbXBsZXRpb24gZnVuY3Rpb25fY29tcGxldGlv\nbiBhcGlfY29tcGxldGlvbiBcCiAgICAtLW1vZGVsX3R5cGUgY29kZWxtX3Jp\nZ2h0X2NmY19sZWZ0IFwKICAgIC0tbW9kZWxfbmFtZV9vcl9wYXRoICR7SU5Q\nVVRfTU9ERUx9IFwKICAgIC0tY2ZjX3NlcV9sZW5ndGggMjA0OCBcCiAgICAt\nLXJpZ2h0X2NvbnRleHRfbGVuZ3RoIDIwNDggXAogICAgLS1wcm9tcHRfZmls\nZSByZXBvZXZhbC9wcm9jZXNzZWRfZGF0YS9weXRob25fVEFTS19zcGFyc2Vf\nb3JhY2xlLmpzb25sIFwKICAgIC0tZ2VuX2xlbmd0aCA1MCBcCiAgICAtLW1h\neF9zZXFfbGVuZ3RoIDgxOTIgXAogICAgLS1vdXRwdXRfZGlyICR7T1VUUFVU\nX0RJUn0gXAogICAgLS1kYXRhc2V0IHJlcG9ldmFsIFwKICAgIC0tdHAgJHtU\nUH0gXAogICAgLS10c19saWIgYnVpbGQvcHl0aG9uLWxhbmctcGFyc2VyLnNv\nIFwKICAgIC0tbGFuZ3VhZ2UgcHl0aG9u\n",
+  "encoding": "base64",
+  "_links": {
+    "self": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+    "git": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/551bbc368be3f775d58f560426e7450e522bff56",
+    "html": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_repoeval.sh"
+  }
+}

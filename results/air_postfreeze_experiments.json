@@ -1,0 +1,842 @@
+{
+  "frozen_main_table_sha256": "1292d5dc23309dc1b0ee2a24600d68fb3d343aa11ee75d6c1780703686113519",
+  "accepted_candidates": [],
+  "paper_limits": {
+    "input_tokens": 8000,
+    "output_tokens": 48,
+    "decodes": 1,
+    "temperature": 0
+  },
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "repoeval_paired_candidates": {
+    "air_repo_layout_iteration": {
+      "deepseek-coder-1.3b-base": {
+        "decision": {
+          "model": "deepseek-coder-1.3b-base",
+          "layout": "plain",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "plain": {
+              "n": 512,
+              "correct": 214,
+              "v1_correct": 210,
+              "net": 4,
+              "gain_pp": 0.78125,
+              "wins": 7,
+              "losses": 3,
+              "mean_input_tokens": 6415.130859375,
+              "metrics": {
+                "EM": 41.796875,
+                "ES": 70.63649013627754,
+                "identifier_EM": 48.2421875,
+                "identifier_F1": 73.27918857246952
+              },
+              "repo_ci95": [
+                0.0,
+                1.7578125
+              ]
+            },
+            "short_plain": {
+              "n": 512,
+              "correct": 212,
+              "v1_correct": 210,
+              "net": 2,
+              "gain_pp": 0.390625,
+              "wins": 9,
+              "losses": 7,
+              "mean_input_tokens": 4993.7421875,
+              "metrics": {
+                "EM": 41.40625,
+                "ES": 70.26486760121499,
+                "identifier_EM": 47.8515625,
+                "identifier_F1": 73.03527500471934
+              },
+              "repo_ci95": [
+                -0.390625,
+                0.78125
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "plain": {
+                "n": 512,
+                "correct": 214,
+                "v1_correct": 210,
+                "air_raw_correct": 223,
+                "air_same_extractor_correct": 226
+              },
+              "short_plain": {
+                "n": 512,
+                "correct": 212,
+                "v1_correct": 210,
+                "air_raw_correct": 223,
+                "air_same_extractor_correct": 226
+              }
+            }
+          }
+        }
+      },
+      "Qwen2.5-Coder-3B": {
+        "decision": {
+          "model": "Qwen2.5-Coder-3B",
+          "layout": "plain",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "plain": {
+              "n": 512,
+              "correct": 260,
+              "v1_correct": 257,
+              "net": 3,
+              "gain_pp": 0.5859375,
+              "wins": 14,
+              "losses": 11,
+              "mean_input_tokens": 6344.796875,
+              "metrics": {
+                "EM": 50.78125,
+                "ES": 75.88087380636189,
+                "identifier_EM": 54.6875,
+                "identifier_F1": 77.95145044093623
+              },
+              "repo_ci95": [
+                -0.390625,
+                1.5625
+              ]
+            },
+            "short_plain": {
+              "n": 512,
+              "correct": 260,
+              "v1_correct": 257,
+              "net": 3,
+              "gain_pp": 0.5859375,
+              "wins": 14,
+              "losses": 11,
+              "mean_input_tokens": 5266.267578125,
+              "metrics": {
+                "EM": 50.78125,
+                "ES": 75.47304750737429,
+                "identifier_EM": 54.4921875,
+                "identifier_F1": 77.44658527475843
+              },
+              "repo_ci95": [
+                -1.7578125,
+                2.34375
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "plain": {
+                "n": 512,
+                "correct": 260,
+                "v1_correct": 257,
+                "air_raw_correct": 158,
+                "air_same_extractor_correct": 173
+              },
+              "short_plain": {
+                "n": 512,
+                "correct": 260,
+                "v1_correct": 257,
+                "air_raw_correct": 158,
+                "air_same_extractor_correct": 173
+              }
+            }
+          }
+        }
+      },
+      "Qwen2.5-Coder-7B": {
+        "decision": {
+          "model": "Qwen2.5-Coder-7B",
+          "layout": "plain",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "plain": {
+              "n": 512,
+              "correct": 277,
+              "v1_correct": 273,
+              "net": 4,
+              "gain_pp": 0.78125,
+              "wins": 6,
+              "losses": 2,
+              "mean_input_tokens": 6344.796875,
+              "metrics": {
+                "EM": 54.1015625,
+                "ES": 78.25948018816725,
+                "identifier_EM": 58.203125,
+                "identifier_F1": 80.0392573276145
+              },
+              "repo_ci95": [
+                0.1953125,
+                1.3671875
+              ]
+            },
+            "short_plain": {
+              "n": 512,
+              "correct": 277,
+              "v1_correct": 273,
+              "net": 4,
+              "gain_pp": 0.78125,
+              "wins": 8,
+              "losses": 4,
+              "mean_input_tokens": 5266.267578125,
+              "metrics": {
+                "EM": 54.1015625,
+                "ES": 78.15074907135102,
+                "identifier_EM": 58.203125,
+                "identifier_F1": 80.02699614985114
+              },
+              "repo_ci95": [
+                0.1953125,
+                1.3671875
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "plain": {
+                "n": 512,
+                "correct": 277,
+                "v1_correct": 273,
+                "air_raw_correct": 251,
+                "air_same_extractor_correct": 264
+              },
+              "short_plain": {
+                "n": 512,
+                "correct": 277,
+                "v1_correct": 273,
+                "air_raw_correct": 251,
+                "air_same_extractor_correct": 264
+              }
+            }
+          }
+        }
+      },
+      "starcoder2-3b": {
+        "decision": {
+          "model": "starcoder2-3b",
+          "layout": "plain",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "plain": {
+              "n": 512,
+              "correct": 42,
+              "v1_correct": 231,
+              "net": -189,
+              "gain_pp": -36.9140625,
+              "wins": 2,
+              "losses": 191,
+              "mean_input_tokens": 6399.857421875,
+              "metrics": {
+                "EM": 8.203125,
+                "ES": 27.02211765271114,
+                "identifier_EM": 10.3515625,
+                "identifier_F1": 23.9974567801057
+              },
+              "repo_ci95": [
+                -44.3359375,
+                -29.296875
+              ]
+            },
+            "short_plain": {
+              "n": 512,
+              "correct": 40,
+              "v1_correct": 231,
+              "net": -191,
+              "gain_pp": -37.3046875,
+              "wins": 2,
+              "losses": 193,
+              "mean_input_tokens": 5137.125,
+              "metrics": {
+                "EM": 7.8125,
+                "ES": 27.4584898933944,
+                "identifier_EM": 9.375,
+                "identifier_F1": 24.146615734816397
+              },
+              "repo_ci95": [
+                -46.875,
+                -28.7109375
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "plain": {
+                "n": 512,
+                "correct": 42,
+                "v1_correct": 231,
+                "air_raw_correct": 230,
+                "air_same_extractor_correct": 236
+              },
+              "short_plain": {
+                "n": 512,
+                "correct": 40,
+                "v1_correct": 231,
+                "air_raw_correct": 230,
+                "air_same_extractor_correct": 236
+              }
+            }
+          }
+        }
+      }
+    },
+    "air_repo_evidence_iteration": {
+      "deepseek-coder-1.3b-base": {
+        "decision": {
+          "model": "deepseek-coder-1.3b-base",
+          "layout": "boundary",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "confirmation"
+        },
+        "results": {
+          "development": {
+            "boundary": {
+              "n": 512,
+              "correct": 229,
+              "v1_correct": 210,
+              "net": 19,
+              "gain_pp": 3.7109375,
+              "wins": 32,
+              "losses": 13,
+              "mean_input_tokens": 7183.6171875,
+              "metrics": {
+                "EM": 44.7265625,
+                "ES": 72.57810034437696,
+                "identifier_EM": 51.171875,
+                "identifier_F1": 75.07134748120836
+              },
+              "repo_ci95": [
+                0.0,
+                8.7890625
+              ]
+            }
+          },
+          "confirmation": {
+            "boundary": {
+              "n": 256,
+              "correct": 112,
+              "v1_correct": 115,
+              "net": -3,
+              "gain_pp": -1.171875,
+              "wins": 7,
+              "losses": 10,
+              "mean_input_tokens": 6441.59375,
+              "metrics": {
+                "EM": 43.75,
+                "ES": 71.13063040957587,
+                "identifier_EM": 49.21875,
+                "identifier_F1": 74.16281857104225
+              },
+              "repo_ci95": [
+                -1.5625,
+                -0.390625
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "boundary": {
+                "n": 512,
+                "correct": 229,
+                "v1_correct": 210,
+                "air_raw_correct": 223,
+                "air_same_extractor_correct": 226
+              }
+            },
+            "confirmation": {
+              "boundary": {
+                "n": 256,
+                "correct": 112,
+                "v1_correct": 115,
+                "air_raw_correct": 109,
+                "air_same_extractor_correct": 113
+              }
+            }
+          }
+        }
+      },
+      "Qwen2.5-Coder-3B": {
+        "decision": {
+          "model": "Qwen2.5-Coder-3B",
+          "layout": "boundary",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "boundary": {
+              "n": 512,
+              "correct": 261,
+              "v1_correct": 257,
+              "net": 4,
+              "gain_pp": 0.78125,
+              "wins": 20,
+              "losses": 16,
+              "mean_input_tokens": 6983.201171875,
+              "metrics": {
+                "EM": 50.9765625,
+                "ES": 76.06873647671965,
+                "identifier_EM": 54.296875,
+                "identifier_F1": 77.90044828723359
+              },
+              "repo_ci95": [
+                -2.1484375,
+                3.125
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "boundary": {
+                "n": 512,
+                "correct": 261,
+                "v1_correct": 257,
+                "air_raw_correct": 158,
+                "air_same_extractor_correct": 173
+              }
+            }
+          }
+        }
+      },
+      "starcoder2-3b": {
+        "decision": {
+          "model": "starcoder2-3b",
+          "layout": "boundary",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "boundary": {
+              "n": 512,
+              "correct": 43,
+              "v1_correct": 231,
+              "net": -188,
+              "gain_pp": -36.71875,
+              "wins": 5,
+              "losses": 193,
+              "mean_input_tokens": 7104.37109375,
+              "metrics": {
+                "EM": 8.3984375,
+                "ES": 27.158435182865894,
+                "identifier_EM": 9.5703125,
+                "identifier_F1": 23.000387956031982
+              },
+              "repo_ci95": [
+                -46.875,
+                -28.90625
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "boundary": {
+                "n": 512,
+                "correct": 43,
+                "v1_correct": 231,
+                "air_raw_correct": 230,
+                "air_same_extractor_correct": 236
+              }
+            }
+          }
+        }
+      }
+    },
+    "air_repo_native_files": {
+      "starcoder2-3b": {
+        "decision": {
+          "model": "starcoder2-3b",
+          "layout": "native_files",
+          "development_min_net": 6,
+          "confirmation_min_net": 3,
+          "status": "development"
+        },
+        "results": {
+          "development": {
+            "native_files": {
+              "n": 512,
+              "correct": 223,
+              "v1_correct": 231,
+              "net": -8,
+              "gain_pp": -1.5625,
+              "wins": 5,
+              "losses": 13,
+              "mean_input_tokens": 6400.83984375,
+              "metrics": {
+                "EM": 43.5546875,
+                "ES": 71.04715228484919,
+                "identifier_EM": 48.6328125,
+                "identifier_F1": 73.46585342507325
+              },
+              "repo_ci95": [
+                -3.125,
+                0.9765625
+              ]
+            }
+          }
+        },
+        "independent_cpu_check": {
+          "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+          "verified": {
+            "development": {
+              "native_files": {
+                "n": 512,
+                "correct": 223,
+                "v1_correct": 231,
+                "air_raw_correct": 230,
+                "air_same_extractor_correct": 236
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "historical_qwen7b_compact_vs_v1": {
+    "development": {
+      "n": 512,
+      "correct": 271,
+      "baseline_correct": 273,
+      "em": 52.9297,
+      "baseline_em": 53.3203,
+      "gain_pp": -0.3906,
+      "wins": 11,
+      "losses": 13,
+      "repo_ci95": [
+        -1.953125,
+        1.171875
+      ]
+    },
+    "confirmation": {
+      "n": 256,
+      "correct": 138,
+      "baseline_correct": 137,
+      "em": 53.9062,
+      "baseline_em": 53.5156,
+      "gain_pp": 0.3906,
+      "wins": 8,
+      "losses": 7,
+      "repo_ci95": [
+        0.0,
+        1.171875
+      ]
+    },
+    "outside_development_repos": {
+      "n": 800,
+      "correct": 421,
+      "baseline_correct": 413,
+      "em": 52.625,
+      "baseline_em": 51.625,
+      "gain_pp": 1.0,
+      "wins": 33,
+      "losses": 25,
+      "repo_ci95": [
+        -0.25,
+        2.75
+      ]
+    },
+    "full": {
+      "n": 1600,
+      "correct": 848,
+      "baseline_correct": 834,
+      "em": 53.0,
+      "baseline_em": 52.125,
+      "gain_pp": 0.875,
+      "wins": 61,
+      "losses": 47,
+      "repo_ci95": [
+        -0.3125,
+        2.25
+      ]
+    }
+  },
+  "crosscodeeval_matched_evidence_strata": {
+    "all": {
+      "source_and_hint": {
+        "n": 1621,
+        "correct": 729,
+        "baseline_correct": 571,
+        "em": 44.9722,
+        "baseline_em": 35.2252,
+        "gain_pp": 9.7471,
+        "wins": 222,
+        "losses": 64,
+        "repo_ci95": [
+          7.001239157372987,
+          12.320092112838227
+        ],
+        "repositories": 346
+      },
+      "source_only": {
+        "n": 408,
+        "correct": 133,
+        "baseline_correct": 147,
+        "em": 32.598,
+        "baseline_em": 36.0294,
+        "gain_pp": -3.4314,
+        "wins": 24,
+        "losses": 38,
+        "repo_ci95": [
+          -8.026030368763557,
+          0.6818181818181818
+        ],
+        "repositories": 151
+      },
+      "hint_only": {
+        "n": 383,
+        "correct": 147,
+        "baseline_correct": 136,
+        "em": 38.3812,
+        "baseline_em": 35.5091,
+        "gain_pp": 2.8721,
+        "wins": 18,
+        "losses": 7,
+        "repo_ci95": [
+          0.0,
+          6.10079575596817
+        ],
+        "repositories": 139
+      },
+      "neither": {
+        "n": 232,
+        "correct": 74,
+        "baseline_correct": 74,
+        "em": 31.8966,
+        "baseline_em": 31.8966,
+        "gain_pp": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "repo_ci95": [
+          0.0,
+          0.0
+        ],
+        "repositories": 114
+      }
+    },
+    "development": {
+      "source_and_hint": {
+        "n": 302,
+        "correct": 156,
+        "baseline_correct": 122,
+        "em": 51.6556,
+        "baseline_em": 40.3974,
+        "gain_pp": 11.2583,
+        "wins": 45,
+        "losses": 11,
+        "repo_ci95": [
+          6.501547987616099,
+          16.0
+        ],
+        "repositories": 162
+      },
+      "source_only": {
+        "n": 73,
+        "correct": 27,
+        "baseline_correct": 33,
+        "em": 36.9863,
+        "baseline_em": 45.2055,
+        "gain_pp": -8.2192,
+        "wins": 2,
+        "losses": 8,
+        "repo_ci95": [
+          -15.730337078651685,
+          0.0
+        ],
+        "repositories": 49
+      },
+      "hint_only": {
+        "n": 75,
+        "correct": 29,
+        "baseline_correct": 25,
+        "em": 38.6667,
+        "baseline_em": 33.3333,
+        "gain_pp": 5.3333,
+        "wins": 4,
+        "losses": 0,
+        "repo_ci95": [
+          1.1764705882352942,
+          11.538461538461538
+        ],
+        "repositories": 49
+      },
+      "neither": {
+        "n": 54,
+        "correct": 18,
+        "baseline_correct": 18,
+        "em": 33.3333,
+        "baseline_em": 33.3333,
+        "gain_pp": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "repo_ci95": [
+          0.0,
+          0.0
+        ],
+        "repositories": 33
+      }
+    },
+    "confirmation": {
+      "source_and_hint": {
+        "n": 145,
+        "correct": 63,
+        "baseline_correct": 54,
+        "em": 43.4483,
+        "baseline_em": 37.2414,
+        "gain_pp": 6.2069,
+        "wins": 13,
+        "losses": 4,
+        "repo_ci95": [
+          0.6493506493506493,
+          12.396694214876034
+        ],
+        "repositories": 87
+      },
+      "source_only": {
+        "n": 33,
+        "correct": 12,
+        "baseline_correct": 12,
+        "em": 36.3636,
+        "baseline_em": 36.3636,
+        "gain_pp": 0.0,
+        "wins": 2,
+        "losses": 2,
+        "repo_ci95": [
+          -12.121212121212121,
+          12.903225806451612
+        ],
+        "repositories": 22
+      },
+      "hint_only": {
+        "n": 48,
+        "correct": 12,
+        "baseline_correct": 10,
+        "em": 25.0,
+        "baseline_em": 20.8333,
+        "gain_pp": 4.1667,
+        "wins": 3,
+        "losses": 1,
+        "repo_ci95": [
+          -4.3478260869565215,
+          15.789473684210526
+        ],
+        "repositories": 29
+      },
+      "neither": {
+        "n": 30,
+        "correct": 13,
+        "baseline_correct": 13,
+        "em": 43.3333,
+        "baseline_em": 43.3333,
+        "gain_pp": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "repo_ci95": [
+          0.0,
+          0.0
+        ],
+        "repositories": 26
+      }
+    },
+    "outside_development_repos": {
+      "source_and_hint": {
+        "n": 423,
+        "correct": 186,
+        "baseline_correct": 152,
+        "em": 43.9716,
+        "baseline_em": 35.9338,
+        "gain_pp": 8.0378,
+        "wins": 46,
+        "losses": 12,
+        "repo_ci95": [
+          4.017857142857143,
+          12.087912087912088
+        ],
+        "repositories": 151
+      },
+      "source_only": {
+        "n": 115,
+        "correct": 39,
+        "baseline_correct": 44,
+        "em": 33.913,
+        "baseline_em": 38.2609,
+        "gain_pp": -4.3478,
+        "wins": 8,
+        "losses": 13,
+        "repo_ci95": [
+          -13.385826771653543,
+          4.464285714285714
+        ],
+        "repositories": 56
+      },
+      "hint_only": {
+        "n": 123,
+        "correct": 47,
+        "baseline_correct": 41,
+        "em": 38.2114,
+        "baseline_em": 33.3333,
+        "gain_pp": 4.878,
+        "wins": 9,
+        "losses": 3,
+        "repo_ci95": [
+          -0.9259259259259259,
+          12.598425196850394
+        ],
+        "repositories": 57
+      },
+      "neither": {
+        "n": 63,
+        "correct": 28,
+        "baseline_correct": 28,
+        "em": 44.4444,
+        "baseline_em": 44.4444,
+        "gain_pp": 0.0,
+        "wins": 0,
+        "losses": 0,
+        "repo_ci95": [
+          0.0,
+          0.0
+        ],
+        "repositories": 42
+      }
+    }
+  }
+}

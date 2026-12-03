@@ -1,0 +1,28 @@
+{
+  "cceval": {
+    "cursor_source/raw": {
+      "n": 2665,
+      "correct": 681,
+      "em": 25.5535,
+      "wins": 586,
+      "losses": 38,
+      "delta_vs_rg1": 20.5629,
+      "repo_interval": [
+        18.33910034602076,
+        23.10940499040307
+      ]
+    },
+    "rg1/raw": {
+      "n": 2665,
+      "correct": 133,
+      "em": 4.9906,
+      "wins": 0,
+      "losses": 0,
+      "delta_vs_rg1": 0.0,
+      "repo_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

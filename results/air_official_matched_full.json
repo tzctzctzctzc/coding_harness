@@ -1,0 +1,48 @@
+{
+  "cceval": {
+    "method": "cursor_source/raw",
+    "phase": "full",
+    "n": 2665,
+    "ours": 681,
+    "air_2k": 158,
+    "air_with_same_call_extractor": 158,
+    "wins": 581,
+    "losses": 58,
+    "delta_pp": 19.624765478424013,
+    "interval": [
+      17.465753424657535,
+      21.84044233807267
+    ],
+    "same_extractor_gain_pp": 19.624765478424013,
+    "same_extractor_wins": 581,
+    "same_extractor_losses": 58,
+    "same_extractor_interval": [
+      17.465753424657535,
+      21.84044233807267
+    ],
+    "full_n": 2665
+  },
+  "repoapi": {
+    "method": "cursor_rg1/repo_call",
+    "phase": "full",
+    "n": 1600,
+    "ours": 757,
+    "air_2k": 618,
+    "air_with_same_call_extractor": 734,
+    "wins": 237,
+    "losses": 98,
+    "delta_pp": 8.6875,
+    "interval": [
+      4.125,
+      12.4375
+    ],
+    "same_extractor_gain_pp": 1.4375,
+    "same_extractor_wins": 139,
+    "same_extractor_losses": 116,
+    "same_extractor_interval": [
+      -3.125,
+      5.1875
+    ],
+    "full_n": 1600
+  }
+}

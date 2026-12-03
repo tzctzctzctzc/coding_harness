@@ -1,0 +1,86 @@
+{
+  "tag": "repoapi",
+  "split": "dev",
+  "n": 512,
+  "expected": 512,
+  "missing": [],
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "candidates": {
+    "air": {
+      "correct": 253,
+      "em": 49.4140625,
+      "base_correct": 253,
+      "wins": 0,
+      "losses": 0,
+      "delta": 0.0,
+      "repo_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "absolute_coverage_bounds": [
+        49.4140625,
+        49.4140625
+      ],
+      "delta_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "by_repo": {
+        "awslabs_fortuna": [
+          128,
+          0
+        ],
+        "google_vizier": [
+          128,
+          0
+        ],
+        "huggingface_diffusers": [
+          128,
+          0
+        ],
+        "pytorch_rl": [
+          128,
+          0
+        ]
+      }
+    },
+    "boundary": {
+      "correct": 264,
+      "em": 51.5625,
+      "base_correct": 253,
+      "wins": 24,
+      "losses": 13,
+      "delta": 2.1484375,
+      "repo_bootstrap_95": [
+        -1.953125,
+        6.8359375
+      ],
+      "absolute_coverage_bounds": [
+        51.5625,
+        51.5625
+      ],
+      "delta_coverage_bounds": [
+        2.1484375,
+        2.1484375
+      ],
+      "by_repo": {
+        "awslabs_fortuna": [
+          128,
+          12
+        ],
+        "google_vizier": [
+          128,
+          4
+        ],
+        "huggingface_diffusers": [
+          128,
+          -1
+        ],
+        "pytorch_rl": [
+          128,
+          -4
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "upstream_rlcoder_commit": "164d8d88cde324a38f5da70c4f858cc4679ef08e",
+  "upstream_rlcoder": "https://github.com/DeepSoftwareAnalytics/RLCoder/tree/164d8d88cde324a38f5da70c4f858cc4679ef08e",
+  "gguf_backend": "llama.cpp b5046, F16, all layers on GPU",
+  "generation_gpu": "NVIDIA GeForce RTX 3090, 49152 MiB",
+  "driver": "595.91.07",
+  "retrieval_gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "retrieval_packages": {
+    "torch": "2.5.0+cu124",
+    "transformers": "4.48.3",
+    "rank-bm25": "0.2.2",
+    "pyarrow": "21.0.0",
+    "tokenizers": "0.21.4"
+  },
+  "sha256": {
+    "assets\\RLRetriever\\pytorch_model.bin": "018cff5df7d64f97fed4893fe59c9bea2800f8b61596cf9f9f5303339b9df1cf",
+    "assets\\Qwen2.5-Coder-1.5B\\model.safetensors": "535485b26038ac24f4e8a86e1a73ed417d8992e3192f6305b7fcc4fb92efa210",
+    "assets\\test.parquet": "353c381a5f21b024fd58ebdde49e7af99c2a15900067d2c62b844743e44620d4",
+    "assets\\test.jsonl": "83bf1c627fa8b91d78425aa679417ed9ec02f9731ec1db54f585c65f61fa509c",
+    ".staging\\llama-b5046-src.tar.gz": "694c69e7975a5950797e068d896c1fbafc45269c03164a64ae49754273eb5e4d",
+    "results\\manifest.json": "1c545bd13d5479a05d8519d1800f8361fa639b468b875981f80e14cdc8164e93",
+    "results\\frozen_comparison.json": "cf9877300dd1386a6e012ef0711202c5c926f0fae6dbcd65ec9ae82e0e200d72",
+    "results\\hold_prompts.jsonl.gz": "fe147672d964b8da959afa3edee0e13b83607affbb2f0ba1808628a41bb8e2ef"
+  },
+  "Qwen2.5-Coder-7B_source_sha256": {
+    "model-00001-of-00004.safetensors": "2296315c41ccc5e956a3800a30e9c32ce14f2228dc833f81e090891caa7d60d0",
+    "model-00002-of-00004.safetensors": "9db3a8f68a410e972e19e15f39fce99a22df8f3044311b9f09dd70d1646205e2",
+    "model-00003-of-00004.safetensors": "292de283f4dce64c46fa0a810e396e0c7d0f04b6896b14fe6197a978935a1890",
+    "model-00004-of-00004.safetensors": "0167e1c1b01ce71c87dd479157695cc1667342b9d2d75d2a64a648dfbaf04b8f"
+  }
+}

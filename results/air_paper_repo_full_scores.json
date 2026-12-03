@@ -1,0 +1,46 @@
+{
+  "repoapi": {
+    "air/raw": {
+      "n": 1600,
+      "paper": 787,
+      "benchmark": 633,
+      "paper_pct": 49.1875,
+      "benchmark_pct": 39.5625
+    },
+    "air/repo_call": {
+      "n": 1600,
+      "paper": 827,
+      "benchmark": 806,
+      "paper_pct": 51.6875,
+      "benchmark_pct": 50.375
+    },
+    "boundary/raw": {
+      "n": 1600,
+      "paper": 822,
+      "benchmark": 816,
+      "paper_pct": 51.375,
+      "benchmark_pct": 51.0
+    },
+    "boundary/repo_call": {
+      "n": 1600,
+      "paper": 848,
+      "benchmark": 847,
+      "paper_pct": 53.0,
+      "benchmark_pct": 52.9375
+    },
+    "long_local_native/raw": {
+      "n": 1600,
+      "paper": 786,
+      "benchmark": 779,
+      "paper_pct": 49.125,
+      "benchmark_pct": 48.6875
+    },
+    "long_local_native/repo_call": {
+      "n": 1600,
+      "paper": 834,
+      "benchmark": 830,
+      "paper_pct": 52.125,
+      "benchmark_pct": 51.875
+    }
+  }
+}

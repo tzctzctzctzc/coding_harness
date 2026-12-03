@@ -1,0 +1,444 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "cceval": {
+      "n": 2665,
+      "published_reference": {
+        "EM": 34.45,
+        "ES": 68.83,
+        "identifier_EM": 45.74,
+        "identifier_F1": 69.05
+      },
+      "method": {
+        "EM": 37.3358348968105,
+        "ES": 70.34401453054794,
+        "identifier_EM": 48.630393996247655,
+        "identifier_F1": 71.18929425331105
+      },
+      "gain_to_published": {
+        "EM": 2.8858348968105005,
+        "ES": 1.5140145305479393,
+        "identifier_EM": 2.890393996247653,
+        "identifier_F1": 2.13929425331105
+      },
+      "result_source": "air_table1_v1.json"
+    },
+    "repoapi": {
+      "online": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 51.24999999999999,
+            "ES": 75.22400310594492,
+            "identifier_EM": 55.25,
+            "identifier_F1": 76.89879882747417,
+            "official_EM": 50.9375
+          },
+          "source": {
+            "EM": 51.31250000000001,
+            "ES": 75.25543383800874,
+            "identifier_EM": 55.3125,
+            "identifier_F1": 76.91749733881974,
+            "official_EM": 51.0
+          },
+          "bounded": {
+            "EM": 51.24999999999999,
+            "ES": 75.22400310594492,
+            "identifier_EM": 55.25,
+            "identifier_F1": 76.89879882747417,
+            "official_EM": 50.9375
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 4,
+          "from_visible_prefix": 2,
+          "added_text_tokens": 83,
+          "from_other_file": 2
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.0,
+          0.1875
+        ],
+        "published_reference": {
+          "EM": 49.62,
+          "ES": 74.03,
+          "identifier_EM": 54.0,
+          "identifier_F1": 75.84
+        }
+      },
+      "fixed": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 49.3125,
+            "ES": 74.22402245764215,
+            "identifier_EM": 53.0625,
+            "identifier_F1": 76.17306447713389,
+            "official_EM": 49.0
+          },
+          "source": {
+            "EM": 50.375,
+            "ES": 74.76532481077676,
+            "identifier_EM": 54.0,
+            "identifier_F1": 76.52193500257616,
+            "official_EM": 50.0625
+          },
+          "bounded": {
+            "EM": 49.375,
+            "ES": 74.22732922727738,
+            "identifier_EM": 53.0625,
+            "identifier_F1": 76.17931447713389,
+            "official_EM": 49.0625
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 49,
+          "from_visible_prefix": 28,
+          "added_text_tokens": 1090,
+          "from_other_file": 29
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.375,
+          1.9375
+        ],
+        "published_reference": {
+          "EM": 49.62,
+          "ES": 74.03,
+          "identifier_EM": 54.0,
+          "identifier_F1": 75.84
+        }
+      }
+    }
+  },
+  "starcoder2-3b": {
+    "cceval": {
+      "n": 2665,
+      "published_reference": {
+        "EM": 33.77,
+        "ES": 68.12,
+        "identifier_EM": 43.75,
+        "identifier_F1": 68.06
+      },
+      "method": {
+        "EM": 36.92307692307693,
+        "ES": 69.79788551462761,
+        "identifier_EM": 47.95497185741088,
+        "identifier_F1": 70.92441259773759
+      },
+      "gain_to_published": {
+        "EM": 3.1530769230769238,
+        "ES": 1.6778855146276044,
+        "identifier_EM": 4.204971857410882,
+        "identifier_F1": 2.8644125977375836
+      },
+      "result_source": "air_table1_v1.json"
+    },
+    "repoapi": {
+      "online": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 49.0625,
+            "ES": 75.53638489672728,
+            "identifier_EM": 53.37499999999999,
+            "identifier_F1": 77.07174088784838,
+            "official_EM": 48.8125
+          },
+          "source": {
+            "EM": 49.9375,
+            "ES": 75.71298906167924,
+            "identifier_EM": 54.25,
+            "identifier_F1": 77.20343863347195,
+            "official_EM": 49.6875
+          },
+          "bounded": {
+            "EM": 49.0625,
+            "ES": 75.53673405873845,
+            "identifier_EM": 53.37499999999999,
+            "identifier_F1": 77.07174088784838,
+            "official_EM": 48.8125
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 22,
+          "from_visible_prefix": 15,
+          "added_text_tokens": 452,
+          "from_other_file": 10
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.125,
+          2.125
+        ],
+        "published_reference": {
+          "EM": 46.38,
+          "ES": 72.14,
+          "identifier_EM": 50.88,
+          "identifier_F1": 74.48
+        }
+      },
+      "fixed": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 46.8125,
+            "ES": 73.47910521121909,
+            "identifier_EM": 50.74999999999999,
+            "identifier_F1": 75.70597360605184,
+            "official_EM": 46.4375
+          },
+          "source": {
+            "EM": 48.5,
+            "ES": 74.4826793785904,
+            "identifier_EM": 52.25,
+            "identifier_F1": 76.2990056831301,
+            "official_EM": 48.125
+          },
+          "bounded": {
+            "EM": 47.0625,
+            "ES": 73.51637142373178,
+            "identifier_EM": 50.875,
+            "identifier_F1": 75.72759940539102,
+            "official_EM": 46.6875
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 68,
+          "from_visible_prefix": 38,
+          "added_text_tokens": 2257,
+          "from_other_file": 47
+        },
+        "repository_bootstrap_gain_ci95": [
+          1.0625,
+          2.375
+        ],
+        "published_reference": {
+          "EM": 46.38,
+          "ES": 72.14,
+          "identifier_EM": 50.88,
+          "identifier_F1": 74.48
+        }
+      }
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "cceval": {
+      "n": 2665,
+      "published_reference": {
+        "EM": 31.26,
+        "ES": 66.63,
+        "identifier_EM": 41.84,
+        "identifier_F1": 66.63
+      },
+      "method": {
+        "EM": 32.870544090056285,
+        "ES": 65.16804253723399,
+        "identifier_EM": 43.03939962476548,
+        "identifier_F1": 65.48711083324184
+      },
+      "gain_to_published": {
+        "EM": 1.6105440900562833,
+        "ES": -1.4619574627660086,
+        "identifier_EM": 1.1993996247654763,
+        "identifier_F1": -1.1428891667581524
+      },
+      "result_source": "air_table1_v1.json"
+    },
+    "repoapi": {
+      "online": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 48.0625,
+            "ES": 73.77997254107656,
+            "identifier_EM": 52.25,
+            "identifier_F1": 75.27772533503509,
+            "official_EM": 47.6875
+          },
+          "source": {
+            "EM": 49.0,
+            "ES": 74.07548029309883,
+            "identifier_EM": 53.0625,
+            "identifier_F1": 75.44515524070083,
+            "official_EM": 48.625
+          },
+          "bounded": {
+            "EM": 48.1875,
+            "ES": 73.78147708248916,
+            "identifier_EM": 52.25,
+            "identifier_F1": 75.27772533503509,
+            "official_EM": 47.8125
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 27,
+          "from_other_file": 11,
+          "added_text_tokens": 901,
+          "from_visible_prefix": 20
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.25,
+          1.9375
+        ],
+        "published_reference": {
+          "EM": 43.94,
+          "ES": 70.41,
+          "identifier_EM": 48.25,
+          "identifier_F1": 72.7
+        }
+      },
+      "fixed": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 44.125,
+            "ES": 71.31290109309226,
+            "identifier_EM": 48.4375,
+            "identifier_F1": 73.8035981551037,
+            "official_EM": 43.75
+          },
+          "source": {
+            "EM": 46.1875,
+            "ES": 72.40882206917921,
+            "identifier_EM": 50.24999999999999,
+            "identifier_F1": 74.46118749963222,
+            "official_EM": 45.8125
+          },
+          "bounded": {
+            "EM": 44.5,
+            "ES": 71.33475696288137,
+            "identifier_EM": 48.5,
+            "identifier_F1": 73.80547864868045,
+            "official_EM": 44.125
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 78,
+          "from_visible_prefix": 45,
+          "added_text_tokens": 2701,
+          "from_other_file": 48
+        },
+        "repository_bootstrap_gain_ci95": [
+          1.0,
+          3.5625
+        ],
+        "published_reference": {
+          "EM": 43.94,
+          "ES": 70.41,
+          "identifier_EM": 48.25,
+          "identifier_F1": 72.7
+        }
+      }
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "cceval": {
+      "n": 2665,
+      "published_reference": {
+        "EM": 37.97,
+        "ES": 71.35,
+        "identifier_EM": 48.67,
+        "identifier_F1": 71.28
+      },
+      "method": {
+        "n": 2665,
+        "correct": 1084,
+        "EM": 40.675422,
+        "ES": 72.64398,
+        "identifier_EM": 51.482176,
+        "identifier_F1": 72.89541
+      },
+      "gain_to_published": {
+        "EM": 2.7054219999999987,
+        "ES": 1.2939800000000048,
+        "identifier_EM": 2.812176000000001,
+        "identifier_F1": 1.6154099999999971
+      },
+      "result_source": "air_table1_v1.json"
+    },
+    "repoapi": {
+      "online": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 54.50000000000001,
+            "ES": 78.55602252362365,
+            "identifier_EM": 59.06249999999999,
+            "identifier_F1": 80.19185667230884,
+            "official_EM": 54.25
+          },
+          "source": {
+            "EM": 54.5625,
+            "ES": 78.58518641630926,
+            "identifier_EM": 59.12500000000001,
+            "identifier_F1": 80.20867830677754,
+            "official_EM": 54.3125
+          },
+          "bounded": {
+            "EM": 54.50000000000001,
+            "ES": 78.55602252362365,
+            "identifier_EM": 59.06249999999999,
+            "identifier_F1": 80.19185667230884,
+            "official_EM": 54.25
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 4,
+          "from_visible_prefix": 2,
+          "added_text_tokens": 81,
+          "from_other_file": 2
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.0,
+          0.1875
+        ],
+        "published_reference": {
+          "EM": 50.69,
+          "ES": 74.91,
+          "identifier_EM": 54.69,
+          "identifier_F1": 76.85
+        }
+      },
+      "fixed": {
+        "n": 1600,
+        "metrics": {
+          "prior": {
+            "EM": 52.125,
+            "ES": 77.3279226841178,
+            "identifier_EM": 56.25,
+            "identifier_F1": 79.52232356367314,
+            "official_EM": 51.87500000000001
+          },
+          "source": {
+            "EM": 53.31249999999999,
+            "ES": 77.96468786392957,
+            "identifier_EM": 57.3125,
+            "identifier_F1": 79.90184303447012,
+            "official_EM": 53.0625
+          },
+          "bounded": {
+            "EM": 52.125,
+            "ES": 77.32424621352956,
+            "identifier_EM": 56.25,
+            "identifier_F1": 79.52232356367314,
+            "official_EM": 51.87500000000001
+          }
+        },
+        "output_audit": {
+          "longer_than_model_cap": 54,
+          "from_visible_prefix": 28,
+          "added_text_tokens": 1170,
+          "from_other_file": 27
+        },
+        "repository_bootstrap_gain_ci95": [
+          0.5,
+          1.9375
+        ],
+        "published_reference": {
+          "EM": 50.69,
+          "ES": 74.91,
+          "identifier_EM": 54.69,
+          "identifier_F1": 76.85
+        }
+      }
+    }
+  }
+}

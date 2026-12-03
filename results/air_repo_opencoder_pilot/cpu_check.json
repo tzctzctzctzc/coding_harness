@@ -1,0 +1,23 @@
+{
+  "verified": {
+    "control": {
+      "correct": 96,
+      "metrics": {
+        "EM": 37.5,
+        "ES": 67.30631387411111,
+        "identifier_EM": 44.53125,
+        "identifier_F1": 69.67591983754672
+      }
+    },
+    "aligned_calls": {
+      "correct": 98,
+      "metrics": {
+        "EM": 38.28125,
+        "ES": 66.96670813613763,
+        "identifier_EM": 44.921875,
+        "identifier_F1": 70.0099186352585
+      }
+    }
+  },
+  "n": 256
+}

@@ -1,0 +1,88 @@
+{
+  "confirmation": {
+    "n": 256,
+    "metrics": {
+      "native_air": {
+        "EM": 29.296875,
+        "ES": 65.66201902515424,
+        "identifier_EM": 40.625,
+        "identifier_F1": 66.45277038372166
+      },
+      "always_source": {
+        "EM": 30.078125,
+        "ES": 65.90522487727694,
+        "identifier_EM": 42.578125,
+        "identifier_F1": 67.4418658598346
+      },
+      "gated": {
+        "EM": 32.03125,
+        "ES": 67.19034382071479,
+        "identifier_EM": 44.140625,
+        "identifier_F1": 68.98131497281311
+      }
+    },
+    "comparison": {
+      "native_air": {
+        "wins": 15,
+        "losses": 8,
+        "gain": 2.734375,
+        "repo_ci95": [
+          -0.8298755186721992,
+          6.296296296296297
+        ]
+      },
+      "always_source": {
+        "wins": 6,
+        "losses": 1,
+        "gain": 1.953125,
+        "repo_ci95": [
+          0.0,
+          3.942652329749104
+        ]
+      }
+    }
+  },
+  "outside_development_repos": {
+    "n": 256,
+    "metrics": {
+      "native_air": {
+        "EM": 29.296875,
+        "ES": 65.66201902515424,
+        "identifier_EM": 40.625,
+        "identifier_F1": 66.45277038372166
+      },
+      "always_source": {
+        "EM": 30.078125,
+        "ES": 65.90522487727694,
+        "identifier_EM": 42.578125,
+        "identifier_F1": 67.4418658598346
+      },
+      "gated": {
+        "EM": 32.03125,
+        "ES": 67.19034382071479,
+        "identifier_EM": 44.140625,
+        "identifier_F1": 68.98131497281311
+      }
+    },
+    "comparison": {
+      "native_air": {
+        "wins": 15,
+        "losses": 8,
+        "gain": 2.734375,
+        "repo_ci95": [
+          -0.8298755186721992,
+          6.296296296296297
+        ]
+      },
+      "always_source": {
+        "wins": 6,
+        "losses": 1,
+        "gain": 1.953125,
+        "repo_ci95": [
+          0.0,
+          3.942652329749104
+        ]
+      }
+    }
+  }
+}

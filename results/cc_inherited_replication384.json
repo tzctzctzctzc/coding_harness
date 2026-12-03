@@ -1,0 +1,2280 @@
+{
+  "benchmark": "cceval",
+  "split": "replication384",
+  "sources": [
+    "panel_cceval_replication384_inherited_routes.jsonl"
+  ],
+  "n": 384,
+  "repositories": 372,
+  "methods": {
+    "anchor": {
+      "correct": 129,
+      "em": 33.5938,
+      "es": 77.4974
+    },
+    "inherited_if_unresolved": {
+      "correct": 129,
+      "em": 33.5938,
+      "es": 77.3203
+    },
+    "inherited": {
+      "correct": 128,
+      "em": 33.3333,
+      "es": 77.1901
+    }
+  },
+  "against_anchor": {
+    "inherited_if_unresolved": {
+      "delta_pp": 0.0,
+      "gained": 3,
+      "lost": 3,
+      "cluster_ci95": [
+        -1.3,
+        1.31
+      ]
+    },
+    "inherited": {
+      "delta_pp": -0.2605,
+      "gained": 4,
+      "lost": 5,
+      "cluster_ci95": [
+        -1.83,
+        1.3
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "lwb2099-stable_diffusion_pytorch-dbdb663": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "egrinstein-gnn_ssl-74c7b5a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Tlntin-ChatGLM2-6B-TensorRT-bd55117": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "google-lineax-4e8a44a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "ches-001-metatune-278c315": {
+      "anchor": 2,
+      "inherited_if_unresolved": 2,
+      "inherited": 2,
+      "n": 2
+    },
+    "yangbang18-ZeroNLG-bbd3f33": {
+      "anchor": 2,
+      "inherited_if_unresolved": 2,
+      "inherited": 2,
+      "n": 2
+    },
+    "uezo-aiavatarkit-37d28f7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 2
+    },
+    "dmemsys-SMART-dc4de6f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 2
+    },
+    "OHDSI-Apollo-57fa612": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 2
+    },
+    "speedb-io-log-parser-d600b0e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "TheStageAI-TorchIntegral-baf578b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "thuliu-yt16-dualvector-e5ae56e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "OpenGSL-OpenGSL-b40738c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 2
+    },
+    "Zhendong-Wang-Patch-Diffusion-929b0c0": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "graphcore-PopTransformer-1314598": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 2
+    },
+    "BrianPugh-tamp-85634f4": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "esnya-lm-talkbot-f072b85": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "scottjiao-SlotGAT_ICML23-4aa4583": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "dpasse-extr-f695d3c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Gage-Technologies-embedding-server-6b66d47": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Adeon18-Mori-Bazius-Backend-f33b8ba": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Adam-Vandervorst-PyBHV-ff5dcca": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "epfml-landmark-attention-111ee30": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "uripeled2-llm-client-sdk-66af541": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "ryongithub-GatedPromptTuning-1de14b5": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "david-stan-dagfed-chain-0a60a23": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "AlexGidiotis-gpt-light-ae75a5e": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "omron-sinicx-action-constrained-RL-benchmark-47b85fb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ppoitier-sign-language-tools-46eadf9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "evalplus-evalplus-8b713cd": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "yairl-r1xbot-5323f61": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "JunbongJang-contour-tracking-1219b66": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "GenBench-genbench_cbt-caa63fb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "weaweawe01-luajit_decompile-2b32d4b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "JuniusLuo-VecLucene-8a47c91": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "shijiuchen-Nodens-5589567": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "tarsil-databasez-01b23b0": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "phac-nml-rebar-aef5b97": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Ying1123-llm-caching-multiplexing-2dc7e69": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "salesforce-AuditNLG-c473044": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "minyoungg-vqtorch-d0022ea": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "GChristensen-deepfloyd_if_lab-4644b93": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "thismlguy-code-genie-58f789c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "apple-ml-tract-ad25296": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "congtuong-docile-44e4fce": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "willleeney-ugle-7cfe1b3": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "build-aau-lcabyg_web_api_doc-b001c5d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pygfx-gfxmorph-0a3a9d9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "smpanaro-more-ane-transformers-d5aec6f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "YangXiaocui1215-GMP-d3cb04f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Innocentsax-AirBnB_clone-a48e44b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "argus-hdps-rico-426daa0": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "OpenGVLab-VideoMAEv2-9492db0": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "axelmunch-laser-tag-38f6fc0": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "elementsinteractive-twyn-4517d87": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "devchat-ai-devchat-a8c53d2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "yotakayama-STLCCP-edcfad4": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "prophecy-io-spark-ai-fd52ad1": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "AdaptChat-adapt.py-9e079c0": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Stevenic-promptrix-py-6ed7059": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "yangalan123-Amortized-Interpretability-13e3500": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "entangled-entangled.py-4dcbb63": {
+      "anchor": 0,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "GoogleCloudPlatform-alloydb-python-connector-a397ea7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "sprite-neu-SPREAD-API-a2ee03a": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jdum-asciinema-scene-82f586d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "marcpage-pylavi-90a3e81": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "vectara-vectara-ingest-0a867f1": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "deepmatterltd-rdfreader-a811645": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Mattie-chatsnack-94305b2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "blurry-dev-blurry-1d20aad": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Mikanwolfe-Kuro-55d0744": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "cibere-kick.py-03541c0": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "theneonwhale-frt-photo-share-6659afb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "odtuyzt-chrono-kit-923b505": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "knrdl-acme-ca-server-53598ad": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "wolfhoundgelert-xman-1da4d2d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jamescalam-ask-lex-plugin-3769174": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "SEIAROTg-autobean-format-2a51179": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "adrienbrignon-mkdocs-exporter-bdbd7b5": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Cerlancism-faster-whisper-webui-884f5fd": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "mboot-github-WhoisDomain-0b5dbb3": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "orsinium-labs-pytypest-80c40ed": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "FabienRoger-concistency-lenses-6500b44": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jiggy-ai-jiggybase-068b82b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "husisy-arxiv-gpt-ef98efb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pro470-Live-Save-for-Blender-3b5c1c2": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "heshuting555-PAP-FZS3D-e3fc6cb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "run-llama-llama-lab-3364c9e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "questdb-questdb-connect-459ecb6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "microsoft-gpt-review-b0b9842": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "krishnaik06-Text-Summarization-NLP-Project-3308112": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tongyuantongyu-cycmunet-3c34dbe": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "shug2k-content-review-tool-93305bb": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "chrisli-kw-AutoTradingPlatform-e59fcfe": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "mlfoundations-dataset2metadata-a673a83": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "anarchy-ai-LLM-VM-83da960": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "NVIDIA-ISAAC-ROS-ros2_benchmark-d7725da": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tmori-generative-agents-81cabfd": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "K024-chatglm-q-eab6472": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "voneiden-ocp-freecad-cam-4813dc9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "paulpanwang-Cas6D-245489d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "inWeb3ai-chatWeb3-cf1c933": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "danilonumeroso-dar-64e8631": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "amazon-science-ope-learn-action-embeddings-4ff26bf": {
+      "anchor": 1,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "continue-revolution-sd-webui-segment-anything-5df716b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "nobu-g-JGLUE-evaluation-scripts-2a39b31": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "dbt-labs-dbt-meshify-a11e507": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "techonomydev-django-crispy-tableselect-e2e7016": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "maxvanspengler-hyperbolic_learning_library-f6cfca3": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pycob-pyvibe-1c1c138": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "lskyset-priconne-asset-extractor-3d54812": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "aws-samples-amazon-codewhisperer-immersion-day-7b3dc66": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Open-Swarm-Net-GPT-Swarm-edfddce": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tungduongbk-airflow-custom-plugins-f0f571d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Facico-Chinese-Vicuna-1c4cbfc": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "remixer-dec-botality-ii-f8402d5": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "chunbolang-R2Net-856e1cc": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "xbpeng-rl_assignments-cdb92a8": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "medley56-space_packet_parser-d94290c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "last-war-photoshare-fastapi-67888ff": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jfamestad-TexasHoldemAgents-a171a13": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "v-mikhaylov-tfold-release-e2bae1f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "gnbonney-SymLogos-08a26af": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "iqmo-org-magic_duckdb-62e6fcc": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bytedance-uss-0c15a08": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bond-anton-BDPotentiometer-872a7e2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "callowayproject-bump-my-version-0cf1cb5": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pimoroni-badger2040-24d6eb6": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "taptorestart-forms-40b1a91": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "francoismdj-netbox-kea-dhcp-f53d9df": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "dSupertramp-PubGPT-253ec52": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "viper-framework-viper2-bd8aa34": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "oriyor-reasoning-on-cots-9ae01ce": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "deadblue-py115-ecdcb93": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Typing-Monkeys-complex-network-link-prediction-cf69190": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "netorc-community-netorc-324512e": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Donkie-Spoolman-2fcfc38": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "kiran94-prfiesta-c37e012": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "nccgroup-libslub-7732a54": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "IntelLabs-GraVi-T-08d95be": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "libsql-libsql-client-py-484c7d3": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "graphcore-research-unit-scaling-demo-9d9daed": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tricktreat-PromptNER-3857235": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "BioMag-mtbi_meeg-b757aa8": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "EdwardLeeLPZ-PowerBEV-7ead4ce": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "czczup-GPTrans-1f6f651": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "RobertoCorti-gptravel-bcf49dd": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "SAIC-iSmart-API-saic-python-client-29b99ad": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "JohnnyIrvin-shell-craft-26a7af7": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "javiber-scrat-748926a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "brdav-cma-fdae11a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "f-inc-dynamic-e4036a7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "crypto-jobs-fyi-crawler-b0596e6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "decodableco-dbt-decodable-8ef941c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "deep-diver-PingPong-7ace26b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "FrancescoSaverioZuppichini-LinkedInGPT-e0c1552": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "HiPer0-HiPer-48a2f6e": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "imaginationtech-constrainedrandom-db5b49a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bytewax-rt-embed-7069fc6": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "davisyoshida-qax-34f0905": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "DAMO-NLP-SG-MT-LLaMA-c72f7db": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "s41m0n-enid-227634a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "opensean-kedro-graphql-75c7dae": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "crowdgames-sturgeon-pub-a235e6d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "DFilyushin-habr-project-inn-0465f4f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "gabacode-chatGPDP-4701532": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "manoskary-vocsep_ijcai2023-ae7bef9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "yoheinakajima-babyagi-d10b08c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "ingra14m-mipnerf360-pytorch-bfc1e77": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "RTIInternational-teehr-2bd727d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "ansys-pyaedt-toolkit-template-73b2fc9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 1,
+      "n": 1
+    },
+    "david-a-jetter-pydantic-dynamo-ff0aa6d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "neo4j-NaLLM-ca04662": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "awslabs-decode-answer-logical-form-08d5790": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "irgolic-AutoPR-10e2891": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "facebookresearch-AudioDec-9b49838": {
+      "anchor": 1,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "teelinsan-parallel-decoding-b16a009": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "livekit-client-sdk-python-b14fa6c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "geoffwhittington-meshtastic-matrix-relay-ffe969f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "continuum-llms-acad-gpt-9513178": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "microsoft-DPSDA-79f0868": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ZX-Yin-ms-nerf-9009137": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ortursucceeh-Project-PhotoShare-1942d61": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "AICPS-RS2G-b4e985f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "kumitterer-matrix-gptbot-d2c6682": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "microsoft-deep-language-networks-e7accd0": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "babylm-baseline-pretraining-43acf2a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "mihirh19-todo_web_app-fed9043": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "StigLidu-AutoTruss-ffb5707": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "opticore-netbox-celery-553cbe6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "EmbedInAI-EmbedInDB-b2d7852": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "JerryYLi-svitt-c8806b3": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "sweetice-PEER-CVPR23-142442f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "freddyaboulton-gradio-tools-f0297df": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "jfc43-stratified-adv-rej-bfdc043": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "mp3guy-SymE3-445731e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "cupidbow20000-cosmos20000-049e193": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "IntelligenzaArtificiale-Free-Auto-GPT-095e991": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 0,
+      "n": 1
+    },
+    "Genentech-walk-jump-3cfaa37": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "davidmaamoaix-singleline-311d35f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Jackory-RPBT-dbf3696": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "diptanu-indexify-216ecf2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "kaiko-ai-typedspark-cf5bc65": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "nyaarium-blender-nyaatools-4fc69af": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "slonogram-slonogram-9f86552": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "ZhengPeng7-CoSOD_fps_collection-bee3764": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "aiplan4eu-UP4ROS-59c1358": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "alteryx-locust-grasshopper-632db06": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "liuzuxin-OSRL-6ede2c2": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "fuzzylabs-matcha-examples-c780c2e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "obahamonde-aiofauna-67993d2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Sygil-Dev-muse-maskgit-pytorch-7d7c00c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "rosemary666-chatgpt-3adfb2d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pomponchik-instld-1df14ba": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "lhenault-simpleAI-1ac4954": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "rgbkrk-chatlab-c126c9f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 0,
+      "n": 1
+    },
+    "wheretrue-biobear-5be051c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "hyp3rd-telegram-discord-bridge-24fa2fb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "LLukas22-llm-rs-python-90e5e70": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "swan-utokyo-deir-385d351": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "mecene-studio-debugGpt-20e9b61": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Materials-Data-Science-and-Informatics-somesy-a47ca93": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "dichem-django-excel-report-686e1da": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "EleutherAI-concept-erasure-0d4dbcb": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "iryna-kondr-scikit-llm-38ad5e9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "log10-io-log10-d605f37": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bxdoan-venom-auto-da0fcfa": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ini-multigrid-01ee811": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ergodicio-adept-2c7eee5": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Cybereason-eztw-94a0ae9": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "wm-pxel-langchain-testbench-53701f9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Herta-villa-Herta-villa-SDK-c862c3b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "eimenhmdt-autoresearcher-5235ee7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "LeoMo-27-FastAPI-template-f19c7aa": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pitaya1001-hta-c83dc5c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "patio-python-patio-f65bd65": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "chainstacklabs-chainbench-177c49e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Lightning-AI-lit-llama-da71ade": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Textualize-frogmouth-965b92e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "lxjmaster-ja3requests-90a33e6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "hcmlab-GANonymization-a917aba": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "20171130-llmux-249dcdb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "paulromano-endf-python-745bbb5": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "satyapravin-Deribit-Option-Arb-c6fead7": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ch3njust1n-generative-api-a2ac928": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "lambrou-SemTerm-b57ef90": {
+      "anchor": 0,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "kit-cel-mokka-8a555d9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "isayahc-Semi-Automated-Youtube-Channel-80b0201": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "iuiaoin-wechat-gptbot-b379085": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Kubenew-ChaosGPT-2c40353": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "chrisdewa-ardilla-312a373": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "light1726-BetaVAE_VC-08902f2": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "kabachuha-sd-webui-text2video-20ead10": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "griffinbholt-decisionmaking-code-py-e08645e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "slewie-HypONIC-5b95063": {
+      "anchor": 1,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bufbuild-protovalidate-python-2eee9ba": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "datasig-ac-uk-RoughPy-fbd9016": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ironwoodcall-TagTracker-bb1e3d9": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "AntonOsika-gpt-engineer-fc80507": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "OvO1111-EfficientSubclassLearning-afdd90e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "hugofloresgarcia-vampnet-6de4eeb": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "HelsinkiUniCollab-WeatherBasedRecommender-cfd21fd": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "drubinstein-python-compose-f3ab44c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "leandl-wvalidate-8cb9603": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "xrcyz-dpg-swisscontrols-9412ad4": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "microsoft-seqrecord-55c8d91": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "dmlc-tl2cgen-9d135f4": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "SindiLab-scANNA-b65b3d8": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Priesemann-Group-nninfo-8289154": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Stardust-hyx-Instruction_Tuning-62e36d0": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "eloimoliner-BABE-777b624": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "sauljabin-kayak-9fc4a65": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "dropreg-ChatMLM-273477a": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "thb1314-maskrcnn-tensorrt-1bafff6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "lucmos-powermanim-1bcf62a": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "BlueBrain-Currentscape-29753e8": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "gdsfactory-kplugins-7a5f7b4": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "vladkens-twscrape-4f2ee7f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Thetacz-nautobot-plugin-device-resources-4caef01": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "nicolasebastianelli-speech-ai-323473b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "metalbobinou-python-ListComparator-00b6794": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ChuloAI-BrainChulo-cacf3ac": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "quarkslab-pastis-d790def": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "wxian3-NeuroLens-380d68c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "continuum-llms-chatgpt-memory-ee08ccc": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "solo-spice-sospice-64c941b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "melMass-comfy_mtb-3b07984": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "utiasDSL-fmpc_socp-de13764": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tigrisdata-tigris-client-python-667d484": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "piercefreeman-vectordb-orm-0b7fe7d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "fivexl-terraform-aws-sso-elevator-fd46f09": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "usecakework-async-backend-c288d0b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jannerm-ddpo-f0b6ca7": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bazingagin-npc_gzip-928659e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "adobe-aepp-0e23c55": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Arbol-Project-gridded-etl-tools-320efc1": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "vsiegel-thoughttree-84b1498": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "amd-Open-Field-Health-Check-415e8a6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "deep-diver-TFX-WandB-05c63c4": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "NREL-BuildingsBench-cc4b03d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "chunmeifeng-FedPR-f5c3e67": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "chatnoir-eu-web-content-extraction-benchmark-221b650": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "virtualzx-nad-easy_llm_agents-8a29505": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "knexer-ai-storyteller-86da1d3": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "KimmiShi-TorchDistPackage-cc385cc": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "open-mmlab-Multimodal-GPT-9c73e47": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "hbqjzx-wxxiaozhi-dfc4a65": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "somaonishi-MTR-33b87b3": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "kadirnar-segment-anything-video-039392c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "doublewinter0-auto-dns-d9e3a40": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "canpool-QxRibbon-4bbd7f5": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "FizzleDorf-AIT-ad34668": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "valentingol-cliconfig-c772180": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "3dlg-hcvc-M3DRef-CLIP-420419e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "probcomp-LLaMPPL-56ef219": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "kaiokendev-superbig-be5500b": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "fbdp1202-tts_data_engine-02353ab": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "alex-zaikman-fastapi-postgres-tmpl-cc200aa": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "UMEssen-matrix-scala-bd97a56": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "janghyuk-choi-slot-attention-lightning-2993443": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "camenduru-minigpt4-439e050": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "doccano-doccano-mini-0ef6c33": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "edsaav-nail-64acdc6": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pawelkn-xapi-python-788a721": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Zhang-Zhiyuan-zzy-hotpot-3a13089": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "xsfa-pointstorm-ede28ec": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "Hxyou-IdealGPT-54f5acf": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "google-research-precondition-861d2da": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "penvm-penvm-1846b0f": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "blurgyy-jaxngp-adbe49e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "bharatsubedi-PARseq_torch-8ffcb95": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "pnkraemer-matfree-9b88279": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ZJUM3-LLMEval_RCC-a731888": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "mobarski-aidapter-48fd7a8": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "KyGao-ABGNN-1832ca7": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "jtext-103-jddb-077b729": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "sebastienrousseau-pain001-86a271f": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "happen2me-subgraph-retrieval-toolkit-5655cb3": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "maybelinot-yamx-5e304a5": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "IBM-domain-adaptive-attribution-robustness-b4c2bee": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "UKPLab-nlpeer-f81f4bb": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "entbappy-cnnClassifier-acadb8a": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "rmihaylov-falcontune-6bd029e": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "steklyashka33-Minecraft-Mod-Translator-92de64d": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "chrisrude-oobabot-fa234d6": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "peach-db-peachdb-0fb089b": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "jborean93-dpapi-ng-57143c3": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "edarchimbaud-systematic-trading-a9fec02": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "gorarakelyan-langchain-chatbot-72a8678": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "tricktreat-DiffusionNER-cb095cd": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "quarkslab-tritondse-9805288": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "pp-mo-ncdata-555ff35": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ml-research-SLASH-8d0f42d": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "ycc140-fastapi_messaging-bed8c86": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "CERT-EDF-generaptor-e71eb4c": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "CircuitSacul-io-775ac7c": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "briandelmsft-STAT-Function-f91d421": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    },
+    "hq0709-Depth-NeuS-49d93d4": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "roboflow-cvevals-4d29537": {
+      "anchor": 0,
+      "inherited_if_unresolved": 0,
+      "inherited": 0,
+      "n": 1
+    },
+    "colindecourt-darod-ab4878e": {
+      "anchor": 1,
+      "inherited_if_unresolved": 1,
+      "inherited": 1,
+      "n": 1
+    }
+  }
+}

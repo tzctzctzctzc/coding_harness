@@ -1,0 +1,193 @@
+{
+  "groups": {
+    "all": {
+      "n": 1600,
+      "paper": {
+        "short": 848,
+        "long": 834,
+        "routed": 843,
+        "wins": 47,
+        "losses": 61
+      },
+      "benchmark": {
+        "short": 847,
+        "long": 830,
+        "routed": 842,
+        "wins": 45,
+        "losses": 62
+      }
+    },
+    "extra_under_one_chunk": {
+      "n": 1097,
+      "paper": {
+        "short": 568,
+        "long": 559,
+        "routed": 568,
+        "wins": 28,
+        "losses": 37
+      },
+      "benchmark": {
+        "short": 568,
+        "long": 556,
+        "routed": 568,
+        "wins": 26,
+        "losses": 38
+      }
+    },
+    "extra_at_least_one_chunk": {
+      "n": 503,
+      "paper": {
+        "short": 280,
+        "long": 275,
+        "routed": 275,
+        "wins": 19,
+        "losses": 24
+      },
+      "benchmark": {
+        "short": 279,
+        "long": 274,
+        "routed": 274,
+        "wins": 19,
+        "losses": 24
+      }
+    }
+  },
+  "repos": {
+    "alibaba_FederatedScope": {
+      "n": 200,
+      "paper": {
+        "short": 99,
+        "long": 92,
+        "routed": 98,
+        "wins": 4,
+        "losses": 11
+      },
+      "benchmark": {
+        "short": 99,
+        "long": 92,
+        "routed": 98,
+        "wins": 4,
+        "losses": 11
+      }
+    },
+    "awslabs_fortuna": {
+      "n": 200,
+      "paper": {
+        "short": 103,
+        "long": 94,
+        "routed": 100,
+        "wins": 2,
+        "losses": 11
+      },
+      "benchmark": {
+        "short": 103,
+        "long": 93,
+        "routed": 100,
+        "wins": 2,
+        "losses": 12
+      }
+    },
+    "google_vizier": {
+      "n": 200,
+      "paper": {
+        "short": 75,
+        "long": 75,
+        "routed": 75,
+        "wins": 8,
+        "losses": 8
+      },
+      "benchmark": {
+        "short": 75,
+        "long": 74,
+        "routed": 75,
+        "wins": 7,
+        "losses": 8
+      }
+    },
+    "huggingface_diffusers": {
+      "n": 200,
+      "paper": {
+        "short": 149,
+        "long": 151,
+        "routed": 149,
+        "wins": 6,
+        "losses": 4
+      },
+      "benchmark": {
+        "short": 149,
+        "long": 150,
+        "routed": 148,
+        "wins": 6,
+        "losses": 5
+      }
+    },
+    "huggingface_evaluate": {
+      "n": 200,
+      "paper": {
+        "short": 128,
+        "long": 127,
+        "routed": 127,
+        "wins": 7,
+        "losses": 8
+      },
+      "benchmark": {
+        "short": 128,
+        "long": 126,
+        "routed": 127,
+        "wins": 6,
+        "losses": 8
+      }
+    },
+    "nerfstudio-project_nerfstudio": {
+      "n": 200,
+      "paper": {
+        "short": 76,
+        "long": 77,
+        "routed": 75,
+        "wins": 7,
+        "losses": 6
+      },
+      "benchmark": {
+        "short": 75,
+        "long": 77,
+        "routed": 75,
+        "wins": 7,
+        "losses": 5
+      }
+    },
+    "opendilab_ACE": {
+      "n": 200,
+      "paper": {
+        "short": 118,
+        "long": 117,
+        "routed": 117,
+        "wins": 7,
+        "losses": 8
+      },
+      "benchmark": {
+        "short": 118,
+        "long": 117,
+        "routed": 117,
+        "wins": 7,
+        "losses": 8
+      }
+    },
+    "pytorch_rl": {
+      "n": 200,
+      "paper": {
+        "short": 100,
+        "long": 101,
+        "routed": 102,
+        "wins": 6,
+        "losses": 5
+      },
+      "benchmark": {
+        "short": 100,
+        "long": 101,
+        "routed": 102,
+        "wins": 6,
+        "losses": 5
+      }
+    }
+  }
+}

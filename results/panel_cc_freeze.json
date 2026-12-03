@@ -1,0 +1,31 @@
+{
+  "primary": "anchor",
+  "controls": [
+    "baseline",
+    "budget_only"
+  ],
+  "model": "Qwen2.5-Coder-7B base FP16",
+  "n_predict": 64,
+  "seed": 11627,
+  "split": "cceval_confirm",
+  "development": {
+    "delta_pp": 8.0078,
+    "gained": 57,
+    "lost": 16,
+    "cluster_ci95": [
+      4.91,
+      11.26
+    ]
+  },
+  "created_utc": "2026-11-26T19:26:20.883973+00:00",
+  "artifacts": {
+    "full_pack.py": "49e19f8efad69aeb154a111c353bd339a9a2cc8f6096f2164d11af19db2f8d39",
+    "anchor.py": "48e72907ed4f7975b10bed0c932923c192872e2e8cac5e4ce22bd2f616f528c3",
+    "api_context.py": "9839f350e3c03916ff1bd7cb8682eb155dffc1bda2df0bfde0043c699fed0e4c",
+    "pack_prompts.py": "b23b51a95a79c1162ed03a5e59a17328a49336ed09d107cb960135ce0e20867c",
+    "panel_run.py": "13a15ebd63aad98b5848c7b715db8b6dbb6762110fb2f7a94ceaa45690b4557b",
+    "results/larger_panel_ids.json": "e74ccfa165dcf64f3dfea251c2a22f0b5714487142d3f4604bcb47d9b5edda7b",
+    "results/larger_panels/cceval_confirm.jsonl.gz": "06baf4bea0ae3c142cbc10866a05d3b9c1ad33a414194b656980efc23231ca69"
+  },
+  "full_run_decision": "Review the clustered paired gain on the frozen repository-disjoint replication. Resume the full CrossCodeEval pair only if the gain remains positive with a 95% interval above zero and the magnitude is consistent with the development result."
+}

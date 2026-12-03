@@ -1,0 +1,18 @@
+{
+  "cceval": {
+    "all": 504,
+    "raw_suffix": 488,
+    "stripped_suffix": 488,
+    "last_nonempty_line": 504,
+    "raw_dot": 504,
+    "ast_dot": 504
+  },
+  "repoapi": {
+    "all": 512,
+    "raw_suffix": 431,
+    "stripped_suffix": 498,
+    "last_nonempty_line": 512,
+    "raw_dot": 3,
+    "ast_dot": 4
+  }
+}

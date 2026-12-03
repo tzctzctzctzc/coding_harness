@@ -1,0 +1,7 @@
+{
+  "model": "Qwen2.5-Coder-3B",
+  "layout": "aligned_calls",
+  "development_min_net": 10,
+  "confirmation_min_net": 5,
+  "status": "development"
+}

@@ -1,0 +1,52 @@
+{
+  "development": {
+    "n": 512,
+    "control": 257,
+    "method": 278,
+    "repo_ci95": [
+      0.9765625,
+      9.765625
+    ],
+    "control_metrics": {
+      "EM": 50.1953125,
+      "ES": 75.95807895857074,
+      "identifier_EM": 54.6875,
+      "identifier_F1": 77.77187070732508
+    },
+    "method_metrics": {
+      "EM": 54.296875,
+      "ES": 77.42278134974976,
+      "identifier_EM": 58.7890625,
+      "identifier_F1": 78.7815346559895
+    },
+    "strict_repoeval_scoring": {
+      "control": 253,
+      "method": 274
+    }
+  },
+  "confirmation": {
+    "n": 256,
+    "control": 127,
+    "method": 129,
+    "repo_ci95": [
+      0.0,
+      1.5625
+    ],
+    "control_metrics": {
+      "EM": 49.609375,
+      "ES": 73.45169708683383,
+      "identifier_EM": 55.078125,
+      "identifier_F1": 76.23639981509321
+    },
+    "method_metrics": {
+      "EM": 50.390625,
+      "ES": 73.98120184438523,
+      "identifier_EM": 55.859375,
+      "identifier_F1": 76.51089679237421
+    },
+    "strict_repoeval_scoring": {
+      "control": 127,
+      "method": 129
+    }
+  }
+}

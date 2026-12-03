@@ -1,0 +1,27 @@
+{
+  "n": 1600,
+  "correct": 872,
+  "previous": 834,
+  "net": 38,
+  "gain_pp": 2.375,
+  "repo_ci95": [
+    0.5625,
+    5.1875
+  ],
+  "baseline_mean_emitted": 38.5025,
+  "mean_emitted": 24.9825,
+  "extended": 115,
+  "closed": 1017,
+  "baseline_metrics": {
+    "EM": 52.125,
+    "ES": 77.3279226841178,
+    "identifier_EM": 56.25,
+    "identifier_F1": 79.52232356367314
+  },
+  "metrics": {
+    "EM": 54.50000000000001,
+    "ES": 78.55602252362365,
+    "identifier_EM": 59.06249999999999,
+    "identifier_F1": 80.19185667230884
+  }
+}

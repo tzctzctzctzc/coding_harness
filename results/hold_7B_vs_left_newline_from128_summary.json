@@ -1,0 +1,48 @@
+{
+  "split": "hold",
+  "model": "7B",
+  "n": 272,
+  "repositories": 143,
+  "metrics": {
+    "left_newline": {
+      "correct": 91,
+      "em": 33.46,
+      "member_correct": 179,
+      "comment_stripped_correct": 91
+    },
+    "left_newline_uses": {
+      "correct": 113,
+      "em": 41.54,
+      "member_correct": 200,
+      "comment_stripped_correct": 113
+    },
+    "left_member_gate": {
+      "correct": 104,
+      "em": 38.24,
+      "member_correct": 200,
+      "comment_stripped_correct": 104
+    }
+  },
+  "paired": {
+    "left_newline_uses": {
+      "baseline": "left_newline",
+      "gained": 26,
+      "lost": 4,
+      "delta_pp": 8.09,
+      "cluster_ci95": [
+        4.28,
+        11.87
+      ]
+    },
+    "left_member_gate": {
+      "baseline": "left_newline",
+      "gained": 15,
+      "lost": 2,
+      "delta_pp": 4.78,
+      "cluster_ci95": [
+        1.93,
+        7.77
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "n": 1600,
+  "max_tokens": 96,
+  "temperature": 0,
+  "scores": {
+    "air_raw": {
+      "EM": 46.75,
+      "ES": 71.87293190780643,
+      "identifier_EM": 50.5,
+      "identifier_F1": 73.20372963051753,
+      "mean_tokens": 95.92875
+    },
+    "air_extract": {
+      "EM": 48.0625,
+      "ES": 73.51630382397806,
+      "identifier_EM": 51.9375,
+      "identifier_F1": 75.16377991324902,
+      "mean_tokens": 95.92875
+    },
+    "selected_raw": {
+      "EM": 46.75,
+      "ES": 71.87293190780643,
+      "identifier_EM": 50.5,
+      "identifier_F1": 73.20372963051753,
+      "mean_tokens": 95.92875
+    },
+    "selected_extract": {
+      "EM": 48.0625,
+      "ES": 73.51630382397806,
+      "identifier_EM": 51.9375,
+      "identifier_F1": 75.16377991324902,
+      "mean_tokens": 95.92875
+    },
+    "online_raw": {
+      "EM": 46.8125,
+      "ES": 72.10588797999787,
+      "identifier_EM": 50.875,
+      "identifier_F1": 73.27310048999254,
+      "mean_tokens": 36.915
+    },
+    "online_extract": {
+      "EM": 48.0625,
+      "ES": 73.77997254107656,
+      "identifier_EM": 52.25,
+      "identifier_F1": 75.27772533503509,
+      "mean_tokens": 36.915
+    }
+  }
+}

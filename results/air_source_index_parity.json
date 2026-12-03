@@ -1,0 +1,10 @@
+{
+  "inputs": 12800,
+  "counts": {
+    "lookups": 858,
+    "identical_suggestions": 354
+  },
+  "archive_sha256": "a8ecbf4a7414024f7f2e2f9def3c3a7a36cf713548bb9e606dcf710b3f3e59c6",
+  "mean_lookup_ms": 1.3913641025641135,
+  "p95_lookup_ms": 4.181400000000224
+}

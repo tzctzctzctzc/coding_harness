@@ -1,0 +1,178 @@
+{
+  "split": "full",
+  "official_metric": "CrossCodeEval Python exact match",
+  "primary": {
+    "n": 2665,
+    "repositories": 471,
+    "methods": {
+      "baseline": {
+        "correct": 824,
+        "em": 30.9193,
+        "es": 75.1895
+      },
+      "anchor": {
+        "correct": 971,
+        "em": 36.4353,
+        "es": 77.6041
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 5.516,
+        "gained": 225,
+        "lost": 78,
+        "cluster_ci95": [
+          4.13,
+          6.99
+        ]
+      }
+    }
+  },
+  "archived_panel_raw_prediction_agreement": {
+    "dev": {
+      "n": 512,
+      "baseline": 502,
+      "anchor": 507
+    },
+    "confirm": {
+      "n": 256,
+      "baseline": 256,
+      "anchor": 256
+    }
+  },
+  "no_literal_target_in_other_allowed_files": {
+    "n": 2663,
+    "repositories": 471,
+    "methods": {
+      "baseline": {
+        "correct": 822,
+        "em": 30.8674,
+        "es": 75.1709
+      },
+      "anchor": {
+        "correct": 969,
+        "em": 36.3875,
+        "es": 77.5873
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 5.5201,
+        "gained": 225,
+        "lost": 78,
+        "cluster_ci95": [
+          4.14,
+          7.0
+        ]
+      }
+    }
+  },
+  "outside_development_and_replication_ids": {
+    "n": 1809,
+    "repositories": 391,
+    "methods": {
+      "baseline": {
+        "correct": 554,
+        "em": 30.6247,
+        "es": 74.9834
+      },
+      "anchor": {
+        "correct": 639,
+        "em": 35.3234,
+        "es": 77.0763
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 4.6987,
+        "gained": 142,
+        "lost": 57,
+        "cluster_ci95": [
+          3.12,
+          6.34
+        ]
+      }
+    }
+  },
+  "outside_development_and_replication_repositories": {
+    "n": 85,
+    "repositories": 61,
+    "methods": {
+      "baseline": {
+        "correct": 27,
+        "em": 31.7647,
+        "es": 75.5882
+      },
+      "anchor": {
+        "correct": 30,
+        "em": 35.2941,
+        "es": 77.7647
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 3.5294,
+        "gained": 4,
+        "lost": 1,
+        "cluster_ci95": [
+          -1.16,
+          9.41
+        ]
+      }
+    }
+  },
+  "excluding_all_previous_scored_task_ids": {
+    "n": 1704,
+    "repositories": 372,
+    "methods": {
+      "baseline": {
+        "correct": 522,
+        "em": 30.6338,
+        "es": 75.0446
+      },
+      "anchor": {
+        "correct": 603,
+        "em": 35.3873,
+        "es": 77.1009
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 4.7535,
+        "gained": 136,
+        "lost": 55,
+        "cluster_ci95": [
+          3.06,
+          6.43
+        ]
+      }
+    }
+  },
+  "excluding_all_previous_scored_repository_ids": {
+    "n": 60,
+    "repositories": 51,
+    "methods": {
+      "baseline": {
+        "correct": 21,
+        "em": 35.0,
+        "es": 79.2167
+      },
+      "anchor": {
+        "correct": 24,
+        "em": 40.0,
+        "es": 83.5167
+      }
+    },
+    "paired_vs_baseline": {
+      "anchor": {
+        "delta_pp": 5.0,
+        "gained": 4,
+        "lost": 1,
+        "cluster_ci95": [
+          -1.67,
+          12.5
+        ]
+      }
+    }
+  }
+}

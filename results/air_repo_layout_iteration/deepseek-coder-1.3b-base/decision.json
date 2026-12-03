@@ -1,0 +1,7 @@
+{
+  "model": "deepseek-coder-1.3b-base",
+  "layout": "plain",
+  "development_min_net": 6,
+  "confirmation_min_net": 3,
+  "status": "development"
+}

@@ -1,0 +1,10 @@
+{
+  "origin": "After seeing 7B outcomes on the first 128: all 4 losses retained the correct API member but changed arguments. A development-only 1.5B prefix sample also favored this rule by one completion over ungated evidence.",
+  "rule": "Choose cross-file augmented greedy candidate only if its leading ASCII identifier exists and differs from that of the baseline candidate. Otherwise choose baseline full line. No thresholds.",
+  "confirmatory_tasks": "Only fixed 7B held-out positions 128:400 are new for this rule. Some repositories overlap the first 128. These tasks' labels and predictions have not been inspected at registration.",
+  "report": [
+    "unchanged frozen baseline vs evidence on 400",
+    "baseline vs gate and evidence vs gate separately on untouched final 272"
+  ],
+  "cost": "Selection uses two greedy proposals as cached. Count this as up to two generations; no single-pass or cost-matched SOTA claim."
+}

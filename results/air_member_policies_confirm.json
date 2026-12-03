@@ -1,0 +1,150 @@
+{
+  "scores": {
+    "native_joint": {
+      "raw": {
+        "n": 256,
+        "correct": 97,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "spelling": {
+        "n": 256,
+        "correct": 98,
+        "wins": 1,
+        "losses": 0,
+        "changed": 2
+      },
+      "only_member": {
+        "n": 256,
+        "correct": 97,
+        "wins": 0,
+        "losses": 0,
+        "changed": 2
+      },
+      "aligned_call": {
+        "n": 256,
+        "correct": 96,
+        "wins": 0,
+        "losses": 1,
+        "changed": 2
+      },
+      "scope_call": {
+        "n": 256,
+        "correct": 97,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "repair": {
+        "n": 256,
+        "correct": 97,
+        "wins": 1,
+        "losses": 1,
+        "changed": 6
+      }
+    },
+    "source_native": {
+      "raw": {
+        "n": 256,
+        "correct": 100,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "spelling": {
+        "n": 256,
+        "correct": 100,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "only_member": {
+        "n": 256,
+        "correct": 100,
+        "wins": 0,
+        "losses": 0,
+        "changed": 2
+      },
+      "aligned_call": {
+        "n": 256,
+        "correct": 99,
+        "wins": 0,
+        "losses": 1,
+        "changed": 2
+      },
+      "scope_call": {
+        "n": 256,
+        "correct": 99,
+        "wins": 0,
+        "losses": 1,
+        "changed": 1
+      },
+      "repair": {
+        "n": 256,
+        "correct": 99,
+        "wins": 0,
+        "losses": 1,
+        "changed": 4
+      }
+    },
+    "native_air": {
+      "raw": {
+        "n": 256,
+        "correct": 89,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "spelling": {
+        "n": 256,
+        "correct": 89,
+        "wins": 0,
+        "losses": 0,
+        "changed": 5
+      },
+      "only_member": {
+        "n": 256,
+        "correct": 89,
+        "wins": 0,
+        "losses": 0,
+        "changed": 2
+      },
+      "aligned_call": {
+        "n": 256,
+        "correct": 88,
+        "wins": 0,
+        "losses": 1,
+        "changed": 2
+      },
+      "scope_call": {
+        "n": 256,
+        "correct": 89,
+        "wins": 0,
+        "losses": 0,
+        "changed": 0
+      },
+      "repair": {
+        "n": 256,
+        "correct": 88,
+        "wins": 0,
+        "losses": 1,
+        "changed": 9
+      }
+    }
+  },
+  "oracle": {
+    "native_joint": {
+      "pool_oracle": 97,
+      "name_substitution_oracle": 104
+    },
+    "source_native": {
+      "pool_oracle": 100,
+      "name_substitution_oracle": 106
+    },
+    "native_air": {
+      "pool_oracle": 89,
+      "name_substitution_oracle": 99
+    }
+  }
+}

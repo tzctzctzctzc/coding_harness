@@ -1,0 +1,18 @@
+{
+  "cceval_dev": {
+    "n": 512,
+    "additional_prompts": 80
+  },
+  "cceval_confirm": {
+    "n": 256,
+    "additional_prompts": 49
+  },
+  "cceval_dev_rg1": {
+    "n": 512,
+    "additional_prompts": 337
+  },
+  "cceval_confirm_rg1": {
+    "n": 256,
+    "additional_prompts": 179
+  }
+}

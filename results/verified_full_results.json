@@ -1,0 +1,240 @@
+{
+  "prompt_sha256": {
+    "larger_panels/cceval_full_pair.jsonl.gz": "2737eb964d2901031af07aebc80202bf542c00e96ef868b5b40b984c07030169",
+    "larger_panels/repoapi_full_pair.jsonl.gz": "0862f26b952dfb21fd224387800fa1415209579c5f8af387bca3ca70d14cb96a",
+    "larger_panels/cceval_full_rg1_exact.jsonl.gz": "cd095d3817dbcdb973c9960828d6a5cd94572735baf7bbaef4b6bf95ee10c373"
+  },
+  "full_runs": [
+    {
+      "model": "1.5B F16",
+      "benchmark": "cceval",
+      "retrieval": "RLCoder",
+      "pack": "larger_panels/cceval_full_pair.jsonl.gz",
+      "predictions": "qwen15_utf8_f16/panel_cceval_full_primary.jsonl",
+      "predictions_sha256": "f6071bd860c2e8d6c8b25b770ca33797f37fb29f4962928ae5d66bdfc5eda6f8",
+      "methods": [
+        "baseline",
+        "anchor"
+      ],
+      "n": 2665,
+      "repositories": 471,
+      "baseline": {
+        "correct": 655,
+        "em": 24.5779,
+        "es": 70.6668
+      },
+      "method": {
+        "correct": 786,
+        "em": 29.4934,
+        "es": 73.7242
+      },
+      "paired": {
+        "delta_pp": 4.9155,
+        "gained": 202,
+        "lost": 71,
+        "cluster_ci95": [
+          3.7,
+          6.13
+        ]
+      }
+    },
+    {
+      "model": "1.5B F16",
+      "benchmark": "repoapi",
+      "retrieval": "RLCoder",
+      "pack": "larger_panels/repoapi_full_pair.jsonl.gz",
+      "predictions": "qwen15_utf8_f16/panel_repoapi_full_primary.jsonl",
+      "predictions_sha256": "e3b12ea907b3f3dd975d123f6a511b03c6e3ee4748a4cfdae2baac9f113629ba",
+      "methods": [
+        "baseline",
+        "anchor"
+      ],
+      "n": 1600,
+      "repositories": 8,
+      "baseline": {
+        "correct": 630,
+        "em": 39.375,
+        "es": 66.8588
+      },
+      "method": {
+        "correct": 719,
+        "em": 44.9375,
+        "es": 70.1487
+      },
+      "paired": {
+        "delta_pp": 5.5625,
+        "gained": 125,
+        "lost": 36,
+        "cluster_ci95": [
+          3.75,
+          7.38
+        ]
+      }
+    },
+    {
+      "model": "7B F16",
+      "benchmark": "cceval",
+      "retrieval": "RLCoder",
+      "pack": "larger_panels/cceval_full_pair.jsonl.gz",
+      "predictions": "panel_cceval_full_baseline_anchor.jsonl",
+      "predictions_sha256": "fcfddd97b292c564d45c5145a6dc1f9faf2713a14decd4c18545171cbd7419cf",
+      "methods": [
+        "baseline",
+        "anchor"
+      ],
+      "n": 2665,
+      "repositories": 471,
+      "baseline": {
+        "correct": 824,
+        "em": 30.9193,
+        "es": 75.1895
+      },
+      "method": {
+        "correct": 971,
+        "em": 36.4353,
+        "es": 77.6041
+      },
+      "paired": {
+        "delta_pp": 5.516,
+        "gained": 225,
+        "lost": 78,
+        "cluster_ci95": [
+          4.13,
+          6.99
+        ]
+      }
+    },
+    {
+      "model": "7B F16",
+      "benchmark": "repoapi",
+      "retrieval": "RLCoder",
+      "pack": "larger_panels/repoapi_full_pair.jsonl.gz",
+      "predictions": "panel_repoapi_full_primary.jsonl",
+      "predictions_sha256": "5d646eeffde4815300cbdd340894771a77529b0746bdcf7f4643cea7ed0d936e",
+      "methods": [
+        "baseline",
+        "anchor"
+      ],
+      "n": 1600,
+      "repositories": 8,
+      "baseline": {
+        "correct": 715,
+        "em": 44.6875,
+        "es": 71.2662
+      },
+      "method": {
+        "correct": 794,
+        "em": 49.625,
+        "es": 74.6763
+      },
+      "paired": {
+        "delta_pp": 4.9375,
+        "gained": 121,
+        "lost": 42,
+        "cluster_ci95": [
+          2.75,
+          7.06
+        ]
+      }
+    },
+    {
+      "model": "32B Q4_K_M",
+      "benchmark": "cceval",
+      "retrieval": "RLCoder",
+      "pack": "larger_panels/cceval_full_pair.jsonl.gz",
+      "predictions": "qwen32_q4km/panel_cceval_full_baseline_anchor.jsonl",
+      "predictions_sha256": "666bafb21a5c3d4116579f9ed741a548a668f8039e83d1fbddf1ff6b750d5e18",
+      "methods": [
+        "baseline",
+        "anchor"
+      ],
+      "n": 2665,
+      "repositories": 471,
+      "baseline": {
+        "correct": 963,
+        "em": 36.1351,
+        "es": 77.388
+      },
+      "method": {
+        "correct": 1115,
+        "em": 41.8386,
+        "es": 79.9936
+      },
+      "paired": {
+        "delta_pp": 5.7035,
+        "gained": 225,
+        "lost": 73,
+        "cluster_ci95": [
+          4.24,
+          7.2
+        ]
+      }
+    },
+    {
+      "model": "1.5B F16",
+      "benchmark": "cceval",
+      "retrieval": "UniXcoder RG1",
+      "pack": "larger_panels/cceval_full_rg1_exact.jsonl.gz",
+      "predictions": "qwen15_utf8_f16/panel_cceval_full_exact_rg1.jsonl",
+      "predictions_sha256": "3e1366e0dba5680226f4565a48dda9972f6eeda14f17dd72d13c8ece241d5906",
+      "methods": [
+        "rg1_budget",
+        "exact_rg1"
+      ],
+      "n": 2665,
+      "repositories": 471,
+      "baseline": {
+        "correct": 416,
+        "em": 15.6098,
+        "es": 65.3366
+      },
+      "method": {
+        "correct": 648,
+        "em": 24.3152,
+        "es": 69.8994
+      },
+      "paired": {
+        "delta_pp": 8.7054,
+        "gained": 304,
+        "lost": 72,
+        "cluster_ci95": [
+          6.93,
+          10.55
+        ]
+      }
+    },
+    {
+      "model": "7B F16",
+      "benchmark": "cceval",
+      "retrieval": "UniXcoder RG1",
+      "pack": "larger_panels/cceval_full_rg1_exact.jsonl.gz",
+      "predictions": "panel_cceval_full_release_rg1_exact.jsonl",
+      "predictions_sha256": "3aeccf1daa7cf7e270f00f3a8b96dd8f290ce4573f7bfffa83e45f9c9db7ce31",
+      "methods": [
+        "rg1_budget",
+        "exact_rg1"
+      ],
+      "n": 2665,
+      "repositories": 471,
+      "baseline": {
+        "correct": 533,
+        "em": 20.0,
+        "es": 69.5801
+      },
+      "method": {
+        "correct": 818,
+        "em": 30.6942,
+        "es": 74.573
+      },
+      "paired": {
+        "delta_pp": 10.6942,
+        "gained": 357,
+        "lost": 72,
+        "cluster_ci95": [
+          8.75,
+          12.64
+        ]
+      }
+    }
+  ]
+}

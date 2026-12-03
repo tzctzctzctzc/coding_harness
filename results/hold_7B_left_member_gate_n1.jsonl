@@ -1,0 +1,400 @@
+{"id": "project_cc_python/8328", "predictions": ["sqrt(P_in)"]}
+{"id": "project_cc_python/1632", "predictions": ["run(inp))"]}
+{"id": "project_cc_python/1437", "predictions": ["get_messages(query=\"Hello\", topk=1)"]}
+{"id": "project_cc_python/6217", "predictions": ["_input_transform(inputs)"]}
+{"id": "project_cc_python/2656", "predictions": ["scheme == \"postgresql+asyncpg\""]}
+{"id": "project_cc_python/8865", "predictions": ["chat()"]}
+{"id": "project_cc_python/732", "predictions": ["relative_to(Path(mod.__file__).parent)"]}
+{"id": "project_cc_python/8686", "predictions": ["open(filename, \"r\")"]}
+{"id": "project_cc_python/9440", "predictions": ["get_table(filename_or_table)"]}
+{"id": "project_cc_python/1861", "predictions": ["update(self.intrinsic_rewards)"]}
+{"id": "project_cc_python/3765", "predictions": ["add(graph, input_embeds, pos_embeds)"]}
+{"id": "project_cc_python/1648", "predictions": ["neg_sum, [2, 0, 5])"]}
+{"id": "project_cc_python/2488", "predictions": ["to_polymorphic() if not is_required else t"]}
+{"id": "project_cc_python/1423", "predictions": ["reader(device, True):"]}
+{"id": "project_cc_python/1036", "predictions": ["vision_encoder.requires_grad_(False)"]}
+{"id": "project_cc_python/7932", "predictions": ["change_num_in_path_by_pattern(dir_path, child_dir_pattern, new_num)"]}
+{"id": "project_cc_python/873", "predictions": ["get_table(\"foo\", [])"]}
+{"id": "project_cc_python/8345", "predictions": ["from_numpy(all_bits))"]}
+{"id": "project_cc_python/510", "predictions": ["cat(v, dim=0) for k, v in out.items()}"]}
+{"id": "project_cc_python/1949", "predictions": ["Vendor] = None"]}
+{"id": "project_cc_python/3963", "predictions": ["info(\"generated private key secret: %s\", private_key_secret)"]}
+{"id": "project_cc_python/5767", "predictions": ["columns), 3)"]}
+{"id": "project_cc_python/8680", "predictions": ["lookup(\"data.{}\".format(vtab_dataname), \"class\")"]}
+{"id": "project_cc_python/4646", "predictions": ["clip_gradient(optimizer, args.clip)"]}
+{"id": "project_cc_python/1022", "predictions": ["content = self.content[0]"]}
+{"id": "project_cc_python/6957", "predictions": ["info(\"Config loaded successfully\")"]}
+{"id": "project_cc_python/1903", "predictions": ["log_every(data_loader, config.log_freq, header)"]}
+{"id": "project_cc_python/24", "predictions": ["sources[\"system\"].keys())"]}
+{"id": "project_cc_python/8773", "predictions": ["get_response()"]}
+{"id": "project_cc_python/2941", "predictions": ["load_state_dict(torch.load(ckpt_path)['model'])"]}
+{"id": "project_cc_python/4887", "predictions": ["removeprefix('1')"]}
+{"id": "project_cc_python/1558", "predictions": ["get_model_class(model.arch)"]}
+{"id": "project_cc_python/9317", "predictions": ["evaluate_transfer_learning(current_epoch=0)"]}
+{"id": "project_cc_python/6293", "predictions": ["call(prenet_outs, training=training)"]}
+{"id": "project_cc_python/3443", "predictions": ["cpu, dtype=torch.int64)"]}
+{"id": "project_cc_python/4914", "predictions": ["async_ncrypt_unprotect_secret(enc_blob)"]}
+{"id": "project_cc_python/827", "predictions": ["__file__).parent / 'data' / 'solvents'"]}
+{"id": "project_cc_python/6672", "predictions": ["save_metadata(dir_path=\"data/tinyshakespeare\")"]}
+{"id": "project_cc_python/1474", "predictions": ["pred_topk_with_label(seg_waveform, chunk_time=sc_chunk_time, step_ratio=sc_step_ratio, topk=topk)"]}
+{"id": "project_cc_python/3764", "predictions": ["context, None, self.vocab_size, self.embd_size)"]}
+{"id": "project_cc_python/8625", "predictions": ["db.payments.insert_one(payload.to_mongo())"]}
+{"id": "project_cc_python/6909", "predictions": ["BoxList(detected_boxes)"]}
+{"id": "project_cc_python/8819", "predictions": ["load(filename)"]}
+{"id": "project_cc_python/9212", "predictions": ["metadata['inferred_injection_point_name'] = injection_point_name"]}
+{"id": "project_cc_python/8970", "predictions": ["get_logger(__name__)"]}
+{"id": "project_cc_python/2247", "predictions": ["add_CakeworkServicer_to_server(Cakework(), server)"]}
+{"id": "project_cc_python/7140", "predictions": ["embed_image(DEVICE, TRANSFORM_CHAIN)"]}
+{"id": "project_cc_python/3547", "predictions": ["run(points, edges)"]}
+{"id": "project_cc_python/517", "predictions": ["is_grad_enabled():"]}
+{"id": "project_cc_python/6251", "predictions": ["evaluate(all_preds, all_golds)"]}
+{"id": "project_cc_python/3602", "predictions": ["insert_dataframe(df, self.cassandra_table)"]}
+{"id": "project_cc_python/8452", "predictions": ["rabbitmq_connection.send_data_in_queue(json_message, result_queue)"]}
+{"id": "project_cc_python/6430", "predictions": ["debug(f\"No face found for target image {face_num}\")"]}
+{"id": "project_cc_python/8451", "predictions": ["parse_obj(message)"]}
+{"id": "project_cc_python/5123", "predictions": ["exists_in_kili(self.tgt_kili_project_id):"]}
+{"id": "project_cc_python/2585", "predictions": ["from_input_file(Path(\"tests/data/somesy.toml\")).dict()"]}
+{"id": "project_cc_python/5116", "predictions": ["sync_iprange(250)"]}
+{"id": "project_cc_python/749", "predictions": ["search_repos(query=query)"]}
+{"id": "project_cc_python/3757", "predictions": ["add_initialized_input_tensor(time_decay_np, time_decay_key, **vs_setting)"]}
+{"id": "project_cc_python/6666", "predictions": ["save_data(train_ids, dir_path=dataset_dir, fname=\"train\")"]}
+{"id": "project_cc_python/9864", "predictions": ["stash(hash_key, func_time, result)"]}
+{"id": "project_cc_python/8540", "predictions": ["compute_beam_search(cfg)"]}
+{"id": "project_cc_python/5694", "predictions": ["__repr__()"]}
+{"id": "project_cc_python/2577", "predictions": ["author]"]}
+{"id": "project_cc_python/6903", "predictions": ["state_dict(), os.path.join(path_result, 'ckpt_best.pt'))"]}
+{"id": "project_cc_python/5125", "predictions": ["pdf_path is None:"]}
+{"id": "project_cc_python/6963", "predictions": ["MESSAGE, instance.did_receive_message)"]}
+{"id": "project_cc_python/9428", "predictions": ["sub(r'\\1e\\2\\3', datastr)"]}
+{"id": "project_cc_python/1440", "predictions": ["converse(message=user_message, conversation_id=conversation_id)"]}
+{"id": "project_cc_python/8833", "predictions": ["ask(\"Is the sky blue?\")"]}
+{"id": "project_cc_python/7354", "predictions": ["PacketParser(suda_definition)"]}
+{"id": "project_cc_python/9514", "predictions": ["getProfitCalculation(\"symbol\", TradeCmd.BUY, 123, 456, 789)"]}
+{"id": "project_cc_python/1673", "predictions": ["get_s3_path(experiment_name, trial.name)"]}
+{"id": "project_cc_python/8341", "predictions": ["numpy.QAM(m).get_constellation()"]}
+{"id": "project_cc_python/5759", "predictions": ["values, dtype=torch.float32)"]}
+{"id": "project_cc_python/4108", "predictions": ["driver.get(f\"{self.config['app']['oasis_gallery']}\")"]}
+{"id": "project_cc_python/25", "predictions": ["update(config.sources[\"default\"])"]}
+{"id": "project_cc_python/6966", "predictions": ["WILL_SEND_REPLY, instance.will_send_reply)"]}
+{"id": "project_cc_python/718", "predictions": ["Counter()"]}
+{"id": "project_cc_python/4915", "predictions": ["ncrypt_protect_secret("]}
+{"id": "project_cc_python/4600", "predictions": ["Code("]}
+{"id": "project_cc_python/5235", "predictions": ["method, self.url, self.version])"]}
+{"id": "project_cc_python/9404", "predictions": ["GGML,callback:Optional[Callable[[str],None]]=None)->None:"]}
+{"id": "project_cc_python/6320", "predictions": ["orphans(self.updates)"]}
+{"id": "project_cc_python/6726", "predictions": ["_select_related, set())"]}
+{"id": "project_cc_python/9803", "predictions": ["antipode()"]}
+{"id": "project_cc_python/9285", "predictions": ["config.training_config['task_type'] in ['sequence_classification','graph_classification','collision_prediction']):"]}
+{"id": "project_cc_python/676", "predictions": ["add(sheet, text=new_child(parent))"]}
+{"id": "project_cc_python/3103", "predictions": ["augment_dataset()"]}
+{"id": "project_cc_python/7431", "predictions": ["update_history(current_epoch, end - start)"]}
+{"id": "project_cc_python/4741", "predictions": ["set_auto_parallel(auto_parallel)"]}
+{"id": "project_cc_python/6985", "predictions": ["ip:"]}
+{"id": "project_cc_python/8662", "predictions": ["train_classifier(train_loader, val_loader, test_loader)"]}
+{"id": "project_cc_python/7947", "predictions": ["workflow()}`!\")"]}
+{"id": "project_cc_python/1191", "predictions": ["set_smart_token_limit(6000)"]}
+{"id": "project_cc_python/7228", "predictions": ["from_directory(proj_path, read_catalog=False)"]}
+{"id": "project_cc_python/799", "predictions": ["tokenize([\"hello world\"])"]}
+{"id": "project_cc_python/235", "predictions": ["update_network_parameters(self.actor, self.target_actor, tau=1.0)"]}
+{"id": "project_cc_python/286", "predictions": ["exceptions.HttpUnknownResponseObject, self.rule.get_header_value_from_response, None, \"x\")"]}
+{"id": "project_cc_python/7052", "predictions": ["tts_mode == 'remote' else tts"]}
+{"id": "project_cc_python/1667", "predictions": ["xticks_for_imshow() == [0, 1]"]}
+{"id": "project_cc_python/9311", "predictions": ["build_model()"]}
+{"id": "project_cc_python/5133", "predictions": ["from_pandas(self.dataset_df)"]}
+{"id": "project_cc_python/7931", "predictions": ["get_child_class(child))"]}
+{"id": "project_cc_python/2173", "predictions": ["plan_one_shot_remote_callback(goal_msg)"]}
+{"id": "project_cc_python/6422", "predictions": ["error(\"No face enhancement models found\")"]}
+{"id": "project_cc_python/7480", "predictions": ["_minmax()(self.scores)"]}
+{"id": "project_cc_python/6764", "predictions": ["get_user(name)"]}
+{"id": "project_cc_python/1433", "predictions": ["conversations) == 0"]}
+{"id": "project_cc_python/1471", "predictions": ["load_state_dict(model_dict)"]}
+{"id": "project_cc_python/7372", "predictions": ["get_path(self.para, self.data)"]}
+{"id": "project_cc_python/818", "predictions": ["data_root).joinpath('molecules', 'benzene.mol2')"]}
+{"id": "project_cc_python/6607", "predictions": ["apply_changes(\"New content\") is True"]}
+{"id": "project_cc_python/8903", "predictions": ["transcribe_file(model, source_path, language, task, vadOptions, **args)"]}
+{"id": "project_cc_python/3511", "predictions": ["from_pretrained(args.pretrained_model_name, scheduler=ddim_scheduler, torch_dtype=torch.float16).to(\"cuda\")"]}
+{"id": "project_cc_python/5525", "predictions": ["_check(event)"]}
+{"id": "project_cc_python/1214", "predictions": ["load_from_json(json_file)"]}
+{"id": "project_cc_python/3681", "predictions": ["mean(graph, variance, [1], keepdims=True)"]}
+{"id": "project_cc_python/2178", "predictions": ["pddl_plan_one_shot_callback(goal_msg)"]}
+{"id": "project_cc_python/8839", "predictions": ["system(\"You are a helpful assistant.\")"]}
+{"id": "project_cc_python/1166", "predictions": ["say_text(content)"]}
+{"id": "project_cc_python/5100", "predictions": ["HEXtoHSB(self.secondaryColor)"]}
+{"id": "project_cc_python/1183", "predictions": ["smart_llm_model, \"gpt-4\")"]}
+{"id": "project_cc_python/102", "predictions": ["sequence_actual[0, -num_res_tokens:])"]}
+{"id": "project_cc_python/7732", "predictions": ["evaluate_sampled_model(\"classification\", LinearDiscriminantAnalysis, params)"]}
+{"id": "project_cc_python/6932", "predictions": ["named_weights(layer, recursive=False):"]}
+{"id": "project_cc_python/8904", "predictions": ["write_result(result, source_name, output_dir)"]}
+{"id": "project_cc_python/8168", "predictions": ["installed_aedt_version()), 200"]}
+{"id": "project_cc_python/6885", "predictions": ["num_players).to(device)], dim=-1)"]}
+{"id": "project_cc_python/6920", "predictions": ["__file__, \"rb\") as f:"]}
+{"id": "project_cc_python/3550", "predictions": ["high[_i]), self.state_observation_space.low[_i])"]}
+{"id": "project_cc_python/3365", "predictions": ["size() + sum(v.size() for v in self.value)"]}
+{"id": "project_cc_python/4672", "predictions": ["get_running_loop()"]}
+{"id": "project_cc_python/2755", "predictions": ["components.Textbox(label=\"W&B Token\", placeholder=\"Enter your W&B Token\")"]}
+{"id": "project_cc_python/2694", "predictions": ["_credentials == credentials"]}
+{"id": "project_cc_python/7118", "predictions": ["update_feature_store("]}
+{"id": "project_cc_python/3139", "predictions": ["delete_old_stats_snapshots(time)"]}
+{"id": "project_cc_python/6617", "predictions": ["empty(), {})"]}
+{"id": "project_cc_python/5875", "predictions": ["update_res_variance(self.residuals, resid)"]}
+{"id": "project_cc_python/4398", "predictions": ["info(f\"{log_id} already active\")"]}
+{"id": "project_cc_python/7964", "predictions": ["collect_whole_process_tensor(get_out,\"get_out\")"]}
+{"id": "project_cc_python/8333", "predictions": ["unpackbits(all_bits, axis=1, count=m, bitorder=\"little\"), axis=1)"]}
+{"id": "project_cc_python/3700", "predictions": ["matmul(graph, x, self.weight_id)"]}
+{"id": "project_cc_python/7362", "predictions": ["tweets.create_tweet(text=tweet_text)"]}
+{"id": "project_cc_python/8876", "predictions": ["apply_clip(self.modules[\"clip\"], clip)"]}
+{"id": "project_cc_python/9528", "predictions": ["tradeTransactionStatus(123)"]}
+{"id": "project_cc_python/4449", "predictions": ["onecmd(\"\"))"]}
+{"id": "project_cc_python/9290", "predictions": ["loss_func(output, batch_y)"]}
+{"id": "project_cc_python/3774", "predictions": ["register(key, value)"]}
+{"id": "project_cc_python/4085", "predictions": ["read_csv_file(self.dir, COLUMN_MAPPING)"]}
+{"id": "project_cc_python/7286", "predictions": ["to(device, dtype)"]}
+{"id": "project_cc_python/929", "predictions": ["best_hand(game_state['hole'], game_state['flop'], game_state['turn'], game_state['river'])}.\\n\""]}
+{"id": "project_cc_python/4197", "predictions": ["replace(\"\\\\\", \"/\")"]}
+{"id": "project_cc_python/5040", "predictions": ["setIconSize(QSize(16, 16))"]}
+{"id": "project_cc_python/7429", "predictions": ["get_continuous_mappings()"]}
+{"id": "project_cc_python/2731", "predictions": ["get_word_embedding_dimension())"]}
+{"id": "project_cc_python/7432", "predictions": ["is_early_stopping(current_epoch, self.early_stopping):"]}
+{"id": "project_cc_python/3731", "predictions": ["sigmoid(graph, key)"]}
+{"id": "project_cc_python/2583", "predictions": ["_to_person_list(metadata.contributors())"]}
+{"id": "project_cc_python/3777", "predictions": ["half_to_uint8(graph, weight, scale, 'F143')"]}
+{"id": "project_cc_python/5062", "predictions": ["setDefaultAction(item.action)"]}
+{"id": "project_cc_python/2515", "predictions": ["format(instruction=prompt_all)"]}
+{"id": "project_cc_python/1188", "predictions": ["set_fast_llm_model(\"gpt-3.5-turbo-16k\")"]}
+{"id": "project_cc_python/5868", "predictions": ["data.min()}"]}
+{"id": "project_cc_python/8001", "predictions": ["get(\"example\", \"key\"), str)"]}
+{"id": "project_cc_python/2509", "predictions": ["responses[-1]"]}
+{"id": "project_cc_python/4203", "predictions": ["cuda.vecquant8matmul(x, qweight, y, scales, zeros)"]}
+{"id": "project_cc_python/6657", "predictions": ["meta_vocab_size == 65"]}
+{"id": "project_cc_python/1182", "predictions": ["fast_llm_model, \"gpt-3.5-turbo\")"]}
+{"id": "project_cc_python/4113", "predictions": ["auto.switch_to_window(0)"]}
+{"id": "project_cc_python/7819", "predictions": ["evaluate_sampled_model(\"regression\", DecisionTreeRegressor, params)"]}
+{"id": "project_cc_python/6391", "predictions": ["rand().unpack().pack().data, TorchPackedBHV.rand().unpack().pack().data))"]}
+{"id": "project_cc_python/1647", "predictions": ["data, [[-1, 1, -1], [-1, 0, 1], [2, 3, -4]])"]}
+{"id": "project_cc_python/9441", "predictions": ["get_metadata(int(zaid), metastable_scheme=metastable_scheme)"]}
+{"id": "project_cc_python/5248", "predictions": ["apply_image(image)"]}
+{"id": "project_cc_python/1649", "predictions": ["pos_norm, [[0.5, 1, 0.5], [0.5, 0, 1], [1, 1, 0.25]])"]}
+{"id": "project_cc_python/9824", "predictions": ["from_data(data)"]}
+{"id": "project_cc_python/6385", "predictions": ["active(r ^ m) for r in rs]"]}
+{"id": "project_cc_python/3444", "predictions": ["parse(line)"]}
+{"id": "project_cc_python/7139", "predictions": ["embed_image(DEVICE, TRANSFORM_CHAIN)"]}
+{"id": "project_cc_python/4802", "predictions": ["findLargestEigenvalueUsingPowerIteration(A, guess_v)"]}
+{"id": "project_cc_python/4758", "predictions": ["PREPEND_ALL_SEGMENTS, VadInitialPromptMode.PREPREND_FIRST_SEGMENT]:"]}
+{"id": "project_cc_python/8684", "predictions": ["open(filename, \"a\")"]}
+{"id": "project_cc_python/8400", "predictions": ["Agent(key, tools, verbose=1)"]}
+{"id": "project_cc_python/5514", "predictions": ["codebook_unmask(mask, vn.n_conditioning_codebooks)"]}
+{"id": "project_cc_python/6973", "predictions": ["get_key())"]}
+{"id": "project_cc_python/466", "predictions": ["filter_nondictionary_words(threshold, nwords)"]}
+{"id": "project_cc_python/7730", "predictions": ["solver_space == \"lsqr\":"]}
+{"id": "project_cc_python/5245", "predictions": ["prompt_encoder.embed_dim"]}
+{"id": "project_cc_python/8359", "predictions": ["name) in caplog.messages[-1]"]}
+{"id": "project_cc_python/8943", "predictions": ["tech_rules + p.tech_stack"]}
+{"id": "project_cc_python/378", "predictions": ["init_toolbar()"]}
+{"id": "project_cc_python/9181", "predictions": ["channel], value])"]}
+{"id": "project_cc_python/3096", "predictions": ["setup(bloader, processor)"]}
+{"id": "project_cc_python/4913", "predictions": ["ncrypt_unprotect_secret(enc_blob)"]}
+{"id": "project_cc_python/3056", "predictions": ["table(columns=[\"Key\", \"Value\"], rows=rows)"]}
+{"id": "project_cc_python/5509", "predictions": ["random(z, ratio)"]}
+{"id": "project_cc_python/380", "predictions": ["vertex_dropped_onto.connect(self._vertex_dropped_onto)"]}
+{"id": "project_cc_python/8892", "predictions": ["encode(ait_input, sample)"]}
+{"id": "project_cc_python/7962", "predictions": ["load_state_dict(torch.load(ckp_fname),strict=False) "]}
+{"id": "project_cc_python/283", "predictions": ["HEADER_NAME), \"0\")"]}
+{"id": "project_cc_python/7713", "predictions": ["evaluate_sampled_model(\"classification\", KNeighborsClassifier, params)"]}
+{"id": "project_cc_python/2715", "predictions": ["_parallel_eval(self.masking_layer, input_tensor)"]}
+{"id": "project_cc_python/7051", "predictions": ["tts_credits}\")"]}
+{"id": "project_cc_python/7221", "predictions": ["from_directory(\"test\", read_catalog=False)"]}
+{"id": "project_cc_python/2660", "predictions": ["hostname == \"localhost\""]}
+{"id": "project_cc_python/513", "predictions": ["mm(x, buffer) if not transpose else torch.mm(buffer, x)"]}
+{"id": "project_cc_python/9778", "predictions": ["size() == width"]}
+{"id": "project_cc_python/1860", "predictions": ["get_norm_layer_1d(norm_type, self.hidden_size, momentum=0.1)"]}
+{"id": "project_cc_python/3194", "predictions": ["query_one(DirectoryTree).root_path = path"]}
+{"id": "project_cc_python/4761", "predictions": ["_concat_prompt(prompt.prompt, whisper_prompt)"]}
+{"id": "project_cc_python/8402", "predictions": ["post)(url, **tool_args)"]}
+{"id": "project_cc_python/2716", "predictions": ["masking_layer, input_tensor)"]}
+{"id": "project_cc_python/2761", "predictions": ["select(arxivID)"]}
+{"id": "project_cc_python/8319", "predictions": ["parse() == {\"boto3\", \"boto4\"}"]}
+{"id": "project_cc_python/7039", "predictions": ["remote_llm_api('POST', 'api/v1/generate', data)"]}
+{"id": "project_cc_python/1005", "predictions": ["_add_measure_nodes(measures)"]}
+{"id": "project_cc_python/4759", "predictions": ["PREPREND_FIRST_SEGMENT]:"]}
+{"id": "project_cc_python/2769", "predictions": ["dict(), Validator) == True"]}
+{"id": "project_cc_python/9877", "predictions": ["md5_hash("]}
+{"id": "project_cc_python/5839", "predictions": ["update(attn_norm_out, z)"]}
+{"id": "project_cc_python/418", "predictions": ["remove_id(panel.graph_scene.vertex_map[verts[0]])"]}
+{"id": "project_cc_python/6967", "predictions": ["__events__.get(event.type)"]}
+{"id": "project_cc_python/9548", "predictions": ["generate_url("]}
+{"id": "project_cc_python/1185", "predictions": ["smart_token_limit, 8000)"]}
+{"id": "project_cc_python/6055", "predictions": ["set_weights(params, weights)"]}
+{"id": "project_cc_python/6366", "predictions": ["back(hvq))"]}
+{"id": "project_cc_python/9547", "predictions": ["__schema__"]}
+{"id": "project_cc_python/8414", "predictions": ["embeddings, [[]])"]}
+{"id": "project_cc_python/3546", "predictions": ["edges[i][j] > 0:"]}
+{"id": "project_cc_python/8181", "predictions": ["geometry_combo.currentText()"]}
+{"id": "project_cc_python/3316", "predictions": ["gui_liste[self.GlobalListNumber]))"]}
+{"id": "project_cc_python/5029", "predictions": ["sm3("]}
+{"id": "project_cc_python/831", "predictions": ["spec_rules.supported_versions():"]}
+{"id": "project_cc_python/7849", "predictions": ["catalog_url, cache=self.update_cache)"]}
+{"id": "project_cc_python/2779", "predictions": ["is_valid(\"TEST\") == ValidatorReturn(True)"]}
+{"id": "project_cc_python/9519", "predictions": ["getTradeRecords([1, 2, 3])"]}
+{"id": "project_cc_python/3058", "predictions": ["error(\"Modules path %s does not exist\", modules_path)"]}
+{"id": "project_cc_python/4247", "predictions": ["from_defaults(llm=llm)"]}
+{"id": "project_cc_python/883", "predictions": ["segment_text_by_word_length(input_data)"]}
+{"id": "project_cc_python/9833", "predictions": ["until(key1, 0, self.T)"]}
+{"id": "project_cc_python/6692", "predictions": ["success(\"Downloaded %s to %s ...\"%(url,destination))"]}
+{"id": "project_cc_python/9172", "predictions": ["add_async_commands("]}
+{"id": "project_cc_python/1652", "predictions": ["create_black_line(1000, 0.1)"]}
+{"id": "project_cc_python/9191", "predictions": ["value}\")"]}
+{"id": "project_cc_python/279", "predictions": ["exceptions.TDMRepNoParam, self.rule.is_allowed, None, None)"]}
+{"id": "project_cc_python/795", "predictions": ["generate_embeddings_ctx(context)"]}
+{"id": "project_cc_python/3542", "predictions": ["contains(self.state.state): ret[0] = False"]}
+{"id": "project_cc_python/9812", "predictions": ["adjoint_of_left_multiplication(t1, t2)"]}
+{"id": "project_cc_python/7928", "predictions": ["request(need_confirm, f\"ATTENTION! Do you want to delete the `{child}`?\"):"]}
+{"id": "project_cc_python/798", "predictions": ["embed_ctx([\"hello world\", \"hello world\"])"]}
+{"id": "project_cc_python/2758", "predictions": ["Label(num_top_classes=3)"]}
+{"id": "project_cc_python/8401", "predictions": ["request)(tool[\"method\"], url, **tool_args)"]}
+{"id": "project_cc_python/9479", "predictions": ["getCandles(\"EURUSD\")"]}
+{"id": "project_cc_python/711", "predictions": ["move(output, Path(\"tamp\") / relative_extension)"]}
+{"id": "project_cc_python/3780", "predictions": ["matmul(graph, x, weight, scale)"]}
+{"id": "project_cc_python/3778", "predictions": ["half_to_fp8(graph, x, scale, x, axis=1)"]}
+{"id": "project_cc_python/1074", "predictions": ["vis_root, ann[\"images\"][0])"]}
+{"id": "project_cc_python/1026", "predictions": ["name}>')"]}
+{"id": "project_cc_python/3555", "predictions": ["tokens, maxTokens)"]}
+{"id": "project_cc_python/1610", "predictions": ["get_by_id(1) == order1"]}
+{"id": "project_cc_python/1629", "predictions": ["run(\"How many users are there?\"))"]}
+{"id": "project_cc_python/7004", "predictions": ["set_model(\"openai_embedding\", 1536, 256)"]}
+{"id": "project_cc_python/6618", "predictions": ["OFF):"]}
+{"id": "project_cc_python/5773", "predictions": ["load_data('test_data.csv')"]}
+{"id": "project_cc_python/708", "predictions": ["item(title, None, command, index=tk.END)"]}
+{"id": "project_cc_python/471", "predictions": ["place_agent(agent, room_top, room_size)"]}
+{"id": "project_cc_python/3587", "predictions": ["execute(context=context)"]}
+{"id": "project_cc_python/5042", "predictions": ["setIconSize(QSize(16, 16))"]}
+{"id": "project_cc_python/7903", "predictions": ["rename_or_move_dir(path1, path2)"]}
+{"id": "project_cc_python/6762", "predictions": ["_from_asset_src(data=self._data[\"source\"], http=self.http)"]}
+{"id": "project_cc_python/830", "predictions": ["Molecule.from_cif(path_frame)"]}
+{"id": "project_cc_python/9784", "predictions": ["lie_size(0) == 1"]}
+{"id": "project_cc_python/6246", "predictions": ["ys[\"x\"][\"ion\"][\"n\"][:, 1]"]}
+{"id": "project_cc_python/759", "predictions": ["ID_PARTIAL_CHECK.PATH"]}
+{"id": "project_cc_python/4677", "predictions": ["make_integrating_backward_descriptor(n_rays, total_samples, near_distance)"]}
+{"id": "project_cc_python/2475", "predictions": ["Null in types"]}
+{"id": "project_cc_python/3599", "predictions": ["_remove(client, self.hdfs_temporary_dir)"]}
+{"id": "project_cc_python/4078", "predictions": ["auto.switch_to_window(0)"]}
+{"id": "project_cc_python/1751", "predictions": ["events.create(task_id = task_id, status = \"received\", timestamp = datetime.now())"]}
+{"id": "project_cc_python/1748", "predictions": ["create(task_id)"]}
+{"id": "project_cc_python/72", "predictions": ["sample(logits_mixed, generator.settings)"]}
+{"id": "project_cc_python/669", "predictions": ["entry.config(textvariable=var)"]}
+{"id": "project_cc_python/1451", "predictions": ["transformer.transform(query)"]}
+{"id": "project_cc_python/4699", "predictions": ["line_completer(event)"]}
+{"id": "project_cc_python/3740", "predictions": ["get_param_from_state_dict(time_decay_key, [1, 1, self.attention_hidden_size])"]}
+{"id": "project_cc_python/6701", "predictions": ["status(\"Processing the data ...\")"]}
+{"id": "project_cc_python/7383", "predictions": ["getbuffer())"]}
+{"id": "project_cc_python/79", "predictions": ["alpha_value = args.alpha"]}
+{"id": "project_cc_python/7456", "predictions": ["p_best == self.g_best][0]"]}
+{"id": "project_cc_python/3970", "predictions": ["error(\"failed to request %s\", url)"]}
+{"id": "project_cc_python/6817", "predictions": ["VoiceMessage):"]}
+{"id": "project_cc_python/7910", "predictions": ["load_proj(PROJ_DIR)"]}
+{"id": "project_cc_python/8693", "predictions": ["add_autoencoder_args(model_group)"]}
+{"id": "project_cc_python/1613", "predictions": ["delete(order1.id)"]}
+{"id": "project_cc_python/8677", "predictions": ["num_tokens == 1, 'Assuming num_tokens is 1 for now, since we have not tested resuming of trained model yet'  # noqa"]}
+{"id": "project_cc_python/9188", "predictions": ["r_wb = (1e3, 0)"]}
+{"id": "project_cc_python/6901", "predictions": ["parameters(), lr=cfg['lr'])"]}
+{"id": "project_cc_python/2947", "predictions": ["to(LOCAL_RANK)"]}
+{"id": "project_cc_python/45", "predictions": ["compile(to_compile)"]}
+{"id": "project_cc_python/1666", "predictions": ["get_positive_data(), [[0, 1], [2, 0]])"]}
+{"id": "project_cc_python/2678", "predictions": ["config_input[\"netaddr\"] = self.sourcenet.algod_config[\"netaddr\"]"]}
+{"id": "project_cc_python/924", "predictions": ["bankroll} in the bank and {self.status.money_on_table} on the table\")"]}
+{"id": "project_cc_python/9201", "predictions": ["get_hollow_injection_points(text)"]}
+{"id": "project_cc_python/2596", "predictions": ["set_key_order(key_order)"]}
+{"id": "project_cc_python/8339", "predictions": ["mul(c, scaling)"]}
+{"id": "project_cc_python/7010", "predictions": ["get_list(), msg"]}
+{"id": "project_cc_python/7374", "predictions": ["draw_table(error_rate, changed_rate, SUM)"]}
+{"id": "project_cc_python/5055", "predictions": ["setToolButtonStyle(Qt.ToolButtonTextBesideIcon)"]}
+{"id": "project_cc_python/1479", "predictions": ["forward(chunk_waveform, chunk_mask).squeeze(0)"]}
+{"id": "project_cc_python/7929", "predictions": ["delete_child(child, need_confirm)"]}
+{"id": "project_cc_python/5707", "predictions": ["groupBy(A.a).agg(A.b.count())"]}
+{"id": "project_cc_python/5111", "predictions": ["sync_ipaddress(200)"]}
+{"id": "project_cc_python/3754", "predictions": ["context, 'key', self.hidden_size, self.intermediate_size, use_bias=False, **key_tp_setting)"]}
+{"id": "project_cc_python/8336", "predictions": ["abs(c) ** 2)))"]}
+{"id": "project_cc_python/8909", "predictions": ["PREPEND_ALL_SEGMENTS):"]}
+{"id": "project_cc_python/8543", "predictions": ["stopping_criterion(past_tensor, current_tensor, eos)"]}
+{"id": "project_cc_python/3554", "predictions": ["to_string, name)"]}
+{"id": "project_cc_python/684", "predictions": ["select()"]}
+{"id": "project_cc_python/2757", "predictions": ["Image(interactive=True, label=\"Image\")"]}
+{"id": "project_cc_python/6097", "predictions": ["converse(message=message_payload.message, conversation_id=message_payload.conversation_id)"]}
+{"id": "project_cc_python/5175", "predictions": ["select_pages(titles=titles)"]}
+{"id": "project_cc_python/2753", "predictions": ["Blocks() as demo:"]}
+{"id": "project_cc_python/1568", "predictions": ["dump_to_string(res_data, add_final_eol=True)"]}
+{"id": "project_cc_python/5250", "predictions": ["apply_boxes(box, self.original_size)"]}
+{"id": "project_cc_python/1465", "predictions": ["CypherSyntaxError as e:"]}
+{"id": "project_cc_python/7313", "predictions": ["Completion.acreate(**kwargs)"]}
+{"id": "project_cc_python/4246", "predictions": ["from_functions("]}
+{"id": "project_cc_python/7011", "predictions": ["print_(cmd)"]}
+{"id": "project_cc_python/2702", "predictions": ["subj not in grouped_entity_triples:"]}
+{"id": "project_cc_python/7361", "predictions": ["message.Message) -> str:"]}
+{"id": "project_cc_python/7141", "predictions": ["run()"]}
+{"id": "project_cc_python/5030", "predictions": ["merge_small_dims(param.shape, options.merge_dims)"]}
+{"id": "project_cc_python/69", "predictions": ["forward(ids, cache, lora = lora, last_id_only = True)"]}
+{"id": "project_cc_python/7235", "predictions": ["total()"]}
+{"id": "project_cc_python/1740", "predictions": ["build()"]}
+{"id": "project_cc_python/9526", "predictions": ["BUY, TradeType.OPEN, 1.23, 4.56)"]}
+{"id": "project_cc_python/2720", "predictions": ["_gene_scores(alphas, x)"]}
+{"id": "project_cc_python/2734", "predictions": ["global_avg()}\""]}
+{"id": "project_cc_python/3739", "predictions": ["context, \"key\", self.hidden_size, self.attention_hidden_size, use_bias=False"]}
+{"id": "project_cc_python/6344", "predictions": ["frac_to_std(representative.active()) / self.bundle_size)"]}
+{"id": "project_cc_python/4401", "predictions": ["warning(f\"Failed to parse {self.queue} - {msg}\")"]}
+{"id": "project_cc_python/3586", "predictions": ["invoke(\"test\", memory, None, tokenizer, [\"Hello World\"])"]}
+{"id": "project_cc_python/525", "predictions": ["_space, dim=self._dim)"]}
+{"id": "project_cc_python/7739", "predictions": ["evaluate_sampled_model(\"classification\", DecisionTreeClassifier, params)"]}
+{"id": "project_cc_python/7395", "predictions": ["DecisionTreeValidator.validate_tree(decision_tree)"]}
+{"id": "project_cc_python/6725", "predictions": ["_prefetch_related, set())"]}
+{"id": "project_cc_python/2570", "predictions": ["is_somesy_file_path(input_path)"]}
+{"id": "project_cc_python/3557", "predictions": ["to_string(tokenizer, msg)"]}
+{"id": "project_cc_python/3148", "predictions": ["dict()).dict())"]}
+{"id": "project_cc_python/8347", "predictions": ["allclose(one_hot, expected_result)"]}
+{"id": "project_cc_python/3548", "predictions": ["set(n_obs)"]}
+{"id": "project_cc_python/3723", "predictions": ["context, 'key', self.hidden_size, self.intermediate_size)"]}
+{"id": "project_cc_python/3135", "predictions": ["get_all_stats()"]}
+{"id": "project_cc_python/397", "predictions": ["fuse(self.graph_scene.vertex_map[v], self.graph_scene.vertex_map[w])"]}
+{"id": "project_cc_python/5101", "predictions": ["setValue(File.EFFECTS, \"current_effect\", self.currentEffect)"]}
+{"id": "project_cc_python/919", "predictions": ["_raise(table, bet_amount)"]}
+{"id": "project_cc_python/275", "predictions": ["get_header_value_from_response(response, self.rule.HEADER_NAME), \"1\")"]}
+{"id": "project_cc_python/800", "predictions": ["tokenizer_encode([\"hello\", \"world\"])"]}
+{"id": "project_cc_python/2735", "predictions": ["eval, open(detailed_scores_file, 'w'))"]}
+{"id": "project_cc_python/7316", "predictions": ["Embedding.acreate(headers=self._headers, **kwargs)"]}
+{"id": "project_cc_python/3077", "predictions": ["make_dir(config.experiment.dir)"]}
+{"id": "project_cc_python/384", "predictions": ["operations), proof_actions.ProofActionGroup(*proof_actions.rewrites)]"]}
+{"id": "project_cc_python/5041", "predictions": ["setMinimumWidth(RibbonGallery.s_galleryButtonMinimumWidth)"]}
+{"id": "project_cc_python/5513", "predictions": ["linear_random(z, r)"]}
+{"id": "project_cc_python/7059", "predictions": ["tts_voices[0]"]}
+{"id": "project_cc_python/717", "predictions": ["glob(\"*.txt\"))"]}
+{"id": "project_cc_python/6237", "predictions": ["ts[1] - result.ts[0])[frslc]))"]}
+{"id": "project_cc_python/9796", "predictions": ["dtype == np.float64"]}
+{"id": "project_cc_python/4245", "predictions": ["format_prompt(query=\"blah\")"]}
+{"id": "project_cc_python/7218", "predictions": ["classify_resource_access(example_graph, nodes)"]}
+{"id": "project_cc_python/8317", "predictions": ["file_exists() is True"]}
+{"id": "project_cc_python/4444", "predictions": ["classes()[classname].__dict__"]}
+{"id": "project_cc_python/5816", "predictions": ["log(f\"Connecting to {stage} environment...\")"]}
+{"id": "project_cc_python/276", "predictions": ["HEADER_NAME), \"1\")"]}
+{"id": "project_cc_python/5631", "predictions": ["to_datetime('1993-01-01')"]}
+{"id": "project_cc_python/8174", "predictions": ["save_project(body[\"project_path\"])"]}
+{"id": "project_cc_python/65", "predictions": ["model_path = model_path                          # supply path to model weights file"]}
+{"id": "project_cc_python/2592", "predictions": ["_from_person(SetupTools._to_person(person))"]}
+{"id": "project_cc_python/7346", "predictions": ["generator(receiver)"]}
+{"id": "project_cc_python/8934", "predictions": ["Timer()"]}
+{"id": "project_cc_python/8771", "predictions": ["_llm, prompt=self._prompt_template)"]}
+{"id": "project_cc_python/7936", "predictions": ["DONE, True):"]}
+{"id": "project_cc_python/3151", "predictions": ["get_game_stats(player_id)"]}
+{"id": "project_cc_python/7308", "predictions": ["get_tokens_count(text=\"This is a test\")"]}
+{"id": "project_cc_python/1653", "predictions": ["create_cscape_image()"]}
+{"id": "project_cc_python/6250", "predictions": ["all_data):<|cursor|>"]}
+{"id": "project_cc_python/7137", "predictions": ["get_table_comment(table, schema=schema)"]}
+{"id": "project_cc_python/4644", "predictions": ["liner_warmup(cur_step, t_step, args.warmup)"]}
+{"id": "project_cc_python/7027", "predictions": ["mm_unload_order_policy == 'LRU':"]}
+{"id": "project_cc_python/2580", "predictions": ["path.open(\"r\") as f:"]}
+{"id": "project_cc_python/9278", "predictions": ["screenshot().blit(generated_text, (blit_x, blit_y))"]}
+{"id": "project_cc_python/1946", "predictions": ["is_automatic_backup_enabled():"]}
+{"id": "project_cc_python/668", "predictions": ["pack(side=LEFT, padx=(5, 0), fill=X, expand=True)"]}
+{"id": "project_cc_python/1007", "predictions": ["save(self.save_path)"]}
+{"id": "project_cc_python/703", "predictions": ["item(label, keystroke, command, variable, add)"]}
+{"id": "project_cc_python/3126", "predictions": ["add_weight_decay(model, lr, weight_decay)"]}
+{"id": "project_cc_python/9208", "predictions": ["cache_key = hash"]}
+{"id": "project_cc_python/7380", "predictions": ["load_record(recorddir)"]}
+{"id": "project_cc_python/5832", "predictions": ["erasers[f\"layers-{j}-input_layernorm\"] = attn_eraser"]}

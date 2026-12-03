@@ -1,0 +1,61 @@
+{
+  "n": 2665,
+  "repositories": 471,
+  "methods": {
+    "7B_F16_baseline": {
+      "correct": 824,
+      "em": 30.9193,
+      "es": 75.1895
+    },
+    "7B_F16_anchor": {
+      "correct": 971,
+      "em": 36.4353,
+      "es": 77.6041
+    },
+    "baseline": {
+      "correct": 963,
+      "em": 36.1351,
+      "es": 77.388
+    },
+    "32B_Q4_K_M_anchor": {
+      "correct": 1115,
+      "em": 41.8386,
+      "es": 79.9936
+    }
+  },
+  "paired_vs_baseline": {
+    "7B_F16_baseline": {
+      "delta_pp": -5.2158,
+      "gained": 95,
+      "lost": 234,
+      "cluster_ci95": [
+        -6.73,
+        -3.8
+      ]
+    },
+    "7B_F16_anchor": {
+      "delta_pp": 0.3002,
+      "gained": 222,
+      "lost": 214,
+      "cluster_ci95": [
+        -1.54,
+        2.15
+      ]
+    },
+    "32B_Q4_K_M_anchor": {
+      "delta_pp": 5.7035,
+      "gained": 225,
+      "lost": 73,
+      "cluster_ci95": [
+        4.24,
+        7.2
+      ]
+    }
+  },
+  "split": "full",
+  "sources": {
+    "7B_F16": "panel_cceval_full_baseline_anchor.jsonl",
+    "32B_Q4_K_M": "qwen32_q4km/panel_cceval_full_baseline_anchor.jsonl"
+  },
+  "comparison_reference": "32B_Q4_K_M with RLCoder context"
+}

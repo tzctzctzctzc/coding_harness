@@ -1,0 +1,23 @@
+{
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "verified": {
+    "development": {
+      "boundary": {
+        "n": 512,
+        "correct": 229,
+        "v1_correct": 210,
+        "air_raw_correct": 223,
+        "air_same_extractor_correct": 226
+      }
+    },
+    "confirmation": {
+      "boundary": {
+        "n": 256,
+        "correct": 112,
+        "v1_correct": 115,
+        "air_raw_correct": 109,
+        "air_same_extractor_correct": 113
+      }
+    }
+  }
+}

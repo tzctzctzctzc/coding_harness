@@ -1,0 +1,1 @@
+vllm serve /sda/models/Qwen3-8B --max-model-len 16384 --gpu-memory-utilization 0.5

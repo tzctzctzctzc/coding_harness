@@ -1,0 +1,823 @@
+{
+  "benchmark": "cceval",
+  "split": "confirm",
+  "sources": [
+    "panel_cceval_confirm_local_only.jsonl",
+    "panel_cceval_confirm_baseline_budget_only_anchor.jsonl"
+  ],
+  "n": 256,
+  "repositories": 129,
+  "methods": {
+    "local_only": {
+      "correct": 31,
+      "em": 12.1094,
+      "es": 63.9688
+    },
+    "baseline": {
+      "correct": 75,
+      "em": 29.2969,
+      "es": 75.1797
+    },
+    "anchor": {
+      "correct": 90,
+      "em": 35.1562,
+      "es": 76.3711
+    }
+  },
+  "against_local_only": {
+    "baseline": {
+      "delta_pp": 17.1875,
+      "gained": 53,
+      "lost": 9,
+      "cluster_ci95": [
+        11.65,
+        23.08
+      ]
+    },
+    "anchor": {
+      "delta_pp": 23.0468,
+      "gained": 65,
+      "lost": 6,
+      "cluster_ci95": [
+        17.44,
+        28.95
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "steklyashka33-Minecraft-Mod-Translator-92de64d": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "mp3guy-SymE3-445731e": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 9
+    },
+    "nvidia-holoscan-holoscan-test-suite-e7a809d": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 1
+    },
+    "Cybereason-eztw-94a0ae9": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 7
+    },
+    "IBM-domain-adaptive-attribution-robustness-b4c2bee": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "tmori-generative-agents-81cabfd": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 3
+    },
+    "inWeb3ai-chatWeb3-cf1c933": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 3
+    },
+    "kraemer-lab-GRAPEVNE-1d241a8": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 2,
+      "n": 3
+    },
+    "yuvalkirstain-PickScore-5fa69e8": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "egrinstein-gnn_ssl-74c7b5a": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 3
+    },
+    "havenhq-haven-fa692f2": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "RobertoCorti-gptravel-bcf49dd": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 5
+    },
+    "KimmiShi-TorchDistPackage-cc385cc": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 4
+    },
+    "opticore-netbox-nornir-3cd275e": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "SolarisNeko-suger-python-67383eb": {
+      "local_only": 1,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 3
+    },
+    "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "PatrickKalkman-python-eda-e98886c": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "SuperpoweredAI-task-tree-agent-45b0a49": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "knrdl-acme-ca-server-53598ad": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 3,
+      "n": 4
+    },
+    "K024-chatglm-q-eab6472": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "imaginationtech-constrainedrandom-db5b49a": {
+      "local_only": 1,
+      "baseline": 4,
+      "anchor": 5,
+      "n": 10
+    },
+    "RangiLyu-llama.mmengine-1887d56": {
+      "local_only": 1,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": {
+      "local_only": 3,
+      "baseline": 3,
+      "anchor": 3,
+      "n": 3
+    },
+    "ZX-Yin-ms-nerf-9009137": {
+      "local_only": 2,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "caniko-pydantic-numpy-abcfd59": {
+      "local_only": 1,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 1
+    },
+    "adrienbrignon-mkdocs-exporter-bdbd7b5": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 2,
+      "n": 7
+    },
+    "llmapi-io-llmapi-server-cdae9ca": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 4
+    },
+    "pp-mo-ncdata-555ff35": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "pimoroni-badger2040-24d6eb6": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 7
+    },
+    "mraniki-dxsp-71b0c1e": {
+      "local_only": 2,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "operand-agency-07b1076": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "paulpanwang-Cas6D-245489d": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "microsoft-gpt-review-b0b9842": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 2,
+      "n": 2
+    },
+    "ppoitier-sign-language-tools-46eadf9": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "FabienRoger-concistency-lenses-6500b44": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "omron-sinicx-action-constrained-RL-benchmark-47b85fb": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "chunmeifeng-FedPR-f5c3e67": {
+      "local_only": 2,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "brown-ivl-Cafi-Net-6171499": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "motherofcoconuts-async-dramatiq-b9512a1": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "LineIndent-material_design_flet-bca5bd8": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "piercefreeman-vectordb-orm-0b7fe7d": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "dory111111-Pengenuity-297d9ee": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "chunbolang-R2Net-856e1cc": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 0,
+      "n": 1
+    },
+    "NKI-AI-STAPLER-bf072e9": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "doublewinter0-auto-dns-d9e3a40": {
+      "local_only": 1,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 2
+    },
+    "34j-boost-loss-ff08630": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "pitaya1001-hta-c83dc5c": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "orsinium-labs-pytypest-80c40ed": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 0,
+      "n": 1
+    },
+    "slonogram-slonogram-9f86552": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 3
+    },
+    "cupidbow20000-cosmos20000-049e193": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "voneiden-ocp-freecad-cam-4813dc9": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "Co1Li1La1-yoshino-bot-5fe202f": {
+      "local_only": 1,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "wxian3-NeuroLens-380d68c": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "radar-research-lab-MFGLib-7f12f9d": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "Fsoft-AIC-Class-Based-Influence-Functions-b957b78": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "jiggy-ai-jiggybase-068b82b": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "valentingol-cliconfig-c772180": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "opticore-netbox-celery-553cbe6": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "0xDebabrata-citrus-3621143": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "patio-python-patio-f65bd65": {
+      "local_only": 1,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "kiran94-prfiesta-c37e012": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "zmzhang2000-HybRank-b68bd2f": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 3
+    },
+    "janvarev-OneRingTranslator-e4dab8d": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "dpasse-extr-f695d3c": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 2,
+      "n": 2
+    },
+    "shijiuchen-Nodens-5589567": {
+      "local_only": 1,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "airdot-io-airdot-deployer-4897777": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "tricktreat-PromptNER-3857235": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "bazingagin-npc_gzip-928659e": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "ironwoodcall-TagTracker-bb1e3d9": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "blurry-dev-blurry-1d20aad": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "clear-nus-NCDSSM-7212bba": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "evalplus-evalplus-8b713cd": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 4
+    },
+    "nobu-g-JGLUE-evaluation-scripts-2a39b31": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "google-lineax-4e8a44a": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 4
+    },
+    "Srameo-DNF-974080a": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "KyGao-ABGNN-1832ca7": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "ieasybooks-tafrigh-4aece79": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "quarkslab-tritondse-9805288": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "Stardust-hyx-Instruction_Tuning-62e36d0": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "pycob-pyvibe-1c1c138": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "heshuting555-PAP-FZS3D-e3fc6cb": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "sshh12-llm_oracle-79c8b59": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "SKbarbon-swoopyui-a4fb25d": {
+      "local_only": 1,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 6
+    },
+    "somaonishi-MTR-33b87b3": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 3
+    },
+    "twopointone-stripe-integrations-ec992eb": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 1
+    },
+    "meh9-game-of-life-8767f07": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "liuzuxin-OSRL-6ede2c2": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 2,
+      "n": 2
+    },
+    "NoFish-528-encodec-pytorch-9c2f4a0": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "microsoft-deep-language-networks-e7accd0": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "stac-utils-stac-asset-a83c660": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "Josh-XT-AGiXT-828a01d": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "thismlguy-code-genie-58f789c": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 3
+    },
+    "DMSintalor-OJ-Be-f04ae6e": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "TheStageAI-TorchIntegral-baf578b": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "Donnype-xtdb-py-fc89588": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "hyp3rd-telegram-discord-bridge-24fa2fb": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "leonelhs-face-shine-8f21b90": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "kyegomez-Blockwise-Parallel-Transformer-f849b04": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "CPJKU-paow-c8ead3d": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "slawekradzyminski-personal-ai-assistant-2736d10": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "OpenGSL-OpenGSL-b40738c": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "fivexl-terraform-aws-sso-elevator-fd46f09": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 2
+    },
+    "IntelligenzaArtificiale-Free-Auto-GPT-095e991": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "livekit-client-sdk-python-b14fa6c": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "ZikangXiong-STL-Mobile-Robot-eecd396": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "Hxyou-IdealGPT-54f5acf": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 1,
+      "n": 1
+    },
+    "celluloseai-sdk-9bb71fb": {
+      "local_only": 0,
+      "baseline": 2,
+      "anchor": 1,
+      "n": 3
+    },
+    "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "huanranchen-EnergyBasedGenerativeModel-ad5989a": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "utiasDSL-fmpc_socp-de13764": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "CassioML-cassio-7953897": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "AlphaDinosaur89-glang-de75a3e": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "3dlg-hcvc-M3DRef-CLIP-420419e": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "celyes-checkr-dabd705": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "flatironinstitute-mountainsort5-3e85076": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "stn-tap-jquants-336373c": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 2,
+      "n": 2
+    },
+    "fritzsedlazeck-Spectre-01b8ed5": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "smpanaro-more-ane-transformers-d5aec6f": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "jfc43-stratified-adv-rej-bfdc043": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "AdaptChat-adapt.py-9e079c0": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 2
+    },
+    "ChuloAI-BrainChulo-cacf3ac": {
+      "local_only": 0,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "eimenhmdt-autoresearcher-5235ee7": {
+      "local_only": 1,
+      "baseline": 1,
+      "anchor": 1,
+      "n": 1
+    },
+    "dishb-hive-f0bf4b5": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    },
+    "s41m0n-enid-227634a": {
+      "local_only": 0,
+      "baseline": 0,
+      "anchor": 0,
+      "n": 1
+    }
+  }
+}

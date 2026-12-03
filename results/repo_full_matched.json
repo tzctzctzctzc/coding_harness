@@ -1,0 +1,281 @@
+{
+  "benchmark": "repoapi",
+  "split": "full",
+  "sources": [
+    "panel_repoapi_full_primary.jsonl",
+    "panel_repoapi_full_budget.jsonl"
+  ],
+  "n": 1600,
+  "repositories": 8,
+  "methods": {
+    "budget_only": {
+      "correct": 770,
+      "em": 48.125,
+      "es": 73.9613
+    },
+    "baseline": {
+      "correct": 715,
+      "em": 44.6875,
+      "es": 71.2662
+    },
+    "anchor": {
+      "correct": 794,
+      "em": 49.625,
+      "es": 74.6763
+    }
+  },
+  "against_baseline": {
+    "budget_only": {
+      "delta_pp": 3.4375,
+      "gained": 95,
+      "lost": 40,
+      "cluster_ci95": [
+        1.69,
+        5.44
+      ]
+    },
+    "anchor": {
+      "delta_pp": 4.9375,
+      "gained": 121,
+      "lost": 42,
+      "cluster_ci95": [
+        2.75,
+        7.06
+      ]
+    }
+  },
+  "outside_panels_and_early_scores_against_baseline": {
+    "n": 812,
+    "repositories": 8,
+    "methods": {
+      "baseline": {
+        "correct": 358,
+        "em": 45.0388,
+        "es": 71.9675
+      },
+      "budget_only": {
+        "correct": 380,
+        "em": 48.7825,
+        "es": 74.8612
+      },
+      "anchor": {
+        "correct": 392,
+        "em": 49.8338,
+        "es": 75.4237
+      }
+    },
+    "comparisons": {
+      "budget_only": {
+        "delta_pp": 3.7437,
+        "gained": 50,
+        "lost": 28,
+        "cluster_ci95": [
+          0.23,
+          7.91
+        ]
+      },
+      "anchor": {
+        "delta_pp": 4.795,
+        "gained": 62,
+        "lost": 28,
+        "cluster_ci95": [
+          1.82,
+          8.11
+        ]
+      }
+    }
+  },
+  "no_literal_target_in_other_files_against_baseline": {
+    "n": 1181,
+    "repositories": 8,
+    "methods": {
+      "baseline": {
+        "correct": 405,
+        "em": 34.2425,
+        "es": 66.5938
+      },
+      "budget_only": {
+        "correct": 456,
+        "em": 38.1287,
+        "es": 69.8825
+      },
+      "anchor": {
+        "correct": 464,
+        "em": 38.9538,
+        "es": 69.8662
+      }
+    },
+    "comparisons": {
+      "budget_only": {
+        "delta_pp": 3.8862,
+        "gained": 78,
+        "lost": 27,
+        "cluster_ci95": [
+          1.6,
+          6.24
+        ]
+      },
+      "anchor": {
+        "delta_pp": 4.7113,
+        "gained": 89,
+        "lost": 30,
+        "cluster_ci95": [
+          2.27,
+          7.12
+        ]
+      }
+    }
+  },
+  "against_budget_only": {
+    "baseline": {
+      "delta_pp": -3.4375,
+      "gained": 40,
+      "lost": 95,
+      "cluster_ci95": [
+        -5.44,
+        -1.69
+      ]
+    },
+    "anchor": {
+      "delta_pp": 1.5,
+      "gained": 50,
+      "lost": 26,
+      "cluster_ci95": [
+        0.25,
+        2.69
+      ]
+    }
+  },
+  "outside_panels_and_early_scores_against_budget_only": {
+    "n": 812,
+    "repositories": 8,
+    "methods": {
+      "budget_only": {
+        "correct": 380,
+        "em": 48.7825,
+        "es": 74.8612
+      },
+      "baseline": {
+        "correct": 358,
+        "em": 45.0388,
+        "es": 71.9675
+      },
+      "anchor": {
+        "correct": 392,
+        "em": 49.8338,
+        "es": 75.4237
+      }
+    },
+    "comparisons": {
+      "baseline": {
+        "delta_pp": -3.7437,
+        "gained": 28,
+        "lost": 50,
+        "cluster_ci95": [
+          -7.91,
+          -0.23
+        ]
+      },
+      "anchor": {
+        "delta_pp": 1.0513,
+        "gained": 25,
+        "lost": 13,
+        "cluster_ci95": [
+          -1.01,
+          2.95
+        ]
+      }
+    }
+  },
+  "no_literal_target_in_other_files_against_budget_only": {
+    "n": 1181,
+    "repositories": 8,
+    "methods": {
+      "budget_only": {
+        "correct": 456,
+        "em": 38.1287,
+        "es": 69.8825
+      },
+      "baseline": {
+        "correct": 405,
+        "em": 34.2425,
+        "es": 66.5938
+      },
+      "anchor": {
+        "correct": 464,
+        "em": 38.9538,
+        "es": 69.8662
+      }
+    },
+    "comparisons": {
+      "baseline": {
+        "delta_pp": -3.8862,
+        "gained": 27,
+        "lost": 78,
+        "cluster_ci95": [
+          -6.24,
+          -1.6
+        ]
+      },
+      "anchor": {
+        "delta_pp": 0.8251,
+        "gained": 22,
+        "lost": 14,
+        "cluster_ci95": [
+          -0.19,
+          1.87
+        ]
+      }
+    }
+  },
+  "correct_by_repository": {
+    "huggingface_diffusers": {
+      "baseline": 142,
+      "budget_only": 147,
+      "anchor": 148,
+      "n": 200
+    },
+    "nerfstudio-project_nerfstudio": {
+      "baseline": 63,
+      "budget_only": 66,
+      "anchor": 66,
+      "n": 200
+    },
+    "awslabs_fortuna": {
+      "baseline": 89,
+      "budget_only": 99,
+      "anchor": 103,
+      "n": 200
+    },
+    "huggingface_evaluate": {
+      "baseline": 108,
+      "budget_only": 120,
+      "anchor": 127,
+      "n": 200
+    },
+    "google_vizier": {
+      "baseline": 62,
+      "budget_only": 68,
+      "anchor": 74,
+      "n": 200
+    },
+    "alibaba_FederatedScope": {
+      "baseline": 96,
+      "budget_only": 95,
+      "anchor": 95,
+      "n": 200
+    },
+    "pytorch_rl": {
+      "baseline": 67,
+      "budget_only": 84,
+      "anchor": 82,
+      "n": 200
+    },
+    "opendilab_ACE": {
+      "baseline": 88,
+      "budget_only": 91,
+      "anchor": 99,
+      "n": 200
+    }
+  }
+}

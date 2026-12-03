@@ -1,0 +1,404 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "online": {
+      "summary": {
+        "n": 256,
+        "baseline": 130,
+        "correct": 130
+      },
+      "edits": []
+    },
+    "fixed": {
+      "summary": {
+        "n": 256,
+        "baseline": 127,
+        "changed": 8,
+        "wins": 2,
+        "losses": 0,
+        "correct": 129
+      },
+      "edits": [
+        {
+          "id": "alibaba_FederatedScope/43",
+          "matched_tokens": 31,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': encoded_inputs.input_ids,\n        'token_type_ids': encoded_inputs.token_type_ids,\n        'attention_mask': encoded_inputs.attention_mask,\n        'labels': torch.LongTensor(labels),\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "huggingface_evaluate/101",
+          "matched_tokens": 41,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.default_model,\n            data=self.data,\n            metric=\"accuracy\",\n            input_column=self.input_column,\n            label_column=self.label_column,\n            label_mapping=self.label_mapping,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/172",
+          "matched_tokens": 9,
+          "support": 4,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.pipe,\n            data=self.data,\n            input_column=\"premise\",\n            second_input_column=\"hypothesis\",\n            label_column=\"label\",\n            label_mapping=self.label_mapping,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/197",
+          "matched_tokens": 37,
+          "support": 3,
+          "prediction": "result = super().compute(\n            model_or_pipeline=model_or_pipeline,\n            data=data,\n            subset=subset,\n            split=split,\n            metric=metric,\n            tokenizer=tokenizer,\n            strategy=strategy,\n            confidence_level=confidence_level,\n            n_resamples=n_resamples,\n            device=device,\n            random_state=random_state,\n            input_column=input_column,\n            label_column=label_column,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/86",
+          "matched_tokens": 23,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.perf_pipe,\n            data=data,\n            metric=\"accuracy\",\n            label_mapping=self.label_mapping,\n            strategy=\"bootstrap\",\n            n_resamples=10,\n            random_state=0,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/96",
+          "matched_tokens": 20,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            data=\"glue/mnli\",\n            metric=\"accuracy\",\n            input_column=\"premise\",\n            second_input_column=\"hypothesis\",\n            label_column=\"label\",\n            label_mapping={\"LABEL_0\": 0, \"LABEL_1\": 1, \"LABEL_2\": 2},\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/136",
+          "matched_tokens": 14,
+          "support": 1,
+          "prediction": "C = Cameras(\n            CAMERA_TO_WORLDS[0],\n            FX_YS[0],\n            FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 34,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        }
+      ]
+    }
+  },
+  "starcoder2-3b": {
+    "online": {
+      "summary": {
+        "n": 256,
+        "baseline": 128,
+        "changed": 3,
+        "wins": 1,
+        "losses": 0,
+        "correct": 129
+      },
+      "edits": [
+        {
+          "id": "huggingface_evaluate/197",
+          "matched_tokens": 56,
+          "support": 3,
+          "prediction": "result = super().compute(\n            model_or_pipeline=model_or_pipeline,\n            data=data,\n            subset=subset,\n            split=split,\n            metric=metric,\n            tokenizer=tokenizer,\n            strategy=strategy,\n            confidence_level=confidence_level,\n            n_resamples=n_resamples,\n            device=device,\n            random_state=random_state,\n            input_column=input_column,\n            label_column=label_column,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/153",
+          "matched_tokens": 64,
+          "support": 1,
+          "prediction": "ray_samples = RaySamples(\n            frustums=Frustums(\n                origins=positions,\n                directions=torch.ones_like(positions),\n                starts=torch.zeros_like(positions[..., :1]),\n                ends=torch.zeros_like(positions[..., :1]),\n                pixel_area=torch.ones_like(positions[..., :1]),\n            )\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 46,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        }
+      ]
+    },
+    "fixed": {
+      "summary": {
+        "n": 256,
+        "baseline": 124,
+        "changed": 14,
+        "wins": 6,
+        "losses": 0,
+        "correct": 130
+      },
+      "edits": [
+        {
+          "id": "alibaba_FederatedScope/13",
+          "matched_tokens": 31,
+          "support": 2,
+          "prediction": "model = VGG11(in_channels=input_shape[-3],\n                      h=input_shape[-2],\n                      w=input_shape[-1],\n                      hidden=model_config.hidden,\n                      class_num=model_config.out_channels,\n                         dropout=model_config.dropout)"
+        },
+        {
+          "id": "alibaba_FederatedScope/194",
+          "matched_tokens": 21,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': token_ids,\n        'token_type_ids': token_type_ids,\n        'attention_mask': attention_mask,\n        'labels': labels,\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "alibaba_FederatedScope/4",
+          "matched_tokens": 21,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': token_ids,\n        'token_type_ids': token_type_ids,\n        'attention_mask': attention_mask,\n        'labels': labels,\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "alibaba_FederatedScope/43",
+          "matched_tokens": 20,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': encoded_inputs.input_ids,\n        'token_type_ids': encoded_inputs.token_type_ids,\n        'attention_mask': encoded_inputs.attention_mask,\n        'labels': torch.LongTensor(labels),\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "huggingface_evaluate/101",
+          "matched_tokens": 30,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.default_model,\n            data=self.data,\n            metric=\"accuracy\",\n            input_column=self.input_column,\n            label_column=self.label_column,\n            label_mapping=self.label_mapping,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/172",
+          "matched_tokens": 9,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.pipe,\n            data=self.data,\n            input_column=\"premise\",\n            second_input_column=\"hypothesis\",\n            label_column=\"label\",\n            label_mapping={\"LABEL_0\": 0, \"LABEL_1\": 1, \"LABEL_2\": 2},\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/197",
+          "matched_tokens": 33,
+          "support": 3,
+          "prediction": "result = super().compute(\n            model_or_pipeline=model_or_pipeline,\n            data=data,\n            subset=subset,\n            split=split,\n            metric=metric,\n            tokenizer=tokenizer,\n            strategy=strategy,\n            confidence_level=confidence_level,\n            n_resamples=n_resamples,\n            device=device,\n            random_state=random_state,\n            input_column=input_column,\n            label_column=label_column,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/86",
+          "matched_tokens": 18,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.perf_pipe,\n            data=data,\n            metric=\"accuracy\",\n            label_mapping=self.label_mapping,\n            strategy=\"bootstrap\",\n            n_resamples=10,\n            random_state=0,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/108",
+          "matched_tokens": 8,
+          "support": 2,
+          "prediction": "weights_coarse = ray_samples_uniform.get_weights(field_outputs_coarse[FieldHeadNames.DENSITY])"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/153",
+          "matched_tokens": 17,
+          "support": 1,
+          "prediction": "ray_samples = RaySamples(\n            frustums=Frustums(\n                origins=positions,\n                directions=torch.ones_like(positions),\n                starts=torch.zeros_like(positions[..., :1]),\n                ends=torch.zeros_like(positions[..., :1]),\n                pixel_area=torch.ones_like(positions[..., :1]),\n            )\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 27,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/177",
+          "matched_tokens": 22,
+          "support": 1,
+          "prediction": "self.mlp_base = tcnn.NetworkWithInputEncoding(\n            n_input_dims=3,\n            n_output_dims=1 + self.geo_feat_dim,\n            encoding_config={\n                \"otype\": \"HashGrid\",\n                \"n_levels\": num_levels,\n                \"n_features_per_level\": 2,\n                \"log2_hashmap_size\": log2_hashmap_size,\n                \"base_resolution\": 16,\n                \"per_level_scale\": per_level_scale,\n            },\n            network_config={\n                \"otype\": \"FullyFusedMLP\",\n                \"activation\": \"ReLU\",\n                \"output_activation\": \"None\",\n                \"n_neurons\": hidden_dim,\n                \"n_hidden_layers\": num_layers - 1,\n            },\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/191",
+          "matched_tokens": 8,
+          "support": 1,
+          "prediction": "cameras = Cameras(\n        CAMERA_TO_WORLDS[1],\n        FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/7",
+          "matched_tokens": 19,
+          "support": 3,
+          "prediction": "C2 = Cameras(\n    CAMERA_TO_WORLDS[2],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        }
+      ]
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "online": {
+      "summary": {
+        "n": 256,
+        "baseline": 121,
+        "changed": 6,
+        "wins": 4,
+        "losses": 0,
+        "correct": 125
+      },
+      "edits": [
+        {
+          "id": "huggingface_evaluate/197",
+          "matched_tokens": 48,
+          "support": 3,
+          "prediction": "result = super().compute(\n            model_or_pipeline=model_or_pipeline,\n            data=data,\n            subset=subset,\n            split=split,\n            metric=metric,\n            tokenizer=tokenizer,\n            strategy=strategy,\n            confidence_level=confidence_level,\n            n_resamples=n_resamples,\n            device=device,\n            random_state=random_state,\n            input_column=input_column,\n            label_column=label_column,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/86",
+          "matched_tokens": 14,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.perf_pipe,\n            data=data,\n            metric=\"accuracy\",\n            input_column=self.input_column,\n            label_column=self.label_column,\n            label_mapping=self.label_mapping,\n            strategy=\"bootstrap\",\n            n_resamples=10,\n            random_state=0,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/136",
+          "matched_tokens": 47,
+          "support": 1,
+          "prediction": "C1 = Cameras(\n    CAMERA_TO_WORLDS[1],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/153",
+          "matched_tokens": 51,
+          "support": 1,
+          "prediction": "ray_samples = RaySamples(\n            frustums=Frustums(\n                origins=positions,\n                directions=torch.ones_like(positions),\n                starts=torch.zeros_like(positions[..., :1]),\n                ends=torch.zeros_like(positions[..., :1]),\n                pixel_area=torch.ones_like(positions[..., :1]),\n            )\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 40,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/7",
+          "matched_tokens": 41,
+          "support": 3,
+          "prediction": "C2 = Cameras(\n    CAMERA_TO_WORLDS[2],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        }
+      ]
+    },
+    "fixed": {
+      "summary": {
+        "n": 256,
+        "baseline": 113,
+        "changed": 12,
+        "wins": 3,
+        "losses": 0,
+        "correct": 116
+      },
+      "edits": [
+        {
+          "id": "alibaba_FederatedScope/13",
+          "matched_tokens": 28,
+          "support": 2,
+          "prediction": "model = VGG11(in_channels=input_shape[-3],\n                      h=input_shape[-2],\n                      w=input_shape[-1],\n                      hidden=model_config.hidden,\n                         class_num=model_config.out_channels,\n                         dropout=model_config.dropout)"
+        },
+        {
+          "id": "alibaba_FederatedScope/191",
+          "matched_tokens": 13,
+          "support": 4,
+          "prediction": "self.gnn = GCN_Net(in_channels=hidden,\n                               out_channels=hidden,\n                               hidden=hidden,\n                               max_depth=max_depth,\n                               dropout=dropout)"
+        },
+        {
+          "id": "alibaba_FederatedScope/43",
+          "matched_tokens": 17,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': encoded_inputs.input_ids,\n        'token_type_ids': encoded_inputs.token_type_ids,\n        'attention_mask': encoded_inputs.attention_mask,\n        'labels': torch.LongTensor(labels),\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "huggingface_evaluate/101",
+          "matched_tokens": 11,
+          "support": 4,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.perf_pipe,\n            data=self.data,\n            input_column=\"text\",\n            label_column=\"label\",\n            label_mapping=self.label_mapping,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/60",
+          "matched_tokens": 20,
+          "support": 1,
+          "prediction": "evaluator_results = task_evaluator.compute(\n            model_or_pipeline=pipe,\n            data=eval_dataset,\n            metric=\"accuracy\",\n            input_column=\"sentence\",\n            label_column=\"label\",\n            label_mapping={\"negative\": 0, \"positive\": 1},\n            strategy=\"simple\",\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/117",
+          "matched_tokens": 20,
+          "support": 1,
+          "prediction": "self.vis_webrtc_thread[\"webrtc/offer\"].write(\n            {\"sdp\": pc.localDescription.sdp, \"type\": pc.localDescription.type}\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/121",
+          "matched_tokens": 16,
+          "support": 1,
+          "prediction": "position_encoding = NeRFEncoding(\n            in_dim=3, num_frequencies=16, min_freq_exp=0.0, max_freq_exp=16.0, include_input=True\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/153",
+          "matched_tokens": 12,
+          "support": 1,
+          "prediction": "ray_samples = RaySamples(\n            frustums=Frustums(\n                origins=positions,\n                directions=torch.ones_like(positions),\n                starts=torch.zeros_like(positions[..., :1]),\n                ends=torch.zeros_like(positions[..., :1]),\n                pixel_area=torch.ones_like(positions[..., :1]),\n            )\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 20,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/177",
+          "matched_tokens": 18,
+          "support": 1,
+          "prediction": "self.mlp_base = tcnn.NetworkWithInputEncoding(\n            n_input_dims=3,\n            n_output_dims=1 + self.geo_feat_dim,\n            encoding_config={\n                \"otype\": \"HashGrid\",\n                \"n_levels\": num_levels,\n                \"n_features_per_level\": 2,\n                \"log2_hashmap_size\": log2_hashmap_size,\n                \"base_resolution\": 16,\n                \"per_level_scale\": per_level_scale,\n            },\n            network_config={\n                \"otype\": \"FullyFusedMLP\",\n                \"activation\": \"ReLU\",\n                \"output_activation\": \"None\",\n                \"n_neurons\": hidden_dim,\n                \"n_hidden_layers\": num_layers - 1,\n            },\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/7",
+          "matched_tokens": 18,
+          "support": 2,
+          "prediction": "C2 = Cameras(\n    CAMERA_TO_WORLDS[1],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        },
+        {
+          "id": "opendilab_ACE/72",
+          "matched_tokens": 10,
+          "support": 5,
+          "prediction": "self._q_network = DRQN(obs_shape_after_attention, action_shape, hidden_size_list, lstm_type=lstm_type,\n                                   dueling=dueling)"
+        }
+      ]
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "online": {
+      "summary": {
+        "n": 256,
+        "baseline": 140,
+        "correct": 140
+      },
+      "edits": []
+    },
+    "fixed": {
+      "summary": {
+        "n": 256,
+        "baseline": 137,
+        "changed": 8,
+        "wins": 4,
+        "losses": 0,
+        "correct": 141
+      },
+      "edits": [
+        {
+          "id": "alibaba_FederatedScope/43",
+          "matched_tokens": 31,
+          "support": 1,
+          "prediction": "dataset = DatasetDict({\n        'token_ids': encoded_inputs.input_ids,\n        'token_type_ids': encoded_inputs.token_type_ids,\n        'attention_mask': encoded_inputs.attention_mask,\n        'labels': torch.LongTensor(labels),\n        'example_indices': example_indices\n    })"
+        },
+        {
+          "id": "huggingface_evaluate/172",
+          "matched_tokens": 9,
+          "support": 4,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.pipe,\n            data=self.data,\n            input_column=\"premise\",\n            second_input_column=\"hypothesis\",\n            label_column=\"label\",\n            label_mapping=self.label_mapping,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/197",
+          "matched_tokens": 37,
+          "support": 3,
+          "prediction": "result = super().compute(\n            model_or_pipeline=model_or_pipeline,\n            data=data,\n            subset=subset,\n            split=split,\n            metric=metric,\n            tokenizer=tokenizer,\n            strategy=strategy,\n            confidence_level=confidence_level,\n            n_resamples=n_resamples,\n            device=device,\n            random_state=random_state,\n            input_column=input_column,\n            label_column=label_column,\n        )"
+        },
+        {
+          "id": "huggingface_evaluate/86",
+          "matched_tokens": 23,
+          "support": 1,
+          "prediction": "results = self.evaluator.compute(\n            model_or_pipeline=self.perf_pipe,\n            data=data,\n            metric=\"accuracy\",\n            label_mapping=self.label_mapping,\n            strategy=\"bootstrap\",\n            n_resamples=10,\n            random_state=0,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/136",
+          "matched_tokens": 30,
+          "support": 1,
+          "prediction": "C1 = Cameras(\n    CAMERA_TO_WORLDS[1],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/153",
+          "matched_tokens": 49,
+          "support": 1,
+          "prediction": "ray_samples = RaySamples(\n            frustums=Frustums(\n                origins=positions,\n                directions=torch.ones_like(positions),\n                starts=torch.zeros_like(positions[..., :1]),\n                ends=torch.zeros_like(positions[..., :1]),\n                pixel_area=torch.ones_like(positions[..., :1]),\n            )\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/170",
+          "matched_tokens": 34,
+          "support": 1,
+          "prediction": "self.field = TCNNNerfactoField(\n            self.scene_box.aabb,\n            num_levels=self.config.num_levels,\n            max_res=self.config.max_res,\n            log2_hashmap_size=self.config.log2_hashmap_size,\n            spatial_distortion=scene_contraction,\n            num_images=self.num_train_data,\n            use_pred_normals=self.config.predict_normals,\n            use_average_appearance_embedding=self.config.use_average_appearance_embedding,\n        )"
+        },
+        {
+          "id": "nerfstudio-project_nerfstudio/7",
+          "matched_tokens": 24,
+          "support": 3,
+          "prediction": "C2 = Cameras(\n    CAMERA_TO_WORLDS[2],\n    FX_YS[0],\n    FX_YS[0],\n    CX_YS[0],\n    CX_YS[0],\n    H_WS[0],\n    H_WS[0],\n    DISTORTION_PARAMS[0],\n    camera_types[0],\n)"
+        }
+      ]
+    }
+  }
+}

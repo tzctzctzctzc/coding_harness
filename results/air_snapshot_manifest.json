@@ -1,0 +1,2819 @@
+{
+ "AntonOsika-gpt-engineer-fc80507": {
+  "url": "https://codeload.github.com/AntonOsika/gpt-engineer/tar.gz/fc80507",
+  "revision": "fc80507",
+  "archive_commit": "fc805074be7b3b507bc1699e537f9b691c6f91b9",
+  "files": 26
+ },
+ "Adeon18-Mori-Bazius-Backend-f33b8ba": {
+  "url": "https://codeload.github.com/Adeon18/Mori-Bazius-Backend/tar.gz/f33b8ba",
+  "revision": "f33b8ba",
+  "archive_commit": "f33b8bae5cfdd0e5b65266dc053a067cb79070ab",
+  "files": 41
+ },
+ "AICPS-RS2G-b4e985f": {
+  "url": "https://codeload.github.com/AICPS/RS2G/tar.gz/b4e985f",
+  "revision": "b4e985f",
+  "archive_commit": "b4e985f34073497a280c0ecd18e907598ebcec12",
+  "files": 36
+ },
+ "BioMag-mtbi_meeg-b757aa8": {
+  "url": "https://codeload.github.com/BioMag/mtbi_meeg/tar.gz/b757aa8",
+  "revision": "b757aa8",
+  "archive_commit": "b757aa82bfe33d1325e0de42fa5b876c85ce2123",
+  "files": 34
+ },
+ "BlueBrain-Currentscape-29753e8": {
+  "url": "https://codeload.github.com/BlueBrain/Currentscape/tar.gz/29753e8",
+  "revision": "29753e8",
+  "archive_commit": "29753e8a7bc3cd2e47426355f219c92e7705107a",
+  "files": 32
+ },
+ "Arbol-Project-gridded-etl-tools-320efc1": {
+  "url": "https://codeload.github.com/Arbol-Project/gridded-etl-tools/tar.gz/320efc1",
+  "revision": "320efc1",
+  "archive_commit": "320efc1482ee35a26d57d6b9023d893e9a4b5aca",
+  "files": 21
+ },
+ "AlexGidiotis-gpt-light-ae75a5e": {
+  "url": "https://codeload.github.com/AlexGidiotis/gpt-light/tar.gz/ae75a5e",
+  "revision": "ae75a5e",
+  "archive_commit": "ae75a5e7471f06f0b545b6330a9d61249a43ce9e",
+  "files": 33
+ },
+ "CERT-EDF-generaptor-e71eb4c": {
+  "url": "https://codeload.github.com/CERT-EDF/generaptor/tar.gz/e71eb4c",
+  "revision": "e71eb4c",
+  "archive_commit": "e71eb4ca15ee8037b23c89b33fcc3f0d4bac80b6",
+  "files": 20
+ },
+ "Adam-Vandervorst-PyBHV-ff5dcca": {
+  "url": "https://codeload.github.com/Adam-Vandervorst/PyBHV/tar.gz/ff5dcca",
+  "revision": "ff5dcca",
+  "archive_commit": "ff5dcca164825129474e4d4897c79bd5f2e4da0f",
+  "files": 45
+ },
+ "DAMO-NLP-SG-MT-LLaMA-c72f7db": {
+  "url": "https://codeload.github.com/DAMO-NLP-SG/MT-LLaMA/tar.gz/c72f7db",
+  "revision": "c72f7db",
+  "archive_commit": "c72f7db41bbcdeb0f5818537b57348829315f9f3",
+  "files": 20
+ },
+ "DFilyushin-habr-project-inn-0465f4f": {
+  "url": "https://codeload.github.com/DFilyushin/habr-project-inn/tar.gz/0465f4f",
+  "revision": "0465f4f",
+  "archive_commit": "0465f4feccdcb965c9052612ad871a07ae8c313a",
+  "files": 37
+ },
+ "CircuitSacul-io-775ac7c": {
+  "url": "https://codeload.github.com/CircuitSacul/io/tar.gz/775ac7c",
+  "revision": "775ac7c",
+  "archive_commit": "775ac7c84db29215b15c22480d63e40bd28cfb46",
+  "files": 24
+ },
+ "Cerlancism-faster-whisper-webui-884f5fd": {
+  "url": "https://codeload.github.com/Cerlancism/faster-whisper-webui/tar.gz/884f5fd",
+  "revision": "884f5fd",
+  "archive_commit": "884f5fdb45e81c3ccc9c2e912fc50fe543c27b7c",
+  "files": 28
+ },
+ "Donkie-Spoolman-2fcfc38": {
+  "url": "https://codeload.github.com/Donkie/Spoolman/tar.gz/2fcfc38",
+  "revision": "2fcfc38",
+  "archive_commit": "2fcfc3814fef03e9f8e6242cea1bdb9f0aeb70d3",
+  "files": 36
+ },
+ "EleutherAI-concept-erasure-0d4dbcb": {
+  "url": "https://codeload.github.com/EleutherAI/concept-erasure/tar.gz/0d4dbcb",
+  "revision": "0d4dbcb",
+  "archive_commit": "0d4dbcb155a562a358f34056c685e4295d46aba2",
+  "files": 22
+ },
+ "CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37": {
+  "url": "https://codeload.github.com/CMU-MultiComp-Lab/CMU-MultimodalSDK/tar.gz/3e27d37",
+  "revision": "3e27d37",
+  "archive_commit": "3e27d3781fe38b660432c7edfa7912bd0d256ee1",
+  "files": 49
+ },
+ "EdwardLeeLPZ-PowerBEV-7ead4ce": {
+  "url": "https://codeload.github.com/EdwardLeeLPZ/PowerBEV/tar.gz/7ead4ce",
+  "revision": "7ead4ce",
+  "archive_commit": "7ead4ce085846bc4348dbe65dd753da841611e99",
+  "files": 21
+ },
+ "BrianPugh-tamp-85634f4": {
+  "url": "https://codeload.github.com/BrianPugh/tamp/tar.gz/85634f4",
+  "revision": "85634f4",
+  "archive_commit": "85634f473e83ac68cddfff45d47f8dd3191b59ae",
+  "files": 39
+ },
+ "Genentech-walk-jump-3cfaa37": {
+  "url": "https://codeload.github.com/Genentech/walk-jump/tar.gz/3cfaa37",
+  "revision": "3cfaa37",
+  "archive_commit": "3cfaa3719660352ee31512808e577918b2bc5669",
+  "files": 39
+ },
+ "FizzleDorf-AIT-ad34668": {
+  "url": "https://codeload.github.com/FizzleDorf/AIT/tar.gz/ad34668",
+  "revision": "ad34668",
+  "archive_commit": "ad3466832586d907e1de253def37e8fc00bcd773",
+  "files": 41
+ },
+ "Facico-Chinese-Vicuna-1c4cbfc": {
+  "url": "https://codeload.github.com/Facico/Chinese-Vicuna/tar.gz/1c4cbfc",
+  "revision": "1c4cbfc",
+  "archive_commit": "1c4cbfcbb9550d10c115b16dca9dbf64dc216735",
+  "files": 28
+ },
+ "Innocentsax-AirBnB_clone-a48e44b": {
+  "url": "https://codeload.github.com/Innocentsax/AirBnB_clone/tar.gz/a48e44b",
+  "revision": "a48e44b",
+  "archive_commit": "a48e44b02b2ae2ba70ee2b3266a1841f16ce8d5f",
+  "files": 24
+ },
+ "GoogleCloudPlatform-alloydb-python-connector-a397ea7": {
+  "url": "https://codeload.github.com/GoogleCloudPlatform/alloydb-python-connector/tar.gz/a397ea7",
+  "revision": "a397ea7",
+  "archive_commit": "a397ea7be96bc27abc9fc2a03a208c766924e72e",
+  "files": 23
+ },
+ "HiPer0-HiPer-48a2f6e": {
+  "url": "https://codeload.github.com/HiPer0/HiPer/tar.gz/48a2f6e",
+  "revision": "48a2f6e",
+  "archive_commit": "48a2f6e00273429cfd868e3c6b45151c2de06a05",
+  "files": 20
+ },
+ "IntelLabs-GraVi-T-08d95be": {
+  "url": "https://codeload.github.com/IntelLabs/GraVi-T/tar.gz/08d95be",
+  "revision": "08d95be",
+  "archive_commit": "08d95be9a0bfccc583bd6fbc51e8ba4944b18ada",
+  "files": 30
+ },
+ "IBM-auto-contrastive-generation-4874a25": {
+  "url": "https://codeload.github.com/IBM/auto-contrastive-generation/tar.gz/4874a25",
+  "revision": "4874a25",
+  "archive_commit": "4874a2559d647a19531de791d78a950ae4e674db",
+  "files": 24
+ },
+ "JohnnyIrvin-shell-craft-26a7af7": {
+  "url": "https://codeload.github.com/JohnnyIrvin/shell-craft/tar.gz/26a7af7",
+  "revision": "26a7af7",
+  "archive_commit": "26a7af762f5eb905105b55d6c4b870946a2d577f",
+  "files": 26
+ },
+ "Jackory-RPBT-dbf3696": {
+  "url": "https://codeload.github.com/Jackory/RPBT/tar.gz/dbf3696",
+  "revision": "dbf3696",
+  "archive_commit": "dbf3696e9d68d51bd7e3683a2f41515bb98e0453",
+  "files": 29
+ },
+ "LLukas22-llm-rs-python-90e5e70": {
+  "url": "https://codeload.github.com/LLukas22/llm-rs-python/tar.gz/90e5e70",
+  "revision": "90e5e70",
+  "archive_commit": "90e5e70450cc9c829e149989c768510502685d70",
+  "files": 22
+ },
+ "Kubenew-ChaosGPT-2c40353": {
+  "url": "https://codeload.github.com/Kubenew/ChaosGPT/tar.gz/2c40353",
+  "revision": "2c40353",
+  "archive_commit": "2c4035351d7c906b1fbf773ae96e1d7a8916750d",
+  "files": 38
+ },
+ "JuniusLuo-VecLucene-8a47c91": {
+  "url": "https://codeload.github.com/JuniusLuo/VecLucene/tar.gz/8a47c91",
+  "revision": "8a47c91",
+  "archive_commit": "8a47c918772e08adbcfb40cd96093375fd5f0131",
+  "files": 25
+ },
+ "JerryYLi-svitt-c8806b3": {
+  "url": "https://codeload.github.com/JerryYLi/svitt/tar.gz/c8806b3",
+  "revision": "c8806b3",
+  "archive_commit": "c8806b3aa4007b3a04fc1c3b685c599f1d7a7915",
+  "files": 32
+ },
+ "Lightning-AI-lit-llama-da71ade": {
+  "url": "https://codeload.github.com/Lightning-AI/lit-llama/tar.gz/da71ade",
+  "revision": "da71ade",
+  "archive_commit": "da71adea0970d6d950fb966d365cfb428aef8298",
+  "files": 47
+ },
+ "Materials-Data-Science-and-Informatics-somesy-a47ca93": {
+  "url": "https://codeload.github.com/Materials-Data-Science-and-Informatics/somesy/tar.gz/a47ca93",
+  "revision": "a47ca93",
+  "archive_commit": "a47ca939570a099cceed806d46a48936edc7913d",
+  "files": 45
+ },
+ "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": {
+  "url": "https://codeload.github.com/N00Bception/AI-Powered-5G-OpenRAN-Optimizer/tar.gz/a0eac7b",
+  "revision": "a0eac7b",
+  "archive_commit": "a0eac7bd950ef57ef673828a7f7b02510bc24144",
+  "files": 31
+ },
+ "Mikanwolfe-Kuro-55d0744": {
+  "url": "https://codeload.github.com/Mikanwolfe/Kuro/tar.gz/55d0744",
+  "revision": "55d0744",
+  "archive_commit": "55d07443cdb5d16d14dd2f86df60f02908cfe433",
+  "files": 48
+ },
+ "JunbongJang-contour-tracking-1219b66": {
+  "url": "https://codeload.github.com/JunbongJang/contour-tracking/tar.gz/1219b66",
+  "revision": "1219b66",
+  "archive_commit": "1219b669cc8f66b84f4edf7a23eaa7bb42ff9041",
+  "files": 21
+ },
+ "OHDSI-Apollo-57fa612": {
+  "url": "https://codeload.github.com/OHDSI/Apollo/tar.gz/57fa612",
+  "revision": "57fa612",
+  "archive_commit": "57fa61245544b997c9007741ab3ab6775e983537",
+  "files": 25
+ },
+ "Mattie-chatsnack-94305b2": {
+  "url": "https://codeload.github.com/Mattie/chatsnack/tar.gz/94305b2",
+  "revision": "94305b2",
+  "archive_commit": "94305b2d579560710597b3c5facd51a19b63c46b",
+  "files": 34
+ },
+ "NREL-BuildingsBench-cc4b03d": {
+  "url": "https://codeload.github.com/NREL/BuildingsBench/tar.gz/cc4b03d",
+  "revision": "cc4b03d",
+  "archive_commit": "cc4b03de149bf261b25947c335515a4f2e672deb",
+  "files": 38
+ },
+ "MatteoSalvatori-INCE-23e589c": {
+  "url": "https://codeload.github.com/MatteoSalvatori/INCE/tar.gz/23e589c",
+  "revision": "23e589c",
+  "archive_commit": "23e589c73b1e0ec0d97c4096ca307de263879ce7",
+  "files": 20
+ },
+ "Priesemann-Group-nninfo-8289154": {
+  "url": "https://codeload.github.com/Priesemann-Group/nninfo/tar.gz/8289154",
+  "revision": "8289154",
+  "archive_commit": "828915426543d823be1def3f9f239a58f076b7e0",
+  "files": 45
+ },
+ "OpenAccess-AI-Collective-axolotl-2c37bf6": {
+  "url": "https://codeload.github.com/OpenAccess-AI-Collective/axolotl/tar.gz/2c37bf6",
+  "revision": "2c37bf6",
+  "archive_commit": "2c37bf6c21a7f38a41de1ab5d7e55290f51cc500",
+  "files": 38
+ },
+ "PatrickKalkman-python-di-2230ea4": {
+  "url": "https://codeload.github.com/PatrickKalkman/python-di/tar.gz/2230ea4",
+  "revision": "2230ea4",
+  "archive_commit": "2230ea4ce0e33e74b5f4f8d9a31fa5dd44f8b486",
+  "files": 31
+ },
+ "SEIAROTg-autobean-format-2a51179": {
+  "url": "https://codeload.github.com/SEIAROTg/autobean-format/tar.gz/2a51179",
+  "revision": "2a51179",
+  "archive_commit": "2a51179a6fa5b2fe33f4c98910617eadc9134f7f",
+  "files": 32
+ },
+ "RTIInternational-teehr-2bd727d": {
+  "url": "https://codeload.github.com/RTIInternational/teehr/tar.gz/2bd727d",
+  "revision": "2bd727d",
+  "archive_commit": "2bd727d358dc5c4c566960eb295518217e30cf58",
+  "files": 29
+ },
+ "Quantomatic-zxlive-c7b5c28": {
+  "url": "https://codeload.github.com/Quantomatic/zxlive/tar.gz/c7b5c28",
+  "revision": "c7b5c28",
+  "archive_commit": "c7b5c282fec4f8dba071bf9dca1ff7def57ac04f",
+  "files": 20
+ },
+ "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": {
+  "url": "https://codeload.github.com/RobinSchfr/Lightning-control-for-Nanoleaf/tar.gz/dedf122",
+  "revision": "dedf122",
+  "archive_commit": "dedf1225dab74ae47033010b93fa22dd6a6dd5d8",
+  "files": 26
+ },
+ "OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e": {
+  "url": "https://codeload.github.com/OSIPI/TF2.4_IVIM-MRI_CodeCollection/tar.gz/686d23e",
+  "revision": "686d23e",
+  "archive_commit": "686d23e3b9849ba38cef76e1bedc1bd4352658d7",
+  "files": 40
+ },
+ "SindiLab-scANNA-b65b3d8": {
+  "url": "https://codeload.github.com/SindiLab/scANNA/tar.gz/b65b3d8",
+  "revision": "b65b3d8",
+  "archive_commit": "b65b3d835232cea9c036d2774737b1ee88927c9b",
+  "files": 27
+ },
+ "SilicalNZ-TapTitans2py-0d5409d": {
+  "url": "https://codeload.github.com/SilicalNZ/TapTitans2py/tar.gz/0d5409d",
+  "revision": "0d5409d",
+  "archive_commit": "0d5409d27850cdb99a8fdb51af881a5d77843afb",
+  "files": 34
+ },
+ "StigLidu-AutoTruss-ffb5707": {
+  "url": "https://codeload.github.com/StigLidu/AutoTruss/tar.gz/ffb5707",
+  "revision": "ffb5707",
+  "archive_commit": "ffb57079169cc33f1a8b54033bae47a643cfc061",
+  "files": 43
+ },
+ "Spawning-Inc-datadiligence-9e949d2": {
+  "url": "https://codeload.github.com/Spawning-Inc/datadiligence/tar.gz/9e949d2",
+  "revision": "9e949d2",
+  "archive_commit": "9e949d2ba6d1fc8de0e6663e764d1ff604791af7",
+  "files": 29
+ },
+ "Stevenic-promptrix-py-6ed7059": {
+  "url": "https://codeload.github.com/Stevenic/promptrix-py/tar.gz/6ed7059",
+  "revision": "6ed7059",
+  "archive_commit": "6ed7059cb35dcf3bf4d383a27cab9f88b358f007",
+  "files": 21
+ },
+ "Textualize-frogmouth-965b92e": {
+  "url": "https://codeload.github.com/Textualize/frogmouth/tar.gz/965b92e",
+  "revision": "965b92e",
+  "archive_commit": "965b92ec5975976813382bcb63831835cf63943c",
+  "files": 32
+ },
+ "Significant-Gravitas-Auto-GPT-Plugins-3975893": {
+  "url": "https://codeload.github.com/Significant-Gravitas/Auto-GPT-Plugins/tar.gz/3975893",
+  "revision": "3975893",
+  "archive_commit": "397589394138f9ed43660b1aa99d501a8bfff061",
+  "files": 41
+ },
+ "UMEssen-matrix-scala-bd97a56": {
+  "url": "https://codeload.github.com/UMEssen/matrix-scala/tar.gz/bd97a56",
+  "revision": "bd97a56",
+  "archive_commit": "bd97a561b43ad3718fa8461190737c4e9b0a6379",
+  "files": 23
+ },
+ "Sygil-Dev-muse-maskgit-pytorch-7d7c00c": {
+  "url": "https://codeload.github.com/Sygil-Dev/muse-maskgit-pytorch/tar.gz/7d7c00c",
+  "revision": "7d7c00c",
+  "archive_commit": "7d7c00c39e29af0585a1c616e4626528e13b61da",
+  "files": 30
+ },
+ "Ying1123-llm-caching-multiplexing-2dc7e69": {
+  "url": "https://codeload.github.com/Ying1123/llm-caching-multiplexing/tar.gz/2dc7e69",
+  "revision": "2dc7e69",
+  "archive_commit": "2dc7e69b361be0c007708670ff044218ad8e6c10",
+  "files": 22
+ },
+ "ZJUM3-LLMEval_RCC-a731888": {
+  "url": "https://codeload.github.com/ZJUM3/LLMEval_RCC/tar.gz/a731888",
+  "revision": "a731888",
+  "archive_commit": "a731888a0c7cd470de86f970cfb03ada5524be20",
+  "files": 22
+ },
+ "ZhengPeng7-CoSOD_fps_collection-bee3764": {
+  "url": "https://codeload.github.com/ZhengPeng7/CoSOD_fps_collection/tar.gz/bee3764",
+  "revision": "bee3764",
+  "archive_commit": "bee3764861e9511b8675f7a1af9184e9a7de6b9e",
+  "files": 38
+ },
+ "alex-zaikman-fastapi-postgres-tmpl-cc200aa": {
+  "url": "https://codeload.github.com/alex-zaikman/fastapi-postgres-tmpl/tar.gz/cc200aa",
+  "revision": "cc200aa",
+  "archive_commit": "cc200aac75d510db63334379c27c0e5a1464173c",
+  "files": 21
+ },
+ "aiplan4eu-UP4ROS-59c1358": {
+  "url": "https://codeload.github.com/aiplan4eu/UP4ROS/tar.gz/59c1358",
+  "revision": "59c1358",
+  "archive_commit": "59c1358a735ac680616d0d942ed0bfabd4651fb5",
+  "files": 23
+ },
+ "YangXiaocui1215-GMP-d3cb04f": {
+  "url": "https://codeload.github.com/YangXiaocui1215/GMP/tar.gz/d3cb04f",
+  "revision": "d3cb04f",
+  "archive_commit": "d3cb04fc619edb63133e6dff275b78d1f2d95860",
+  "files": 28
+ },
+ "Zhang-Zhiyuan-zzy-hotpot-3a13089": {
+  "url": "https://codeload.github.com/Zhang-Zhiyuan-zzy/hotpot/tar.gz/3a13089",
+  "revision": "3a13089",
+  "archive_commit": "3a13089d6fb1d725732443e295d03ef4c120f363",
+  "files": 30
+ },
+ "amazon-science-ope-learn-action-embeddings-4ff26bf": {
+  "url": "https://codeload.github.com/amazon-science/ope-learn-action-embeddings/tar.gz/4ff26bf",
+  "revision": "4ff26bf",
+  "archive_commit": "4ff26bf982016f292b6e21162c01af8581e0af5c",
+  "files": 30
+ },
+ "amd-Open-Field-Health-Check-415e8a6": {
+  "url": "https://codeload.github.com/amd/Open-Field-Health-Check/tar.gz/415e8a6",
+  "revision": "415e8a6",
+  "archive_commit": "415e8a6dea7a954241b1aac070f662dcc53857e5",
+  "files": 28
+ },
+ "appsignal-appsignal-python-5a0cfa9": {
+  "url": "https://codeload.github.com/appsignal/appsignal-python/tar.gz/5a0cfa9",
+  "revision": "5a0cfa9",
+  "archive_commit": "5a0cfa95e7b4207aa8010eea3693459b89afa29f",
+  "files": 28
+ },
+ "ansys-pyaedt-toolkit-template-73b2fc9": {
+  "error": "curl: (22) The requested URL returned error: 404",
+  "url": "https://codeload.github.com/ansys/pyaedt-toolkit-template/tar.gz/73b2fc9"
+ },
+ "anarchy-ai-LLM-VM-83da960": {
+  "url": "https://codeload.github.com/anarchy-ai/LLM-VM/tar.gz/83da960",
+  "revision": "83da960",
+  "archive_commit": "83da9601da200192a3cd0a271ddfa3af7fcff160",
+  "files": 50
+ },
+ "algorand-conduit-bcb54fd": {
+  "url": "https://codeload.github.com/algorand/conduit/tar.gz/bcb54fd",
+  "revision": "bcb54fd",
+  "archive_commit": "bcb54fdb51c8b63cdda013515f07d4cf83a22e05",
+  "files": 22
+ },
+ "argus-hdps-rico-426daa0": {
+  "url": "https://codeload.github.com/argus-hdps/rico/tar.gz/426daa0",
+  "revision": "426daa0",
+  "archive_commit": "426daa026c35bd1f9dd65e47b3b7d0cd80fee80f",
+  "files": 25
+ },
+ "awslabs-decode-answer-logical-form-08d5790": {
+  "url": "https://codeload.github.com/awslabs/decode-answer-logical-form/tar.gz/08d5790",
+  "revision": "08d5790",
+  "archive_commit": "08d57904e452dab1be71064c7501eccf450645fc",
+  "files": 20
+ },
+ "bharatsubedi-PARseq_torch-8ffcb95": {
+  "url": "https://codeload.github.com/hbulaoma/PARseq_torch/tar.gz/8ffcb95",
+  "revision": "8ffcb95",
+  "archive_commit": "8ffcb95825717b7e1eafa1aa8e268c306fb5b4cc",
+  "files": 21
+ },
+ "apple-ml-tract-ad25296": {
+  "url": "https://codeload.github.com/apple/ml-tract/tar.gz/ad25296",
+  "revision": "ad25296",
+  "archive_commit": "ad25296f36d42496d7f5615629abfc4e0e91f465",
+  "files": 30
+ },
+ "axelmunch-laser-tag-38f6fc0": {
+  "url": "https://codeload.github.com/axelmunch/laser-tag/tar.gz/38f6fc0",
+  "revision": "38f6fc0",
+  "archive_commit": "38f6fc0e06d6a823e28f5a64ea719e2e01b250d2",
+  "files": 50
+ },
+ "ashi-ta-speechGLUE-724cf40": {
+  "url": "https://codeload.github.com/ashi-ta/speechGLUE/tar.gz/724cf40",
+  "revision": "724cf40",
+  "archive_commit": "724cf40f307043d0de06dc5bb919424a916fb13d",
+  "files": 25
+ },
+ "blurgyy-jaxngp-adbe49e": {
+  "url": "https://codeload.github.com/blurgyy/jaxngp/tar.gz/adbe49e",
+  "revision": "adbe49e",
+  "archive_commit": "adbe49e069d27000bfa47da69087529310e67d98",
+  "files": 44
+ },
+ "bond-anton-BDPotentiometer-872a7e2": {
+  "url": "https://codeload.github.com/bond-anton/BDPotentiometer/tar.gz/872a7e2",
+  "revision": "872a7e2",
+  "archive_commit": "872a7e2705bb88bc6c7e5c9e88a1c94d27ad03dc",
+  "files": 35
+ },
+ "briandelmsft-STAT-Function-f91d421": {
+  "url": "https://codeload.github.com/briandelmsft/STAT-Function/tar.gz/f91d421",
+  "revision": "f91d421",
+  "archive_commit": "f91d4219b0824fb2dbe2a5eacf51af670689c1d3",
+  "files": 23
+ },
+ "brdav-cma-fdae11a": {
+  "url": "https://codeload.github.com/brdav/cma/tar.gz/fdae11a",
+  "revision": "fdae11a",
+  "archive_commit": "fdae11ad2254ab8c810cf2729a4fdd711d500d33",
+  "files": 31
+ },
+ "bufbuild-protovalidate-python-2eee9ba": {
+  "url": "https://codeload.github.com/bufbuild/protovalidate-python/tar.gz/2eee9ba",
+  "revision": "2eee9ba",
+  "archive_commit": "2eee9ba4d4ffba6929148e1638cf24b9424ede74",
+  "files": 36
+ },
+ "bytewax-rt-embed-7069fc6": {
+  "error": "curl: (22) The requested URL returned error: 404",
+  "url": "https://codeload.github.com/bytewax/rt-embed/tar.gz/7069fc6"
+ },
+ "callowayproject-bump-my-version-0cf1cb5": {
+  "url": "https://codeload.github.com/callowayproject/bump-my-version/tar.gz/0cf1cb5",
+  "revision": "0cf1cb5",
+  "archive_commit": "0cf1cb55bf2c0c9630b66b747ceda6d2cb7ca732",
+  "files": 31
+ },
+ "bxdoan-venom-auto-da0fcfa": {
+  "url": "https://codeload.github.com/bxdoan/venom-auto/tar.gz/da0fcfa",
+  "revision": "da0fcfa",
+  "archive_commit": "da0fcfaafb8269abc9a823e0f7bbc48612d8c998",
+  "files": 21
+ },
+ "camenduru-minigpt4-439e050": {
+  "url": "https://codeload.github.com/camenduru/minigpt4/tar.gz/439e050",
+  "revision": "439e050",
+  "archive_commit": "439e0503c2a05942b0945af0715792017cd041a0",
+  "files": 40
+ },
+ "ch3njust1n-generative-api-a2ac928": {
+  "url": "https://codeload.github.com/ch3njust1n/generative-api/tar.gz/a2ac928",
+  "revision": "a2ac928",
+  "archive_commit": "a2ac928d3440653d1ab632cb48b1ac6164082739",
+  "files": 26
+ },
+ "cibere-kick.py-03541c0": {
+  "url": "https://codeload.github.com/cibere/kick.py/tar.gz/03541c0",
+  "revision": "03541c0",
+  "archive_commit": "03541c0732ad85248a294fb3e96ae617688482f4",
+  "files": 37
+ },
+ "chatnoir-eu-web-content-extraction-benchmark-221b650": {
+  "url": "https://codeload.github.com/chatnoir-eu/web-content-extraction-benchmark/tar.gz/221b650",
+  "revision": "221b650",
+  "archive_commit": "221b6503d66bf4faa378e6ae3c3f63ee01d584c6",
+  "files": 28
+ },
+ "colindecourt-darod-ab4878e": {
+  "url": "https://codeload.github.com/colindecourt/darod/tar.gz/ab4878e",
+  "revision": "ab4878e",
+  "archive_commit": "ab4878eabd1b28e6f13abc530007ed3ec0fd3ee2",
+  "files": 31
+ },
+ "ches-001-metatune-278c315": {
+  "url": "https://codeload.github.com/ches-001/metatune/tar.gz/278c315",
+  "revision": "278c315",
+  "archive_commit": "278c315892708b8293cfb3d19d7a0437f8e40348",
+  "files": 25
+ },
+ "congtuong-docile-44e4fce": {
+  "url": "https://codeload.github.com/congtuong/docile/tar.gz/44e4fce",
+  "revision": "44e4fce",
+  "archive_commit": "44e4fcea63a01d7fcd38749757bebcf8c9994212",
+  "files": 45
+ },
+ "chrisrude-oobabot-fa234d6": {
+  "url": "https://codeload.github.com/chrisrude/oobabot/tar.gz/fa234d6",
+  "revision": "fa234d6",
+  "archive_commit": "fa234d6ab502423969946a801536abd6b4ba7ab8",
+  "files": 32
+ },
+ "continuum-llms-chatgpt-memory-ee08ccc": {
+  "url": "https://codeload.github.com/continuum-llms/chatgpt-memory/tar.gz/ee08ccc",
+  "revision": "ee08ccc",
+  "archive_commit": "ee08cccf903ea356ef08dd80b0f12e20c1763a97",
+  "files": 30
+ },
+ "continue-revolution-sd-webui-segment-anything-5df716b": {
+  "url": "https://codeload.github.com/continue-revolution/sd-webui-segment-anything/tar.gz/5df716b",
+  "revision": "5df716b",
+  "archive_commit": "5df716be8445e0f358f6e8d4b65a87cc611bfe08",
+  "files": 38
+ },
+ "czczup-GPTrans-1f6f651": {
+  "url": "https://codeload.github.com/czczup/GPTrans/tar.gz/1f6f651",
+  "revision": "1f6f651",
+  "archive_commit": "1f6f651840efd2d0c5bb583a73f9ed395c5be8dc",
+  "files": 25
+ },
+ "danilonumeroso-dar-64e8631": {
+  "url": "https://codeload.github.com/danilonumeroso/dar/tar.gz/64e8631",
+  "revision": "64e8631",
+  "archive_commit": "64e8631515fe7b2e936a88901854332bf12d8a30",
+  "files": 32
+ },
+ "crowdgames-sturgeon-pub-a235e6d": {
+  "url": "https://codeload.github.com/crowdgames/sturgeon-pub/tar.gz/a235e6d",
+  "revision": "a235e6d",
+  "archive_commit": "a235e6d55be0af1a2895e75099827054faa4ff65",
+  "files": 27
+ },
+ "danyi1212-celery-insights-a742653": {
+  "url": "https://codeload.github.com/danyi1212/celery-insights/tar.gz/a742653",
+  "revision": "a742653",
+  "archive_commit": "a742653d813fc4058be956edccb102221d3551a3",
+  "files": 33
+ },
+ "davidmaamoaix-singleline-311d35f": {
+  "url": "https://codeload.github.com/davidmaamoaix/singleline/tar.gz/311d35f",
+  "revision": "311d35f",
+  "archive_commit": "311d35fcc09fd551ffd1ada44e7a05551b365c3f",
+  "files": 25
+ },
+ "continuum-llms-acad-gpt-9513178": {
+  "url": "https://codeload.github.com/continuum-llms/acad-gpt/tar.gz/9513178",
+  "revision": "9513178",
+  "archive_commit": "95131788184f4b49de0a7d2bee552b89627187b0",
+  "files": 45
+ },
+ "davisyoshida-qax-34f0905": {
+  "url": "https://codeload.github.com/davisyoshida/qax/tar.gz/34f0905",
+  "revision": "34f0905",
+  "archive_commit": "34f09056818a295867c01b26979702ebc38be8bb",
+  "files": 24
+ },
+ "datasig-ac-uk-RoughPy-fbd9016": {
+  "url": "https://codeload.github.com/datasig-ac-uk/RoughPy/tar.gz/fbd9016",
+  "revision": "fbd9016",
+  "archive_commit": "fbd9016fe82d99495aea1b79edce5a0e29bfcfdc",
+  "files": 37
+ },
+ "dbt-labs-dbt-meshify-a11e507": {
+  "url": "https://codeload.github.com/dbt-labs/dbt-meshify/tar.gz/a11e507",
+  "revision": "a11e507",
+  "archive_commit": "a11e5075aac57e518f8ef8ba45d811e80d5b6c6f",
+  "files": 38
+ },
+ "diptanu-indexify-216ecf2": {
+  "url": "https://codeload.github.com/jackbackes/indexify/tar.gz/216ecf2",
+  "revision": "216ecf2",
+  "archive_commit": "216ecf289da61083515e0831218af31c0b6400af",
+  "files": 24
+ },
+ "devchat-ai-devchat-a8c53d2": {
+  "url": "https://codeload.github.com/devchat-ai/devchat/tar.gz/a8c53d2",
+  "revision": "a8c53d2",
+  "archive_commit": "a8c53d20bf85fe87a0f496111c75107246f7c415",
+  "files": 21
+ },
+ "dichem-django-excel-report-686e1da": {
+  "url": "https://codeload.github.com/dichem/django-excel-report/tar.gz/686e1da",
+  "revision": "686e1da",
+  "archive_commit": "686e1da6724f4e756fbf3daa3a5a920582c5deb9",
+  "files": 23
+ },
+ "diohabara-pychd-b1d0a38": {
+  "url": "https://codeload.github.com/diohabara/pychd/tar.gz/b1d0a38",
+  "revision": "b1d0a38",
+  "archive_commit": "b1d0a388e8ac5eaf6c2d603379635a5d61fa257f",
+  "files": 27
+ },
+ "doccano-doccano-mini-0ef6c33": {
+  "url": "https://codeload.github.com/doccano/doccano-mini/tar.gz/0ef6c33",
+  "revision": "0ef6c33",
+  "archive_commit": "0ef6c3368499eb172ff5c8c446d61c7f240baf8f",
+  "files": 20
+ },
+ "edsaav-nail-64acdc6": {
+  "url": "https://codeload.github.com/edsaav/nail/tar.gz/64acdc6",
+  "revision": "64acdc6",
+  "archive_commit": "64acdc6537534b97002fd11ae5969f98fd3dd630",
+  "files": 43
+ },
+ "deep-diver-TFX-WandB-05c63c4": {
+  "url": "https://codeload.github.com/deep-diver/TFX-WandB/tar.gz/05c63c4",
+  "revision": "05c63c4",
+  "archive_commit": "05c63c47722c7f1cab0d6d049908c9599ed84325",
+  "files": 22
+ },
+ "entangled-entangled.py-4dcbb63": {
+  "url": "https://codeload.github.com/entangled/entangled.py/tar.gz/4dcbb63",
+  "revision": "4dcbb63",
+  "archive_commit": "4dcbb637c0eefcce65b1e3bde98cff9f0bbc978e",
+  "files": 46
+ },
+ "edarchimbaud-systematic-trading-a9fec02": {
+  "url": "https://codeload.github.com/edarchimbaud/systematic-trading/tar.gz/a9fec02",
+  "revision": "a9fec02",
+  "archive_commit": "a9fec02ddbc6a31dcdcfea6d95f8de8155d34f32",
+  "files": 37
+ },
+ "eloimoliner-BABE-777b624": {
+  "url": "https://codeload.github.com/eloimoliner/BABE/tar.gz/777b624",
+  "revision": "777b624",
+  "archive_commit": "777b624cb119c5a60524af29419b98c94f1eac31",
+  "files": 29
+ },
+ "elementsinteractive-twyn-4517d87": {
+  "url": "https://codeload.github.com/elementsinteractive/twyn/tar.gz/4517d87",
+  "revision": "4517d87",
+  "archive_commit": "4517d879f304e7eadd9362a6005f75d88b767417",
+  "files": 42
+ },
+ "eurobios-scb-acrocord-94aeb5e": {
+  "url": "https://codeload.github.com/eurobios-scb/acrocord/tar.gz/94aeb5e",
+  "revision": "94aeb5e",
+  "archive_commit": "94aeb5e7830b3d4f75f112d7450172ded29e0f22",
+  "files": 25
+ },
+ "esnya-lm-talkbot-f072b85": {
+  "url": "https://codeload.github.com/esnya/lm-talkbot/tar.gz/f072b85",
+  "revision": "f072b85",
+  "archive_commit": "f072b85ed1913eb299fd535ba63fc59dcfbbf8de",
+  "files": 23
+ },
+ "epfml-landmark-attention-111ee30": {
+  "url": "https://codeload.github.com/epfml/landmark-attention/tar.gz/111ee30",
+  "revision": "111ee30",
+  "archive_commit": "111ee30e693ccc23a12b57c1d41f8ae2cc5b4867",
+  "files": 45
+ },
+ "ezhang7423-language-control-diffusion-63cdafb": {
+  "url": "https://codeload.github.com/ezhang7423/language-control-diffusion/tar.gz/63cdafb",
+  "revision": "63cdafb",
+  "archive_commit": "63cdafb63d166221549968c662562753f6ac5394",
+  "files": 25
+ },
+ "finopsfoundation-focus-spec-validator-7efbac5": {
+  "url": "https://codeload.github.com/finopsfoundation/focus-spec-validator/tar.gz/7efbac5",
+  "revision": "7efbac5",
+  "archive_commit": "7efbac5bb6b77c70716b8cad388289bd2f5491b0",
+  "files": 46
+ },
+ "fbdp1202-tts_data_engine-02353ab": {
+  "url": "https://codeload.github.com/fbdp1202/tts_data_engine/tar.gz/02353ab",
+  "revision": "02353ab",
+  "archive_commit": "02353ab95fa52e522ebdb4a6507ae4d65049a4ab",
+  "files": 30
+ },
+ "francoismdj-netbox-kea-dhcp-f53d9df": {
+  "url": "https://codeload.github.com/francoismdj/netbox-kea-dhcp/tar.gz/f53d9df",
+  "revision": "f53d9df",
+  "archive_commit": "f53d9df9d44281d8e2768337a0f38a387420eef6",
+  "files": 25
+ },
+ "gabrielmbmb-kaflow-1c5ec86": {
+  "url": "https://codeload.github.com/gabrielmbmb/kaflow/tar.gz/1c5ec86",
+  "revision": "1c5ec86",
+  "archive_commit": "1c5ec86993158c3be5d444bc973f0e0dd3de4785",
+  "files": 26
+ },
+ "ergodicio-adept-2c7eee5": {
+  "url": "https://codeload.github.com/ergodicio/adept/tar.gz/2c7eee5",
+  "revision": "2c7eee5",
+  "archive_commit": "2c7eee5159cad385e16da6819bb81f6200f09e97",
+  "files": 20
+ },
+ "geoffwhittington-meshtastic-matrix-relay-ffe969f": {
+  "url": "https://codeload.github.com/geoffwhittington/meshtastic-matrix-relay/tar.gz/ffe969f",
+  "revision": "ffe969f",
+  "archive_commit": "ffe969f77cc0971429d1ddb7f12371bbfe6359f6",
+  "files": 20
+ },
+ "fuzzylabs-matcha-examples-c780c2e": {
+  "url": "https://codeload.github.com/fuzzylabs/matcha-examples/tar.gz/c780c2e",
+  "revision": "c780c2e",
+  "archive_commit": "c780c2e4b7c69d9098401070c1c0dc191dee6e2b",
+  "files": 42
+ },
+ "gitguesser-gitguesser-297d633": {
+  "url": "https://codeload.github.com/gitguesser/gitguesser/tar.gz/297d633",
+  "revision": "297d633",
+  "archive_commit": "297d63335298dcb3f7b4b5240b25ab79933d091d",
+  "files": 31
+ },
+ "gorarakelyan-langchain-chatbot-72a8678": {
+  "url": "https://codeload.github.com/gorarakelyan/langchain-chatbot/tar.gz/72a8678",
+  "revision": "72a8678",
+  "archive_commit": "72a867876f32cd8ee6cf16c90b553bc8a6d8400a",
+  "files": 20
+ },
+ "graphcore-PopTransformer-1314598": {
+  "url": "https://codeload.github.com/tongjinle123/PopTransformer/tar.gz/1314598",
+  "revision": "1314598",
+  "archive_commit": "1314598f4abb04dd687400e1a08324e79cec0bde",
+  "files": 50
+ },
+ "google-research-precondition-861d2da": {
+  "url": "https://codeload.github.com/google-research/precondition/tar.gz/861d2da",
+  "revision": "861d2da",
+  "archive_commit": "861d2da991b69f290a4ff1f7e3385b29baadf0ba",
+  "files": 25
+ },
+ "griffinbholt-decisionmaking-code-py-e08645e": {
+  "url": "https://codeload.github.com/griffinbholt/decisionmaking-code-py/tar.gz/e08645e",
+  "revision": "e08645e",
+  "archive_commit": "e08645ec368f0ae0d60401632747fd3fa69f27c5",
+  "files": 47
+ },
+ "happen2me-subgraph-retrieval-toolkit-5655cb3": {
+  "url": "https://codeload.github.com/happen2me/subgraph-retrieval-toolkit/tar.gz/5655cb3",
+  "revision": "5655cb3",
+  "archive_commit": "5655cb3b28ad873e406447f39a672a6e4a1d25b9",
+  "files": 36
+ },
+ "graphcore-research-unit-scaling-demo-9d9daed": {
+  "url": "https://codeload.github.com/graphcore-research/unit-scaling-demo/tar.gz/9d9daed",
+  "revision": "9d9daed",
+  "archive_commit": "9d9daed4cab72496750e29bc483da04dfb15b27d",
+  "files": 29
+ },
+ "heng840-All_pipeline_Information_Extraction-e94dd96": {
+  "url": "https://codeload.github.com/heng840/All_pipeline_Information_Extraction/tar.gz/e94dd96",
+  "revision": "e94dd96",
+  "archive_commit": "e94dd96c923e35d1eb0b4a572c0fa92f9fb1bb71",
+  "files": 36
+ },
+ "husisy-arxiv-gpt-ef98efb": {
+  "url": "https://codeload.github.com/husisy/arxiv-gpt/tar.gz/ef98efb",
+  "revision": "ef98efb",
+  "archive_commit": "ef98efbc8e8b2fe9e4dbd37b9f011322b0e7315c",
+  "files": 21
+ },
+ "hugofloresgarcia-vampnet-6de4eeb": {
+  "url": "https://codeload.github.com/hugofloresgarcia/vampnet/tar.gz/6de4eeb",
+  "revision": "6de4eeb",
+  "archive_commit": "6de4eebe70cb266c8ba407182b231d247372ae1f",
+  "files": 24
+ },
+ "hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb": {
+  "url": "https://codeload.github.com/hyperliquid-dex/hyperliquid-python-sdk/tar.gz/6ddfbfb",
+  "revision": "6ddfbfb",
+  "archive_commit": "6ddfbfb853029e0abe6996cd0c04b502b5e31948",
+  "files": 22
+ },
+ "ini-multigrid-01ee811": {
+  "url": "https://codeload.github.com/ini/multigrid/tar.gz/01ee811",
+  "revision": "01ee811",
+  "archive_commit": "01ee8114e329ce8f67c995d5123e7efd7f7dbf1f",
+  "files": 30
+ },
+ "iqmo-org-magic_duckdb-62e6fcc": {
+  "url": "https://codeload.github.com/iqmo-org/magic_duckdb/tar.gz/62e6fcc",
+  "revision": "62e6fcc",
+  "archive_commit": "62e6fcc0ddfea098dc30f82ebcaab1c7f7f5a97d",
+  "files": 21
+ },
+ "irgolic-AutoPR-10e2891": {
+  "url": "https://codeload.github.com/irgolic/AutoPR/tar.gz/10e2891",
+  "revision": "10e2891",
+  "archive_commit": "10e289162e546d7098ae5bf2df983a97eb4f0493",
+  "files": 42
+ },
+ "hq0709-Depth-NeuS-49d93d4": {
+  "url": "https://codeload.github.com/hq0709/Depth-NeuS/tar.gz/49d93d4",
+  "revision": "49d93d4",
+  "archive_commit": "49d93d4001561a8fbde6eddce9592c5141b18672",
+  "files": 22
+ },
+ "iryna-kondr-scikit-llm-38ad5e9": {
+  "url": "https://codeload.github.com/iryna-kondr/scikit-llm/tar.gz/38ad5e9",
+  "revision": "38ad5e9",
+  "archive_commit": "38ad5e90ef9e7e2d516b06c30b14a9b1627cf588",
+  "files": 38
+ },
+ "isayahc-Semi-Automated-Youtube-Channel-80b0201": {
+  "url": "https://codeload.github.com/isayahc/Semi-Automated-Youtube-Channel/tar.gz/80b0201",
+  "revision": "80b0201",
+  "archive_commit": "80b020131cf751b04148e46f3f0b3351fb9124a9",
+  "files": 33
+ },
+ "jannerm-ddpo-f0b6ca7": {
+  "url": "https://codeload.github.com/jannerm/ddpo/tar.gz/f0b6ca7",
+  "revision": "f0b6ca7",
+  "archive_commit": "f0b6ca76516809b9534ad51bd4511117e8eb3682",
+  "files": 32
+ },
+ "iuiaoin-wechat-gptbot-b379085": {
+  "url": "https://codeload.github.com/iuiaoin/wechat-gptbot/tar.gz/b379085",
+  "revision": "b379085",
+  "archive_commit": "b379085422e7241163929de9451f1d6c708c7679",
+  "files": 29
+ },
+ "jborean93-dpapi-ng-57143c3": {
+  "url": "https://codeload.github.com/jborean93/dpapi-ng/tar.gz/57143c3",
+  "revision": "57143c3",
+  "archive_commit": "57143c31897e647d97f5a8b505188dc447025997",
+  "files": 35
+ },
+ "janghyuk-choi-slot-attention-lightning-2993443": {
+  "url": "https://codeload.github.com/janghyuk-choi/slot-attention-lightning/tar.gz/2993443",
+  "revision": "2993443",
+  "archive_commit": "299344388c805aa9f12bbbe0d021a1837a891205",
+  "files": 48
+ },
+ "jfamestad-TexasHoldemAgents-a171a13": {
+  "url": "https://codeload.github.com/jfamestad/TexasHoldemAgents/tar.gz/a171a13",
+  "revision": "a171a13",
+  "archive_commit": "a171a13a646c20f84f82e82cfa6a8e0d77a07159",
+  "files": 31
+ },
+ "jdum-asciinema-scene-82f586d": {
+  "url": "https://codeload.github.com/jdum/asciinema-scene/tar.gz/82f586d",
+  "revision": "82f586d",
+  "archive_commit": "82f586df6525b327395ad6c0a5393250d61fc62c",
+  "files": 21
+ },
+ "javiber-scrat-748926a": {
+  "url": "https://codeload.github.com/javiber/scrat/tar.gz/748926a",
+  "revision": "748926a",
+  "archive_commit": "748926afa54da381a54e95c79db3428dc1fe8771",
+  "files": 32
+ },
+ "kabachuha-sd-webui-text2video-20ead10": {
+  "url": "https://codeload.github.com/kabachuha/sd-webui-text2video/tar.gz/20ead10",
+  "revision": "20ead10",
+  "archive_commit": "20ead1033e6da2cd113c4762b7de5d9615c2c1c7",
+  "files": 42
+ },
+ "kaiokendev-superbig-be5500b": {
+  "url": "https://codeload.github.com/kaiokendev/superbig/tar.gz/be5500b",
+  "revision": "be5500b",
+  "archive_commit": "be5500b892a5359288f1786d50ae0ca7ee4c33db",
+  "files": 30
+ },
+ "kit-cel-mokka-8a555d9": {
+  "url": "https://codeload.github.com/kit-cel/mokka/tar.gz/8a555d9",
+  "revision": "8a555d9",
+  "archive_commit": "8a555d9d818c3a3e5e9af3faa77927f11abde901",
+  "files": 42
+ },
+ "kaiko-ai-typedspark-cf5bc65": {
+  "url": "https://codeload.github.com/kaiko-ai/typedspark/tar.gz/cf5bc65",
+  "revision": "cf5bc65",
+  "archive_commit": "cf5bc65ef7650eabc5b3434efbb392dd89df812e",
+  "files": 42
+ },
+ "lambrou-SemTerm-b57ef90": {
+  "url": "https://codeload.github.com/lambrou/SemTerm/tar.gz/b57ef90",
+  "revision": "b57ef90",
+  "archive_commit": "b57ef9090c22fa0c1aed59199b43011e5b73949b",
+  "files": 40
+ },
+ "kadirnar-segment-anything-video-039392c": {
+  "url": "https://codeload.github.com/kadirnar/segment-anything-video/tar.gz/039392c",
+  "revision": "039392c",
+  "archive_commit": "039392c0cc8c48824b5213d2433fd391bea4fc68",
+  "files": 32
+ },
+ "langchain-ai-kork-3ff7137": {
+  "url": "https://codeload.github.com/langchain-ai/kork/tar.gz/3ff7137",
+  "revision": "3ff7137",
+  "archive_commit": "3ff713763a944f5b81ba947b64076788e8d418b1",
+  "files": 27
+ },
+ "last-war-photoshare-fastapi-67888ff": {
+  "url": "https://codeload.github.com/last-war/photoshare-fastapi/tar.gz/67888ff",
+  "revision": "67888ff",
+  "archive_commit": "67888ffa357426a6d935b9ad757e0429e89eadaa",
+  "files": 45
+ },
+ "leandl-wvalidate-8cb9603": {
+  "url": "https://codeload.github.com/leandl/wvalidate/tar.gz/8cb9603",
+  "revision": "8cb9603",
+  "archive_commit": "8cb96037724e89cc25b0fce599e7cd4d1dbe0a1a",
+  "files": 33
+ },
+ "leggedrobotics-rayen-2ac7086": {
+  "url": "https://codeload.github.com/leggedrobotics/rayen/tar.gz/2ac7086",
+  "revision": "2ac7086",
+  "archive_commit": "2ac70869f84aab391f296593672cc190432d8cf9",
+  "files": 20
+ },
+ "light1726-BetaVAE_VC-08902f2": {
+  "url": "https://codeload.github.com/light1726/BetaVAE_VC/tar.gz/08902f2",
+  "revision": "08902f2",
+  "archive_commit": "08902f2a561c38284485ef6cd230bd43d5471b78",
+  "files": 24
+ },
+ "lhenault-simpleAI-1ac4954": {
+  "url": "https://codeload.github.com/lhenault/simpleAI/tar.gz/1ac4954",
+  "revision": "1ac4954",
+  "archive_commit": "1ac49549d1511ed26f5a6dbc06dc62470cff8034",
+  "files": 41
+ },
+ "lskyset-priconne-asset-extractor-3d54812": {
+  "url": "https://codeload.github.com/lskyset/priconne-asset-extractor/tar.gz/3d54812",
+  "revision": "3d54812",
+  "archive_commit": "3d54812b06256df82054fd181bcdd9ae3d15f42c",
+  "files": 25
+ },
+ "log10-io-log10-d605f37": {
+  "url": "https://codeload.github.com/log10-io/log10/tar.gz/d605f37",
+  "revision": "d605f37",
+  "archive_commit": "d605f3721596ca8c8eb1fd5e0dae3937c2ce3c1d",
+  "files": 39
+ },
+ "lucmos-powermanim-1bcf62a": {
+  "url": "https://codeload.github.com/lucmos/powermanim/tar.gz/1bcf62a",
+  "revision": "1bcf62a",
+  "archive_commit": "1bcf62a2eb3716bef6656267d160fc223c255ce8",
+  "files": 25
+ },
+ "lwb2099-stable_diffusion_pytorch-dbdb663": {
+  "url": "https://codeload.github.com/lwb2099/stable_diffusion_pytorch/tar.gz/dbdb663",
+  "revision": "dbdb663",
+  "archive_commit": "dbdb66335bf3bcde9de8729f931f5745c5319bb8",
+  "files": 26
+ },
+ "lxjmaster-ja3requests-90a33e6": {
+  "url": "https://codeload.github.com/lxjmaster/ja3requests/tar.gz/90a33e6",
+  "revision": "90a33e6",
+  "archive_commit": "90a33e63baa1d5172254d5b291c54cc0c224074f",
+  "files": 24
+ },
+ "maybelinot-yamx-5e304a5": {
+  "url": "https://codeload.github.com/maybelinot/yamx/tar.gz/5e304a5",
+  "revision": "5e304a5",
+  "archive_commit": "5e304a51421e5fe7feb08dca3e5cbccefd0f7de6",
+  "files": 31
+ },
+ "maxvanspengler-hyperbolic_learning_library-f6cfca3": {
+  "url": "https://codeload.github.com/maxvanspengler/hyperbolic_learning_library/tar.gz/f6cfca3",
+  "revision": "f6cfca3",
+  "archive_commit": "f6cfca3d13f975436958ecaa82c9906b7435a5d4",
+  "files": 47
+ },
+ "marcpage-pylavi-90a3e81": {
+  "url": "https://codeload.github.com/marcpage/pylavi/tar.gz/90a3e81",
+  "revision": "90a3e81",
+  "archive_commit": "90a3e8122b3b1d48f91f7a821844140c85e4a6cd",
+  "files": 26
+ },
+ "mecene-studio-debugGpt-20e9b61": {
+  "url": "https://codeload.github.com/mecene-studio/debugGpt/tar.gz/20e9b61",
+  "revision": "20e9b61",
+  "archive_commit": "20e9b61c99b186df83d3c70e5185aaf43db7f0ad",
+  "files": 21
+ },
+ "manoskary-vocsep_ijcai2023-ae7bef9": {
+  "url": "https://codeload.github.com/manoskary/vocsep_ijcai2023/tar.gz/ae7bef9",
+  "revision": "ae7bef9",
+  "archive_commit": "ae7bef974d0621ec906e0b1bebcf97ab571a89d5",
+  "files": 48
+ },
+ "melMass-comfy_mtb-3b07984": {
+  "url": "https://codeload.github.com/melMass/comfy_mtb/tar.gz/3b07984",
+  "revision": "3b07984",
+  "archive_commit": "3b07984716402fbbf5da41020bf73befd52e7ebf",
+  "files": 28
+ },
+ "ml-opt-lab-sdmgrad-86963c6": {
+  "error": "curl: (22) The requested URL returned error: 404",
+  "url": "https://codeload.github.com/ml-opt-lab/sdmgrad/tar.gz/86963c6"
+ },
+ "metalbobinou-python-ListComparator-00b6794": {
+  "url": "https://codeload.github.com/metalbobinou/python-ListComparator/tar.gz/00b6794",
+  "revision": "00b6794",
+  "archive_commit": "00b6794d0cbceaf99614f67ca45d4e1f560bf0d5",
+  "files": 24
+ },
+ "memew1se-OpenRSS-f7b766b": {
+  "url": "https://codeload.github.com/memew1se/OpenRSS/tar.gz/f7b766b",
+  "revision": "f7b766b",
+  "archive_commit": "f7b766b1d2259c7eff0d5c231ec55fc42d561ff1",
+  "files": 22
+ },
+ "microsoft-seqrecord-55c8d91": {
+  "url": "https://codeload.github.com/microsoft/seqrecord/tar.gz/55c8d91",
+  "revision": "55c8d91",
+  "archive_commit": "55c8d9126a0281e4049fab590436836a588192c6",
+  "files": 27
+ },
+ "ml-research-SLASH-8d0f42d": {
+  "url": "https://codeload.github.com/ml-research/SLASH/tar.gz/8d0f42d",
+  "revision": "8d0f42d",
+  "archive_commit": "8d0f42d5bda62d300e650a462d54adb9edc60379",
+  "files": 49
+ },
+ "nccgroup-libslub-7732a54": {
+  "url": "https://codeload.github.com/nccgroup/libslub/tar.gz/7732a54",
+  "revision": "7732a54",
+  "archive_commit": "7732a549830c1ac7364f65021f356ede813b5c3e",
+  "files": 41
+ },
+ "nyaarium-blender-nyaatools-4fc69af": {
+  "url": "https://codeload.github.com/nyaarium/blender-nyaatools/tar.gz/4fc69af",
+  "revision": "4fc69af",
+  "archive_commit": "4fc69af947d195a662426a40ef1d3082e0c1a099",
+  "files": 49
+ },
+ "neo4j-NaLLM-ca04662": {
+  "url": "https://codeload.github.com/neo4j/NaLLM/tar.gz/ca04662",
+  "revision": "ca04662",
+  "archive_commit": "ca04662cc1a3e4d6be1e5a9744d299c37e11333a",
+  "files": 22
+ },
+ "medley56-space_packet_parser-d94290c": {
+  "url": "https://codeload.github.com/medley56/space_packet_parser/tar.gz/d94290c",
+  "revision": "d94290c",
+  "archive_commit": "d94290c41491d306733e6e761f70fe462a053893",
+  "files": 21
+ },
+ "mlfoundations-dataset2metadata-a673a83": {
+  "url": "https://codeload.github.com/mlfoundations/dataset2metadata/tar.gz/a673a83",
+  "revision": "a673a83",
+  "archive_commit": "a673a83e12a5ebf3c77cc3484739adc55c959829",
+  "files": 20
+ },
+ "obahamonde-aiofauna-67993d2": {
+  "url": "https://codeload.github.com/obahamonde/aiofauna/tar.gz/67993d2",
+  "revision": "67993d2",
+  "archive_commit": "67993d2596f4ecf294143666231d581606bd8875",
+  "files": 21
+ },
+ "odtuyzt-chrono-kit-923b505": {
+  "url": "https://codeload.github.com/odtuyzt/chrono-kit/tar.gz/923b505",
+  "revision": "923b505",
+  "archive_commit": "923b505c5e5ac5d483d4f33075c0894d3eac35f1",
+  "files": 23
+ },
+ "open-mmlab-Multimodal-GPT-9c73e47": {
+  "url": "https://codeload.github.com/open-mmlab/Multimodal-GPT/tar.gz/9c73e47",
+  "revision": "9c73e47",
+  "archive_commit": "9c73e47ad6c339e828a44f164d1a2c5bff904747",
+  "files": 37
+ },
+ "paulromano-endf-python-745bbb5": {
+  "url": "https://codeload.github.com/paulromano/endf-python/tar.gz/745bbb5",
+  "revision": "745bbb5",
+  "archive_commit": "745bbb5904c7c3ff8c547b7c70d87fa033e47004",
+  "files": 33
+ },
+ "pawelkn-xapi-python-788a721": {
+  "url": "https://codeload.github.com/pawelkn/xapi-python/tar.gz/788a721",
+  "revision": "788a721",
+  "archive_commit": "788a721d092dcde114d126d8a6a5a07a556bea94",
+  "files": 20
+ },
+ "opensean-kedro-graphql-75c7dae": {
+  "url": "https://codeload.github.com/opensean/kedro-graphql/tar.gz/75c7dae",
+  "revision": "75c7dae",
+  "archive_commit": "75c7dae076d43f4939f925d68028b043d1e10162",
+  "files": 41
+ },
+ "peach-db-peachdb-0fb089b": {
+  "url": "https://codeload.github.com/peach-db/peachdb/tar.gz/0fb089b",
+  "revision": "0fb089b",
+  "archive_commit": "0fb089be55858e4b3132f497c534e0ba9fc1c6b6",
+  "files": 29
+ },
+ "philtabor-ProtoRL-31f81e7": {
+  "url": "https://codeload.github.com/philtabor/ProtoRL/tar.gz/31f81e7",
+  "revision": "31f81e7",
+  "archive_commit": "31f81e755ee346cf5a6667b96bf69f526109947d",
+  "files": 45
+ },
+ "pnkraemer-matfree-9b88279": {
+  "url": "https://codeload.github.com/pnkraemer/matfree/tar.gz/9b88279",
+  "revision": "9b88279",
+  "archive_commit": "9b882791b6309116ac7f41c48cf3ba031721bc78",
+  "files": 44
+ },
+ "ortursucceeh-Project-PhotoShare-1942d61": {
+  "url": "https://codeload.github.com/ortursucceeh/Project-PhotoShare/tar.gz/1942d61",
+  "revision": "1942d61",
+  "archive_commit": "1942d61c87d18cd692378734146b7bcd3d1a708d",
+  "files": 45
+ },
+ "profcomff-social-api-d0b645b": {
+  "url": "https://codeload.github.com/profcomff/social-api/tar.gz/d0b645b",
+  "revision": "d0b645b",
+  "archive_commit": "d0b645bec48817fba21c0606fa87e903601ee47b",
+  "files": 26
+ },
+ "pygfx-gfxmorph-0a3a9d9": {
+  "url": "https://codeload.github.com/pygfx/gfxmorph/tar.gz/0a3a9d9",
+  "revision": "0a3a9d9",
+  "archive_commit": "0a3a9d938b750e56c4a8f1978195a72c4e72918d",
+  "files": 20
+ },
+ "prophecy-io-spark-ai-fd52ad1": {
+  "url": "https://codeload.github.com/krish240574/spark-ai/tar.gz/fd52ad1",
+  "revision": "fd52ad1",
+  "archive_commit": "fd52ad192610e7583933c4feff0dbe3d5b160210",
+  "files": 22
+ },
+ "pomponchik-instld-1df14ba": {
+  "url": "https://codeload.github.com/pomponchik/instld/tar.gz/1df14ba",
+  "revision": "1df14ba",
+  "archive_commit": "1df14ba5875937c798b22446985de51fd777132e",
+  "files": 37
+ },
+ "remixer-dec-botality-ii-f8402d5": {
+  "url": "https://codeload.github.com/remixer-dec/botality-ii/tar.gz/f8402d5",
+  "revision": "f8402d5",
+  "archive_commit": "f8402d54b24041ebf1ea11aa7f4da31ad142e507",
+  "files": 50
+ },
+ "rmihaylov-falcontune-6bd029e": {
+  "url": "https://codeload.github.com/rmihaylov/falcontune/tar.gz/6bd029e",
+  "revision": "6bd029e",
+  "archive_commit": "6bd029e5a89f58c4eea9056ee1c86127e1200876",
+  "files": 27
+ },
+ "quarkslab-pastis-d790def": {
+  "url": "https://codeload.github.com/quarkslab/pastis/tar.gz/d790def",
+  "revision": "d790def",
+  "archive_commit": "d790def9f50eca998529155bb2f6d729b27e6048",
+  "files": 42
+ },
+ "rosemary666-chatgpt-3adfb2d": {
+  "url": "https://codeload.github.com/rosemary666/chatgpt/tar.gz/3adfb2d",
+  "revision": "3adfb2d",
+  "archive_commit": "3adfb2da2d986ed4fcc4341c95582a981744a57e",
+  "files": 28
+ },
+ "scottjiao-SlotGAT_ICML23-4aa4583": {
+  "url": "https://codeload.github.com/scottjiao/SlotGAT_ICML23/tar.gz/4aa4583",
+  "revision": "4aa4583",
+  "archive_commit": "4aa458316b7e410847bfc2de8e96aea5d6811f2a",
+  "files": 30
+ },
+ "slewie-HypONIC-5b95063": {
+  "url": "https://codeload.github.com/slewie/HypONIC/tar.gz/5b95063",
+  "revision": "5b95063",
+  "archive_commit": "5b95063b7e43381de6e25e73c10c697c2bbe52b7",
+  "files": 32
+ },
+ "salesforce-AuditNLG-c473044": {
+  "url": "https://codeload.github.com/salesforce/AuditNLG/tar.gz/c473044",
+  "revision": "c473044",
+  "archive_commit": "c473044cdb1642ea24c95f558430b48385b4d18a",
+  "files": 42
+ },
+ "satyapravin-Deribit-Option-Arb-c6fead7": {
+  "url": "https://codeload.github.com/satyapravin/Deribit-Option-Arb/tar.gz/c6fead7",
+  "revision": "c6fead7",
+  "archive_commit": "c6fead76aa7b1fc10c66f5599cc240b04a3f51a7",
+  "files": 21
+ },
+ "shug2k-content-review-tool-93305bb": {
+  "url": "https://codeload.github.com/shug2k/content-review-tool/tar.gz/93305bb",
+  "revision": "93305bb",
+  "archive_commit": "93305bb9b1dbd805bf02679364e3c9c068ca1460",
+  "files": 22
+ },
+ "run-llama-llama-lab-3364c9e": {
+  "url": "https://codeload.github.com/run-llama/llama-lab/tar.gz/3364c9e",
+  "revision": "3364c9e",
+  "archive_commit": "3364c9eae1dadefccad8fa904296f19e0bf045da",
+  "files": 28
+ },
+ "ryongithub-GatedPromptTuning-1de14b5": {
+  "url": "https://codeload.github.com/ryongithub/GatedPromptTuning/tar.gz/1de14b5",
+  "revision": "1de14b5",
+  "archive_commit": "1de14b5ae2fb98080ebbed4cd0a5bf687e5a875e",
+  "files": 50
+ },
+ "swan-utokyo-deir-385d351": {
+  "url": "https://codeload.github.com/swan-utokyo/deir/tar.gz/385d351",
+  "revision": "385d351",
+  "archive_commit": "385d351093cb8b2b030403240bc3404d910216bd",
+  "files": 26
+ },
+ "sweetice-PEER-CVPR23-142442f": {
+  "url": "https://codeload.github.com/sweetice/PEER-CVPR23/tar.gz/142442f",
+  "revision": "142442f",
+  "archive_commit": "142442fb7dcec761be5851ca2cfcf1afe00b4af5",
+  "files": 23
+ },
+ "taptorestart-forms-40b1a91": {
+  "url": "https://codeload.github.com/taptorestart/forms/tar.gz/40b1a91",
+  "revision": "40b1a91",
+  "archive_commit": "40b1a912bad16141acaf56c679576fee7c9a0294",
+  "files": 41
+ },
+ "tarsil-databasez-01b23b0": {
+  "url": "https://codeload.github.com/tarsil/databasez/tar.gz/01b23b0",
+  "revision": "01b23b0",
+  "archive_commit": "01b23b08038556b0ba50b807c0144c4ff2898732",
+  "files": 35
+ },
+ "solo-spice-sospice-64c941b": {
+  "url": "https://codeload.github.com/solo-spice/sospice/tar.gz/64c941b",
+  "revision": "64c941b",
+  "archive_commit": "64c941b14e512603c9de1817adadd06375951005",
+  "files": 31
+ },
+ "speedb-io-log-parser-d600b0e": {
+  "url": "https://codeload.github.com/speedb-io/log-parser/tar.gz/d600b0e",
+  "revision": "d600b0e",
+  "archive_commit": "d600b0e3668180aa4199cc25c3db5367cbc88e11",
+  "files": 43
+ },
+ "techonomydev-django-crispy-tableselect-e2e7016": {
+  "url": "https://codeload.github.com/techonomydev/django-crispy-tableselect/tar.gz/e2e7016",
+  "revision": "e2e7016",
+  "archive_commit": "e2e701637919efa73a74bdd7dcc34a5e091a5e79",
+  "files": 28
+ },
+ "theneonwhale-frt-photo-share-6659afb": {
+  "url": "https://codeload.github.com/theneonwhale/frt-photo-share/tar.gz/6659afb",
+  "revision": "6659afb",
+  "archive_commit": "6659afb5189b1873176dbadd624a360e7d9c80df",
+  "files": 32
+ },
+ "thuliu-yt16-dualvector-e5ae56e": {
+  "url": "https://codeload.github.com/thuliu-yt16/dualvector/tar.gz/e5ae56e",
+  "revision": "e5ae56e",
+  "archive_commit": "e5ae56e1d2351661c0a2d7aaca459f1bc6f3c4e5",
+  "files": 30
+ },
+ "tongyuantongyu-cycmunet-3c34dbe": {
+  "url": "https://codeload.github.com/tongyuantongyu/cycmunet/tar.gz/3c34dbe",
+  "revision": "3c34dbe",
+  "archive_commit": "3c34dbe26d76481a18f3610779a4d83a012e0836",
+  "files": 30
+ },
+ "tigrisdata-tigris-client-python-667d484": {
+  "url": "https://codeload.github.com/daveads/tigris-client-python/tar.gz/667d484",
+  "revision": "667d484",
+  "archive_commit": "667d484dd4c6159a7e55a6e70c8a5cf3a23c3971",
+  "files": 31
+ },
+ "tungduongbk-airflow-custom-plugins-f0f571d": {
+  "url": "https://codeload.github.com/tungduongbk/airflow-custom-plugins/tar.gz/f0f571d",
+  "revision": "f0f571d",
+  "archive_commit": "f0f571d8e61b49386374fbdcc3d04946f726fe2c",
+  "files": 38
+ },
+ "teelinsan-parallel-decoding-b16a009": {
+  "url": "https://codeload.github.com/teelinsan/parallel-decoding/tar.gz/b16a009",
+  "revision": "b16a009",
+  "archive_commit": "b16a009574003f70ed832c5a5952848a0e6227a0",
+  "files": 27
+ },
+ "turboderp-exllama-a544085": {
+  "url": "https://codeload.github.com/turboderp/exllama/tar.gz/a544085",
+  "revision": "a544085",
+  "archive_commit": "a544085807c2928ef73ff70a6b55eec18e7c2313",
+  "files": 21
+ },
+ "uripeled2-llm-client-sdk-66af541": {
+  "url": "https://codeload.github.com/uripeled2/llm-client-sdk/tar.gz/66af541",
+  "revision": "66af541",
+  "archive_commit": "66af541132c7e84648883dbfae80e8ecc2c0c67e",
+  "files": 41
+ },
+ "v-mikhaylov-tfold-release-e2bae1f": {
+  "url": "https://codeload.github.com/v-mikhaylov/tfold-release/tar.gz/e2bae1f",
+  "revision": "e2bae1f",
+  "archive_commit": "e2bae1f962fa323be2b7f67fc2a8502713ab2434",
+  "files": 29
+ },
+ "usecakework-async-backend-c288d0b": {
+  "url": "https://codeload.github.com/usecakework/async-backend/tar.gz/c288d0b",
+  "revision": "c288d0b",
+  "archive_commit": "c288d0bff9a69486e4866f0124652d0364ea3349",
+  "files": 23
+ },
+ "viper-framework-viper2-bd8aa34": {
+  "url": "https://codeload.github.com/viper-framework/viper2/tar.gz/bd8aa34",
+  "revision": "bd8aa34",
+  "archive_commit": "bd8aa34007de44aebab56c65e71d32f6643f7d93",
+  "files": 33
+ },
+ "vectara-vectara-ingest-0a867f1": {
+  "url": "https://codeload.github.com/vectara/vectara-ingest/tar.gz/0a867f1",
+  "revision": "0a867f1",
+  "archive_commit": "0a867f11945b9b722777a143b539c22fb5cb7449",
+  "files": 25
+ },
+ "vetka925-llms-lora-8bit-4bit-finetuning-lit-eb1b149": {
+  "url": "https://codeload.github.com/vetka925/llms-lora-8bit-4bit-finetuning-lit/tar.gz/eb1b149",
+  "revision": "eb1b149",
+  "archive_commit": "eb1b149fc4ff5981fe1e63f4ce70fe355f2a50b8",
+  "files": 20
+ },
+ "vsiegel-thoughttree-84b1498": {
+  "url": "https://codeload.github.com/vsiegel/thoughttree/tar.gz/84b1498",
+  "revision": "84b1498",
+  "archive_commit": "84b1498f48efd6e95e5efa4ad18ce87cececd1e1",
+  "files": 46
+ },
+ "vladkens-twscrape-4f2ee7f": {
+  "url": "https://codeload.github.com/vladkens/twscrape/tar.gz/4f2ee7f",
+  "revision": "4f2ee7f",
+  "archive_commit": "4f2ee7ff8e04a863337273f962278339e3391333",
+  "files": 23
+ },
+ "virtualzx-nad-easy_llm_agents-8a29505": {
+  "url": "https://codeload.github.com/virtualzx-nad/easy_llm_agents/tar.gz/8a29505",
+  "revision": "8a29505",
+  "archive_commit": "8a29505b76001443782dfe8d35d93f508b11f828",
+  "files": 32
+ },
+ "wolfhoundgelert-xman-1da4d2d": {
+  "url": "https://codeload.github.com/wolfhoundgelert/xman/tar.gz/1da4d2d",
+  "revision": "1da4d2d",
+  "archive_commit": "1da4d2d01cc5f9141407ca7f4e3c03bbfb3814be",
+  "files": 28
+ },
+ "xsfa-pointstorm-ede28ec": {
+  "url": "https://codeload.github.com/xsfa/pointstorm/tar.gz/ede28ec",
+  "revision": "ede28ec",
+  "archive_commit": "ede28eced226297da36ef3725e931df5f070da90",
+  "files": 20
+ },
+ "xrcyz-dpg-swisscontrols-9412ad4": {
+  "url": "https://codeload.github.com/xrcyz/dpg-swisscontrols/tar.gz/9412ad4",
+  "revision": "9412ad4",
+  "archive_commit": "9412ad4ccda6190b05260b3736e81e4c0df7f1b4",
+  "files": 25
+ },
+ "yangalan123-Amortized-Interpretability-13e3500": {
+  "url": "https://codeload.github.com/yangalan123/Amortized-Interpretability/tar.gz/13e3500",
+  "revision": "13e3500",
+  "archive_commit": "13e3500e363d56c5795c623cac2512c6ea8c8bb7",
+  "files": 23
+ },
+ "yairl-r1xbot-5323f61": {
+  "url": "https://codeload.github.com/yairl/r1xbot/tar.gz/5323f61",
+  "revision": "5323f61",
+  "archive_commit": "5323f61a4f77b0de20b3801537e9c10d84ba93b3",
+  "files": 30
+ },
+ "willleeney-ugle-7cfe1b3": {
+  "url": "https://codeload.github.com/willleeney/ugle/tar.gz/7cfe1b3",
+  "revision": "7cfe1b3",
+  "archive_commit": "7cfe1b3f0ffa35c8a141aed0581692302ebcf56a",
+  "files": 24
+ },
+ "ycyy-faster-whisper-webui-fe432f8": {
+  "url": "https://codeload.github.com/ycyy/faster-whisper-webui/tar.gz/fe432f8",
+  "revision": "fe432f8",
+  "archive_commit": "fe432f84c54d7481c835edaf97eedce228f8100c",
+  "files": 27
+ },
+ "yangbang18-ZeroNLG-bbd3f33": {
+  "url": "https://codeload.github.com/yangbang18/ZeroNLG/tar.gz/bbd3f33",
+  "revision": "bbd3f33",
+  "archive_commit": "bbd3f337182d3d2916b8066c0dd6aabf0427c2bc",
+  "files": 37
+ },
+ "ycc140-fastapi_messaging-bed8c86": {
+  "url": "https://codeload.github.com/ycc140/fastapi_messaging/tar.gz/bed8c86",
+  "revision": "bed8c86",
+  "archive_commit": "bed8c869d325a09d9e8afe1addf67686190cfb45",
+  "files": 44
+ },
+ "yoheinakajima-babyagi-d10b08c": {
+  "url": "https://codeload.github.com/yoheinakajima/babyagi/tar.gz/d10b08c",
+  "revision": "d10b08c",
+  "archive_commit": "d10b08ceea3314ac86e3832c0a9045c663a73a7c",
+  "files": 29
+ },
+ "yotakayama-STLCCP-edcfad4": {
+  "url": "https://codeload.github.com/yotakayama/STLCCP/tar.gz/edcfad4",
+  "revision": "edcfad4",
+  "archive_commit": "edcfad4b2405980b1e93f14e983f496d3501d662",
+  "files": 32
+ },
+ "20171130-llmux-249dcdb": {
+  "url": "https://codeload.github.com/AaronWhy/llmux/tar.gz/249dcdb",
+  "revision": "249dcdb",
+  "archive_commit": "249dcdb6b78f2dade191b0cc108395a1344125b3",
+  "files": 26
+ },
+ "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": {
+  "url": "https://codeload.github.com/yuyujunjun/RSMT-Realtime-Stylized-Motion-Transition/tar.gz/67c65b7",
+  "revision": "67c65b7",
+  "archive_commit": "67c65b754edf914fa0d60ad91a770797396f6b0a",
+  "files": 40
+ },
+ "AdaptChat-adapt.py-9e079c0": {
+  "url": "https://codeload.github.com/AdaptChat/adapt.py/tar.gz/9e079c0",
+  "revision": "9e079c0",
+  "archive_commit": "9e079c0f3ab8c487a0b85c1f92f8ac7a25560f8f",
+  "files": 30
+ },
+ "0xDebabrata-citrus-3621143": {
+  "url": "https://codeload.github.com/0xDebabrata/citrus/tar.gz/3621143",
+  "revision": "3621143",
+  "archive_commit": "3621143bd3497a0630882f2b5b828af8749d4ea7",
+  "files": 22
+ },
+ "34j-boost-loss-ff08630": {
+  "url": "https://codeload.github.com/34j/boost-loss/tar.gz/ff08630",
+  "revision": "ff08630",
+  "archive_commit": "ff08630e56358a3caafe8f02084afa0a74a3fea7",
+  "files": 20
+ },
+ "CassioML-cassio-7953897": {
+  "url": "https://codeload.github.com/CassioML/cassio/tar.gz/7953897",
+  "revision": "7953897",
+  "archive_commit": "7953897ceb21fb35f94fd3ecf8f40549d577c249",
+  "files": 33
+ },
+ "AlphaDinosaur89-glang-de75a3e": {
+  "url": "https://codeload.github.com/AlphaDinosaur89/glang/tar.gz/de75a3e",
+  "revision": "de75a3e",
+  "archive_commit": "de75a3ec6b32775f992b7f1b227ffa162a64cb61",
+  "files": 24
+ },
+ "3dlg-hcvc-M3DRef-CLIP-420419e": {
+  "url": "https://codeload.github.com/3dlg-hcvc/M3DRef-CLIP/tar.gz/420419e",
+  "revision": "420419e",
+  "archive_commit": "420419e261526e10157b6de1c148c6ee09614f4b",
+  "files": 35
+ },
+ "Co1Li1La1-yoshino-bot-5fe202f": {
+  "url": "https://archive.softwareheritage.org/api/1/revision/5fe202f896d00fed990c5b9b9f4bab92e6a03984/",
+  "archive_commit": "5fe202f896d00fed990c5b9b9f4bab92e6a03984",
+  "revision": "5fe202f",
+  "files": 26
+ },
+ "CPJKU-paow-c8ead3d": {
+  "url": "https://codeload.github.com/CPJKU/paow/tar.gz/c8ead3d",
+  "revision": "c8ead3d",
+  "archive_commit": "c8ead3d82aa2905dad3826aca4a468dab36c59e7",
+  "files": 28
+ },
+ "ChuloAI-BrainChulo-cacf3ac": {
+  "url": "https://codeload.github.com/ChuloAI/BrainChulo/tar.gz/cacf3ac",
+  "revision": "cacf3ac",
+  "archive_commit": "cacf3acff407ed131ef02196dfede54d8ff216da",
+  "files": 35
+ },
+ "DMSintalor-OJ-Be-f04ae6e": {
+  "url": "https://codeload.github.com/DMSintalor/OJ-Be/tar.gz/f04ae6e",
+  "revision": "f04ae6e",
+  "archive_commit": "f04ae6ef063c468b12f4160e03a2f2d7f928fe0d",
+  "files": 34
+ },
+ "Cybereason-eztw-94a0ae9": {
+  "url": "https://codeload.github.com/Cybereason/eztw/tar.gz/94a0ae9",
+  "revision": "94a0ae9",
+  "archive_commit": "94a0ae9c6a1693209ccd3efcb5dd2cb41e013a52",
+  "files": 22
+ },
+ "Donnype-xtdb-py-fc89588": {
+  "url": "https://codeload.github.com/Donnype/xtdb-py/tar.gz/fc89588",
+  "revision": "fc89588",
+  "archive_commit": "fc895881aa9f1acfd320adc0c635493e7f09bdb3",
+  "files": 21
+ },
+ "FabienRoger-concistency-lenses-6500b44": {
+  "url": "https://codeload.github.com/FabienRoger/concistency-lenses/tar.gz/6500b44",
+  "revision": "6500b44",
+  "archive_commit": "6500b44b1405d6d34f9d9e4d8c13dbb744c9e4c7",
+  "files": 45
+ },
+ "FrancescoSaverioZuppichini-LinkedInGPT-e0c1552": {
+  "url": "https://codeload.github.com/FrancescoSaverioZuppichini/LinkedInGPT/tar.gz/e0c1552",
+  "revision": "e0c1552",
+  "archive_commit": "e0c15521ebc2730e9bcc11051203a0b59f3c440b",
+  "files": 27
+ },
+ "EmbedInAI-EmbedInDB-b2d7852": {
+  "url": "https://codeload.github.com/EmbedInAI/EmbedInDB/tar.gz/b2d7852",
+  "revision": "b2d7852",
+  "archive_commit": "b2d785222202f5561ce661e52506416a9d57fc7b",
+  "files": 40
+ },
+ "GenBench-genbench_cbt-caa63fb": {
+  "url": "https://codeload.github.com/GenBench/genbench_cbt_2023/tar.gz/caa63fb",
+  "revision": "caa63fb",
+  "archive_commit": "caa63fbf37733c76b218db5fa08bb2e67ac07b6c",
+  "files": 24
+ },
+ "GChristensen-deepfloyd_if_lab-4644b93": {
+  "url": "https://codeload.github.com/GChristensen/deepfloyd_if_lab/tar.gz/4644b93",
+  "revision": "4644b93",
+  "archive_commit": "4644b93521055a9b1caee4e2ea83c4c260cc70e7",
+  "files": 25
+ },
+ "Fsoft-AIC-Class-Based-Influence-Functions-b957b78": {
+  "url": "https://codeload.github.com/Fsoft-AIC/Class-Based-Influence-Functions/tar.gz/b957b78",
+  "revision": "b957b78",
+  "archive_commit": "b957b7887c2a6aca9238426ca22cd4edb56a9bb0",
+  "files": 34
+ },
+ "Gage-Technologies-embedding-server-6b66d47": {
+  "url": "https://codeload.github.com/Gage-Technologies/embedding-server/tar.gz/6b66d47",
+  "revision": "6b66d47",
+  "archive_commit": "6b66d47135f86eaf1597e3511441aa5728ac7d82",
+  "files": 42
+ },
+ "Herta-villa-Herta-villa-SDK-c862c3b": {
+  "url": "https://codeload.github.com/Herta-villa/Herta-villa-SDK/tar.gz/c862c3b",
+  "revision": "c862c3b",
+  "archive_commit": "c862c3b1527e6980ff991468cbf812246b835367",
+  "files": 34
+ },
+ "HelsinkiUniCollab-WeatherBasedRecommender-cfd21fd": {
+  "url": "https://codeload.github.com/HelsinkiUniCollab/WeatherBasedRecommender/tar.gz/cfd21fd",
+  "revision": "cfd21fd",
+  "archive_commit": "cfd21fda58b2aade4790ba46ba1ef37e36741208",
+  "files": 29
+ },
+ "Hxyou-IdealGPT-54f5acf": {
+  "url": "https://codeload.github.com/Hxyou/IdealGPT/tar.gz/54f5acf",
+  "revision": "54f5acf",
+  "archive_commit": "54f5acf956bf3f7e61abd53dce5244a8ed692b93",
+  "files": 21
+ },
+ "IBM-domain-adaptive-attribution-robustness-b4c2bee": {
+  "url": "https://codeload.github.com/IBM/domain-adaptive-attribution-robustness/tar.gz/b4c2bee",
+  "revision": "b4c2bee",
+  "archive_commit": "b4c2bee4253d84d493ac9e0cc00a768fa4cd702b",
+  "files": 38
+ },
+ "IntelligenzaArtificiale-Free-Auto-GPT-095e991": {
+  "url": "https://codeload.github.com/IntelligenzaArtificiale/Free-Auto-GPT/tar.gz/095e991",
+  "revision": "095e991",
+  "archive_commit": "095e9916213a8fe93566146d9da20df49fa7be04",
+  "files": 27
+ },
+ "Jason-Qiu-MultiSum_model-c4c58dd": {
+  "url": "https://codeload.github.com/Jason-Qiu/MultiSum_model/tar.gz/c4c58dd",
+  "revision": "c4c58dd",
+  "archive_commit": "c4c58ddf7eacccf6c95217c432fd74f562dee5db",
+  "files": 20
+ },
+ "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6": {
+  "url": "https://codeload.github.com/KTH-FlowAI/DeepReinforcementLearning_RayleighBenard2D_Control/tar.gz/d1a8dd6",
+  "revision": "d1a8dd6",
+  "archive_commit": "d1a8dd6ca0ca7041694ba2b417985f57512c14d2",
+  "files": 20
+ },
+ "KimmiShi-TorchDistPackage-cc385cc": {
+  "url": "https://codeload.github.com/KimmiShi/TorchDistPackage/tar.gz/cc385cc",
+  "revision": "cc385cc",
+  "archive_commit": "cc385cc303e881be9847ceaeadba16fd4306c5b4",
+  "files": 35
+ },
+ "Josh-XT-AGiXT-828a01d": {
+  "url": "https://codeload.github.com/Josh-XT/AGiXT/tar.gz/828a01d",
+  "revision": "828a01d",
+  "archive_commit": "828a01d231a97a7a45c3a725a20698fb9dc4d8ec",
+  "files": 20
+ },
+ "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": {
+  "url": "https://archive.softwareheritage.org/api/1/revision/febf9f7e095a605fe5e59ab3845d806eac5daf81/",
+  "archive_commit": "febf9f7e095a605fe5e59ab3845d806eac5daf81",
+  "revision": "febf9f7",
+  "files": 39
+ },
+ "K024-chatglm-q-eab6472": {
+  "url": "https://codeload.github.com/K024/chatglm-q/tar.gz/eab6472",
+  "revision": "eab6472",
+  "archive_commit": "eab64725dd1ac0f8104820847793b298eee7abe0",
+  "files": 28
+ },
+ "NVIDIA-ISAAC-ROS-ros2_benchmark-d7725da": {
+  "url": "https://codeload.github.com/NVIDIA-ISAAC-ROS/ros2_benchmark/tar.gz/d7725da",
+  "revision": "d7725da",
+  "archive_commit": "d7725dae96494780c8dd07261a19e6ec73fd0cf6",
+  "files": 20
+ },
+ "NKI-AI-STAPLER-bf072e9": {
+  "url": "https://codeload.github.com/NKI-AI/STAPLER/tar.gz/bf072e9",
+  "revision": "bf072e9",
+  "archive_commit": "bf072e9fc89e359f62857bf809f74bf79f524673",
+  "files": 28
+ },
+ "LineIndent-material_design_flet-bca5bd8": {
+  "url": "https://codeload.github.com/LineIndent/material_design_flet/tar.gz/bca5bd8",
+  "revision": "bca5bd8",
+  "archive_commit": "bca5bd81e7855fa9503af9a1fba7312512105c76",
+  "files": 25
+ },
+ "KyGao-ABGNN-1832ca7": {
+  "url": "https://codeload.github.com/KyGao/ABGNN/tar.gz/1832ca7",
+  "revision": "1832ca7",
+  "archive_commit": "1832ca7a9ea8999d8729853528414dc6a136e2fd",
+  "files": 33
+ },
+ "OUIsolutions-CWebStudio-633d7c6": {
+  "url": "https://codeload.github.com/OUIsolutions/CWebStudio/tar.gz/633d7c6",
+  "revision": "633d7c6",
+  "archive_commit": "633d7c60cf0e60dc1059c53f320bdbc5f54ef31a",
+  "files": 28
+ },
+ "Open-Swarm-Net-GPT-Swarm-edfddce": {
+  "url": "https://codeload.github.com/echallenge/GPT-Swarm/tar.gz/edfddce",
+  "revision": "edfddce",
+  "archive_commit": "edfddce07d18be358ffc5987d57e579bf206ff3f",
+  "files": 27
+ },
+ "NoFish-528-encodec-pytorch-9c2f4a0": {
+  "url": "https://codeload.github.com/NoFish-528/encodec-pytorch/tar.gz/9c2f4a0",
+  "revision": "9c2f4a0",
+  "archive_commit": "9c2f4a020b9e7786012f8b21a3db1ef817f511fd",
+  "files": 26
+ },
+ "OvO1111-EfficientSubclassLearning-afdd90e": {
+  "url": "https://codeload.github.com/OvO1111/EfficientSubclassLearning/tar.gz/afdd90e",
+  "revision": "afdd90e",
+  "archive_commit": "afdd90e2c6d7a66c87408e51017801e31b96f806",
+  "files": 27
+ },
+ "OpenGSL-OpenGSL-b40738c": {
+  "url": "https://codeload.github.com/OpenGSL/OpenGSL/tar.gz/b40738c",
+  "revision": "b40738c",
+  "archive_commit": "b40738c9ddb495fc6787ebd6cea799840732aeb4",
+  "files": 47
+ },
+ "RangiLyu-llama.mmengine-1887d56": {
+  "url": "https://codeload.github.com/RangiLyu/llama.mmengine/tar.gz/1887d56",
+  "revision": "1887d56",
+  "archive_commit": "1887d565be245b7e3f5ae206a52a2ee40959d5de",
+  "files": 20
+ },
+ "OpenGVLab-VideoMAEv2-9492db0": {
+  "url": "https://codeload.github.com/OpenGVLab/VideoMAEv2/tar.gz/9492db0",
+  "revision": "9492db0",
+  "archive_commit": "9492db0047a9e30446a4093543a1a39dfe62b459",
+  "files": 22
+ },
+ "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": {
+  "url": "https://codeload.github.com/Panzer-Jack/ChatGLM_VITS_For_QQ-Rob/tar.gz/5b11f0a",
+  "revision": "5b11f0a",
+  "archive_commit": "5b11f0a0d5a27471b75d3cddab65dc5790931502",
+  "files": 34
+ },
+ "SAIC-iSmart-API-saic-python-client-29b99ad": {
+  "url": "https://codeload.github.com/SAIC-iSmart-API/saic-python-client/tar.gz/29b99ad",
+  "revision": "29b99ad",
+  "archive_commit": "29b99adf0886a91c421f705443a19c4c94f0de49",
+  "files": 23
+ },
+ "RobertoCorti-gptravel-bcf49dd": {
+  "url": "https://codeload.github.com/RobertoCorti/gptravel/tar.gz/bcf49dd",
+  "revision": "bcf49dd",
+  "archive_commit": "bcf49dd61634ece1abb58923801b0ea54ba746bf",
+  "files": 46
+ },
+ "SolarisNeko-suger-python-67383eb": {
+  "url": "https://codeload.github.com/SolarisNeko/suger-python/tar.gz/67383eb",
+  "revision": "67383eb",
+  "archive_commit": "67383eb4532efc9500c24beac8c3ac04b79c1f31",
+  "files": 35
+ },
+ "Srameo-DNF-974080a": {
+  "url": "https://codeload.github.com/Srameo/DNF/tar.gz/974080a",
+  "revision": "974080a",
+  "archive_commit": "974080ae1ed06a76b007a63eb76b85e19e5ff0dd",
+  "files": 31
+ },
+ "SKbarbon-swoopyui-a4fb25d": {
+  "url": "https://codeload.github.com/SKbarbon/swoopyui/tar.gz/a4fb25d",
+  "revision": "a4fb25d",
+  "archive_commit": "a4fb25d136f5a55d6f6f8be5ce2c5f49b6819279",
+  "files": 49
+ },
+ "PatrickKalkman-python-eda-e98886c": {
+  "url": "https://codeload.github.com/PatrickKalkman/python-eda/tar.gz/e98886c",
+  "revision": "e98886c",
+  "archive_commit": "e98886cbb669d445b17d7a39ce05884c4fe734be",
+  "files": 28
+ },
+ "SuperpoweredAI-task-tree-agent-45b0a49": {
+  "url": "https://codeload.github.com/SuperpoweredAI/task-tree-agent/tar.gz/45b0a49",
+  "revision": "45b0a49",
+  "archive_commit": "45b0a49b00e8db4ff9c58ea1139b2f5e0ade94ed",
+  "files": 24
+ },
+ "Stardust-hyx-Instruction_Tuning-62e36d0": {
+  "url": "https://codeload.github.com/Stardust-hyx/Instruction_Tuning/tar.gz/62e36d0",
+  "revision": "62e36d0",
+  "archive_commit": "62e36d0fbc459cec365246aeaf21ca206b628701",
+  "files": 27
+ },
+ "TheStageAI-TorchIntegral-baf578b": {
+  "url": "https://codeload.github.com/TheStageAI/TorchIntegral/tar.gz/baf578b",
+  "revision": "baf578b",
+  "archive_commit": "baf578b77344bc583a42bf8b08023ecfd1c933fa",
+  "files": 21
+ },
+ "Thetacz-nautobot-plugin-device-resources-4caef01": {
+  "url": "https://codeload.github.com/Thetacz/nautobot-plugin-device-resources/tar.gz/4caef01",
+  "revision": "4caef01",
+  "archive_commit": "4caef012856a3ba348167b33dd78e6df6504ad57",
+  "files": 27
+ },
+ "UKPLab-nlpeer-f81f4bb": {
+  "url": "https://codeload.github.com/UKPLab/nlpeer/tar.gz/f81f4bb",
+  "revision": "f81f4bb",
+  "archive_commit": "f81f4bba4b8dc04f6c8c18d4c046c5cea25eaf8d",
+  "files": 35
+ },
+ "Typing-Monkeys-complex-network-link-prediction-cf69190": {
+  "url": "https://codeload.github.com/Typing-Monkeys/complex-network-link-prediction/tar.gz/cf69190",
+  "revision": "cf69190",
+  "archive_commit": "cf691901b7da39f2b8006915b67e1178cc179896",
+  "files": 21
+ },
+ "Tlntin-ChatGLM2-6B-TensorRT-bd55117": {
+  "url": "https://codeload.github.com/Tlntin/ChatGLM2-6B-TensorRT/tar.gz/bd55117",
+  "revision": "bd55117",
+  "archive_commit": "bd55117b09d5eb7c39db642d47966e5af94be42a",
+  "files": 36
+ },
+ "ZX-Yin-ms-nerf-9009137": {
+  "url": "https://codeload.github.com/ZX-Yin/ms-nerf/tar.gz/9009137",
+  "revision": "9009137",
+  "archive_commit": "9009137c3db07f6ea48997178758856d87f6c4d0",
+  "files": 30
+ },
+ "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": {
+  "url": "https://codeload.github.com/ZhangJD-ong/MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI/tar.gz/e826e12",
+  "revision": "e826e12",
+  "archive_commit": "e826e1271e394d425b3295d29460f4dad512c377",
+  "files": 41
+ },
+ "Zhendong-Wang-Patch-Diffusion-929b0c0": {
+  "url": "https://codeload.github.com/Zhendong-Wang/Patch-Diffusion/tar.gz/929b0c0",
+  "revision": "929b0c0",
+  "archive_commit": "929b0c07b7bd4d92e91c775a971f1d9de7550777",
+  "files": 20
+ },
+ "airdot-io-airdot-deployer-4897777": {
+  "url": "https://codeload.github.com/airdot-io/airdot-deployer/tar.gz/4897777",
+  "revision": "4897777",
+  "archive_commit": "489777732ad422753cf0252cb22da3141cfef536",
+  "files": 35
+ },
+ "alteryx-locust-grasshopper-632db06": {
+  "url": "https://codeload.github.com/alteryx/locust-grasshopper/tar.gz/632db06",
+  "revision": "632db06",
+  "archive_commit": "632db0632247147dccb930376224b03c55dfcbd6",
+  "files": 50
+ },
+ "adobe-aepp-0e23c55": {
+  "url": "https://codeload.github.com/adobe/aepp/tar.gz/0e23c55",
+  "revision": "0e23c55",
+  "archive_commit": "0e23c55f80a451c24e81226d36a0028c4c79347e",
+  "files": 35
+ },
+ "amazon-science-random-tma-43df305": {
+  "url": "https://codeload.github.com/amazon-science/random-tma/tar.gz/43df305",
+  "revision": "43df305",
+  "archive_commit": "43df305dc2e57810f2da2f3f6cf46f00fa4896ee",
+  "files": 22
+ },
+ "ZikangXiong-STL-Mobile-Robot-eecd396": {
+  "url": "https://codeload.github.com/ZikangXiong/STL-Mobile-Robot/tar.gz/eecd396",
+  "revision": "eecd396",
+  "archive_commit": "eecd39608f67cbaed7e37957a7e27cb941ae0b62",
+  "files": 32
+ },
+ "aws-samples-amazon-codewhisperer-immersion-day-7b3dc66": {
+  "url": "https://codeload.github.com/aws-samples/amazon-codewhisperer-immersion-day/tar.gz/7b3dc66",
+  "revision": "7b3dc66",
+  "archive_commit": "7b3dc66593878579bf130e9d32c5a69c7a828e5c",
+  "files": 27
+ },
+ "adrienbrignon-mkdocs-exporter-bdbd7b5": {
+  "url": "https://codeload.github.com/adrienbrignon/mkdocs-exporter/tar.gz/bdbd7b5",
+  "revision": "bdbd7b5",
+  "archive_commit": "bdbd7b5136ff2d2d57ca51253f94ab60d2b862f9",
+  "files": 28
+ },
+ "babylm-baseline-pretraining-43acf2a": {
+  "url": "https://codeload.github.com/babylm/baseline-pretraining/tar.gz/43acf2a",
+  "revision": "43acf2a",
+  "archive_commit": "43acf2a38d89cd1731fa706de801a37cf896ff59",
+  "files": 24
+ },
+ "bswck-configzen-42ed40f": {
+  "error": "curl: (22) The requested URL returned error: 404",
+  "url": "https://codeload.github.com/bswck/configzen/tar.gz/42ed40f"
+ },
+ "LeoMo-27-FastAPI-template-f19c7aa": {
+  "files": 36,
+  "extracted_on": "Linux",
+  "archive_commit": "f19c7aa1538d0d47c18931735cc603e5ee0363ce",
+  "url": "https://codeload.github.com/LeoMo-27/FastAPI-template/tar.gz/f19c7aa",
+  "revision": "f19c7aa"
+ },
+ "bazingagin-npc_gzip-928659e": {
+  "url": "https://codeload.github.com/bazingagin/npc_gzip/tar.gz/928659e",
+  "revision": "928659e",
+  "archive_commit": "928659e5f17c872fed96581583dc520ca1fd0769",
+  "files": 27
+ },
+ "beidongjiedeguang-openai-forward-c2c2757": {
+  "url": "https://codeload.github.com/beidongjiedeguang/openai-forward/tar.gz/c2c2757",
+  "revision": "c2c2757",
+  "archive_commit": "c2c2757b4e15dff2c9b6788dda814f433743e508",
+  "files": 23
+ },
+ "blurry-dev-blurry-1d20aad": {
+  "url": "https://codeload.github.com/blurry-dev/blurry/tar.gz/1d20aad",
+  "revision": "1d20aad",
+  "archive_commit": "1d20aad065310ee56c31f6aeb1c9b2f5cb032e6b",
+  "files": 29
+ },
+ "brown-ivl-Cafi-Net-6171499": {
+  "url": "https://codeload.github.com/brown-ivl/Cafi-Net/tar.gz/6171499",
+  "revision": "6171499",
+  "archive_commit": "61714996245291bde11f8791ba83a03a12cbeafb",
+  "files": 31
+ },
+ "build-aau-lcabyg_web_api_doc-b001c5d": {
+  "url": "https://codeload.github.com/build-aau/lcabyg_web_api_doc/tar.gz/b001c5d",
+  "revision": "b001c5d",
+  "archive_commit": "b001c5d00b3762e8b7673610ae941cee7e3bebab",
+  "files": 23
+ },
+ "caniko-pydantic-numpy-abcfd59": {
+  "url": "https://codeload.github.com/caniko/pydantic-numpy/tar.gz/abcfd59",
+  "revision": "abcfd59",
+  "archive_commit": "abcfd59a56d57dcdf657271c4b6301a8c2149d1a",
+  "files": 24
+ },
+ "celyes-checkr-dabd705": {
+  "url": "https://codeload.github.com/celyes/checkr/tar.gz/dabd705",
+  "revision": "dabd705",
+  "archive_commit": "dabd7053cccfbb30d28c7aace467f0fb544c745c",
+  "files": 50
+ },
+ "canpool-QxRibbon-4bbd7f5": {
+  "url": "https://codeload.github.com/canpool/QxRibbon/tar.gz/4bbd7f5",
+  "revision": "4bbd7f5",
+  "archive_commit": "4bbd7f587bd4aabde66f21cc232001955e7aa76f",
+  "files": 21
+ },
+ "celluloseai-sdk-9bb71fb": {
+  "url": "https://codeload.github.com/celluloseai/sdk/tar.gz/9bb71fb",
+  "revision": "9bb71fb",
+  "archive_commit": "9bb71fbea6d37f18197266fdc86e8474bcf05048",
+  "files": 50
+ },
+ "chrisdewa-ardilla-312a373": {
+  "url": "https://codeload.github.com/chrisdewa/ardilla/tar.gz/312a373",
+  "revision": "312a373",
+  "archive_commit": "312a373642ffc757634abf4d613d18477f562eb5",
+  "files": 24
+ },
+ "chainstacklabs-chainbench-177c49e": {
+  "url": "https://codeload.github.com/chainstacklabs/chainbench/tar.gz/177c49e",
+  "revision": "177c49e",
+  "archive_commit": "177c49e6fa37cee165da82c2111ab0a277b102f7",
+  "files": 30
+ },
+ "bytedance-uss-0c15a08": {
+  "url": "https://codeload.github.com/bytedance/uss/tar.gz/0c15a08",
+  "revision": "0c15a08",
+  "archive_commit": "0c15a089c4640b80e8a211a78b7ea750a0cee152",
+  "files": 27
+ },
+ "chrisli-kw-AutoTradingPlatform-e59fcfe": {
+  "url": "https://codeload.github.com/chrisli-kw/AutoTradingPlatform/tar.gz/e59fcfe",
+  "revision": "e59fcfe",
+  "archive_commit": "e59fcfeae901eec6a0dc4ae7bf7ca4a4b2f1b1db",
+  "files": 34
+ },
+ "cupidbow20000-cosmos20000-049e193": {
+  "url": "https://codeload.github.com/cupidbow20000/cosmos20000/tar.gz/049e193",
+  "revision": "049e193",
+  "archive_commit": "049e193595a190af90985d8e57ef077df87f1b2b",
+  "files": 33
+ },
+ "chunmeifeng-FedPR-f5c3e67": {
+  "url": "https://codeload.github.com/chunmeifeng/FedPR/tar.gz/f5c3e67",
+  "revision": "f5c3e67",
+  "archive_commit": "f5c3e67dcc4f23148260c208c15f1aba85a18b60",
+  "files": 29
+ },
+ "chunbolang-R2Net-856e1cc": {
+  "url": "https://codeload.github.com/chunbolang/R2Net/tar.gz/856e1cc",
+  "revision": "856e1cc",
+  "archive_commit": "856e1cc6795a6e3d452104be926a65bbf07644e1",
+  "files": 21
+ },
+ "david-a-jetter-pydantic-dynamo-ff0aa6d": {
+  "url": "https://codeload.github.com/david-a-jetter/pydantic-dynamo/tar.gz/ff0aa6d",
+  "revision": "ff0aa6d",
+  "archive_commit": "ff0aa6ddb12f716c2a1a5b67938a6c88f345fb1a",
+  "files": 28
+ },
+ "clear-nus-NCDSSM-7212bba": {
+  "url": "https://codeload.github.com/clear-nus/NCDSSM/tar.gz/7212bba",
+  "revision": "7212bba",
+  "archive_commit": "7212bba9616d81c948f507eef9eb1f7d5cf1954e",
+  "files": 35
+ },
+ "david-stan-dagfed-chain-0a60a23": {
+  "url": "https://codeload.github.com/david-stan/dagfed-chain/tar.gz/0a60a23",
+  "revision": "0a60a23",
+  "archive_commit": "0a60a239bf50ba2fca73451f8a55315557483a78",
+  "files": 23
+ },
+ "ddPn08-rvc-webui-c4a12a8": {
+  "url": "https://codeload.github.com/ddPn08/rvc-webui/tar.gz/c4a12a8",
+  "revision": "c4a12a8",
+  "archive_commit": "c4a12a855641cd1d4f9818d006aca46b82715a69",
+  "files": 35
+ },
+ "crypto-jobs-fyi-crawler-b0596e6": {
+  "url": "https://codeload.github.com/crypto-jobs-fyi/crawler/tar.gz/b0596e6",
+  "revision": "b0596e6",
+  "archive_commit": "b0596e6bd9d0e998db2b97928fb71fc906b16a08",
+  "files": 34
+ },
+ "dishb-hive-f0bf4b5": {
+  "url": "https://codeload.github.com/lebao3105/hive/tar.gz/f0bf4b5",
+  "revision": "f0bf4b5",
+  "archive_commit": "f0bf4b5ed8ae22a889497c2477e8fe77f405741b",
+  "files": 20
+ },
+ "dSupertramp-PubGPT-253ec52": {
+  "url": "https://codeload.github.com/dSupertramp/PubGPT/tar.gz/253ec52",
+  "revision": "253ec52",
+  "archive_commit": "253ec52f8f9453121cabc4b4865951dd24fb451e",
+  "files": 25
+ },
+ "deepmatterltd-rdfreader-a811645": {
+  "url": "https://codeload.github.com/deepmatterltd/rdfreader/tar.gz/a811645",
+  "revision": "a811645",
+  "archive_commit": "a811645b6faf80228764c93f3ae2bf802181a29c",
+  "files": 22
+ },
+ "deep-diver-PingPong-7ace26b": {
+  "url": "https://codeload.github.com/deep-diver/PingPong/tar.gz/7ace26b",
+  "revision": "7ace26b",
+  "archive_commit": "7ace26ba81db54cbb5ceb8f1a881aa75c5dd97d7",
+  "files": 33
+ },
+ "dmemsys-SMART-dc4de6f": {
+  "url": "https://codeload.github.com/dmemsys/SMART/tar.gz/dc4de6f",
+  "revision": "dc4de6f",
+  "archive_commit": "dc4de6fd5337fd192df86d6c78dfe2ef339041d2",
+  "files": 30
+ },
+ "deadblue-py115-ecdcb93": {
+  "url": "https://codeload.github.com/deadblue/py115/tar.gz/ecdcb93",
+  "revision": "ecdcb93",
+  "archive_commit": "ecdcb93af1c1e1872434fcb3792b55638d110f88",
+  "files": 28
+ },
+ "decodableco-dbt-decodable-8ef941c": {
+  "url": "https://codeload.github.com/decodableco/dbt-decodable/tar.gz/8ef941c",
+  "revision": "8ef941c",
+  "archive_commit": "8ef941c73e11bf91c2b3f09d08794614be12bb39",
+  "files": 31
+ },
+ "doublewinter0-auto-dns-d9e3a40": {
+  "url": "https://codeload.github.com/doublewinter0/auto-dns/tar.gz/d9e3a40",
+  "revision": "d9e3a40",
+  "archive_commit": "d9e3a406d9fba4bb9a1502ee6621e681251f70a3",
+  "files": 37
+ },
+ "dmlc-tl2cgen-9d135f4": {
+  "url": "https://codeload.github.com/dmlc/tl2cgen/tar.gz/9d135f4",
+  "revision": "9d135f4",
+  "archive_commit": "9d135f4bf263e46cf49714ce596091fe72de2dbc",
+  "files": 43
+ },
+ "dropreg-ChatMLM-273477a": {
+  "url": "https://codeload.github.com/dropreg/ChatMLM/tar.gz/273477a",
+  "revision": "273477a",
+  "archive_commit": "273477a7bd04c624eb7b6fd8d7f978e3382a35ca",
+  "files": 25
+ },
+ "drubinstein-python-compose-f3ab44c": {
+  "url": "https://codeload.github.com/drubinstein/python-compose/tar.gz/f3ab44c",
+  "revision": "f3ab44c",
+  "archive_commit": "f3ab44c188daeee2312f7f50227acdb279d259c3",
+  "files": 30
+ },
+ "dory111111-Pengenuity-297d9ee": {
+  "url": "https://codeload.github.com/dory111111/Pengenuity/tar.gz/297d9ee",
+  "revision": "297d9ee",
+  "archive_commit": "297d9ee58a8731ceeb75f0d79943e0b791080858",
+  "files": 22
+ },
+ "eimenhmdt-autoresearcher-5235ee7": {
+  "url": "https://codeload.github.com/eimenhmdt/autoresearcher/tar.gz/5235ee7",
+  "revision": "5235ee7",
+  "archive_commit": "5235ee772e363ad0acef269d9c49b6fddb567e88",
+  "files": 21
+ },
+ "egrinstein-gnn_ssl-74c7b5a": {
+  "url": "https://codeload.github.com/egrinstein/gnn_ssl/tar.gz/74c7b5a",
+  "revision": "74c7b5a",
+  "archive_commit": "74c7b5a3f1334819cdd3b67c69dacf2fa9b48fec",
+  "files": 28
+ },
+ "dpasse-extr-f695d3c": {
+  "url": "https://codeload.github.com/dpasse/extr/tar.gz/f695d3c",
+  "revision": "f695d3c",
+  "archive_commit": "f695d3cc42ffda44956faa23ca093583685a7c36",
+  "files": 35
+ },
+ "entbappy-cnnClassifier-acadb8a": {
+  "url": "https://codeload.github.com/entbappy/cnnClassifier/tar.gz/acadb8a",
+  "revision": "acadb8a",
+  "archive_commit": "acadb8af36a803fa063a66845c7e9cb94d8d13a2",
+  "files": 25
+ },
+ "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": {
+  "url": "https://codeload.github.com/eugenos-programos/Own-language-with-LLVM-lite/tar.gz/c8b9e08",
+  "revision": "c8b9e08",
+  "archive_commit": "c8b9e08f0027d6dd27105fe6c207704f2b85eca7",
+  "files": 26
+ },
+ "evalplus-evalplus-8b713cd": {
+  "url": "https://codeload.github.com/evalplus/evalplus/tar.gz/8b713cd",
+  "revision": "8b713cd",
+  "archive_commit": "8b713cd758c71ce7c87567685b2036b710fad3ee",
+  "files": 41
+ },
+ "f-inc-dynamic-e4036a7": {
+  "url": "https://codeload.github.com/f-inc/dynamic/tar.gz/e4036a7",
+  "revision": "e4036a7",
+  "archive_commit": "e4036a70fea70801ac0bb2ad516a52af26c3ff59",
+  "files": 36
+ },
+ "filipporomani-whatsapp-b2c7ba4": {
+  "url": "https://codeload.github.com/filipporomani/whatsapp/tar.gz/b2c7ba4",
+  "revision": "b2c7ba4",
+  "archive_commit": "b2c7ba47503ebdc64e89ccfb81c2eb843578985e",
+  "files": 23
+ },
+ "facebookresearch-AudioDec-9b49838": {
+  "url": "https://codeload.github.com/facebookresearch/AudioDec/tar.gz/9b49838",
+  "revision": "9b49838",
+  "archive_commit": "9b498385890b38de048f2db535c2fbf8cbeea80b",
+  "files": 38
+ },
+ "flatironinstitute-mountainsort5-3e85076": {
+  "url": "https://codeload.github.com/flatironinstitute/mountainsort5/tar.gz/3e85076",
+  "revision": "3e85076",
+  "archive_commit": "3e8507683a11bc92472d01932ee0b6f43587047a",
+  "files": 42
+ },
+ "fivexl-terraform-aws-sso-elevator-fd46f09": {
+  "url": "https://codeload.github.com/fivexl/terraform-aws-sso-elevator/tar.gz/fd46f09",
+  "revision": "fd46f09",
+  "archive_commit": "fd46f093358ac872e255bdcf04b23331b731ea6b",
+  "files": 23
+ },
+ "freddyaboulton-gradio-tools-f0297df": {
+  "url": "https://codeload.github.com/freddyaboulton/gradio-tools/tar.gz/f0297df",
+  "revision": "f0297df",
+  "archive_commit": "f0297df2b3429b801208fd423f7a9d9bdf609c89",
+  "files": 21
+ },
+ "fritzsedlazeck-Spectre-01b8ed5": {
+  "url": "https://codeload.github.com/fritzsedlazeck/Spectre/tar.gz/01b8ed5",
+  "revision": "01b8ed5",
+  "archive_commit": "01b8ed5c67efe0541b6b073107b7fe0dbb76c2d1",
+  "files": 21
+ },
+ "gnbonney-SymLogos-08a26af": {
+  "url": "https://codeload.github.com/gnbonney/SymLogos/tar.gz/08a26af",
+  "revision": "08a26af",
+  "archive_commit": "08a26af437506556ac24f7dbc143f632803dcd20",
+  "files": 31
+ },
+ "gabacode-chatGPDP-4701532": {
+  "url": "https://codeload.github.com/gabacode/chatGPDP/tar.gz/4701532",
+  "revision": "4701532",
+  "archive_commit": "4701532c70c5a0f1cc697f0f79d5c26d26e87192",
+  "files": 32
+ },
+ "gdsfactory-gf180-3407e7a": {
+  "url": "https://codeload.github.com/gdsfactory/gf180/tar.gz/3407e7a",
+  "revision": "3407e7a",
+  "archive_commit": "3407e7a4801a14a55bfa371a89961f02683d0f34",
+  "files": 31
+ },
+ "google-lineax-4e8a44a": {
+  "url": "https://codeload.github.com/google/lineax/tar.gz/4e8a44a",
+  "revision": "4e8a44a",
+  "archive_commit": "4e8a44ac68709b57d3551f5402d3e4e96407507f",
+  "files": 38
+ },
+ "hcmlab-GANonymization-a917aba": {
+  "url": "https://codeload.github.com/hcmlab/GANonymization/tar.gz/a917aba",
+  "revision": "a917aba",
+  "archive_commit": "a917aba5e7ee34151694d4cfd7383160fcdd5099",
+  "files": 20
+ },
+ "gdsfactory-kplugins-7a5f7b4": {
+  "url": "https://codeload.github.com/gdsfactory/kplugins/tar.gz/7a5f7b4",
+  "revision": "7a5f7b4",
+  "archive_commit": "7a5f7b4236ee1ac5a82fc9e61414f914447a1a2d",
+  "files": 27
+ },
+ "hynnsk-HP-cd48934": {
+  "url": "https://codeload.github.com/hynnsk/HP/tar.gz/cd48934",
+  "revision": "cd48934",
+  "archive_commit": "cd48934b5f5c8abb1fc77a0eb2b87fbd3ed70f0c",
+  "files": 23
+ },
+ "hyp3rd-telegram-discord-bridge-24fa2fb": {
+  "url": "https://codeload.github.com/hyp3rd/telegram-discord-bridge/tar.gz/24fa2fb",
+  "revision": "24fa2fb",
+  "archive_commit": "24fa2fbe4dc06296e61ce486eab2843f7c9cfe42",
+  "files": 38
+ },
+ "heshuting555-PAP-FZS3D-e3fc6cb": {
+  "url": "https://codeload.github.com/heshuting555/PAP-FZS3D/tar.gz/e3fc6cb",
+  "revision": "e3fc6cb",
+  "archive_commit": "e3fc6cbcc85477b41d7638ff23b700ab669bca7d",
+  "files": 31
+ },
+ "ieasybooks-tafrigh-4aece79": {
+  "url": "https://codeload.github.com/ieasybooks/tafrigh/tar.gz/4aece79",
+  "revision": "4aece79",
+  "archive_commit": "4aece79a3c897416d16310b4f4e613ccd48b424e",
+  "files": 22
+ },
+ "havenhq-haven-fa692f2": {
+  "url": "https://codeload.github.com/havenhq/haven/tar.gz/fa692f2",
+  "revision": "fa692f2",
+  "archive_commit": "fa692f2a9aea5301c77938d1f29cfcf6488fe7a5",
+  "files": 46
+ },
+ "huanranchen-EnergyBasedGenerativeModel-ad5989a": {
+  "url": "https://codeload.github.com/huanranchen/EnergyBasedGenerativeModel/tar.gz/ad5989a",
+  "revision": "ad5989a",
+  "archive_commit": "ad5989a8a113fc360d5d68b39fc46982d3bb309e",
+  "files": 32
+ },
+ "hbqjzx-wxxiaozhi-dfc4a65": {
+  "url": "https://codeload.github.com/hbqjzx/wxxiaozhi/tar.gz/dfc4a65",
+  "revision": "dfc4a65",
+  "archive_commit": "dfc4a6518344d321150f9fb730a301e4a4eaa954",
+  "files": 41
+ },
+ "imaginationtech-constrainedrandom-db5b49a": {
+  "url": "https://codeload.github.com/imaginationtech/constrainedrandom/tar.gz/db5b49a",
+  "revision": "db5b49a",
+  "archive_commit": "db5b49adcb48e434e922511401d6172edd99210d",
+  "files": 30
+ },
+ "janvarev-OneRingTranslator-e4dab8d": {
+  "url": "https://codeload.github.com/janvarev/OneRingTranslator/tar.gz/e4dab8d",
+  "revision": "e4dab8d",
+  "archive_commit": "e4dab8db44fae92d5c08920e4e81cc12c5f63fe3",
+  "files": 21
+ },
+ "ironwoodcall-TagTracker-bb1e3d9": {
+  "url": "https://codeload.github.com/ironwoodcall/TagTracker/tar.gz/bb1e3d9",
+  "revision": "bb1e3d9",
+  "archive_commit": "bb1e3d9108b088e3ae7e3c55a281ca3805b1c286",
+  "files": 28
+ },
+ "jamescalam-ask-lex-plugin-3769174": {
+  "url": "https://codeload.github.com/jamescalam/ask-lex-plugin/tar.gz/3769174",
+  "revision": "3769174",
+  "archive_commit": "376917439606ba19f88a9b72534a55fed0163562",
+  "files": 28
+ },
+ "ingra14m-mipnerf360-pytorch-bfc1e77": {
+  "url": "https://codeload.github.com/ingra14m/mipnerf360-pytorch/tar.gz/bfc1e77",
+  "revision": "bfc1e77",
+  "archive_commit": "bfc1e77702a373072ed65661c02fb7c1ac9f72b7",
+  "files": 27
+ },
+ "jfc43-stratified-adv-rej-bfdc043": {
+  "url": "https://codeload.github.com/jfc43/stratified-adv-rej/tar.gz/bfdc043",
+  "revision": "bfdc043",
+  "archive_commit": "bfdc043fac8884ad31374478d9750cd9b9cc02d5",
+  "files": 32
+ },
+ "inWeb3ai-chatWeb3-cf1c933": {
+  "url": "https://codeload.github.com/inWeb3ai/chatWeb3/tar.gz/cf1c933",
+  "revision": "cf1c933",
+  "archive_commit": "cf1c93338b203e5d2e352cbb26a75fec021b365d",
+  "files": 35
+ },
+ "jiggy-ai-jiggybase-068b82b": {
+  "url": "https://codeload.github.com/jiggy-ai/jiggybase/tar.gz/068b82b",
+  "revision": "068b82b",
+  "archive_commit": "068b82b87e64182ee0ac4255ad765f2497ccf140",
+  "files": 30
+ },
+ "jiangjiechen-uncommongen-7d1c76e": {
+  "url": "https://codeload.github.com/jiangjiechen/uncommongen/tar.gz/7d1c76e",
+  "revision": "7d1c76e",
+  "archive_commit": "7d1c76e3933065bb76fc83aa4efc0c7e5dc9958f",
+  "files": 21
+ },
+ "kabeer11000-autollm-53e7404": {
+  "url": "https://codeload.github.com/kabeer11000/autollm/tar.gz/53e7404",
+  "revision": "53e7404",
+  "archive_commit": "53e7404d721bbb6d067b8f179338d66c13c48682",
+  "files": 27
+ },
+ "jtext-103-jddb-077b729": {
+  "url": "https://codeload.github.com/jtext-103/jddb/tar.gz/077b729",
+  "revision": "077b729",
+  "archive_commit": "077b729a84b7ab2603faa11998d806172c14e1ff",
+  "files": 26
+ },
+ "krishnaik06-Text-Summarization-NLP-Project-3308112": {
+  "url": "https://codeload.github.com/krishnaik06/Text-Summarization-NLP-Project/tar.gz/3308112",
+  "revision": "3308112",
+  "archive_commit": "330811229b1a3db4674446e4984090e8afb19093",
+  "files": 26
+ },
+ "knexer-ai-storyteller-86da1d3": {
+  "url": "https://codeload.github.com/knexer/ai-storyteller/tar.gz/86da1d3",
+  "revision": "86da1d3",
+  "archive_commit": "86da1d382332c615890018b5e566be0f644482ad",
+  "files": 26
+ },
+ "knrdl-acme-ca-server-53598ad": {
+  "url": "https://codeload.github.com/knrdl/acme-ca-server/tar.gz/53598ad",
+  "revision": "53598ad",
+  "archive_commit": "53598ad237a5f1aec929887a80b74858eb01fbd1",
+  "files": 28
+ },
+ "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": {
+  "url": "https://codeload.github.com/krishnaik06/Chicken-Disease-Classification-Projects/tar.gz/d0f5e13",
+  "revision": "d0f5e13",
+  "archive_commit": "d0f5e13a56b2990b43429e00156afde639f823dd",
+  "files": 24
+ },
+ "kraemer-lab-GRAPEVNE-1d241a8": {
+  "url": "https://codeload.github.com/kraemer-lab/GRAPEVNE/tar.gz/1d241a8",
+  "revision": "1d241a8",
+  "archive_commit": "1d241a87d1c53c2a70e35903d485ef9197de4a7f",
+  "files": 23
+ },
+ "kumitterer-matrix-gptbot-d2c6682": {
+  "url": "https://codeload.github.com/kumitterer/matrix-gptbot/tar.gz/d2c6682",
+  "revision": "d2c6682",
+  "archive_commit": "d2c6682faa705918106d8140a591dbebf02e9567",
+  "files": 45
+ },
+ "leonelhs-face-shine-8f21b90": {
+  "url": "https://codeload.github.com/leonelhs/face-shine/tar.gz/8f21b90",
+  "revision": "8f21b90",
+  "archive_commit": "8f21b90c2294ef1302cb2ef802d017c76dabe7e1",
+  "files": 31
+ },
+ "kiran94-prfiesta-c37e012": {
+  "url": "https://codeload.github.com/kiran94/prfiesta/tar.gz/c37e012",
+  "revision": "c37e012",
+  "archive_commit": "c37e012fc2c9b886310868856b64858d940c4653",
+  "files": 20
+ },
+ "libsql-libsql-client-py-484c7d3": {
+  "url": "https://codeload.github.com/libsql/libsql-client-py/tar.gz/484c7d3",
+  "revision": "484c7d3",
+  "archive_commit": "484c7d343dd1e437cc25826764c3e8896a5dc31b",
+  "files": 49
+ },
+ "liuzuxin-OSRL-6ede2c2": {
+  "url": "https://codeload.github.com/liuzuxin/OSRL/tar.gz/6ede2c2",
+  "revision": "6ede2c2",
+  "archive_commit": "6ede2c268d34484f6ee7df77aef78bc6d55383f8",
+  "files": 35
+ },
+ "llmapi-io-llmapi-server-cdae9ca": {
+  "url": "https://codeload.github.com/llmapi-io/llmapi-server/tar.gz/cdae9ca",
+  "revision": "cdae9ca",
+  "archive_commit": "cdae9ca5a9bf2d4df174358f875bc8c9b537b8db",
+  "files": 23
+ },
+ "kyegomez-Blockwise-Parallel-Transformer-f849b04": {
+  "url": "https://codeload.github.com/kyegomez/Blockwise-Parallel-Transformer/tar.gz/f849b04",
+  "revision": "f849b04",
+  "archive_commit": "f849b0497e9c5f618f9288471f09949bf342bb15",
+  "files": 21
+ },
+ "livekit-client-sdk-python-b14fa6c": {
+  "url": "https://codeload.github.com/livekit/client-sdk-python/tar.gz/b14fa6c",
+  "revision": "b14fa6c",
+  "archive_commit": "b14fa6cd123ca4bf112680576a8877a3769480ee",
+  "files": 26
+ },
+ "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": {
+  "url": "https://codeload.github.com/line/Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution/tar.gz/b8cf098",
+  "revision": "b8cf098",
+  "archive_commit": "b8cf098ddd59904c16a02c2b439ce6d719e77f39",
+  "files": 50
+ },
+ "mboot-github-WhoisDomain-0b5dbb3": {
+  "url": "https://codeload.github.com/mboot-github/WhoisDomain/tar.gz/0b5dbb3",
+  "revision": "0b5dbb3",
+  "archive_commit": "0b5dbb3bc67e077775d03da3d1b82c8b8b1f98af",
+  "files": 23
+ },
+ "microsoft-DPSDA-79f0868": {
+  "url": "https://codeload.github.com/microsoft/DPSDA/tar.gz/79f0868",
+  "revision": "79f0868",
+  "archive_commit": "79f0868b1a13769c1d16bba3a32f81502690e83a",
+  "files": 20
+ },
+ "mihirh19-todo_web_app-fed9043": {
+  "url": "https://codeload.github.com/mihirh19/todo_web_app/tar.gz/fed9043",
+  "revision": "fed9043",
+  "archive_commit": "fed904395243772d5c0fd2d8a400ed8b11161db3",
+  "files": 27
+ },
+ "minyoungg-vqtorch-d0022ea": {
+  "url": "https://codeload.github.com/minyoungg/vqtorch/tar.gz/d0022ea",
+  "revision": "d0022ea",
+  "archive_commit": "d0022eabae6c5628bf7297cffc3e0ba46cf10392",
+  "files": 21
+ },
+ "mobarski-aidapter-48fd7a8": {
+  "url": "https://codeload.github.com/mobarski/aidapter/tar.gz/48fd7a8",
+  "revision": "48fd7a8",
+  "archive_commit": "48fd7a8328fae0e0bb24b8ca4c046df33eedd676",
+  "files": 23
+ },
+ "microsoft-deep-language-networks-e7accd0": {
+  "url": "https://codeload.github.com/microsoft/deep-language-networks/tar.gz/e7accd0",
+  "revision": "e7accd0",
+  "archive_commit": "e7accd09128a34e86066b5366d7df9c28a53b387",
+  "files": 30
+ },
+ "microsoft-gpt-review-b0b9842": {
+  "url": "https://codeload.github.com/microsoft/gpt-review/tar.gz/b0b9842",
+  "revision": "b0b9842",
+  "archive_commit": "b0b9842b5cb23c69de520612fac6e85e78c54a6e",
+  "files": 29
+ },
+ "mp3guy-SymE3-445731e": {
+  "url": "https://codeload.github.com/mp3guy/SymE3/tar.gz/445731e",
+  "revision": "445731e",
+  "archive_commit": "445731eab81d07faddbfe516c45e4729071bc9a2",
+  "files": 24
+ },
+ "netorc-community-netorc-324512e": {
+  "url": "https://codeload.github.com/kamal3552/netorc/tar.gz/324512e",
+  "revision": "324512e",
+  "archive_commit": "324512e6b5779f8b7d8c2d2d8aa65e332e352f71",
+  "files": 35
+ },
+ "nicolasebastianelli-speech-ai-323473b": {
+  "url": "https://codeload.github.com/robertscales/speech-ai/tar.gz/323473b",
+  "revision": "323473b",
+  "archive_commit": "323473bdcf25b59a35746a214b2d53b88aafbb3b",
+  "files": 20
+ },
+ "meh9-game-of-life-8767f07": {
+  "url": "https://codeload.github.com/meh9/game-of-life/tar.gz/8767f07",
+  "revision": "8767f07",
+  "archive_commit": "8767f0710c7818d9ce407b2bf6d005037cc8da49",
+  "files": 20
+ },
+ "mraniki-dxsp-71b0c1e": {
+  "url": "https://codeload.github.com/mraniki/dxsp/tar.gz/71b0c1e",
+  "revision": "71b0c1e",
+  "archive_commit": "71b0c1edb231164a10baad536ca4a00ecdaaed75",
+  "files": 24
+ },
+ "motherofcoconuts-async-dramatiq-b9512a1": {
+  "url": "https://codeload.github.com/motherofcoconuts/async-dramatiq/tar.gz/b9512a1",
+  "revision": "b9512a1",
+  "archive_commit": "b9512a12e3f29864bcc5c1a0b009a8bef2e44eb2",
+  "files": 23
+ },
+ "nvidia-holoscan-holoscan-test-suite-e7a809d": {
+  "url": "https://codeload.github.com/nvidia-holoscan/holoscan-test-suite/tar.gz/e7a809d",
+  "revision": "e7a809d",
+  "archive_commit": "e7a809d6e83998d74cc4bd1dcbbc4a75337b716c",
+  "files": 21
+ },
+ "nobu-g-JGLUE-evaluation-scripts-2a39b31": {
+  "url": "https://codeload.github.com/nobu-g/JGLUE-evaluation-scripts/tar.gz/2a39b31",
+  "revision": "2a39b31",
+  "archive_commit": "2a39b310f5b62f300d9962d93fe211549606ec7f",
+  "files": 25
+ },
+ "operand-agency-07b1076": {
+  "url": "https://codeload.github.com/operand/agency/tar.gz/07b1076",
+  "revision": "07b1076",
+  "archive_commit": "07b1076390c30e3a9974f70e1d1750c0c7cf3978",
+  "files": 37
+ },
+ "opticore-netbox-nornir-3cd275e": {
+  "url": "https://codeload.github.com/opticore/netbox-nornir/tar.gz/3cd275e",
+  "revision": "3cd275e",
+  "archive_commit": "3cd275e43deb42310fa6c58010f332cc2c67b118",
+  "files": 25
+ },
+ "orsinium-labs-pytypest-80c40ed": {
+  "url": "https://codeload.github.com/orsinium-labs/pytypest/tar.gz/80c40ed",
+  "revision": "80c40ed",
+  "archive_commit": "80c40ed28218eeb26dc6a83f2415696af0f3b7e4",
+  "files": 35
+ },
+ "omron-sinicx-action-constrained-RL-benchmark-47b85fb": {
+  "url": "https://codeload.github.com/omron-sinicx/action-constrained-RL-benchmark/tar.gz/47b85fb",
+  "revision": "47b85fb",
+  "archive_commit": "47b85fb2cb8f83be1e2784d06679921aff15b30d",
+  "files": 49
+ },
+ "oriyor-reasoning-on-cots-9ae01ce": {
+  "url": "https://codeload.github.com/oriyor/reasoning-on-cots/tar.gz/9ae01ce",
+  "revision": "9ae01ce",
+  "archive_commit": "9ae01cedfdd698c187411d36e9e514b2eaa772a5",
+  "files": 36
+ },
+ "penvm-penvm-1846b0f": {
+  "url": "https://codeload.github.com/penvm/penvm/tar.gz/1846b0f",
+  "revision": "1846b0f",
+  "archive_commit": "1846b0f550d83daf789c3383586703455828de33",
+  "files": 44
+ },
+ "opticore-netbox-celery-553cbe6": {
+  "url": "https://codeload.github.com/opticore/netbox-celery/tar.gz/553cbe6",
+  "revision": "553cbe6",
+  "archive_commit": "553cbe6d840aa8e73825d61bb37d15469d3a5b3a",
+  "files": 33
+ },
+ "pitaya1001-hta-c83dc5c": {
+  "url": "https://archive.softwareheritage.org/api/1/revision/c83dc5c0eb1a10477287eeb493e81dfad6db3391/",
+  "archive_commit": "c83dc5c0eb1a10477287eeb493e81dfad6db3391",
+  "revision": "c83dc5c",
+  "files": 34
+ },
+ "piercefreeman-vectordb-orm-0b7fe7d": {
+  "url": "https://codeload.github.com/piercefreeman/vectordb-orm/tar.gz/0b7fe7d",
+  "revision": "0b7fe7d",
+  "archive_commit": "0b7fe7d08b01890d5e6fd250fbbab1b3f2bd27f9",
+  "files": 26
+ },
+ "pimoroni-badger2040-24d6eb6": {
+  "url": "https://codeload.github.com/pimoroni/badger2040/tar.gz/24d6eb6",
+  "revision": "24d6eb6",
+  "archive_commit": "24d6eb60048a46817640853c0f7fcc0a60b1a712",
+  "files": 22
+ },
+ "patio-python-patio-f65bd65": {
+  "url": "https://codeload.github.com/patio-python/patio/tar.gz/f65bd65",
+  "revision": "f65bd65",
+  "archive_commit": "f65bd652719f0dd1b7926014059b7970c6b95b33",
+  "files": 31
+ },
+ "paulpanwang-Cas6D-245489d": {
+  "url": "https://codeload.github.com/paulpanwang/Cas6D/tar.gz/245489d",
+  "revision": "245489d",
+  "archive_commit": "245489d83c62c3d41dff94afbac557387fc37e7d",
+  "files": 37
+ },
+ "ppoitier-sign-language-tools-46eadf9": {
+  "url": "https://codeload.github.com/ppoitier/sign-language-tools/tar.gz/46eadf9",
+  "revision": "46eadf9",
+  "archive_commit": "46eadf9aedd99a0899b38f94b2cc7d3a9b09e3f7",
+  "files": 42
+ },
+ "pro470-Live-Save-for-Blender-3b5c1c2": {
+  "url": "https://codeload.github.com/pro470/Live-Save-for-Blender/tar.gz/3b5c1c2",
+  "revision": "3b5c1c2",
+  "archive_commit": "3b5c1c279c4b10510f17d024634e818671b8bafb",
+  "files": 34
+ },
+ "probcomp-LLaMPPL-56ef219": {
+  "url": "https://codeload.github.com/probcomp/LLaMPPL/tar.gz/56ef219",
+  "revision": "56ef219",
+  "archive_commit": "56ef219f6d8c93bc0783ab3613d039dce45ea38e",
+  "files": 20
+ },
+ "pp-mo-ncdata-555ff35": {
+  "url": "https://codeload.github.com/pp-mo/ncdata/tar.gz/555ff35",
+  "revision": "555ff35",
+  "archive_commit": "555ff35a009bfaaee476d25639aa5914dd58d3e2",
+  "files": 31
+ },
+ "phac-nml-rebar-aef5b97": {
+  "url": "https://codeload.github.com/phac-nml/rebar/tar.gz/aef5b97",
+  "revision": "aef5b97",
+  "archive_commit": "aef5b97afe801e3a49c0ca09c7d85f022adc61d6",
+  "files": 20
+ },
+ "quarkslab-tritondse-9805288": {
+  "url": "https://codeload.github.com/quarkslab/tritondse/tar.gz/9805288",
+  "revision": "9805288",
+  "archive_commit": "9805288a9f97c7085f230c0f40d8b670cbd09d6a",
+  "files": 39
+ },
+ "questdb-questdb-connect-459ecb6": {
+  "url": "https://codeload.github.com/questdb/questdb-connect/tar.gz/459ecb6",
+  "revision": "459ecb6",
+  "archive_commit": "459ecb63fefca23579ef2ab83f061a37ebbb9914",
+  "files": 24
+ },
+ "radar-research-lab-MFGLib-7f12f9d": {
+  "url": "https://codeload.github.com/radar-research-lab/MFGLib/tar.gz/7f12f9d",
+  "revision": "7f12f9d",
+  "archive_commit": "7f12f9de3b72265fc420d0e952c79076d6d4bd9a",
+  "files": 40
+ },
+ "pycob-pyvibe-1c1c138": {
+  "url": "https://codeload.github.com/pycob/pyvibe/tar.gz/1c1c138",
+  "revision": "1c1c138",
+  "archive_commit": "1c1c1382c97a1c02f62d40393b107534bcbcc637",
+  "files": 20
+ },
+ "reko-beep-hsr-data-c73208a": {
+  "url": "https://codeload.github.com/henriquenakagawa/hsr-data/tar.gz/c73208a",
+  "revision": "c73208a",
+  "archive_commit": "c73208a410c1f2c848a4aca058043629f0ed4679",
+  "files": 32
+ },
+ "sauljabin-kayak-9fc4a65": {
+  "error": "curl: (22) The requested URL returned error: 404",
+  "url": "https://codeload.github.com/sauljabin/kayak/tar.gz/9fc4a65"
+ },
+ "rgbkrk-chatlab-c126c9f": {
+  "url": "https://codeload.github.com/rgbkrk/chatlab/tar.gz/c126c9f",
+  "revision": "c126c9f",
+  "archive_commit": "c126c9f4fabe639d49a62c40920e60d385531d4e",
+  "files": 30
+ },
+ "roboflow-cvevals-4d29537": {
+  "url": "https://codeload.github.com/roboflow/cvevals/tar.gz/4d29537",
+  "revision": "4d29537",
+  "archive_commit": "4d295371083e59cdbc3dce5922cacfebfa37f6ae",
+  "files": 39
+ },
+ "sebastienrousseau-pain001-86a271f": {
+  "url": "https://codeload.github.com/sebastienrousseau/pain001/tar.gz/86a271f",
+  "revision": "86a271f",
+  "archive_commit": "86a271faa8cc50b1a83511d0181182a02857eaa0",
+  "files": 33
+ },
+ "shijiuchen-Nodens-5589567": {
+  "url": "https://codeload.github.com/shijiuchen/Nodens/tar.gz/5589567",
+  "revision": "5589567",
+  "archive_commit": "5589567855ee3cfdead51fe64705d3c61e29a533",
+  "files": 22
+ },
+ "slawekradzyminski-personal-ai-assistant-2736d10": {
+  "url": "https://codeload.github.com/slawekradzyminski/personal-ai-assistant/tar.gz/2736d10",
+  "revision": "2736d10",
+  "archive_commit": "2736d10bc17d9f018338e72d72e3a05c43c288d4",
+  "files": 30
+ },
+ "s41m0n-enid-227634a": {
+  "url": "https://codeload.github.com/s41m0n/enid/tar.gz/227634a",
+  "revision": "227634a",
+  "archive_commit": "227634a9804edfdf7d0f1ea03f3e51fa5f235115",
+  "files": 22
+ },
+ "slonogram-slonogram-9f86552": {
+  "url": "https://codeload.github.com/slonogram/slonogram/tar.gz/9f86552",
+  "revision": "9f86552",
+  "archive_commit": "9f865521fb9736db03ad4d7c88603a04732ac8a6",
+  "files": 50
+ },
+ "smpanaro-more-ane-transformers-d5aec6f": {
+  "url": "https://codeload.github.com/smpanaro/more-ane-transformers/tar.gz/d5aec6f",
+  "revision": "d5aec6f",
+  "archive_commit": "d5aec6f1619879114cf80f33c0bccbaafd4f7047",
+  "files": 44
+ },
+ "sshh12-llm_oracle-79c8b59": {
+  "url": "https://codeload.github.com/sshh12/llm_oracle/tar.gz/79c8b59",
+  "revision": "79c8b59",
+  "archive_commit": "79c8b595f6f809bf9fb8417104864ca8b0c8f8c1",
+  "files": 20
+ },
+ "stac-utils-stac-asset-a83c660": {
+  "url": "https://codeload.github.com/stac-utils/stac-asset/tar.gz/a83c660",
+  "revision": "a83c660",
+  "archive_commit": "a83c66033459227460b60d101bef416d29a604a2",
+  "files": 25
+ },
+ "sonic-net-sonic-platform-vpp-e8483f4": {
+  "url": "https://codeload.github.com/sonic-net/sonic-platform-vpp/tar.gz/e8483f4",
+  "revision": "e8483f4",
+  "archive_commit": "e8483f463c90b590a336c9ec2f649871afbe1596",
+  "files": 24
+ },
+ "somaonishi-MTR-33b87b3": {
+  "url": "https://codeload.github.com/somaonishi/MTR/tar.gz/33b87b3",
+  "revision": "33b87b3",
+  "archive_commit": "33b87b37a63d120aff24c041da711fd8b714c00e",
+  "files": 40
+ },
+ "steklyashka33-Minecraft-Mod-Translator-92de64d": {
+  "url": "https://codeload.github.com/steklyashka33/Minecraft-Mod-Translator/tar.gz/92de64d",
+  "revision": "92de64d",
+  "archive_commit": "92de64d1d9c25801492993efb90c3086a9c2317b",
+  "files": 29
+ },
+ "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8": {
+  "url": "https://codeload.github.com/snu-mllab/Efficient-CNN-Depth-Compression/tar.gz/2828ae8",
+  "revision": "2828ae8",
+  "archive_commit": "2828ae805b8e1472d4a84ad21b7cc1cb126ec5e4",
+  "files": 22
+ },
+ "sprite-neu-SPREAD-API-a2ee03a": {
+  "url": "https://codeload.github.com/sprite-neu/SPREAD-API/tar.gz/a2ee03a",
+  "revision": "a2ee03a",
+  "archive_commit": "a2ee03abaea33787cb4ad804f2c14e248e7b996f",
+  "files": 27
+ },
+ "tconbeer-textual-textarea-24fab5a": {
+  "url": "https://codeload.github.com/tconbeer/textual-textarea/tar.gz/24fab5a",
+  "revision": "24fab5a",
+  "archive_commit": "24fab5a47b13bf09a57cb847e4fbfdf5a5df980f",
+  "files": 21
+ },
+ "traas-stack-holoinsight-ai-b235643": {
+  "url": "https://codeload.github.com/traas-stack/holoinsight-ai/tar.gz/b235643",
+  "revision": "b235643",
+  "archive_commit": "b2356438ea4296b35a2d2f2c2494ffe3b8955af2",
+  "files": 40
+ },
+ "thb1314-maskrcnn-tensorrt-1bafff6": {
+  "url": "https://codeload.github.com/thb1314/maskrcnn-tensorrt/tar.gz/1bafff6",
+  "revision": "1bafff6",
+  "archive_commit": "1bafff69b7dc725c03b4de48cb328ea3b19bb912",
+  "files": 20
+ },
+ "stn-tap-jquants-336373c": {
+  "url": "https://codeload.github.com/stn/tap-jquants/tar.gz/336373c",
+  "revision": "336373c",
+  "archive_commit": "336373c59c31f01780e7d364c1d9476569478607",
+  "files": 25
+ },
+ "tricktreat-DiffusionNER-cb095cd": {
+  "url": "https://codeload.github.com/tricktreat/DiffusionNER/tar.gz/cb095cd",
+  "revision": "cb095cd",
+  "archive_commit": "cb095cde96886eb791125af49daead3821bfb5b9",
+  "files": 21
+ },
+ "thismlguy-code-genie-58f789c": {
+  "url": "https://codeload.github.com/thismlguy/code-genie/tar.gz/58f789c",
+  "revision": "58f789c",
+  "archive_commit": "58f789ce7dbacc0159ab7ca87d59d894f65456f8",
+  "files": 42
+ },
+ "tricktreat-PromptNER-3857235": {
+  "url": "https://codeload.github.com/tricktreat/PromptNER/tar.gz/3857235",
+  "revision": "3857235",
+  "archive_commit": "3857235fce0844a8441af9a6ef9b03ec619ce575",
+  "files": 20
+ },
+ "tmori-generative-agents-81cabfd": {
+  "url": "https://codeload.github.com/tmori/generative-agents/tar.gz/81cabfd",
+  "revision": "81cabfd",
+  "archive_commit": "81cabfd014a7e20c23bacd7778cf6b3b8b7f659b",
+  "files": 34
+ },
+ "twopointone-stripe-integrations-ec992eb": {
+  "url": "https://codeload.github.com/twopointone/stripe-integrations/tar.gz/ec992eb",
+  "revision": "ec992eb",
+  "archive_commit": "ec992ebdbbe352338308d74999b73d132b49e0ee",
+  "files": 35
+ },
+ "valentingol-cliconfig-c772180": {
+  "url": "https://codeload.github.com/valentingol/cliconfig/tar.gz/c772180",
+  "revision": "c772180",
+  "archive_commit": "c7721805cb580cf183f7c4e23367b5e32226a631",
+  "files": 34
+ },
+ "uezo-aiavatarkit-37d28f7": {
+  "url": "https://codeload.github.com/uezo/aiavatarkit/tar.gz/37d28f7",
+  "revision": "37d28f7",
+  "archive_commit": "37d28f7c274830948b28f50c85f32d733aa2932a",
+  "files": 22
+ },
+ "utiasDSL-fmpc_socp-de13764": {
+  "url": "https://codeload.github.com/utiasDSL/fmpc_socp/tar.gz/de13764",
+  "revision": "de13764",
+  "archive_commit": "de13764772057c6c23bae6b57946e487311923d7",
+  "files": 42
+ },
+ "wm-pxel-langchain-testbench-53701f9": {
+  "url": "https://codeload.github.com/acruikshank-wm/langchain-testbench/tar.gz/53701f9",
+  "revision": "53701f9",
+  "archive_commit": "53701f95688afef1c86ffaa908a6bb4cfb8aaad3",
+  "files": 43
+ },
+ "weaweawe01-luajit_decompile-2b32d4b": {
+  "url": "https://codeload.github.com/weaweawe01/luajit_decompile/tar.gz/2b32d4b",
+  "revision": "2b32d4b",
+  "archive_commit": "2b32d4bbe230a683d473f6488d22836b7f1e0701",
+  "files": 38
+ },
+ "wheretrue-biobear-5be051c": {
+  "url": "https://codeload.github.com/wheretrue/biobear/tar.gz/5be051c",
+  "revision": "5be051c",
+  "archive_commit": "5be051c7a63c087e4e2c64f4ad82e8286e571e44",
+  "files": 24
+ },
+ "wxian3-NeuroLens-380d68c": {
+  "url": "https://codeload.github.com/wxian3/NeuroLens/tar.gz/380d68c",
+  "revision": "380d68c",
+  "archive_commit": "380d68c1c9fe80ca4c8ccfabcd19b3c1b65c35ee",
+  "files": 25
+ },
+ "yanqingmen-ask-api-69926aa": {
+  "url": "https://codeload.github.com/yanqingmen/ask-api/tar.gz/69926aa",
+  "revision": "69926aa",
+  "archive_commit": "69926aa1379a3f210299742dc9f4443c452a2e3a",
+  "files": 23
+ },
+ "voneiden-ocp-freecad-cam-4813dc9": {
+  "url": "https://codeload.github.com/voneiden/ocp-freecad-cam/tar.gz/4813dc9",
+  "revision": "4813dc9",
+  "archive_commit": "4813dc9fdf90fef397a64a9f07a2ff9981b5faff",
+  "files": 26
+ },
+ "yarrow-id-diagrams-9cbd653": {
+  "url": "https://codeload.github.com/yarrow-id/diagrams/tar.gz/9cbd653",
+  "revision": "9cbd653",
+  "archive_commit": "9cbd6537b76f3c27a48babd3224279c424ab6dc7",
+  "files": 33
+ },
+ "yuvalkirstain-PickScore-5fa69e8": {
+  "url": "https://codeload.github.com/yuvalkirstain/PickScore/tar.gz/5fa69e8",
+  "revision": "5fa69e8",
+  "archive_commit": "5fa69e812ece53f0f0b7545a0496bd881651e448",
+  "files": 35
+ },
+ "zmzhang2000-HybRank-b68bd2f": {
+  "url": "https://codeload.github.com/zmzhang2000/HybRank/tar.gz/b68bd2f",
+  "revision": "b68bd2f",
+  "archive_commit": "b68bd2fe8dfd5febfcfaeb1682c4e48137d597a4",
+  "files": 22
+ },
+ "xbpeng-rl_assignments-cdb92a8": {
+  "url": "https://codeload.github.com/xbpeng/rl_assignments/tar.gz/cdb92a8",
+  "revision": "cdb92a8",
+  "archive_commit": "cdb92a8f06f71ae8a5c7a8e56afd65800a547bde",
+  "files": 39
+ }
+}

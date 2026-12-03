@@ -1,0 +1,17 @@
+{
+  "fim": {
+    "pairs": 12,
+    "identical_raw": 10,
+    "identical_with_control_token_stop": 12
+  },
+  "left_newline": {
+    "pairs": 12,
+    "identical_raw": 12,
+    "identical_with_control_token_stop": 12
+  },
+  "left_newline_uses": {
+    "pairs": 12,
+    "identical_raw": 12,
+    "identical_with_control_token_stop": 12
+  }
+}

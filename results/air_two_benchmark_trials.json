@@ -1,0 +1,15 @@
+{
+  "cceval": [
+    "source_native",
+    "member_calls",
+    "member_long_calls",
+    "member_suffix_long"
+  ],
+  "repoapi": [
+    "boundary",
+    "long_local_native",
+    "long_hybrid_native",
+    "long_local",
+    "long_hybrid_suffix_native"
+  ]
+}

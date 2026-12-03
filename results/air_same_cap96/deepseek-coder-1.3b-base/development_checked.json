@@ -1,0 +1,149 @@
+{
+  "n": 512,
+  "phase": "development",
+  "scoring_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "recorded_predictions_sha256": "101c541de4367ef8935f2ad4910fdc5203a01bf8de79c1a5e94eda0d3c946941",
+  "metrics": {
+    "air_raw": {
+      "EM": 48.2421875,
+      "ES": 73.53824202682114,
+      "identifier_EM": 52.734375,
+      "identifier_F1": 75.03155557175046,
+      "official_EM": 47.4609375
+    },
+    "air_extract": {
+      "EM": 49.0234375,
+      "ES": 74.17463124619911,
+      "identifier_EM": 53.515625,
+      "identifier_F1": 75.88051988406497,
+      "official_EM": 48.6328125
+    },
+    "air_source": {
+      "EM": 50.5859375,
+      "ES": 74.74913471640996,
+      "identifier_EM": 55.078125,
+      "identifier_F1": 76.24356556258364,
+      "official_EM": 50.1953125
+    },
+    "air_bounded": {
+      "EM": 49.0234375,
+      "ES": 74.17887717011217,
+      "identifier_EM": 53.515625,
+      "identifier_F1": 75.88051988406497,
+      "official_EM": 48.6328125
+    },
+    "selected_raw": {
+      "EM": 48.2421875,
+      "ES": 73.53824202682114,
+      "identifier_EM": 52.734375,
+      "identifier_F1": 75.03155557175046,
+      "official_EM": 47.4609375
+    },
+    "selected_extract": {
+      "EM": 49.0234375,
+      "ES": 74.17463124619911,
+      "identifier_EM": 53.515625,
+      "identifier_F1": 75.88051988406497,
+      "official_EM": 48.6328125
+    },
+    "selected_source": {
+      "EM": 50.5859375,
+      "ES": 74.74913471640996,
+      "identifier_EM": 55.078125,
+      "identifier_F1": 76.24356556258364,
+      "official_EM": 50.1953125
+    },
+    "selected_bounded": {
+      "EM": 49.0234375,
+      "ES": 74.17887717011217,
+      "identifier_EM": 53.515625,
+      "identifier_F1": 75.88051988406497,
+      "official_EM": 48.6328125
+    },
+    "online_raw": {
+      "EM": 48.4375,
+      "ES": 74.11500484041791,
+      "identifier_EM": 53.7109375,
+      "identifier_F1": 75.42236236547618,
+      "official_EM": 47.65625
+    },
+    "online_extract": {
+      "EM": 49.21875,
+      "ES": 74.51197439452345,
+      "identifier_EM": 54.4921875,
+      "identifier_F1": 76.06989393001578,
+      "official_EM": 48.828125
+    },
+    "online_source": {
+      "EM": 50.78125,
+      "ES": 75.08223194082126,
+      "identifier_EM": 56.0546875,
+      "identifier_F1": 76.43293960853445,
+      "official_EM": 50.390625
+    },
+    "online_bounded": {
+      "EM": 49.21875,
+      "ES": 74.51197439452345,
+      "identifier_EM": 54.4921875,
+      "identifier_F1": 76.06989393001578,
+      "official_EM": 48.828125
+    }
+  },
+  "average_emitted_tokens": {
+    "air": 95.892578125,
+    "selected": 95.892578125,
+    "online": 37.064453125
+  },
+  "online_source_vs": {
+    "air_raw": {
+      "wins": 14,
+      "losses": 1,
+      "gain": 2.5390625,
+      "repo_ci95": [
+        1.171875,
+        4.1015625
+      ]
+    },
+    "air_extract": {
+      "wins": 10,
+      "losses": 1,
+      "gain": 1.7578125,
+      "repo_ci95": [
+        0.390625,
+        3.7109375
+      ]
+    },
+    "air_source": {
+      "wins": 2,
+      "losses": 1,
+      "gain": 0.1953125,
+      "repo_ci95": [
+        0.0,
+        0.5859375
+      ]
+    },
+    "selected_extract": {
+      "wins": 10,
+      "losses": 1,
+      "gain": 1.7578125,
+      "repo_ci95": [
+        0.390625,
+        3.7109375
+      ]
+    },
+    "selected_source": {
+      "wins": 2,
+      "losses": 1,
+      "gain": 0.1953125,
+      "repo_ci95": [
+        0.0,
+        0.5859375
+      ]
+    }
+  },
+  "returned_suggestions_over_96": {
+    "air": 15,
+    "selected": 15,
+    "online": 15
+  }
+}

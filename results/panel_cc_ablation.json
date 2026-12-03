@@ -1,0 +1,171 @@
+{
+  "benchmark": "cceval",
+  "split": "dev",
+  "overall": {
+    "n": 512,
+    "repositories": 244,
+    "methods": {
+      "baseline": {
+        "correct": 169,
+        "em": 33.0078,
+        "es": 75.8887
+      },
+      "signatures_uses": {
+        "correct": 204,
+        "em": 39.8438,
+        "es": 79.4785
+      },
+      "baseline_copy": {
+        "correct": 161,
+        "em": 31.4453,
+        "es": 75.4883
+      },
+      "anchor": {
+        "correct": 210,
+        "em": 41.0156,
+        "es": 79.6641
+      },
+      "budget_only": {
+        "correct": 170,
+        "em": 33.2031,
+        "es": 75.752
+      },
+      "no_mirrors": {
+        "correct": 207,
+        "em": 40.4297,
+        "es": 79.6094
+      }
+    },
+    "paired_vs_baseline": {
+      "signatures_uses": {
+        "delta_pp": 6.836,
+        "gained": 44,
+        "lost": 9,
+        "cluster_ci95": [
+          4.2,
+          9.62
+        ]
+      },
+      "baseline_copy": {
+        "delta_pp": -1.5625,
+        "gained": 0,
+        "lost": 8,
+        "cluster_ci95": [
+          -3.47,
+          -0.2
+        ]
+      },
+      "anchor": {
+        "delta_pp": 8.0078,
+        "gained": 57,
+        "lost": 16,
+        "cluster_ci95": [
+          4.91,
+          11.26
+        ]
+      },
+      "budget_only": {
+        "delta_pp": 0.1953,
+        "gained": 9,
+        "lost": 8,
+        "cluster_ci95": [
+          -1.42,
+          1.8
+        ]
+      },
+      "no_mirrors": {
+        "delta_pp": 7.4219,
+        "gained": 52,
+        "lost": 14,
+        "cluster_ci95": [
+          4.18,
+          10.57
+        ]
+      }
+    }
+  },
+  "away_from_literal_copies": {
+    "n": 512,
+    "repositories": 244,
+    "methods": {
+      "baseline": {
+        "correct": 169,
+        "em": 33.0078,
+        "es": 75.8887
+      },
+      "signatures_uses": {
+        "correct": 204,
+        "em": 39.8438,
+        "es": 79.4785
+      },
+      "baseline_copy": {
+        "correct": 161,
+        "em": 31.4453,
+        "es": 75.4883
+      },
+      "anchor": {
+        "correct": 210,
+        "em": 41.0156,
+        "es": 79.6641
+      },
+      "budget_only": {
+        "correct": 170,
+        "em": 33.2031,
+        "es": 75.752
+      },
+      "no_mirrors": {
+        "correct": 207,
+        "em": 40.4297,
+        "es": 79.6094
+      }
+    },
+    "paired_vs_baseline": {
+      "signatures_uses": {
+        "delta_pp": 6.836,
+        "gained": 44,
+        "lost": 9,
+        "cluster_ci95": [
+          4.2,
+          9.62
+        ]
+      },
+      "baseline_copy": {
+        "delta_pp": -1.5625,
+        "gained": 0,
+        "lost": 8,
+        "cluster_ci95": [
+          -3.47,
+          -0.2
+        ]
+      },
+      "anchor": {
+        "delta_pp": 8.0078,
+        "gained": 57,
+        "lost": 16,
+        "cluster_ci95": [
+          4.91,
+          11.26
+        ]
+      },
+      "budget_only": {
+        "delta_pp": 0.1953,
+        "gained": 9,
+        "lost": 8,
+        "cluster_ci95": [
+          -1.42,
+          1.8
+        ]
+      },
+      "no_mirrors": {
+        "delta_pp": 7.4219,
+        "gained": 52,
+        "lost": 14,
+        "cluster_ci95": [
+          4.18,
+          10.57
+        ]
+      }
+    }
+  },
+  "per_repo_correct": {}
+}

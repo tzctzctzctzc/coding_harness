@@ -1,0 +1,1263 @@
+{
+  "cceval": {
+    "n": 504,
+    "cross_validated": [
+      216,
+      208
+    ],
+    "constant": [
+      231,
+      225
+    ],
+    "full_development_rule": [
+      "visible_lines_ge_32",
+      "native_joint/raw",
+      "source_native/raw"
+    ],
+    "folds": {
+      "AICPS-RS2G-b4e985f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Adam-Vandervorst-PyBHV-ff5dcca": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Adeon18-Mori-Bazius-Backend-f33b8ba": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "AlexGidiotis-gpt-light-ae75a5e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "AntonOsika-gpt-engineer-fc80507": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Arbol-Project-gridded-etl-tools-320efc1": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "BioMag-mtbi_meeg-b757aa8": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "BlueBrain-Currentscape-29753e8": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "BrianPugh-tamp-85634f4": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "CERT-EDF-generaptor-e71eb4c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Cerlancism-faster-whisper-webui-884f5fd": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "CircuitSacul-io-775ac7c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "DAMO-NLP-SG-MT-LLaMA-c72f7db": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "DFilyushin-habr-project-inn-0465f4f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Donkie-Spoolman-2fcfc38": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "EdwardLeeLPZ-PowerBEV-7ead4ce": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "EleutherAI-concept-erasure-0d4dbcb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Facico-Chinese-Vicuna-1c4cbfc": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "FizzleDorf-AIT-ad34668": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Genentech-walk-jump-3cfaa37": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "GoogleCloudPlatform-alloydb-python-connector-a397ea7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "HiPer0-HiPer-48a2f6e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "IBM-auto-contrastive-generation-4874a25": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Innocentsax-AirBnB_clone-a48e44b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "IntelLabs-GraVi-T-08d95be": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Jackory-RPBT-dbf3696": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "JerryYLi-svitt-c8806b3": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "JohnnyIrvin-shell-craft-26a7af7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "JunbongJang-contour-tracking-1219b66": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "JuniusLuo-VecLucene-8a47c91": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Kubenew-ChaosGPT-2c40353": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "LLukas22-llm-rs-python-90e5e70": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Lightning-AI-lit-llama-da71ade": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Materials-Data-Science-and-Informatics-somesy-a47ca93": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "MatteoSalvatori-INCE-23e589c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Mattie-chatsnack-94305b2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Mikanwolfe-Kuro-55d0744": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "NREL-BuildingsBench-cc4b03d": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "OHDSI-Apollo-57fa612": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "OpenAccess-AI-Collective-axolotl-2c37bf6": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "PatrickKalkman-python-di-2230ea4": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Priesemann-Group-nninfo-8289154": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Quantomatic-zxlive-c7b5c28": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "RTIInternational-teehr-2bd727d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "SEIAROTg-autobean-format-2a51179": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Significant-Gravitas-Auto-GPT-Plugins-3975893": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "SilicalNZ-TapTitans2py-0d5409d": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "SindiLab-scANNA-b65b3d8": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Spawning-Inc-datadiligence-9e949d2": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "Stevenic-promptrix-py-6ed7059": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "StigLidu-AutoTruss-ffb5707": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Sygil-Dev-muse-maskgit-pytorch-7d7c00c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Textualize-frogmouth-965b92e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "UMEssen-matrix-scala-bd97a56": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "YangXiaocui1215-GMP-d3cb04f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Ying1123-llm-caching-multiplexing-2dc7e69": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "ZJUM3-LLMEval_RCC-a731888": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "Zhang-Zhiyuan-zzy-hotpot-3a13089": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ZhengPeng7-CoSOD_fps_collection-bee3764": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "aiplan4eu-UP4ROS-59c1358": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "alex-zaikman-fastapi-postgres-tmpl-cc200aa": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "algorand-conduit-bcb54fd": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "amazon-science-ope-learn-action-embeddings-4ff26bf": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "amd-Open-Field-Health-Check-415e8a6": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "anarchy-ai-LLM-VM-83da960": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "apple-ml-tract-ad25296": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "appsignal-appsignal-python-5a0cfa9": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "argus-hdps-rico-426daa0": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ashi-ta-speechGLUE-724cf40": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "awslabs-decode-answer-logical-form-08d5790": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "axelmunch-laser-tag-38f6fc0": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "bharatsubedi-PARseq_torch-8ffcb95": [
+        "members_ge_32",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "blurgyy-jaxngp-adbe49e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "bond-anton-BDPotentiometer-872a7e2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "brdav-cma-fdae11a": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "briandelmsft-STAT-Function-f91d421": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "bufbuild-protovalidate-python-2eee9ba": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "bxdoan-venom-auto-da0fcfa": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "callowayproject-bump-my-version-0cf1cb5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "camenduru-minigpt4-439e050": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "canpool-QxRibbon-4bbd7f5": [
+        "members_ge_32",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "ch3njust1n-generative-api-a2ac928": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "chatnoir-eu-web-content-extraction-benchmark-221b650": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ches-001-metatune-278c315": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "chrisrude-oobabot-fa234d6": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "cibere-kick.py-03541c0": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "colindecourt-darod-ab4878e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "congtuong-docile-44e4fce": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "continue-revolution-sd-webui-segment-anything-5df716b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "continuum-llms-acad-gpt-9513178": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "continuum-llms-chatgpt-memory-ee08ccc": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "crowdgames-sturgeon-pub-a235e6d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "czczup-GPTrans-1f6f651": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "danilonumeroso-dar-64e8631": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "danyi1212-celery-insights-a742653": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "datasig-ac-uk-RoughPy-fbd9016": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "davidmaamoaix-singleline-311d35f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "davisyoshida-qax-34f0905": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "dbt-labs-dbt-meshify-a11e507": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "deep-diver-TFX-WandB-05c63c4": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "devchat-ai-devchat-a8c53d2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "dichem-django-excel-report-686e1da": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "diohabara-pychd-b1d0a38": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "diptanu-indexify-216ecf2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "doccano-doccano-mini-0ef6c33": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "edarchimbaud-systematic-trading-a9fec02": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "edsaav-nail-64acdc6": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "elementsinteractive-twyn-4517d87": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "eloimoliner-BABE-777b624": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "entangled-entangled.py-4dcbb63": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "epfml-landmark-attention-111ee30": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ergodicio-adept-2c7eee5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "esnya-lm-talkbot-f072b85": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "eurobios-scb-acrocord-94aeb5e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ezhang7423-language-control-diffusion-63cdafb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "fbdp1202-tts_data_engine-02353ab": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "finopsfoundation-focus-spec-validator-7efbac5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "francoismdj-netbox-kea-dhcp-f53d9df": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "fuzzylabs-matcha-examples-c780c2e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "gabrielmbmb-kaflow-1c5ec86": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "geoffwhittington-meshtastic-matrix-relay-ffe969f": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "gitguesser-gitguesser-297d633": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "google-research-precondition-861d2da": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "gorarakelyan-langchain-chatbot-72a8678": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "graphcore-PopTransformer-1314598": [
+        null,
+        "source_native/raw",
+        "source_native/raw"
+      ],
+      "graphcore-research-unit-scaling-demo-9d9daed": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "griffinbholt-decisionmaking-code-py-e08645e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "happen2me-subgraph-retrieval-toolkit-5655cb3": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "heng840-All_pipeline_Information_Extraction-e94dd96": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "hq0709-Depth-NeuS-49d93d4": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "hugofloresgarcia-vampnet-6de4eeb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "husisy-arxiv-gpt-ef98efb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ini-multigrid-01ee811": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "iqmo-org-magic_duckdb-62e6fcc": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "irgolic-AutoPR-10e2891": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "iryna-kondr-scikit-llm-38ad5e9": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "isayahc-Semi-Automated-Youtube-Channel-80b0201": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "iuiaoin-wechat-gptbot-b379085": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "janghyuk-choi-slot-attention-lightning-2993443": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "jannerm-ddpo-f0b6ca7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "javiber-scrat-748926a": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "jborean93-dpapi-ng-57143c3": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "jdum-asciinema-scene-82f586d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "jfamestad-TexasHoldemAgents-a171a13": [
+        "members_ge_32",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "kabachuha-sd-webui-text2video-20ead10": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "kadirnar-segment-anything-video-039392c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "kaiko-ai-typedspark-cf5bc65": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "kaiokendev-superbig-be5500b": [
+        "members_ge_32",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "kit-cel-mokka-8a555d9": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "lambrou-SemTerm-b57ef90": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "langchain-ai-kork-3ff7137": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "last-war-photoshare-fastapi-67888ff": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "leandl-wvalidate-8cb9603": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "leggedrobotics-rayen-2ac7086": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "lhenault-simpleAI-1ac4954": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "light1726-BetaVAE_VC-08902f2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "log10-io-log10-d605f37": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "lskyset-priconne-asset-extractor-3d54812": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "lucmos-powermanim-1bcf62a": [
+        "members_ge_32",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "lwb2099-stable_diffusion_pytorch-dbdb663": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "lxjmaster-ja3requests-90a33e6": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "manoskary-vocsep_ijcai2023-ae7bef9": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "marcpage-pylavi-90a3e81": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "maxvanspengler-hyperbolic_learning_library-f6cfca3": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "maybelinot-yamx-5e304a5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "mecene-studio-debugGpt-20e9b61": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "medley56-space_packet_parser-d94290c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "melMass-comfy_mtb-3b07984": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "memew1se-OpenRSS-f7b766b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "metalbobinou-python-ListComparator-00b6794": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "microsoft-seqrecord-55c8d91": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "ml-research-SLASH-8d0f42d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "mlfoundations-dataset2metadata-a673a83": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "nccgroup-libslub-7732a54": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "neo4j-NaLLM-ca04662": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "nyaarium-blender-nyaatools-4fc69af": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "obahamonde-aiofauna-67993d2": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "odtuyzt-chrono-kit-923b505": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "open-mmlab-Multimodal-GPT-9c73e47": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "opensean-kedro-graphql-75c7dae": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ortursucceeh-Project-PhotoShare-1942d61": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "paulromano-endf-python-745bbb5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "pawelkn-xapi-python-788a721": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "peach-db-peachdb-0fb089b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "philtabor-ProtoRL-31f81e7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "pnkraemer-matfree-9b88279": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "pomponchik-instld-1df14ba": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "profcomff-social-api-d0b645b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "prophecy-io-spark-ai-fd52ad1": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "pygfx-gfxmorph-0a3a9d9": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "quarkslab-pastis-d790def": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "remixer-dec-botality-ii-f8402d5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "rmihaylov-falcontune-6bd029e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "rosemary666-chatgpt-3adfb2d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "run-llama-llama-lab-3364c9e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ryongithub-GatedPromptTuning-1de14b5": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "salesforce-AuditNLG-c473044": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "satyapravin-Deribit-Option-Arb-c6fead7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "scottjiao-SlotGAT_ICML23-4aa4583": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "shug2k-content-review-tool-93305bb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "slewie-HypONIC-5b95063": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "solo-spice-sospice-64c941b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "speedb-io-log-parser-d600b0e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "swan-utokyo-deir-385d351": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "sweetice-PEER-CVPR23-142442f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "taptorestart-forms-40b1a91": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "tarsil-databasez-01b23b0": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "techonomydev-django-crispy-tableselect-e2e7016": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "teelinsan-parallel-decoding-b16a009": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "theneonwhale-frt-photo-share-6659afb": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "thuliu-yt16-dualvector-e5ae56e": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "tigrisdata-tigris-client-python-667d484": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "tongyuantongyu-cycmunet-3c34dbe": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "tungduongbk-airflow-custom-plugins-f0f571d": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "turboderp-exllama-a544085": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "uripeled2-llm-client-sdk-66af541": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "usecakework-async-backend-c288d0b": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "v-mikhaylov-tfold-release-e2bae1f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "vectara-vectara-ingest-0a867f1": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "vetka925-llms-lora-8bit-4bit-finetuning-lit-eb1b149": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "viper-framework-viper2-bd8aa34": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "virtualzx-nad-easy_llm_agents-8a29505": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "vladkens-twscrape-4f2ee7f": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "vsiegel-thoughttree-84b1498": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "willleeney-ugle-7cfe1b3": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "wolfhoundgelert-xman-1da4d2d": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "xrcyz-dpg-swisscontrols-9412ad4": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "xsfa-pointstorm-ede28ec": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "yairl-r1xbot-5323f61": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "yangalan123-Amortized-Interpretability-13e3500": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "yangbang18-ZeroNLG-bbd3f33": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ycc140-fastapi_messaging-bed8c86": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "ycyy-faster-whisper-webui-fe432f8": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "yoheinakajima-babyagi-d10b08c": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ],
+      "yotakayama-STLCCP-edcfad4": [
+        "contains_self_in_last_four",
+        "source_native/raw",
+        "native_joint/raw"
+      ],
+      "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": [
+        "visible_lines_ge_32",
+        "native_joint/raw",
+        "source_native/raw"
+      ]
+    }
+  },
+  "repoapi": {
+    "n": 512,
+    "cross_validated": [
+      263,
+      260
+    ],
+    "constant": [
+      270,
+      270
+    ],
+    "full_development_rule": [
+      "open_block",
+      "boundary/repo_call",
+      "air/repo_call"
+    ],
+    "folds": {
+      "awslabs_fortuna": [
+        null,
+        "air/repo_call",
+        "air/repo_call"
+      ],
+      "google_vizier": [
+        "open_block",
+        "boundary/repo_call",
+        "air/repo_call"
+      ],
+      "huggingface_diffusers": [
+        "open_block",
+        "boundary/repo_call",
+        "air/repo_call"
+      ],
+      "pytorch_rl": [
+        "open_block",
+        "boundary/repo_call",
+        "air/repo_call"
+      ]
+    }
+  }
+}

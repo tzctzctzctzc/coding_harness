@@ -1,0 +1,995 @@
+{
+  "scope": "Offline replay of two recorded greedy prompt alternatives. Truncated token counts are estimates.",
+  "macro": {
+    "full": {
+      "request_rate": 0.08667917448405253,
+      "metrics": {
+        "fixed48": {
+          "em": 37.410881801125704,
+          "mean_tokens": 47.76754221388368,
+          "gain_pp": 0.0
+        },
+        "first_line": {
+          "em": 37.410881801125704,
+          "mean_tokens": 11.808630393996248,
+          "gain_pp": 0.0
+        },
+        "retry": {
+          "em": 37.91744840525328,
+          "mean_tokens": 51.901313320825516,
+          "gain_pp": 0.5065666041275798
+        },
+        "retry_first_line": {
+          "em": 37.91744840525328,
+          "mean_tokens": 12.830018761726079,
+          "gain_pp": 0.5065666041275798
+        }
+      }
+    },
+    "development": {
+      "request_rate": 0.07861328125,
+      "metrics": {
+        "fixed48": {
+          "em": 39.84375,
+          "mean_tokens": 47.7783203125,
+          "gain_pp": 0.0
+        },
+        "first_line": {
+          "em": 39.84375,
+          "mean_tokens": 11.5517578125,
+          "gain_pp": 0.0
+        },
+        "retry": {
+          "em": 40.33203125,
+          "mean_tokens": 51.5048828125,
+          "gain_pp": 0.48828125
+        },
+        "retry_first_line": {
+          "em": 40.33203125,
+          "mean_tokens": 12.5302734375,
+          "gain_pp": 0.48828125
+        }
+      }
+    },
+    "confirmation": {
+      "request_rate": 0.0732421875,
+      "metrics": {
+        "fixed48": {
+          "em": 35.3515625,
+          "mean_tokens": 47.677734375,
+          "gain_pp": 0.0
+        },
+        "first_line": {
+          "em": 35.3515625,
+          "mean_tokens": 11.3232421875,
+          "gain_pp": 0.0
+        },
+        "retry": {
+          "em": 35.546875,
+          "mean_tokens": 51.193359375,
+          "gain_pp": 0.1953125
+        },
+        "retry_first_line": {
+          "em": 35.546875,
+          "mean_tokens": 12.1611328125,
+          "gain_pp": 0.1953125
+        }
+      }
+    },
+    "outside_development": {
+      "request_rate": 0.09456671251719395,
+      "metrics": {
+        "fixed48": {
+          "em": 38.41127922971114,
+          "mean_tokens": 47.68603851444291,
+          "gain_pp": 0.0
+        },
+        "first_line": {
+          "em": 38.41127922971114,
+          "mean_tokens": 11.371733149931224,
+          "gain_pp": 0.0
+        },
+        "retry": {
+          "em": 38.92709766162311,
+          "mean_tokens": 52.19944979367263,
+          "gain_pp": 0.515818431911967
+        },
+        "retry_first_line": {
+          "em": 38.92709766162311,
+          "mean_tokens": 12.352475928473178,
+          "gain_pp": 0.515818431911967
+        }
+      }
+    }
+  },
+  "table": {
+    "Qwen2.5-Coder-7B": {
+      "full": {
+        "n": 2665,
+        "requested": 224,
+        "accepted": 40,
+        "metrics": {
+          "fixed48": {
+            "em": 41.20075046904315,
+            "correct": 1098,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.951219512195124
+          },
+          "first_line": {
+            "em": 41.20075046904315,
+            "correct": 1098,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 10.269043151969981
+          },
+          "retry": {
+            "em": 41.72607879924953,
+            "correct": 1112,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.26119402985074625,
+              0.8363636363636363
+            ],
+            "mean_tokens": 51.98574108818011
+          },
+          "retry_first_line": {
+            "em": 41.72607879924953,
+            "correct": 1112,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.26119402985074625,
+              0.8363636363636363
+            ],
+            "mean_tokens": 11.158724202626642
+          }
+        }
+      },
+      "development": {
+        "n": 512,
+        "requested": 39,
+        "accepted": 6,
+        "metrics": {
+          "fixed48": {
+            "em": 46.09375,
+            "correct": 236,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.826171875
+          },
+          "first_line": {
+            "em": 46.09375,
+            "correct": 236,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.845703125
+          },
+          "retry": {
+            "em": 46.2890625,
+            "correct": 237,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.1953125,
+            "paired_repo_ci95": [
+              0.0,
+              0.6342494714587738
+            ],
+            "mean_tokens": 51.482421875
+          },
+          "retry_first_line": {
+            "em": 46.2890625,
+            "correct": 237,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.1953125,
+            "paired_repo_ci95": [
+              0.0,
+              0.6342494714587738
+            ],
+            "mean_tokens": 10.669921875
+          }
+        }
+      },
+      "confirmation": {
+        "n": 256,
+        "requested": 18,
+        "accepted": 1,
+        "metrics": {
+          "fixed48": {
+            "em": 39.0625,
+            "correct": 100,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 48
+          },
+          "first_line": {
+            "em": 39.0625,
+            "correct": 100,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.90234375
+          },
+          "retry": {
+            "em": 39.0625,
+            "correct": 100,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 51.375
+          },
+          "retry_first_line": {
+            "em": 39.0625,
+            "correct": 100,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 10.7734375
+          }
+        }
+      },
+      "outside_development": {
+        "n": 727,
+        "requested": 67,
+        "accepted": 8,
+        "metrics": {
+          "fixed48": {
+            "em": 42.09078404401651,
+            "correct": 306,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.962861072902335
+          },
+          "first_line": {
+            "em": 42.09078404401651,
+            "correct": 306,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.918844566712517
+          },
+          "retry": {
+            "em": 42.77854195323246,
+            "correct": 311,
+            "wins": 5,
+            "losses": 0,
+            "gain_pp": 0.687757909215956,
+            "paired_repo_ci95": [
+              0.14124293785310735,
+              1.3333333333333333
+            ],
+            "mean_tokens": 52.38651994497937
+          },
+          "retry_first_line": {
+            "em": 42.77854195323246,
+            "correct": 311,
+            "wins": 5,
+            "losses": 0,
+            "gain_pp": 0.687757909215956,
+            "paired_repo_ci95": [
+              0.14124293785310735,
+              1.3333333333333333
+            ],
+            "mean_tokens": 10.801925722145805
+          }
+        }
+      }
+    },
+    "Qwen2.5-Coder-3B": {
+      "full": {
+        "n": 2665,
+        "requested": 229,
+        "accepted": 41,
+        "metrics": {
+          "fixed48": {
+            "em": 37.448405253283305,
+            "correct": 998,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.1906191369606
+          },
+          "first_line": {
+            "em": 37.448405253283305,
+            "correct": 998,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.986116322701688
+          },
+          "retry": {
+            "em": 37.97373358348968,
+            "correct": 1012,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.27354435326299337,
+              0.8039816232771823
+            ],
+            "mean_tokens": 51.231144465290804
+          },
+          "retry_first_line": {
+            "em": 37.97373358348968,
+            "correct": 1012,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.27354435326299337,
+              0.8039816232771823
+            ],
+            "mean_tokens": 10.841275797373358
+          }
+        }
+      },
+      "development": {
+        "n": 512,
+        "requested": 43,
+        "accepted": 8,
+        "metrics": {
+          "fixed48": {
+            "em": 39.453125,
+            "correct": 202,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.375
+          },
+          "first_line": {
+            "em": 39.453125,
+            "correct": 202,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.82421875
+          },
+          "retry": {
+            "em": 40.4296875,
+            "correct": 207,
+            "wins": 5,
+            "losses": 0,
+            "gain_pp": 0.9765625,
+            "paired_repo_ci95": [
+              0.1988071570576541,
+              1.8832391713747645
+            ],
+            "mean_tokens": 51.255859375
+          },
+          "retry_first_line": {
+            "em": 40.4296875,
+            "correct": 207,
+            "wins": 5,
+            "losses": 0,
+            "gain_pp": 0.9765625,
+            "paired_repo_ci95": [
+              0.1988071570576541,
+              1.8832391713747645
+            ],
+            "mean_tokens": 10.72265625
+          }
+        }
+      },
+      "confirmation": {
+        "n": 256,
+        "requested": 18,
+        "accepted": 1,
+        "metrics": {
+          "fixed48": {
+            "em": 35.9375,
+            "correct": 92,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 46.8046875
+          },
+          "first_line": {
+            "em": 35.9375,
+            "correct": 92,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.43359375
+          },
+          "retry": {
+            "em": 35.9375,
+            "correct": 92,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 50.1796875
+          },
+          "retry_first_line": {
+            "em": 35.9375,
+            "correct": 92,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 10.1015625
+          }
+        }
+      },
+      "outside_development": {
+        "n": 727,
+        "requested": 65,
+        "accepted": 6,
+        "metrics": {
+          "fixed48": {
+            "em": 39.61485557083906,
+            "correct": 288,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 46.94773039889959
+          },
+          "first_line": {
+            "em": 39.61485557083906,
+            "correct": 288,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 9.54607977991747
+          },
+          "retry": {
+            "em": 39.88995873452545,
+            "correct": 290,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.2751031636863824,
+            "paired_repo_ci95": [
+              0.0,
+              0.6896551724137931
+            ],
+            "mean_tokens": 51.13617606602476
+          },
+          "retry_first_line": {
+            "em": 39.88995873452545,
+            "correct": 290,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.2751031636863824,
+            "paired_repo_ci95": [
+              0.0,
+              0.6896551724137931
+            ],
+            "mean_tokens": 10.335625859697387
+          }
+        }
+      }
+    },
+    "starcoder2-3b": {
+      "full": {
+        "n": 2665,
+        "requested": 222,
+        "accepted": 47,
+        "metrics": {
+          "fixed48": {
+            "em": 37.148217636022515,
+            "correct": 990,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 48
+          },
+          "first_line": {
+            "em": 37.148217636022515,
+            "correct": 990,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 12.987992495309568
+          },
+          "retry": {
+            "em": 37.5984990619137,
+            "correct": 1002,
+            "wins": 12,
+            "losses": 0,
+            "gain_pp": 0.450281425891182,
+            "paired_repo_ci95": [
+              0.2102312543798178,
+              0.7202426080363912
+            ],
+            "mean_tokens": 51.9984990619137
+          },
+          "retry_first_line": {
+            "em": 37.5984990619137,
+            "correct": 1002,
+            "wins": 12,
+            "losses": 0,
+            "gain_pp": 0.450281425891182,
+            "paired_repo_ci95": [
+              0.2102312543798178,
+              0.7202426080363912
+            ],
+            "mean_tokens": 14.044652908067542
+          }
+        }
+      },
+      "development": {
+        "n": 512,
+        "requested": 36,
+        "accepted": 8,
+        "metrics": {
+          "fixed48": {
+            "em": 39.0625,
+            "correct": 200,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 48
+          },
+          "first_line": {
+            "em": 39.0625,
+            "correct": 200,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 12.75
+          },
+          "retry": {
+            "em": 39.453125,
+            "correct": 202,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.0060362173038229
+            ],
+            "mean_tokens": 51.375
+          },
+          "retry_first_line": {
+            "em": 39.453125,
+            "correct": 202,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.0060362173038229
+            ],
+            "mean_tokens": 13.66015625
+          }
+        }
+      },
+      "confirmation": {
+        "n": 256,
+        "requested": 19,
+        "accepted": 2,
+        "metrics": {
+          "fixed48": {
+            "em": 34.375,
+            "correct": 88,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 48
+          },
+          "first_line": {
+            "em": 34.375,
+            "correct": 88,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 12.140625
+          },
+          "retry": {
+            "em": 34.765625,
+            "correct": 89,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.3029315960912051
+            ],
+            "mean_tokens": 51.5625
+          },
+          "retry_first_line": {
+            "em": 34.765625,
+            "correct": 89,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.3029315960912051
+            ],
+            "mean_tokens": 13.015625
+          }
+        }
+      },
+      "outside_development": {
+        "n": 727,
+        "requested": 70,
+        "accepted": 15,
+        "metrics": {
+          "fixed48": {
+            "em": 37.13892709766162,
+            "correct": 270,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 48
+          },
+          "first_line": {
+            "em": 37.13892709766162,
+            "correct": 270,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 12.46079779917469
+          },
+          "retry": {
+            "em": 37.96423658872077,
+            "correct": 276,
+            "wins": 6,
+            "losses": 0,
+            "gain_pp": 0.8253094910591472,
+            "paired_repo_ci95": [
+              0.26420079260237783,
+              1.5341701534170153
+            ],
+            "mean_tokens": 52.621733149931224
+          },
+          "retry_first_line": {
+            "em": 37.96423658872077,
+            "correct": 276,
+            "wins": 6,
+            "losses": 0,
+            "gain_pp": 0.8253094910591472,
+            "paired_repo_ci95": [
+              0.26420079260237783,
+              1.5341701534170153
+            ],
+            "mean_tokens": 13.550206327372765
+          }
+        }
+      }
+    },
+    "deepseek-coder-1.3b-base": {
+      "full": {
+        "n": 2665,
+        "requested": 249,
+        "accepted": 66,
+        "metrics": {
+          "fixed48": {
+            "em": 33.84615384615385,
+            "correct": 902,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.92833020637899
+          },
+          "first_line": {
+            "em": 33.84615384615385,
+            "correct": 902,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 13.991369606003753
+          },
+          "retry": {
+            "em": 34.371482176360225,
+            "correct": 916,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.24955436720142601,
+              0.8641005498821681
+            ],
+            "mean_tokens": 52.38986866791745
+          },
+          "retry_first_line": {
+            "em": 34.371482176360225,
+            "correct": 916,
+            "wins": 14,
+            "losses": 0,
+            "gain_pp": 0.525328330206379,
+            "paired_repo_ci95": [
+              0.24955436720142601,
+              0.8641005498821681
+            ],
+            "mean_tokens": 15.275422138836772
+          }
+        }
+      },
+      "development": {
+        "n": 512,
+        "requested": 43,
+        "accepted": 14,
+        "metrics": {
+          "fixed48": {
+            "em": 34.765625,
+            "correct": 178,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.912109375
+          },
+          "first_line": {
+            "em": 34.765625,
+            "correct": 178,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 13.787109375
+          },
+          "retry": {
+            "em": 35.15625,
+            "correct": 180,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              0.9940357852882704
+            ],
+            "mean_tokens": 51.90625
+          },
+          "retry_first_line": {
+            "em": 35.15625,
+            "correct": 180,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              0.9940357852882704
+            ],
+            "mean_tokens": 15.068359375
+          }
+        }
+      },
+      "confirmation": {
+        "n": 256,
+        "requested": 20,
+        "accepted": 4,
+        "metrics": {
+          "fixed48": {
+            "em": 32.03125,
+            "correct": 82,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.90625
+          },
+          "first_line": {
+            "em": 32.03125,
+            "correct": 82,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 13.81640625
+          },
+          "retry": {
+            "em": 32.421875,
+            "correct": 83,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.2605042016806722
+            ],
+            "mean_tokens": 51.65625
+          },
+          "retry_first_line": {
+            "em": 32.421875,
+            "correct": 83,
+            "wins": 1,
+            "losses": 0,
+            "gain_pp": 0.390625,
+            "paired_repo_ci95": [
+              0.0,
+              1.2605042016806722
+            ],
+            "mean_tokens": 14.75390625
+          }
+        }
+      },
+      "outside_development": {
+        "n": 727,
+        "requested": 73,
+        "accepted": 15,
+        "metrics": {
+          "fixed48": {
+            "em": 34.80055020632737,
+            "correct": 253,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 47.83356258596974
+          },
+          "first_line": {
+            "em": 34.80055020632737,
+            "correct": 253,
+            "wins": 0,
+            "losses": 0,
+            "gain_pp": 0.0,
+            "paired_repo_ci95": [
+              0.0,
+              0.0
+            ],
+            "mean_tokens": 13.56121045392022
+          },
+          "retry": {
+            "em": 35.075653370013754,
+            "correct": 255,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.2751031636863824,
+            "paired_repo_ci95": [
+              0.0,
+              0.7320644216691069
+            ],
+            "mean_tokens": 52.65337001375516
+          },
+          "retry_first_line": {
+            "em": 35.075653370013754,
+            "correct": 255,
+            "wins": 2,
+            "losses": 0,
+            "gain_pp": 0.2751031636863824,
+            "paired_repo_ci95": [
+              0.0,
+              0.7320644216691069
+            ],
+            "mean_tokens": 14.722145804676753
+          }
+        }
+      }
+    }
+  }
+}

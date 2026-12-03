@@ -1,0 +1,7 @@
+{
+  "model": "Qwen2.5-Coder-3B",
+  "layout": "boundary",
+  "development_min_net": 6,
+  "confirmation_min_net": 3,
+  "status": "development"
+}

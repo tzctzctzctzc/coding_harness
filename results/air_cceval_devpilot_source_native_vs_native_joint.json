@@ -1,0 +1,560 @@
+{
+  "tag": "cceval",
+  "split": "devpilot",
+  "control": "native_joint",
+  "arm": "source_native",
+  "n": 126,
+  "expected": 128,
+  "repos": 87,
+  "correct": 64,
+  "baseline": 61,
+  "em": 50.79365079365079,
+  "base_em": 48.41269841269841,
+  "delta_pp": 2.380952380952381,
+  "wins": 6,
+  "losses": 3,
+  "paired_exact_p": 0.5078125,
+  "repo_bootstrap_95": [
+    -2.158273381294964,
+    7.142857142857143
+  ],
+  "avg_input_tokens": [
+    5361.436507936508,
+    5361.436507936508
+  ],
+  "same_length_pairs": 126,
+  "absolute_bounds": [
+    50.0,
+    51.5625
+  ],
+  "delta_bounds": [
+    0.78125,
+    3.90625
+  ],
+  "repos_positive": 6,
+  "repos_negative": 3,
+  "by_repo": {
+    "turboderp-exllama-a544085": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "virtualzx-nad-easy_llm_agents-8a29505": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "open-mmlab-Multimodal-GPT-9c73e47": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Kubenew-ChaosGPT-2c40353": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "OHDSI-Apollo-57fa612": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "heng840-All_pipeline_Information_Extraction-e94dd96": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "continuum-llms-acad-gpt-9513178": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "fbdp1202-tts_data_engine-02353ab": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "camenduru-minigpt4-439e050": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "log10-io-log10-d605f37": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "BlueBrain-Currentscape-29753e8": [
+      2,
+      2,
+      1,
+      -1
+    ],
+    "amazon-science-ope-learn-action-embeddings-4ff26bf": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "swan-utokyo-deir-385d351": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "JerryYLi-svitt-c8806b3": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Donkie-Spoolman-2fcfc38": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "aiplan4eu-UP4ROS-59c1358": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "usecakework-async-backend-c288d0b": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "philtabor-ProtoRL-31f81e7": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "appsignal-appsignal-python-5a0cfa9": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "UMEssen-matrix-scala-bd97a56": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "Materials-Data-Science-and-Informatics-somesy-a47ca93": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "tarsil-databasez-01b23b0": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Spawning-Inc-datadiligence-9e949d2": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "bharatsubedi-PARseq_torch-8ffcb95": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "kabachuha-sd-webui-text2video-20ead10": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "HiPer0-HiPer-48a2f6e": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "StigLidu-AutoTruss-ffb5707": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "tungduongbk-airflow-custom-plugins-f0f571d": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "graphcore-PopTransformer-1314598": [
+      4,
+      2,
+      2,
+      0
+    ],
+    "CERT-EDF-generaptor-e71eb4c": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "bxdoan-venom-auto-da0fcfa": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "CircuitSacul-io-775ac7c": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "YangXiaocui1215-GMP-d3cb04f": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "Cerlancism-faster-whisper-webui-884f5fd": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "BioMag-mtbi_meeg-b757aa8": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "jborean93-dpapi-ng-57143c3": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "rmihaylov-falcontune-6bd029e": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "francoismdj-netbox-kea-dhcp-f53d9df": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "edarchimbaud-systematic-trading-a9fec02": [
+      3,
+      2,
+      3,
+      1
+    ],
+    "lxjmaster-ja3requests-90a33e6": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "profcomff-social-api-d0b645b": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "kaiko-ai-typedspark-cf5bc65": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "brdav-cma-fdae11a": [
+      1,
+      1,
+      0,
+      -1
+    ],
+    "DAMO-NLP-SG-MT-LLaMA-c72f7db": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "light1726-BetaVAE_VC-08902f2": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "entangled-entangled.py-4dcbb63": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "melMass-comfy_mtb-3b07984": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "edsaav-nail-64acdc6": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "AlexGidiotis-gpt-light-ae75a5e": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "dichem-django-excel-report-686e1da": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "vsiegel-thoughttree-84b1498": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "cibere-kick.py-03541c0": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "IntelLabs-GraVi-T-08d95be": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "graphcore-research-unit-scaling-demo-9d9daed": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "iuiaoin-wechat-gptbot-b379085": [
+      3,
+      3,
+      3,
+      0
+    ],
+    "JuniusLuo-VecLucene-8a47c91": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "remixer-dec-botality-ii-f8402d5": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "BrianPugh-tamp-85634f4": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "dbt-labs-dbt-meshify-a11e507": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "medley56-space_packet_parser-d94290c": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ZJUM3-LLMEval_RCC-a731888": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "slewie-HypONIC-5b95063": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "gitguesser-gitguesser-297d633": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ches-001-metatune-278c315": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "wolfhoundgelert-xman-1da4d2d": [
+      3,
+      1,
+      2,
+      1
+    ],
+    "diptanu-indexify-216ecf2": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Zhang-Zhiyuan-zzy-hotpot-3a13089": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "kit-cel-mokka-8a555d9": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "DFilyushin-habr-project-inn-0465f4f": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "teelinsan-parallel-decoding-b16a009": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "ycc140-fastapi_messaging-bed8c86": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ryongithub-GatedPromptTuning-1de14b5": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "techonomydev-django-crispy-tableselect-e2e7016": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "run-llama-llama-lab-3364c9e": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "Mattie-chatsnack-94305b2": [
+      4,
+      1,
+      1,
+      0
+    ],
+    "ycyy-faster-whisper-webui-fe432f8": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "Facico-Chinese-Vicuna-1c4cbfc": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "kaiokendev-superbig-be5500b": [
+      1,
+      1,
+      0,
+      -1
+    ],
+    "AICPS-RS2G-b4e985f": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "LLukas22-llm-rs-python-90e5e70": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "paulromano-endf-python-745bbb5": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "pawelkn-xapi-python-788a721": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "datasig-ac-uk-RoughPy-fbd9016": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "javiber-scrat-748926a": [
+      1,
+      0,
+      0,
+      0
+    ]
+  }
+}

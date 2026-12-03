@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local files
+*.pdf
+checkpoints/
+outputs/
+cache/
+logs/
+ckpts/
+eval_results/
+*.pth
+draco/graphs
+uv.lock

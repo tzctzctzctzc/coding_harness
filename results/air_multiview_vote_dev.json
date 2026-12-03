@@ -1,0 +1,54 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "n": 512,
+    "view0": 257,
+    "view1": 173,
+    "view2": 260,
+    "view3": 260,
+    "view4": 257,
+    "oracle": 278,
+    "exact": 262,
+    "medoid": 263,
+    "binding": 265,
+    "supported": 262
+  },
+  "starcoder2-3b": {
+    "n": 512,
+    "view0": 236,
+    "view1": 231,
+    "view2": 42,
+    "view3": 40,
+    "view4": 239,
+    "oracle": 259,
+    "exact": 233,
+    "medoid": 231,
+    "binding": 233,
+    "supported": 233
+  },
+  "deepseek-coder-1.3b-base": {
+    "n": 512,
+    "view0": 226,
+    "view1": 210,
+    "view2": 214,
+    "view3": 212,
+    "view4": 228,
+    "oracle": 246,
+    "exact": 223,
+    "medoid": 220,
+    "binding": 226,
+    "supported": 223
+  },
+  "Qwen2.5-Coder-7B": {
+    "n": 512,
+    "view0": 273,
+    "view1": 264,
+    "view2": 277,
+    "view3": 277,
+    "view4": 273,
+    "oracle": 289,
+    "exact": 276,
+    "medoid": 277,
+    "binding": 277,
+    "supported": 276
+  }
+}

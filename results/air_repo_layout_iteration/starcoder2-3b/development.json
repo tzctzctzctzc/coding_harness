@@ -1,0 +1,42 @@
+{
+  "plain": {
+    "n": 512,
+    "correct": 42,
+    "v1_correct": 231,
+    "net": -189,
+    "gain_pp": -36.9140625,
+    "wins": 2,
+    "losses": 191,
+    "mean_input_tokens": 6399.857421875,
+    "metrics": {
+      "EM": 8.203125,
+      "ES": 27.02211765271114,
+      "identifier_EM": 10.3515625,
+      "identifier_F1": 23.9974567801057
+    },
+    "repo_ci95": [
+      -44.3359375,
+      -29.296875
+    ]
+  },
+  "short_plain": {
+    "n": 512,
+    "correct": 40,
+    "v1_correct": 231,
+    "net": -191,
+    "gain_pp": -37.3046875,
+    "wins": 2,
+    "losses": 193,
+    "mean_input_tokens": 5137.125,
+    "metrics": {
+      "EM": 7.8125,
+      "ES": 27.4584898933944,
+      "identifier_EM": 9.375,
+      "identifier_F1": 24.146615734816397
+    },
+    "repo_ci95": [
+      -46.875,
+      -28.7109375
+    ]
+  }
+}

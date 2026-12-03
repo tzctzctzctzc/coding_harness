@@ -1,0 +1,25 @@
+{
+  "n": 2665,
+  "control": {
+    "EM": 30.619136960600375,
+    "ES": 65.64885948761841,
+    "identifier_EM": 40.26266416510319,
+    "identifier_F1": 65.21059853704796
+  },
+  "source_harness": {
+    "EM": 36.92307692307693,
+    "ES": 69.79788551462761,
+    "identifier_EM": 47.95497185741088,
+    "identifier_F1": 70.92441259773759
+  },
+  "gain_pp": 6.303939962476548,
+  "wins": 263,
+  "losses": 95,
+  "repo_ci95": [
+    4.349514563106796,
+    8.19940964250574
+  ],
+  "matched_prompt_token_counts": 2644,
+  "matched_cursor_token_sequences": 2644,
+  "shared_fallback": 21
+}

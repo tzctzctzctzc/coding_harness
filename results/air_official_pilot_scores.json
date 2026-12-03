@@ -1,0 +1,126 @@
+{
+  "cceval": {
+    "cursor_source/raw": {
+      "n": 128,
+      "correct": 36,
+      "em": 28.125,
+      "wins": 35,
+      "losses": 2,
+      "delta_vs_rg1": 25.7812,
+      "repo_interval": [
+        17.355371900826448,
+        34.35114503816794
+      ]
+    },
+    "rg1/raw": {
+      "n": 128,
+      "correct": 3,
+      "em": 2.3438,
+      "wins": 0,
+      "losses": 0,
+      "delta_vs_rg1": 0.0,
+      "repo_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "repoapi": {
+    "cursor_calls/raw": {
+      "n": 128,
+      "correct": 59,
+      "em": 46.0938,
+      "wins": 14,
+      "losses": 2,
+      "delta_vs_rg1": 9.375,
+      "repo_interval": [
+        5.633802816901408,
+        14.035087719298245
+      ]
+    },
+    "cursor_calls/repo_call": {
+      "n": 128,
+      "correct": 60,
+      "em": 46.875,
+      "wins": 15,
+      "losses": 2,
+      "delta_vs_rg1": 10.1562,
+      "repo_interval": [
+        5.633802816901408,
+        16.0
+      ]
+    },
+    "cursor_rg1/raw": {
+      "n": 128,
+      "correct": 60,
+      "em": 46.875,
+      "wins": 16,
+      "losses": 3,
+      "delta_vs_rg1": 10.1562,
+      "repo_interval": [
+        2.459016393442623,
+        19.696969696969695
+      ]
+    },
+    "cursor_rg1/repo_call": {
+      "n": 128,
+      "correct": 61,
+      "em": 47.6562,
+      "wins": 17,
+      "losses": 3,
+      "delta_vs_rg1": 10.9375,
+      "repo_interval": [
+        2.459016393442623,
+        21.96969696969697
+      ]
+    },
+    "infile/raw": {
+      "n": 128,
+      "correct": 42,
+      "em": 32.8125,
+      "wins": 8,
+      "losses": 13,
+      "delta_vs_rg1": -3.9062,
+      "repo_interval": [
+        -18.11023622047244,
+        4.285714285714286
+      ]
+    },
+    "infile/repo_call": {
+      "n": 128,
+      "correct": 58,
+      "em": 45.3125,
+      "wins": 21,
+      "losses": 10,
+      "delta_vs_rg1": 8.5938,
+      "repo_interval": [
+        -9.01639344262295,
+        24.56140350877193
+      ]
+    },
+    "rg1/raw": {
+      "n": 128,
+      "correct": 47,
+      "em": 36.7188,
+      "wins": 0,
+      "losses": 0,
+      "delta_vs_rg1": 0.0,
+      "repo_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "rg1/repo_call": {
+      "n": 128,
+      "correct": 60,
+      "em": 46.875,
+      "wins": 13,
+      "losses": 0,
+      "delta_vs_rg1": 10.1562,
+      "repo_interval": [
+        2.816901408450704,
+        20.0
+      ]
+    }
+  }
+}

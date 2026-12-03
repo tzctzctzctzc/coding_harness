@@ -1,0 +1,3206 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 275,
+        "changed": 40,
+        "wins": 1,
+        "losses": 20,
+        "correct": 256
+      },
+      "edits": [
+        {
+          "id": "awslabs_fortuna/84",
+          "start": 102,
+          "old": "FitCheckpointer",
+          "new": "CalibCheckpointer",
+          "file": "tests/fortuna/calib_model/test_calibrate.py",
+          "source_offset": 4211
+        },
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "pytorch_rl/114",
+          "start": 49,
+          "old": "rollout",
+          "new": "td",
+          "file": "test/test_libs.py",
+          "source_offset": 9379
+        },
+        {
+          "id": "huggingface_diffusers/118",
+          "start": 25,
+          "old": "SchedulerObject",
+          "new": "SchedulerObject2",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 2798
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/94",
+          "start": 26,
+          "old": "_create_actor_data",
+          "new": "_create_world_model_data",
+          "file": "test/test_cost.py",
+          "source_offset": 99159
+        },
+        {
+          "id": "awslabs_fortuna/48",
+          "start": 25,
+          "old": "FitCheckpointer",
+          "new": "CalibCheckpointer",
+          "file": "tests/fortuna/calib_model/test_calibrate.py",
+          "source_offset": 4211
+        },
+        {
+          "id": "pytorch_rl/119",
+          "start": 30,
+          "old": "select",
+          "new": "exclude",
+          "file": "torchrl/envs/transforms/transforms.py",
+          "source_offset": 102033
+        },
+        {
+          "id": "google_vizier/17",
+          "start": 26,
+          "old": "z_vec",
+          "new": "vector",
+          "file": "vizier/_src/benchmarks/experimenters/synthetic/bbob.py",
+          "source_offset": 3014
+        },
+        {
+          "id": "awslabs_fortuna/8",
+          "start": 8,
+          "old": "class_model",
+          "new": "mlp",
+          "file": "tests/fortuna/test_model.py",
+          "source_offset": 2274
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "google_vizier/172",
+          "start": 36,
+          "old": "expected",
+          "new": "study_config_proto",
+          "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+          "source_offset": 3102
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "pytorch_rl/104",
+          "start": 16,
+          "old": "scaler2",
+          "new": "scaler1",
+          "file": "examples/dreamer/dreamer.py",
+          "source_offset": 9965
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/44",
+          "start": 64,
+          "old": "likelihood_log_variance_model",
+          "new": "model",
+          "file": "tests/fortuna/prob_model/test_joint.py",
+          "source_offset": 1790
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "google_vizier/133",
+          "start": 4,
+          "old": "discrete_param",
+          "new": "int_param",
+          "file": "vizier/_src/algorithms/random/random_sample_test.py",
+          "source_offset": 3230
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "pytorch_rl/75",
+          "start": 12,
+          "old": "Tz",
+          "new": "reward",
+          "file": "torchrl/objectives/dqn.py",
+          "source_offset": 9778
+        },
+        {
+          "id": "awslabs_fortuna/170",
+          "start": 12,
+          "old": "status",
+          "new": "sample",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 7134
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "awslabs_fortuna/199",
+          "start": 12,
+          "old": "prob_class",
+          "new": "prob_reg",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 8665
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        },
+        {
+          "id": "pytorch_rl/11",
+          "start": 32,
+          "old": "to",
+          "new": "unsqueeze",
+          "file": "torchrl/objectives/ddpg.py",
+          "source_offset": 3832
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 275,
+        "changed": 29,
+        "wins": 1,
+        "losses": 15,
+        "correct": 261
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "pytorch_rl/114",
+          "start": 49,
+          "old": "rollout",
+          "new": "td",
+          "file": "test/test_libs.py",
+          "source_offset": 9379
+        },
+        {
+          "id": "huggingface_diffusers/118",
+          "start": 25,
+          "old": "SchedulerObject",
+          "new": "SchedulerObject2",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 2798
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/94",
+          "start": 26,
+          "old": "_create_actor_data",
+          "new": "_create_world_model_data",
+          "file": "test/test_cost.py",
+          "source_offset": 99159
+        },
+        {
+          "id": "awslabs_fortuna/8",
+          "start": 8,
+          "old": "class_model",
+          "new": "mlp",
+          "file": "tests/fortuna/test_model.py",
+          "source_offset": 2274
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "google_vizier/172",
+          "start": 36,
+          "old": "expected",
+          "new": "study_config_proto",
+          "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+          "source_offset": 3102
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 275,
+        "changed": 18,
+        "wins": 1,
+        "losses": 9,
+        "correct": 267
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "pytorch_rl/114",
+          "start": 49,
+          "old": "rollout",
+          "new": "td",
+          "file": "test/test_libs.py",
+          "source_offset": 9379
+        },
+        {
+          "id": "huggingface_diffusers/118",
+          "start": 25,
+          "old": "SchedulerObject",
+          "new": "SchedulerObject2",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 2798
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/94",
+          "start": 26,
+          "old": "_create_actor_data",
+          "new": "_create_world_model_data",
+          "file": "test/test_cost.py",
+          "source_offset": 99159
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 275,
+        "changed": 8,
+        "wins": 0,
+        "losses": 5,
+        "correct": 270
+      },
+      "edits": [
+        {
+          "id": "huggingface_diffusers/118",
+          "start": 25,
+          "old": "SchedulerObject",
+          "new": "SchedulerObject2",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 2798
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 275,
+        "correct": 275
+      },
+      "edits": []
+    }
+  },
+  "starcoder2-3b": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 250,
+        "changed": 38,
+        "wins": 0,
+        "losses": 18,
+        "correct": 232
+      },
+      "edits": [
+        {
+          "id": "google_vizier/86",
+          "start": 25,
+          "old": "new_trials",
+          "new": "requested_trials",
+          "file": "vizier/service/vizier_service.py",
+          "source_offset": 12938
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/119",
+          "start": 30,
+          "old": "select",
+          "new": "exclude",
+          "file": "torchrl/envs/transforms/transforms.py",
+          "source_offset": 102033
+        },
+        {
+          "id": "awslabs_fortuna/8",
+          "start": 8,
+          "old": "class_prob_model",
+          "new": "prob_model",
+          "file": "tests/fortuna/prob_model/test_prob_model.py",
+          "source_offset": 4118
+        },
+        {
+          "id": "pytorch_rl/27",
+          "start": 68,
+          "old": "priority_key",
+          "new": "key2",
+          "file": "test/test_trainer.py",
+          "source_offset": 26717
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "pytorch_rl/104",
+          "start": 16,
+          "old": "scaler2",
+          "new": "scaler1",
+          "file": "examples/dreamer/dreamer.py",
+          "source_offset": 9965
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/44",
+          "start": 64,
+          "old": "likelihood_log_variance_model",
+          "new": "model",
+          "file": "tests/fortuna/prob_model/test_joint.py",
+          "source_offset": 1790
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "pytorch_rl/166",
+          "start": 37,
+          "old": "update",
+          "new": "to",
+          "file": "torchrl/envs/common.py",
+          "source_offset": 1470
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/40",
+          "start": 8,
+          "old": "bounded_other_device",
+          "new": "bounded_same",
+          "file": "test/test_specs.py",
+          "source_offset": 29410
+        },
+        {
+          "id": "google_vizier/133",
+          "start": 4,
+          "old": "discrete_param",
+          "new": "int_param",
+          "file": "vizier/_src/algorithms/random/random_sample_test.py",
+          "source_offset": 3230
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "huggingface_diffusers/199",
+          "start": 12,
+          "old": "new_outputs_dict",
+          "new": "new_output",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 14752
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "awslabs_fortuna/170",
+          "start": 16,
+          "old": "status",
+          "new": "sample",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 7134
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "awslabs_fortuna/199",
+          "start": 12,
+          "old": "prob_class",
+          "new": "prob_reg",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 8665
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        },
+        {
+          "id": "awslabs_fortuna/33",
+          "start": 13,
+          "old": "reg_inputs",
+          "new": "reg_data",
+          "file": "tests/fortuna/prob_model/test_prob_model.py",
+          "source_offset": 914
+        },
+        {
+          "id": "pytorch_rl/11",
+          "start": 32,
+          "old": "to",
+          "new": "unsqueeze",
+          "file": "torchrl/objectives/ddpg.py",
+          "source_offset": 3832
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 250,
+        "changed": 27,
+        "wins": 0,
+        "losses": 15,
+        "correct": 235
+      },
+      "edits": [
+        {
+          "id": "google_vizier/86",
+          "start": 25,
+          "old": "new_trials",
+          "new": "requested_trials",
+          "file": "vizier/service/vizier_service.py",
+          "source_offset": 12938
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/40",
+          "start": 8,
+          "old": "bounded_other_device",
+          "new": "bounded_same",
+          "file": "test/test_specs.py",
+          "source_offset": 29410
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "huggingface_diffusers/199",
+          "start": 12,
+          "old": "new_outputs_dict",
+          "new": "new_output",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 14752
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 250,
+        "changed": 16,
+        "wins": 0,
+        "losses": 9,
+        "correct": 241
+      },
+      "edits": [
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/40",
+          "start": 8,
+          "old": "bounded_other_device",
+          "new": "bounded_same",
+          "file": "test/test_specs.py",
+          "source_offset": 29410
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "huggingface_diffusers/199",
+          "start": 12,
+          "old": "new_outputs_dict",
+          "new": "new_output",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 14752
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 250,
+        "changed": 8,
+        "wins": 0,
+        "losses": 5,
+        "correct": 245
+      },
+      "edits": [
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/40",
+          "start": 8,
+          "old": "bounded_other_device",
+          "new": "bounded_same",
+          "file": "test/test_specs.py",
+          "source_offset": 29410
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 250,
+        "correct": 250
+      },
+      "edits": []
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 252,
+        "changed": 39,
+        "wins": 1,
+        "losses": 18,
+        "correct": 235
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "huggingface_diffusers/124",
+          "start": 11,
+          "old": "local_path_2",
+          "new": "local_path",
+          "file": "tests/test_pipelines.py",
+          "source_offset": 2940
+        },
+        {
+          "id": "google_vizier/148",
+          "start": 23,
+          "old": "trialc",
+          "new": "trial",
+          "file": "vizier/_src/algorithms/regression/trial_regression_utils_test.py",
+          "source_offset": 9303
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "awslabs_fortuna/8",
+          "start": 8,
+          "old": "model",
+          "new": "mlp",
+          "file": "tests/fortuna/test_model.py",
+          "source_offset": 2274
+        },
+        {
+          "id": "pytorch_rl/27",
+          "start": 68,
+          "old": "priority_key",
+          "new": "key2",
+          "file": "test/test_trainer.py",
+          "source_offset": 26717
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "google_vizier/172",
+          "start": 36,
+          "old": "expected",
+          "new": "study_config_proto",
+          "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+          "source_offset": 3102
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "pytorch_rl/104",
+          "start": 16,
+          "old": "scaler2",
+          "new": "scaler1",
+          "file": "examples/dreamer/dreamer.py",
+          "source_offset": 9965
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/44",
+          "start": 64,
+          "old": "likelihood_log_variance_model",
+          "new": "model",
+          "file": "tests/fortuna/prob_model/test_joint.py",
+          "source_offset": 1790
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "pytorch_rl/45",
+          "start": 12,
+          "old": "OneHotDiscreteTensorSpec",
+          "new": "UnboundedContinuousTensorSpec",
+          "file": "test/test_specs.py",
+          "source_offset": 20327
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "google_vizier/133",
+          "start": 4,
+          "old": "discrete_param",
+          "new": "int_param",
+          "file": "vizier/_src/algorithms/random/random_sample_test.py",
+          "source_offset": 3230
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/150",
+          "start": 50,
+          "old": "inputs",
+          "new": "outputs",
+          "file": "fortuna/output_calibrator/output_calib_manager/base.py",
+          "source_offset": 2398
+        },
+        {
+          "id": "awslabs_fortuna/170",
+          "start": 12,
+          "old": "status",
+          "new": "sample",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 7134
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "awslabs_fortuna/199",
+          "start": 12,
+          "old": "prob_class",
+          "new": "prob_reg",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 8665
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        },
+        {
+          "id": "awslabs_fortuna/33",
+          "start": 13,
+          "old": "class_data",
+          "new": "reg_data",
+          "file": "tests/fortuna/prob_model/test_prob_model.py",
+          "source_offset": 914
+        },
+        {
+          "id": "pytorch_rl/11",
+          "start": 32,
+          "old": "to",
+          "new": "unsqueeze",
+          "file": "torchrl/objectives/ddpg.py",
+          "source_offset": 3832
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 252,
+        "changed": 28,
+        "wins": 1,
+        "losses": 14,
+        "correct": 239
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "google_vizier/148",
+          "start": 23,
+          "old": "trialc",
+          "new": "trial",
+          "file": "vizier/_src/algorithms/regression/trial_regression_utils_test.py",
+          "source_offset": 9303
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 34,
+          "old": "log_preds",
+          "new": "log_liks",
+          "file": "fortuna/prob_model/predictive/regression.py",
+          "source_offset": 3353
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "awslabs_fortuna/8",
+          "start": 8,
+          "old": "model",
+          "new": "mlp",
+          "file": "tests/fortuna/test_model.py",
+          "source_offset": 2274
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "google_vizier/172",
+          "start": 36,
+          "old": "expected",
+          "new": "study_config_proto",
+          "file": "vizier/_src/pyvizier/oss/study_config_test.py",
+          "source_offset": 3102
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "pytorch_rl/45",
+          "start": 12,
+          "old": "OneHotDiscreteTensorSpec",
+          "new": "UnboundedContinuousTensorSpec",
+          "file": "test/test_specs.py",
+          "source_offset": 20327
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 252,
+        "changed": 17,
+        "wins": 1,
+        "losses": 9,
+        "correct": 244
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "pytorch_rl/45",
+          "start": 12,
+          "old": "OneHotDiscreteTensorSpec",
+          "new": "UnboundedContinuousTensorSpec",
+          "file": "test/test_specs.py",
+          "source_offset": 20327
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "pytorch_rl/92",
+          "start": 55,
+          "old": "video",
+          "new": "values",
+          "file": "test/test_loggers.py",
+          "source_offset": 7139
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 252,
+        "changed": 9,
+        "wins": 0,
+        "losses": 5,
+        "correct": 247
+      },
+      "edits": [
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "samples",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "pytorch_rl/45",
+          "start": 12,
+          "old": "OneHotDiscreteTensorSpec",
+          "new": "UnboundedContinuousTensorSpec",
+          "file": "test/test_specs.py",
+          "source_offset": 20327
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 24,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionTextToImagePipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 15796
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 252,
+        "correct": 252
+      },
+      "edits": []
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "10": {
+      "counts": {
+        "n": 512,
+        "baseline": 290,
+        "changed": 40,
+        "wins": 1,
+        "losses": 22,
+        "correct": 269
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "huggingface_diffusers/59",
+          "start": 31,
+          "old": "step",
+          "new": "step_prk",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 53276
+        },
+        {
+          "id": "google_vizier/45",
+          "start": 16,
+          "old": "complete",
+          "new": "add_measurement",
+          "file": "vizier/client/client_abc_testing.py",
+          "source_offset": 11399
+        },
+        {
+          "id": "awslabs_fortuna/19",
+          "start": 12,
+          "old": "log_liks",
+          "new": "mean",
+          "file": "fortuna/prob_model/predictive/base.py",
+          "source_offset": 23543
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "sample",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/119",
+          "start": 30,
+          "old": "select",
+          "new": "exclude",
+          "file": "torchrl/envs/transforms/transforms.py",
+          "source_offset": 102033
+        },
+        {
+          "id": "pytorch_rl/27",
+          "start": 68,
+          "old": "priority_key",
+          "new": "key2",
+          "file": "test/test_trainer.py",
+          "source_offset": 26717
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "awslabs_fortuna/91",
+          "start": 42,
+          "old": "entropy",
+          "new": "log_prob",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 2039
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "pytorch_rl/104",
+          "start": 16,
+          "old": "scaler2",
+          "new": "scaler1",
+          "file": "examples/dreamer/dreamer.py",
+          "source_offset": 9965
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/44",
+          "start": 64,
+          "old": "likelihood_log_variance_model",
+          "new": "model",
+          "file": "tests/fortuna/prob_model/test_joint.py",
+          "source_offset": 1790
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/192",
+          "start": 31,
+          "old": "td_2",
+          "new": "td_1",
+          "file": "test/test_tensordictmodules.py",
+          "source_offset": 45959
+        },
+        {
+          "id": "google_vizier/133",
+          "start": 4,
+          "old": "discrete_param",
+          "new": "int_param",
+          "file": "vizier/_src/algorithms/random/random_sample_test.py",
+          "source_offset": 3230
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "awslabs_fortuna/170",
+          "start": 12,
+          "old": "status",
+          "new": "sample",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 7134
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "awslabs_fortuna/47",
+          "start": 29,
+          "old": "stats",
+          "new": "log_prob",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5629
+        },
+        {
+          "id": "pytorch_rl/163",
+          "start": 17,
+          "old": "shared_tensordict_parent",
+          "new": "shared_tensordicts",
+          "file": "torchrl/envs/vec_env.py",
+          "source_offset": 19557
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "awslabs_fortuna/199",
+          "start": 12,
+          "old": "prob_class",
+          "new": "prob_reg",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 8665
+        },
+        {
+          "id": "google_vizier/26",
+          "start": 9,
+          "old": "assertSameElements",
+          "new": "assertCountEqual",
+          "file": "vizier/pyvizier/converters/core_test.py",
+          "source_offset": 4362
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        },
+        {
+          "id": "awslabs_fortuna/33",
+          "start": 13,
+          "old": "class_data",
+          "new": "reg_data",
+          "file": "tests/fortuna/prob_model/test_prob_model.py",
+          "source_offset": 914
+        },
+        {
+          "id": "pytorch_rl/11",
+          "start": 32,
+          "old": "to",
+          "new": "unsqueeze",
+          "file": "torchrl/objectives/ddpg.py",
+          "source_offset": 3832
+        }
+      ]
+    },
+    "16": {
+      "counts": {
+        "n": 512,
+        "baseline": 290,
+        "changed": 27,
+        "wins": 1,
+        "losses": 15,
+        "correct": 276
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "huggingface_diffusers/59",
+          "start": 31,
+          "old": "step",
+          "new": "step_prk",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 53276
+        },
+        {
+          "id": "huggingface_diffusers/122",
+          "start": 8,
+          "old": "sample",
+          "new": "input_images",
+          "file": "src/diffusers/pipelines/audio_diffusion/pipeline_audio_diffusion.py",
+          "source_offset": 5944
+        },
+        {
+          "id": "awslabs_fortuna/112",
+          "start": 30,
+          "old": "mode",
+          "new": "mean",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 9136
+        },
+        {
+          "id": "google_vizier/78",
+          "start": 6,
+          "old": "candidate_obj_values",
+          "new": "baseline_obj_values",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 6289
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "sample",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/102",
+          "start": 31,
+          "old": "totensorimage",
+          "new": "gs",
+          "file": "test/test_transforms.py",
+          "source_offset": 28978
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "awslabs_fortuna/91",
+          "start": 42,
+          "old": "entropy",
+          "new": "log_prob",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 2039
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "pytorch_rl/7",
+          "start": 8,
+          "old": "out",
+          "new": "value",
+          "file": "torchrl/modules/models/utils.py",
+          "source_offset": 1872
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/192",
+          "start": 31,
+          "old": "td_2",
+          "new": "td_1",
+          "file": "test/test_tensordictmodules.py",
+          "source_offset": 45959
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "google_vizier/194",
+          "start": 16,
+          "old": "problem",
+          "new": "trial",
+          "file": "vizier/_src/pyglove/converters.py",
+          "source_offset": 8836
+        },
+        {
+          "id": "awslabs_fortuna/17",
+          "start": 23,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/classification.py",
+          "source_offset": 1317
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "pytorch_rl/47",
+          "start": 31,
+          "old": "gs",
+          "new": "unsqueeze",
+          "file": "test/test_transforms.py",
+          "source_offset": 22898
+        },
+        {
+          "id": "google_vizier/26",
+          "start": 9,
+          "old": "assertSameElements",
+          "new": "assertCountEqual",
+          "file": "vizier/pyvizier/converters/core_test.py",
+          "source_offset": 4362
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "24": {
+      "counts": {
+        "n": 512,
+        "baseline": 290,
+        "changed": 17,
+        "wins": 1,
+        "losses": 9,
+        "correct": 282
+      },
+      "edits": [
+        {
+          "id": "google_vizier/158",
+          "start": 14,
+          "old": "candidate_statement",
+          "new": "baseline_statement",
+          "file": "vizier/_src/algorithms/testing/comparator_runner.py",
+          "source_offset": 3378
+        },
+        {
+          "id": "huggingface_diffusers/59",
+          "start": 31,
+          "old": "step",
+          "new": "step_prk",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 53276
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "sample",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "pytorch_rl/29",
+          "start": 26,
+          "old": "env1",
+          "new": "env0",
+          "file": "test/test_libs.py",
+          "source_offset": 2782
+        },
+        {
+          "id": "huggingface_diffusers/53",
+          "start": 22,
+          "old": "get_dummy_inputs",
+          "new": "get_inputs",
+          "file": "tests/pipelines/stable_diffusion/test_stable_diffusion_image_variation.py",
+          "source_offset": 7894
+        },
+        {
+          "id": "google_vizier/21",
+          "start": 4,
+          "old": "trial_proto",
+          "new": "proto",
+          "file": "vizier/_src/pyvizier/oss/proto_converters_test.py",
+          "source_offset": 10528
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "awslabs_fortuna/127",
+          "start": 38,
+          "old": "log_prob",
+          "new": "credible_interval",
+          "file": "fortuna/calib_model/predictive/regression.py",
+          "source_offset": 3868
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "awslabs_fortuna/67",
+          "start": 13,
+          "old": "class_inputs_gen_fun",
+          "new": "class_inputs_arr",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 3371
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/159",
+          "start": 42,
+          "old": "metric",
+          "new": "brier",
+          "file": "tests/fortuna/prob_model/test_train.py",
+          "source_offset": 6195
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "google_vizier/26",
+          "start": 9,
+          "old": "assertSameElements",
+          "new": "assertCountEqual",
+          "file": "vizier/pyvizier/converters/core_test.py",
+          "source_offset": 4362
+        },
+        {
+          "id": "huggingface_diffusers/187",
+          "start": 26,
+          "old": "save_config",
+          "new": "save_pretrained",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 16394
+        }
+      ]
+    },
+    "32": {
+      "counts": {
+        "n": 512,
+        "baseline": 290,
+        "changed": 9,
+        "wins": 0,
+        "losses": 4,
+        "correct": 286
+      },
+      "edits": [
+        {
+          "id": "huggingface_diffusers/59",
+          "start": 31,
+          "old": "step",
+          "new": "step_prk",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 53276
+        },
+        {
+          "id": "awslabs_fortuna/72",
+          "start": 8,
+          "old": "sample",
+          "new": "log_probs",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 5604
+        },
+        {
+          "id": "pytorch_rl/161",
+          "start": 8,
+          "old": "ts_other",
+          "new": "ts_same",
+          "file": "test/test_specs.py",
+          "source_offset": 30242
+        },
+        {
+          "id": "awslabs_fortuna/197",
+          "start": 38,
+          "old": "mode",
+          "new": "mean",
+          "file": "fortuna/calib_model/predictive/base.py",
+          "source_offset": 4380
+        },
+        {
+          "id": "awslabs_fortuna/144",
+          "start": 23,
+          "old": "class_lik",
+          "new": "reg_lik",
+          "file": "tests/fortuna/prob_model/test_likelihood.py",
+          "source_offset": 6305
+        },
+        {
+          "id": "huggingface_diffusers/11",
+          "start": 15,
+          "old": "VersatileDiffusionDualGuidedPipeline",
+          "new": "VersatileDiffusionImageVariationPipeline",
+          "file": "src/diffusers/pipelines/versatile_diffusion/pipeline_versatile_diffusion.py",
+          "source_offset": 9645
+        },
+        {
+          "id": "pytorch_rl/83",
+          "start": 31,
+          "old": "unsqueeze",
+          "new": "flatten",
+          "file": "test/test_transforms.py",
+          "source_offset": 18275
+        },
+        {
+          "id": "awslabs_fortuna/94",
+          "start": 20,
+          "old": "class_prob_output_layer",
+          "new": "reg_prob_output_layer",
+          "file": "tests/fortuna/test_prob_output_layer.py",
+          "source_offset": 1756
+        },
+        {
+          "id": "google_vizier/26",
+          "start": 9,
+          "old": "assertSameElements",
+          "new": "assertCountEqual",
+          "file": "vizier/pyvizier/converters/core_test.py",
+          "source_offset": 4362
+        }
+      ]
+    },
+    "48": {
+      "counts": {
+        "n": 512,
+        "baseline": 290,
+        "changed": 1,
+        "wins": 0,
+        "losses": 1,
+        "correct": 289
+      },
+      "edits": [
+        {
+          "id": "huggingface_diffusers/59",
+          "start": 31,
+          "old": "step",
+          "new": "step_prk",
+          "file": "tests/test_scheduler.py",
+          "source_offset": 53276
+        }
+      ]
+    }
+  }
+}

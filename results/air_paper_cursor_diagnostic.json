@@ -1,0 +1,24 @@
+{
+  "matches_last_visible_line": {
+    "n": 2644,
+    "baseline": 434,
+    "method": 1083,
+    "wins": 697,
+    "losses": 48,
+    "source_has_dot": 2644,
+    "baseline_has_dot": 2644,
+    "exact_local_suffix": 2559,
+    "retrieval_header": 2644
+  },
+  "overall": {
+    "n": 2644,
+    "baseline": 434,
+    "method": 1083,
+    "wins": 697,
+    "losses": 48,
+    "source_has_dot": 2644,
+    "baseline_has_dot": 2644,
+    "exact_local_suffix": 2559,
+    "retrieval_header": 2644
+  }
+}

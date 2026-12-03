@@ -1,0 +1,256 @@
+{"id": "project_cc_python/7291", "repo": "steklyashka33-Minecraft-Mod-Translator-92de64d", "predictions": {"anchor": "write_to_file(data)", "budget_only": "write_to_file(data)"}}
+{"id": "project_cc_python/6476", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "exp(v).matrix()", "budget_only": "exp(v).matrix()"}}
+{"id": "project_cc_python/3830", "repo": "nvidia-holoscan-holoscan-test-suite-e7a809d", "predictions": {"anchor": "Hex(pci_device_id)", "budget_only": "to_snake(pci_device_id)"}}
+{"id": "project_cc_python/2087", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "get_events(event_ids)", "budget_only": "get_events_by_id(event_ids)"}}
+{"id": "project_cc_python/7275", "repo": "IBM-domain-adaptive-attribution-robustness-b4c2bee", "predictions": {"anchor": "decode_from_words(data_dict[\"input_words\"], data_dict[\"word_mask\"])", "budget_only": "decode_from_words(data_dict[\"input_words\"], data_dict[\"word_mask\"])"}}
+{"id": "project_cc_python/8948", "repo": "tmori-generative-agents-81cabfd", "predictions": {"anchor": "get_prompt(document_id, purpose, perspectives)", "budget_only": "get_prompt(document_id, purpose, perspectives)"}}
+{"id": "project_cc_python/5187", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"anchor": "_run(table_names=table_names, mode=\"local\")", "budget_only": "_run(table_names, mode=\"local\")"}}
+{"id": "project_cc_python/3660", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"anchor": "AddModule(rulename, {\"config\": c})", "budget_only": "AddModule("}}
+{"id": "project_cc_python/8324", "repo": "yuvalkirstain-PickScore-5fa69e8", "predictions": {"anchor": "log_to_wandb(eval_dict)", "budget_only": "log_to_wandb(eval_dict)"}}
+{"id": "project_cc_python/7066", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"anchor": "log_dict({f\"{self.epoch_type}_rmse_step\": rmse_error})", "budget_only": "log_dict({f\"{self.epoch_type}_rmse_step\": rmse_error})"}}
+{"id": "project_cc_python/9014", "repo": "havenhq-haven-fa692f2", "predictions": {"anchor": "generate_stream(prompt, stop_tokens=[], max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)", "budget_only": "generate_stream(prompt, stop_tokens=[], max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)"}}
+{"id": "project_cc_python/6649", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"anchor": "error(\"HuggingFace API error\")", "budget_only": "error(\"HuggingFace API error\")"}}
+{"id": "project_cc_python/4964", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"anchor": "proj.init_weight_from_full(blk.attn.proj.weight)", "budget_only": "proj.init_weight_from_full(blk.attn.proj.weight)"}}
+{"id": "project_cc_python/4976", "repo": "opticore-netbox-nornir-3cd275e", "predictions": {"anchor": "get(\"NORNIR_SETTINGS\", {}).get(\"global_options\", {})", "budget_only": "get(\"global_options\", {})"}}
+{"id": "project_cc_python/7978", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"anchor": "dict_to_class(obj, clazz)", "budget_only": "dict_to_class(obj, clazz)"}}
+{"id": "project_cc_python/4767", "repo": "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8", "predictions": {"anchor": "ImageFolder(", "budget_only": "ImageFolder("}}
+{"id": "project_cc_python/9537", "repo": "PatrickKalkman-python-eda-e98886c", "predictions": {"anchor": "customer_departure(customer_id, product_ids)", "budget_only": "customer_departure(customer_id, product_ids)"}}
+{"id": "project_cc_python/4300", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"anchor": "update_action_set_object(Document(title=\"Legal Analysis of Business Idea\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))", "budget_only": "update_action_set_object(Document(title=\"Legal Analysis of Business Idea\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))"}}
+{"id": "project_cc_python/6857", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"anchor": "external_url}/acme/directory>;rel=\"index\"'}", "budget_only": "external_url}/acme/directory>;rel=\"index\"'}"}}
+{"id": "project_cc_python/6467", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "expression = parsed.expression.subs(name, func(parsed.expression.args[0]))", "budget_only": "__dict__[name] = func(*parsed.__dict__[name].args)"}}
+{"id": "project_cc_python/1759", "repo": "K024-chatglm-q-eab6472", "predictions": {"anchor": "apply_weights_(q_weight, scale)", "budget_only": "apply_weights_(q_weight, scale)"}}
+{"id": "project_cc_python/1709", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_constraint(sum_lt_val, ('listvar',))", "budget_only": "add_constraint(sum_lt_val, ('listvar',))"}}
+{"id": "project_cc_python/4704", "repo": "RangiLyu-llama.mmengine-1887d56", "predictions": {"anchor": "get_response(output)", "budget_only": "get_response(output)"}}
+{"id": "project_cc_python/1954", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"anchor": "predict()", "budget_only": "predict()"}}
+{"id": "project_cc_python/2091", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "info(f\"Waiting for events... (runs forever, press Ctrl+C to stop)\")", "budget_only": "info(f\"Waiting for events... (runs forever, press Ctrl+C to stop)\")"}}
+{"id": "project_cc_python/4659", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"anchor": "sum(", "budget_only": "sum("}}
+{"id": "project_cc_python/9272", "repo": "caniko-pydantic-numpy-abcfd59", "predictions": {"anchor": "dump(tmp_dir_path, TEST_MODEL_OBJECT_ID)", "budget_only": "dump(tmp_dir_path, TEST_MODEL_OBJECT_ID)"}}
+{"id": "project_cc_python/1692", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_rand_var('a', bits=8)", "budget_only": "add_rand_var('a', 8)"}}
+{"id": "project_cc_python/6847", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "remove(['.md-sidebar.md-sidebar--primary', '.md-sidebar.md-sidebar--secondary', 'header.md-header', '.md-container > nav', 'nav.md-tags'])", "budget_only": "button('Cover', 'book', {'class': 'btn btn-neutral float-right', 'href': f'{root}/cover.html', 'target': '_blank'})"}}
+{"id": "project_cc_python/7277", "repo": "IBM-domain-adaptive-attribution-robustness-b4c2bee", "predictions": {"anchor": "extract_words(enc[\"input_tokens\"], word_ranges)", "budget_only": "extract_words(enc[\"input_tokens\"], word_ranges)"}}
+{"id": "project_cc_python/8458", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"anchor": "remove(stub)", "budget_only": "remove(stub)"}}
+{"id": "project_cc_python/1713", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "imm0 = random.randint(0, 2**11 - 1)", "budget_only": "imm0 = random.randint(0, 2**11 - 1)"}}
+{"id": "project_cc_python/4994", "repo": "pp-mo-ncdata-555ff35", "predictions": {"anchor": "attributes == {}", "budget_only": "attributes == {}"}}
+{"id": "project_cc_python/9048", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "state_load(\"qrgen\", state)", "budget_only": "state_load(\"qrgen\", state)"}}
+{"id": "project_cc_python/8915", "repo": "mraniki-dxsp-71b0c1e", "predictions": {"anchor": "utils.explorer_utils, \"get\", return_value=mock_resp)", "budget_only": "utils.explorer_utils, \"get\", return_value=mock_resp)"}}
+{"id": "project_cc_python/4945", "repo": "operand-agency-07b1076", "predictions": {"anchor": "_process()", "budget_only": "_process()"}}
+{"id": "project_cc_python/6735", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"anchor": "cfg[\"name\"]}_{ref_split}.pkl')", "budget_only": "cfg[\"name\"]}.pkl')"}}
+{"id": "project_cc_python/5726", "repo": "microsoft-gpt-review-b0b9842", "predictions": {"anchor": "load_command_table(self)", "budget_only": "load_command_table(self)"}}
+{"id": "project_cc_python/8466", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"anchor": "input(prompt, **kwargs)", "budget_only": "input(prompt, **kwargs)"}}
+{"id": "project_cc_python/5274", "repo": "ppoitier-sign-language-tools-46eadf9", "predictions": {"anchor": "get_img(frame_nb)", "budget_only": "get_img(frame_nb)"}}
+{"id": "project_cc_python/1978", "repo": "FabienRoger-concistency-lenses-6500b44", "predictions": {"anchor": "flatten(0, -2) - u", "budget_only": "flatten(0, -2) - u"}}
+{"id": "project_cc_python/2991", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"anchor": "a_dim, self.a_dim), dtype=torch.float32)", "budget_only": "a_dim, self.a_dim), dtype=torch.float32)"}}
+{"id": "project_cc_python/8793", "repo": "chunmeifeng-FedPR-f5c3e67", "predictions": {"anchor": "sqrt(bias_correction2) / bias_correction1", "budget_only": "sqrt(bias_correction2) / bias_correction1"}}
+{"id": "project_cc_python/1955", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"anchor": "info(f\"{filename} download! with following info: \\n{headers}\")", "budget_only": "info(f\"{filename} download! with following info: \\n{headers}\")"}}
+{"id": "project_cc_python/5184", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"anchor": "debug(f\"Creating engine for database: {database}\")", "budget_only": "debug(f\"Creating engine for database: {database}\")"}}
+{"id": "project_cc_python/3838", "repo": "brown-ivl-Cafi-Net-6171499", "predictions": {"anchor": "compute(basis)", "budget_only": "forward(basis)"}}
+{"id": "project_cc_python/6652", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"anchor": "warning(", "budget_only": "warning("}}
+{"id": "project_cc_python/6448", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "__explicit__()(x).tomatrix()", "budget_only": "__explicit__()(x).tomatrix()"}}
+{"id": "project_cc_python/6471", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "POINTH:", "budget_only": "POINTH:"}}
+{"id": "project_cc_python/9465", "repo": "motherofcoconuts-async-dramatiq-b9512a1", "predictions": {"anchor": "stop()", "budget_only": "stop()"}}
+{"id": "project_cc_python/9423", "repo": "LineIndent-material_design_flet-bca5bd8", "predictions": {"anchor": "get(self.type_).get(\"bgcolor\")", "budget_only": "get(self.type_).get(\"bgcolor\")"}}
+{"id": "project_cc_python/7016", "repo": "piercefreeman-vectordb-orm-0b7fe7d", "predictions": {"anchor": "COSINE))", "budget_only": "COSINE))"}}
+{"id": "project_cc_python/1714", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_constraint(wb_dst_src, ('wb', 'dst0', 'src0'))", "budget_only": "add_constraint(wb_dst_src, ('wb', 'dst0', 'src0'))"}}
+{"id": "project_cc_python/9142", "repo": "dory111111-Pengenuity-297d9ee", "predictions": {"anchor": "prodedural_memory.memorize_tools([search_tool])", "budget_only": "prodedural_memory.memorize_tools([search_tool])"}}
+{"id": "project_cc_python/5626", "repo": "chunbolang-R2Net-856e1cc", "predictions": {"anchor": "vgg16_bn(pretrained = pretrained)", "budget_only": "vgg16_bn(pretrained=pretrained)"}}
+{"id": "project_cc_python/6746", "repo": "NKI-AI-STAPLER-bf072e9", "predictions": {"anchor": "info(f\"Instantiating datamodule <{config.datamodule._target_}>\")", "budget_only": "info(f\"Instantiating datamodule <{config.datamodule._target_}>\")"}}
+{"id": "project_cc_python/9847", "repo": "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7", "predictions": {"anchor": "time(test_obj, \"UTC\")", "budget_only": "time(test_obj, \"UTC\")"}}
+{"id": "project_cc_python/9018", "repo": "havenhq-haven-fa692f2", "predictions": {"anchor": "generate_stream(prompt, stop_tokens=[], max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)", "budget_only": "generate_stream(prompt, stop_tokens=[], max_tokens=max_tokens, top_p=top_p, top_k=top_k, temperature=temperature)"}}
+{"id": "project_cc_python/6875", "repo": "doublewinter0-auto-dns-d9e3a40", "predictions": {"anchor": "ONE:]", "budget_only": "ONE:]"}}
+{"id": "project_cc_python/6630", "repo": "34j-boost-loss-ff08630", "predictions": {"anchor": "predict_var(X_test)", "budget_only": "predict_var(X_test)"}}
+{"id": "project_cc_python/1698", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_rand_var('x', domain=range(10), constraints=(eq_zero,))", "budget_only": "add_rand_var('x', domain=range(10), constraints=(eq_zero,))"}}
+{"id": "project_cc_python/4511", "repo": "pitaya1001-hta-c83dc5c", "predictions": {"anchor": "Client(('127.0.0.1', 7777))", "budget_only": "Client(('127.0.0.1', 7777))"}}
+{"id": "project_cc_python/5393", "repo": "orsinium-labs-pytypest-80c40ed", "predictions": {"anchor": "_pytest_sessionstart(request.session)", "budget_only": "_manage_scope(request)"}}
+{"id": "project_cc_python/9223", "repo": "slonogram-slonogram-9f86552", "predictions": {"anchor": "subtypes & subtypes:", "budget_only": "subtypes_match(subtypes, handler.fn.annotation):"}}
+{"id": "project_cc_python/3659", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"anchor": "GetContentOfIndentBlock(0, block_index)", "budget_only": "GetContentBetweenTokenIndices("}}
+{"id": "project_cc_python/6860", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"anchor": "refresh(protected_data.nonce)", "budget_only": "get_new_nonce()"}}
+{"id": "project_cc_python/1764", "repo": "K024-chatglm-q-eab6472", "predictions": {"anchor": "cuda(), ab_q, atol=1e-4, rtol=1e-4))", "budget_only": "cuda(), ab_q, atol=1e-4, rtol=1e-4))"}}
+{"id": "project_cc_python/4240", "repo": "cupidbow20000-cosmos20000-049e193", "predictions": {"anchor": "json_dict_to_block(result) for result in results]", "budget_only": "json_dict_to_block(result) for result in results]"}}
+{"id": "project_cc_python/5394", "repo": "voneiden-ocp-freecad-cam-4813dc9", "predictions": {"anchor": "adaptive(", "budget_only": "adaptive(pocket, tool=tool, step_over=50, start_depth=Expression(\"0 mm\"))"}}
+{"id": "project_cc_python/9846", "repo": "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7", "predictions": {"anchor": "datetime(test_obj, \"Europe/Moscow\")", "budget_only": "time(test_obj, \"Europe/Moscow\")"}}
+{"id": "project_cc_python/6851", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "button(", "budget_only": "button("}}
+{"id": "project_cc_python/9055", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "state_load(\"news\", state)", "budget_only": "state_load(\"news\", state)"}}
+{"id": "project_cc_python/6865", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"anchor": "revoke_cert(serial_number, revocations)", "budget_only": "revoke_cert(serial_number, revocations)"}}
+{"id": "project_cc_python/3670", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"anchor": "nodes[0].name == name", "budget_only": "nodes[0].name == name"}}
+{"id": "project_cc_python/9046", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "WIDTH - size) / 2)", "budget_only": "WIDTH - size) / 2)"}}
+{"id": "project_cc_python/3990", "repo": "Co1Li1La1-yoshino-bot-5fe202f", "predictions": {"anchor": "insert_the_plugin([\"_debug\", ], \"./plugins\")", "budget_only": "insert_the_plugin(\"_debug\", \"./plugins\")"}}
+{"id": "project_cc_python/9026", "repo": "wxian3-NeuroLens-380d68c", "predictions": {"anchor": "get_rays_view(torch.tensor([[0.0, 0.0]]))", "budget_only": "get_rays_world(pt)"}}
+{"id": "project_cc_python/4233", "repo": "radar-research-lab-MFGLib-7f12f9d", "predictions": {"anchor": "L, stationary.L)", "budget_only": "pi, stationary.pi)"}}
+{"id": "project_cc_python/1994", "repo": "Fsoft-AIC-Class-Based-Influence-Functions-b957b78", "predictions": {"anchor": "forward(ids, mask)", "budget_only": "forward(ids, mask)"}}
+{"id": "project_cc_python/1693", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_constraint(lambda a, b: a < b, ('a', 'b'))", "budget_only": "add_constraint(lambda a, b: a < b, ('a', 'b'))"}}
+{"id": "project_cc_python/1916", "repo": "jiggy-ai-jiggybase-068b82b", "predictions": {"anchor": "post('/orgs', model=OrgPostRequest(name=name))", "budget_only": "post('/orgs', model=OrgPostRequest(name=name))"}}
+{"id": "project_cc_python/8739", "repo": "valentingol-cliconfig-c772180", "predictions": {"anchor": "process_list, [])", "budget_only": "process_list, [])"}}
+{"id": "project_cc_python/6329", "repo": "opticore-netbox-celery-553cbe6", "predictions": {"anchor": "main = \"netbox_celery\"", "budget_only": "main = \"netbox_celery\""}}
+{"id": "project_cc_python/3985", "repo": "0xDebabrata-citrus-3621143", "predictions": {"anchor": "Index(space=\"cosine\", dim=dim)", "budget_only": "Index(space=\"cosine\", dim=dim)"}}
+{"id": "project_cc_python/2977", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"anchor": "update(loss.item(), DCE.size(0))", "budget_only": "update(loss.item(), DCE.size(0))"}}
+{"id": "project_cc_python/5612", "repo": "patio-python-patio-f65bd65", "predictions": {"anchor": "get_name(foo)", "budget_only": "get_name(foo)"}}
+{"id": "project_cc_python/9844", "repo": "kiran94-prfiesta-c37e012", "predictions": {"anchor": "_datetime_columns]:", "budget_only": "_datetime_columns]:"}}
+{"id": "project_cc_python/891", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"anchor": "update(loss.item(), n=len(sim_matrix))", "budget_only": "update(loss, scores, targets)"}}
+{"id": "project_cc_python/9530", "repo": "janvarev-OneRingTranslator-e4dab8d", "predictions": {"anchor": "plugin_options(translator_plugin)[\"model\"] = new_model", "budget_only": "plugin_options(translator_plugin)[\"model\"] = new_model"}}
+{"id": "project_cc_python/4778", "repo": "dpasse-extr-f695d3c", "predictions": {"anchor": "get_entities('Ted is a Pitcher.')", "budget_only": "get_entities('Ted is a Pitcher.')"}}
+{"id": "project_cc_python/1977", "repo": "FabienRoger-concistency-lenses-6500b44", "predictions": {"anchor": "get_final_norm(model)", "budget_only": "get_final_norm(model)"}}
+{"id": "project_cc_python/4298", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"anchor": "update_action_set_object(Document(title=\"Final Essay\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))", "budget_only": "update_action_set_object(Document(title=\"Technology and Society\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))"}}
+{"id": "project_cc_python/7067", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"anchor": "forward(x_ij, estimate_coords=estimate_coords, mean=mean))", "budget_only": "forward(x_ij, estimate_coords=estimate_coords, mean=mean))"}}
+{"id": "project_cc_python/6473", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "wrapChildrenOf(\"exp\", \"LieAlgebra\")", "budget_only": "wrapChildrenOf(\"exp\", \"LieAlgebra\")"}}
+{"id": "project_cc_python/2061", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "INTYPE_UINT32:", "budget_only": "INTYPE_UINT32:"}}
+{"id": "project_cc_python/2086", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "info(f\"Consuming provider {provider_guid} with keywords {hex(keywords)}\")", "budget_only": "info(f\"Consuming provider {provider_guid} with keywords {hex(keywords)}\")"}}
+{"id": "project_cc_python/2085", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "verify(provider_guid):", "budget_only": "is_valid(provider_guid):"}}
+{"id": "project_cc_python/8455", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"anchor": "set(stub,val)", "budget_only": "set(stub,val)"}}
+{"id": "project_cc_python/776", "repo": "shijiuchen-Nodens-5589567", "predictions": {"anchor": "getProfile(v,\"\")", "budget_only": "rpc_get_profile(v,\"ebc1\")"}}
+{"id": "project_cc_python/8591", "repo": "airdot-io-airdot-deployer-4897777", "predictions": {"anchor": "deploy(", "budget_only": "deploy("}}
+{"id": "project_cc_python/9540", "repo": "PatrickKalkman-python-eda-e98886c", "predictions": {"anchor": "update_stock(product_id, -1)", "budget_only": "update_stock(product_id, -1)"}}
+{"id": "project_cc_python/6469", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "removeChildrenFrom(\"_LieAlgebraExpr\", \"Integer\")", "budget_only": "removeChildrenFrom(\"_LieAlgebraExpr\", \"Integer\")"}}
+{"id": "project_cc_python/9552", "repo": "tricktreat-PromptNER-3857235", "predictions": {"anchor": "create_eval_sample(doc, processor = self._processor)", "budget_only": "create_eval_sample(doc, tokenizer = self._tokenizer, processor = self._processor)"}}
+{"id": "project_cc_python/1961", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"anchor": "save_score()", "budget_only": "save_score()"}}
+{"id": "project_cc_python/3069", "repo": "bazingagin-npc_gzip-928659e", "predictions": {"anchor": "_mse(self.float_a, self.float_b)", "budget_only": "_mse(self.float_a, self.float_b)"}}
+{"id": "project_cc_python/5025", "repo": "ironwoodcall-TagTracker-bb1e3d9", "predictions": {"anchor": "read_datafile(filename, err_msgs, usable_tags=usable_tags)", "budget_only": "read_datafile(filename, err_msgs, usable_tags)"}}
+{"id": "project_cc_python/7214", "repo": "blurry-dev-blurry-1d20aad", "predictions": {"anchor": "startswith('<?xml version=\"1.0\" encoding=\"UTF-8\"?>')", "budget_only": "startswith('<?xml version=\"1.0\" encoding=\"UTF-8\"?>')"}}
+{"id": "project_cc_python/6331", "repo": "clear-nus-NCDSSM-7212bba", "predictions": {"anchor": "load_state_dict(ckpt[\"model\"])", "budget_only": "load_state_dict(ckpt[\"model\"])"}}
+{"id": "project_cc_python/4588", "repo": "evalplus-evalplus-8b713cd", "predictions": {"anchor": "seed_pool, 5)", "budget_only": "seed_pool, 5)"}}
+{"id": "project_cc_python/6864", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"anchor": "int2hex(cert.serial_number)", "budget_only": "int2hex(cert.serial_number)"}}
+{"id": "project_cc_python/4771", "repo": "dpasse-extr-f695d3c", "predictions": {"anchor": "apply_entities(entities)", "budget_only": "tokens.sort(key=lambda token: token.order)"}}
+{"id": "project_cc_python/780", "repo": "nobu-g-JGLUE-evaluation-scripts-2a39b31", "predictions": {"anchor": "setup(stage=TrainerFn.TESTING)", "budget_only": "setup(stage=TrainerFn.TESTING)"}}
+{"id": "project_cc_python/6930", "repo": "google-lineax-4e8a44a", "predictions": {"anchor": "linear_solve(A, b)", "budget_only": "linear_solve(A, b)"}}
+{"id": "project_cc_python/4949", "repo": "operand-agency-07b1076", "predictions": {"anchor": "__message_to_dict(content))", "budget_only": "__message_to_dict(content))"}}
+{"id": "project_cc_python/3864", "repo": "Srameo-DNF-974080a", "predictions": {"anchor": "step(0)", "budget_only": "step(0)"}}
+{"id": "project_cc_python/1635", "repo": "KyGao-ABGNN-1832ca7", "predictions": {"anchor": "sizes])", "budget_only": "cdr_lengths])"}}
+{"id": "project_cc_python/2934", "repo": "ieasybooks-tafrigh-4aece79", "predictions": {"anchor": "TXT not in output_formats:", "budget_only": "TXT not in output_formats:"}}
+{"id": "project_cc_python/9085", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "get_alarm_state() & RTC_ALARM)", "budget_only": "get_alarm_state() & RTC_ALARM)"}}
+{"id": "project_cc_python/1507", "repo": "quarkslab-tritondse-9805288", "predictions": {"anchor": "add_input_seed(Seed(composite_data))", "budget_only": "add_input_seed(Seed(composite_data))"}}
+{"id": "project_cc_python/3306", "repo": "Stardust-hyx-Instruction_Tuning-62e36d0", "predictions": {"anchor": "PROMPT_TUNING, PeftType.PREFIX_TUNING):", "budget_only": "PROMPT_TUNING, PeftType.PREFIX_TUNING):"}}
+{"id": "project_cc_python/1846", "repo": "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a", "predictions": {"anchor": "generate_path(x_mask, h_mask)", "budget_only": "sequence_mask(x.size(2), x.size(2)).unsqueeze(0)"}}
+{"id": "project_cc_python/3331", "repo": "pycob-pyvibe-1c1c138", "predictions": {"anchor": "Table()", "budget_only": "Table()"}}
+{"id": "project_cc_python/4963", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"anchor": "qkv.init_weight_from_full_attn(blk.attn.qkv.weight)", "budget_only": "qkv.init_weight_from_full_attn(blk.attn.qkv.weight)"}}
+{"id": "project_cc_python/6834", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "warning(f'Could not teleport element \"{element.name}\" to \"{selector}\".')", "budget_only": "warning(f'Could not teleport element \"{element.name}\" to \"{selector}\".')"}}
+{"id": "project_cc_python/9219", "repo": "slonogram-slonogram-9f86552", "predictions": {"anchor": "ChatCallGroup(u_session, retort)", "budget_only": "ChatCallGroup(self)"}}
+{"id": "project_cc_python/6844", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "update_links(base, root)", "budget_only": "update_links(base, root)"}}
+{"id": "project_cc_python/1972", "repo": "heshuting555-PAP-FZS3D-e3fc6cb", "predictions": {"anchor": "cprint('=====[Train] Iter: %d | Loss: %.4f =====' % (global_iter, train_loss.item()))", "budget_only": "cprint('=====[Train] Iter: %d | Loss: %.4f =====' % (global_iter, train_loss.item()))"}}
+{"id": "project_cc_python/8322", "repo": "yuvalkirstain-PickScore-5fa69e8", "predictions": {"anchor": "accelerator.gather(eval_dict)", "budget_only": "accelerator.gather(eval_dict)"}}
+{"id": "project_cc_python/1198", "repo": "sshh12-llm_oracle-79c8b59", "predictions": {"anchor": "hash_str(self.question)", "budget_only": "hash_string(self.question)"}}
+{"id": "project_cc_python/7338", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "Text(\"0\", size=24)", "budget_only": "Text(\"0\", size=24)"}}
+{"id": "project_cc_python/7331", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "Text(\"0\", size=28)", "budget_only": "Text(\"0\", size=28)"}}
+{"id": "project_cc_python/7193", "repo": "somaonishi-MTR-33b87b3", "predictions": {"anchor": "model.d_token, self.model.d_out)", "budget_only": "model.d_token, self.model.d_out)"}}
+{"id": "project_cc_python/5027", "repo": "ironwoodcall-TagTracker-bb1e3d9", "predictions": {"anchor": "_DATE_RE, date)", "budget_only": "DATE_RE, date)"}}
+{"id": "project_cc_python/1690", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_rand_var('a', domain=[1,2] + list(range(4,8)))", "budget_only": "add_rand_var('a', domain=[1,2] + list(range(4,8)))"}}
+{"id": "project_cc_python/7014", "repo": "piercefreeman-vectordb-orm-0b7fe7d", "predictions": {"anchor": "create_collection(MilvusMyObject)", "budget_only": "create_collection(MilvusMyObject)"}}
+{"id": "project_cc_python/2090", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "info(f\"Consuming events from {provider.name} - press Ctrl+C to stop\")", "budget_only": "info(f\"Consuming events from {provider.name} - press Ctrl+C to stop\")"}}
+{"id": "project_cc_python/7342", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "process_client_events(request.json)", "budget_only": "next_updates.append(request.json)"}}
+{"id": "project_cc_python/4524", "repo": "twopointone-stripe-integrations-ec992eb", "predictions": {"anchor": "soft_delete(self.event.customer)", "budget_only": "sync(self.event.customer)"}}
+{"id": "project_cc_python/9856", "repo": "meh9-game-of-life-8767f07", "predictions": {"anchor": "_filename, \"w\", encoding=\"UTF-8\")", "budget_only": "_filename, \"w\", encoding=\"UTF-8\")"}}
+{"id": "project_cc_python/7152", "repo": "somaonishi-MTR-33b87b3", "predictions": {"anchor": "OpenmlDataset(config.data, config)", "budget_only": "OpenmlDataset(config.data, config)"}}
+{"id": "project_cc_python/6507", "repo": "liuzuxin-OSRL-6ede2c2", "predictions": {"anchor": "get_dataset_states()", "budget_only": "get_dataset_states()"}}
+{"id": "project_cc_python/2080", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"anchor": "info(f\"Closing trace session {self.session_name!r}\")", "budget_only": "info(f\"Closing trace session {self.session_name!r}\")"}}
+{"id": "project_cc_python/6838", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "info(f\"Rendering {page.file.src_path}...\")", "budget_only": "info(f'Generating PDF for {page.file.src_path}...')"}}
+{"id": "project_cc_python/6283", "repo": "NoFish-528-encodec-pytorch-9c2f4a0", "predictions": {"anchor": "push(b1)", "budget_only": "push(b1)"}}
+{"id": "project_cc_python/640", "repo": "microsoft-deep-language-networks-e7accd0", "predictions": {"anchor": "postproc == lambda x: x.upper()", "budget_only": "postproc == lambda x: x.upper()"}}
+{"id": "project_cc_python/5185", "repo": "inWeb3ai-chatWeb3-cf1c933", "predictions": {"anchor": "info(f\"LLM {class_name} start: {prompts}\")", "budget_only": "info(f\"LLM {class_name} start: {prompts}\")"}}
+{"id": "project_cc_python/4130", "repo": "stac-utils-stac-asset-a83c660", "predictions": {"anchor": "from_config() as client:", "budget_only": "from_config() as client:"}}
+{"id": "project_cc_python/6470", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "renameIdentifier(\"_LieGroupExpr\", \"_LieGroup\")", "budget_only": "renameIdentifier(\"_LieGroupExpr\", \"_LieGroup\")"}}
+{"id": "project_cc_python/1884", "repo": "Josh-XT-AGiXT-828a01d", "predictions": {"anchor": "get_embedder()", "budget_only": "get_embedder()"}}
+{"id": "project_cc_python/2982", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"anchor": "Test_Logger(save_excel_path, \"results\")", "budget_only": "Test_Logger(save_excel_path, \"results\")"}}
+{"id": "project_cc_python/4682", "repo": "thismlguy-code-genie-58f789c", "predictions": {"anchor": "plz(instructions=\"group by y\", additional_inputs={\"multiplier\": multiplier})", "budget_only": "plz(instructions=\"group by y and sum x\", additional_inputs={\"multiplier\": multiplier})"}}
+{"id": "project_cc_python/1688", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_rand_var('a', bits=8)", "budget_only": "add_rand_var('a', bits=8)"}}
+{"id": "project_cc_python/9566", "repo": "tricktreat-PromptNER-3857235", "predictions": {"anchor": "combine(tgt, context2token_masks, self.pool_type)", "budget_only": "combine(tgt, inx4locator, self.pool_type)"}}
+{"id": "project_cc_python/8917", "repo": "mraniki-dxsp-71b0c1e", "predictions": {"anchor": "dex_block_explorer_url, params=params)", "budget_only": "dex_block_explorer_url, params=params)"}}
+{"id": "project_cc_python/9217", "repo": "slonogram-slonogram-9f86552", "predictions": {"anchor": "read_from(config_path)", "budget_only": "parse_file(config_path)"}}
+{"id": "project_cc_python/5609", "repo": "patio-python-patio-f65bd65", "predictions": {"anchor": "items()) == {\"foo\": foo}", "budget_only": "items()) == {\"foo\": foo}"}}
+{"id": "project_cc_python/9337", "repo": "DMSintalor-OJ-Be-f04ae6e", "predictions": {"anchor": "encrypt_data(self.id)", "budget_only": "encrypt_data(self.id)"}}
+{"id": "project_cc_python/4575", "repo": "TheStageAI-TorchIntegral-baf578b", "predictions": {"anchor": "to(device)", "budget_only": "to(device)"}}
+{"id": "project_cc_python/4430", "repo": "Donnype-xtdb-py-fc89588", "predictions": {"anchor": "client = XTDBSession(os.environ[\"XTDB_URI\"]).client", "budget_only": "client = session.client.with_retry(Retry(total=5, backoff_factor=0.1))"}}
+{"id": "project_cc_python/3995", "repo": "Co1Li1La1-yoshino-bot-5fe202f", "predictions": {"anchor": "dev_list: threading.Thread(target=_.run).start()", "budget_only": "dev_list: threading.Thread(target=_.run).start()"}}
+{"id": "project_cc_python/8367", "repo": "hyp3rd-telegram-discord-bridge-24fa2fb", "predictions": {"anchor": "STOPPED, 0", "budget_only": "STOPPED, 0"}}
+{"id": "project_cc_python/8454", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"anchor": "has_val(val):", "budget_only": "has_val(val):"}}
+{"id": "project_cc_python/2983", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"anchor": "add_result(probility.detach().cpu())", "budget_only": "add_result(probility.detach().cpu())"}}
+{"id": "project_cc_python/6822", "repo": "leonelhs-face-shine-8f21b90", "predictions": {"anchor": "executeTask(image)", "budget_only": "executeTask(image)"}}
+{"id": "project_cc_python/6646", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"anchor": "debug(\"Querying location: {}\".format(loc_name))", "budget_only": "debug(\"Querying location: {}\".format(loc_name))"}}
+{"id": "project_cc_python/7245", "repo": "kyegomez-Blockwise-Parallel-Transformer-f849b04", "predictions": {"anchor": "open_file(self.config.path, 'r') as fin:", "budget_only": "open_file(self.config.path, 'r') as fin:"}}
+{"id": "project_cc_python/6447", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "__explicit__()", "budget_only": "__explicit__()"}}
+{"id": "project_cc_python/4703", "repo": "RangiLyu-llama.mmengine-1887d56", "predictions": {"anchor": "generate_prompt(instruction, input)", "budget_only": "generate_prompt(instruction, input)"}}
+{"id": "project_cc_python/3308", "repo": "CPJKU-paow-c8ead3d", "predictions": {"anchor": "run(note_array, e)", "budget_only": "run(melody=note_array, e=e)"}}
+{"id": "project_cc_python/6883", "repo": "doublewinter0-auto-dns-d9e3a40", "predictions": {"anchor": "ZERO)))", "budget_only": "ONE)))"}}
+{"id": "project_cc_python/7200", "repo": "somaonishi-MTR-33b87b3", "predictions": {"anchor": "forward(cont, cate)", "budget_only": "forward(cont, cate)"}}
+{"id": "project_cc_python/9447", "repo": "slawekradzyminski-personal-ai-assistant-2736d10", "predictions": {"anchor": "ANSWER}Answer:{bcolors.ENDC}\")", "budget_only": "BLUE}Answer:{bcolors.ENDC}\")"}}
+{"id": "project_cc_python/7063", "repo": "egrinstein-gnn_ssl-74c7b5a", "predictions": {"anchor": "_step(batch, batch_idx, epoch_type)", "budget_only": "_step(batch, batch_idx, epoch_type)"}}
+{"id": "project_cc_python/5745", "repo": "OpenGSL-OpenGSL-b40738c", "predictions": {"anchor": "add_result(idx, result)", "budget_only": "add_result(result, idx)"}}
+{"id": "project_cc_python/3627", "repo": "fivexl-terraform-aws-sso-elevator-fd46f09", "predictions": {"anchor": "info(\"Posting audit entry to s3\", extra={\"audit_entry\": audit_entry})", "budget_only": "info(\"Posting audit entry to s3\", extra={\"audit_entry\": audit_entry})"}}
+{"id": "project_cc_python/6941", "repo": "IntelligenzaArtificiale-Free-Auto-GPT-095e991", "predictions": {"anchor": "ChatGPTAgent(", "budget_only": "ChatGPTAgent("}}
+{"id": "project_cc_python/4144", "repo": "livekit-client-sdk-python-b14fa6c", "predictions": {"anchor": "Value, buffer: 'VideoFrameBuffer') -> None:", "budget_only": "Type, buffer: 'VideoFrameBuffer') -> None:"}}
+{"id": "project_cc_python/4589", "repo": "evalplus-evalplus-8b713cd", "predictions": {"anchor": "new_inputs) < num:", "budget_only": "new_inputs) < num:"}}
+{"id": "project_cc_python/6835", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "cover(file.read()) + content", "budget_only": "cover(file.read()) + content"}}
+{"id": "project_cc_python/4579", "repo": "evalplus-evalplus-8b713cd", "predictions": {"anchor": "new_inputs) < num and self.iteration >= 0:", "budget_only": "new_inputs) < num and self.iteration >= 0:"}}
+{"id": "project_cc_python/4917", "repo": "ZikangXiong-STL-Mobile-Robot-eecd396", "predictions": {"anchor": "nu,),", "budget_only": "sim.model.nu,), dtype=np.float32)"}}
+{"id": "project_cc_python/7333", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "ElevatedButton(t, on_click=on_operation, bgcolor=\"orange\")])", "budget_only": "ElevatedButton(t, on_click=on_operation, bgcolor=\"orange\")])"}}
+{"id": "project_cc_python/7337", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "ElevatedButton(\"+\", on_click=on_p, bgcolor=\"orange\")", "budget_only": "ElevatedButton(\"+\", width=40, bgcolor=\"orange\", on_click=on_p)"}}
+{"id": "project_cc_python/4301", "repo": "SuperpoweredAI-task-tree-agent-45b0a49", "predictions": {"anchor": "update_action_set_object(SuperpoweredKnowledgeBase(kb_title=\"Investment Advisers Act of 1940\"))", "budget_only": "action_set_object = SuperpoweredKnowledgeBase(kb_title=\"Investment Advisers Act of 1940\")"}}
+{"id": "project_cc_python/6451", "repo": "mp3guy-SymE3-445731e", "predictions": {"anchor": "diff(d)", "budget_only": "diff(d)"}}
+{"id": "project_cc_python/9739", "repo": "Hxyou-IdealGPT-54f5acf", "predictions": {"anchor": "caption(img_path, prompt=caption_prompt)", "budget_only": "caption(img_path, prompt=caption_prompt)"}}
+{"id": "project_cc_python/778", "repo": "shijiuchen-Nodens-5589567", "predictions": {"anchor": "add_GrpcServiceServicer_to_server(TestService(), server)", "budget_only": "add_GrpcServiceServicer_to_server(TestService(), server)"}}
+{"id": "project_cc_python/8954", "repo": "tmori-generative-agents-81cabfd", "predictions": {"anchor": "create_from_entry(entry, self.accessor.get_data_model(entry))", "budget_only": "create_from_entry(entry, self.accessor.get_data_model(entry).get_json_data())"}}
+{"id": "project_cc_python/4387", "repo": "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098", "predictions": {"anchor": "validate_lengths(\"test\", submission)", "budget_only": "validate_length(\"test\", submission, max_length=10)"}}
+{"id": "project_cc_python/8562", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"anchor": "artifact_manager.append(file=tmp_output_torchscript_file)", "budget_only": "artifact_manager.append(file=tmp_output_torchscript_file)"}}
+{"id": "project_cc_python/4593", "repo": "evalplus-evalplus-8b713cd", "predictions": {"anchor": "mean()", "budget_only": "mean()"}}
+{"id": "project_cc_python/3336", "repo": "pycob-pyvibe-1c1c138", "predictions": {"anchor": "FormComponent()", "budget_only": "FormComponent()"}}
+{"id": "project_cc_python/2994", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"anchor": "a_dim -1, self.a_dim))", "budget_only": "a_dim -1, self.a_dim))"}}
+{"id": "project_cc_python/4979", "repo": "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6", "predictions": {"anchor": "get('obsGrid')  ", "budget_only": "get('obsGrid')  "}}
+{"id": "project_cc_python/1689", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_constraint(c_lt_d, ('c', 'd'))", "budget_only": "add_constraint(c_lt_d, ('c', 'd'))"}}
+{"id": "project_cc_python/1763", "repo": "K024-chatglm-q-eab6472", "predictions": {"anchor": "apply_weights_(q_weight, scale)", "budget_only": "apply_weights_(q_weight, scale)"}}
+{"id": "project_cc_python/7327", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"anchor": "Text(\"1\", size=24)", "budget_only": "Text(\"1\", size=24)"}}
+{"id": "project_cc_python/4919", "repo": "ZikangXiong-STL-Mobile-Robot-eecd396", "predictions": {"anchor": "sensor_dim[sensor]", "budget_only": "sensor_dim[sensor]"}}
+{"id": "project_cc_python/4666", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"anchor": "any(jnp.isnan(de)))", "budget_only": "any(jnp.isnan(de)))"}}
+{"id": "project_cc_python/6645", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"anchor": "warning(\"Check failed\")", "budget_only": "warning(\"Check failed\")"}}
+{"id": "project_cc_python/9446", "repo": "slawekradzyminski-personal-ai-assistant-2736d10", "predictions": {"anchor": "encode(content)) > 4000:", "budget_only": "encode(content)) > 4000:"}}
+{"id": "project_cc_python/643", "repo": "microsoft-deep-language-networks-e7accd0", "predictions": {"anchor": "render(message=\"Foo bar!\")", "budget_only": "render(message=\"Foo bar!\")"}}
+{"id": "project_cc_python/4431", "repo": "Donnype-xtdb-py-fc89588", "predictions": {"anchor": "put(country_entity)", "budget_only": "put(country_entity)"}}
+{"id": "project_cc_python/4637", "repo": "huanranchen-EnergyBasedGenerativeModel-ad5989a", "predictions": {"anchor": "sample(x, step=1000)", "budget_only": "sample(x, step=1000)"}}
+{"id": "project_cc_python/892", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"anchor": "item(), len(qids)))", "budget_only": "item(), len(qids)))"}}
+{"id": "project_cc_python/8226", "repo": "utiasDSL-fmpc_socp-de13764", "predictions": {"anchor": "init_with_hyperparam( config.gp_v_from_u.output_dir)", "budget_only": "init_with_hyperparam( config.output_dir)"}}
+{"id": "project_cc_python/9100", "repo": "CassioML-cassio-7953897", "predictions": {"anchor": "put(", "budget_only": "put("}}
+{"id": "project_cc_python/6655", "repo": "AlphaDinosaur89-glang-de75a3e", "predictions": {"anchor": "error(f\"Test {extless} failed\")", "budget_only": "log(f\"Test failed with exit code: {ret}\")"}}
+{"id": "project_cc_python/8560", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"anchor": "generate_result(", "budget_only": "generate_result(runtime_sec=runtime_sec)"}}
+{"id": "project_cc_python/1590", "repo": "3dlg-hcvc-M3DRef-CLIP-420419e", "predictions": {"anchor": "metric_name: results}", "budget_only": "metric_name: results}"}}
+{"id": "project_cc_python/4224", "repo": "celyes-checkr-dabd705", "predictions": {"anchor": "extract_rule_data(rule=\"required\")", "budget_only": "extract_rule_data(rule=\"required\")"}}
+{"id": "project_cc_python/8952", "repo": "tmori-generative-agents-81cabfd", "predictions": {"anchor": "set_strategy(new_strategy)", "budget_only": "detailed_strategy = new_strategy"}}
+{"id": "project_cc_python/8561", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"anchor": "config_loader.export_config.enable_torchscript:", "budget_only": "config_loader.export_config.enable_torchscript:"}}
+{"id": "project_cc_python/2000", "repo": "flatironinstitute-mountainsort5-3e85076", "predictions": {"anchor": "reshape(L, T * M), npca=sorting_parameters.npca)", "budget_only": "reshape(L, T * M), npca=sorting_parameters.npca)"}}
+{"id": "project_cc_python/4229", "repo": "radar-research-lab-MFGLib-7f12f9d", "predictions": {"anchor": "reshape(L_p[t].shape)", "budget_only": "reshape(L_p[t].shape)"}}
+{"id": "project_cc_python/7977", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"anchor": "is_class(clazz)):", "budget_only": "is_class(clazz)):"}}
+{"id": "project_cc_python/7294", "repo": "stn-tap-jquants-336373c", "predictions": {"anchor": "create_for_stream(self)", "budget_only": "create_for_stream(self)"}}
+{"id": "project_cc_python/4683", "repo": "thismlguy-code-genie-58f789c", "predictions": {"anchor": "add(", "budget_only": "add("}}
+{"id": "project_cc_python/8296", "repo": "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08", "predictions": {"anchor": "CreateColStmtContext, LangParser.CreateRowStmtContext, LangParser.CreateTablStmtContext)):", "budget_only": "CreateColStmtContext, LangParser.CreateRowStmtContext)):"}}
+{"id": "project_cc_python/3625", "repo": "fivexl-terraform-aws-sso-elevator-fd46f09", "predictions": {"anchor": "parse_obj(values[\"revoke_event\"])", "budget_only": "parse_obj(values[\"revoke_event\"])"}}
+{"id": "project_cc_python/6653", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"anchor": "debug(\"ChatGptTokenManager: Start\")", "budget_only": "debug(\"ChatGptTokenManager: Start\")"}}
+{"id": "project_cc_python/4573", "repo": "fritzsedlazeck-Spectre-01b8ed5", "predictions": {"anchor": "gq = sample_gq", "budget_only": "gq = sample_gq"}}
+{"id": "project_cc_python/4686", "repo": "thismlguy-code-genie-58f789c", "predictions": {"anchor": "custom(code).result) == {1, 2, 3}", "budget_only": "custom(code).result) == {1, 2, 3}"}}
+{"id": "project_cc_python/533", "repo": "smpanaro-more-ane-transformers-d5aec6f", "predictions": {"anchor": "xavier_init()", "budget_only": "x_scale"}}
+{"id": "project_cc_python/893", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"anchor": "meters['loss'].avg))", "budget_only": "meters['loss'].avg))"}}
+{"id": "project_cc_python/9051", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "BUTTON_A):", "budget_only": "BUTTON_A):"}}
+{"id": "project_cc_python/6925", "repo": "google-lineax-4e8a44a", "predictions": {"anchor": "MatrixLinearOperator(a)", "budget_only": "MatrixLinearOperator(a)"}}
+{"id": "project_cc_python/4961", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"anchor": "init_from_full(blk.mlp)", "budget_only": "init_from_full(blk.mlp)"}}
+{"id": "project_cc_python/9271", "repo": "jfc43-stratified-adv-rej-bfdc043", "predictions": {"anchor": "arange(a.size()[dim]) \\", "budget_only": "arange(a.size()[dim]) \\"}}
+{"id": "project_cc_python/4660", "repo": "ZX-Yin-ms-nerf-9009137", "predictions": {"anchor": "uniform(key1, shape, minval=0, maxval=jnp.pi)", "budget_only": "uniform(key1, shape=shape, minval=0, maxval=jnp.pi)"}}
+{"id": "project_cc_python/3067", "repo": "bazingagin-npc_gzip-928659e", "predictions": {"anchor": "_ncd(self.float_a, self.float_b, self.float_ab)", "budget_only": "_ncd(self.float_a, self.float_b, self.float_ab)"}}
+{"id": "project_cc_python/5735", "repo": "microsoft-gpt-review-b0b9842", "predictions": {"anchor": "BUG_PROMPT_YAML)))", "budget_only": "PROMPT_BUG)))"}}
+{"id": "project_cc_python/1502", "repo": "quarkslab-tritondse-9805288", "predictions": {"anchor": "callback_manager.register_probe(NullDerefSanitizer())", "budget_only": "add_input_seed(Seed(CompositeData(files={\"stdin\": b\"AZERAZER\"})))"}}
+{"id": "project_cc_python/3843", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"anchor": "production().api", "budget_only": "production().api"}}
+{"id": "project_cc_python/4956", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"anchor": "get_world_size(\"pipe\")", "budget_only": "get_world_size(\"pipe\")"}}
+{"id": "project_cc_python/9053", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "state_save(\"qrcodes\", state)", "budget_only": "state_save(\"qrcodes\", state)"}}
+{"id": "project_cc_python/6922", "repo": "google-lineax-4e8a44a", "predictions": {"anchor": "linear_solve(op, b, lx.GMRES(atol=1e-5, rtol=1e-5)).value", "budget_only": "linear_solve(op, b, lx.GMRES(atol=1e-5, rtol=1e-5)).value"}}
+{"id": "project_cc_python/6849", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"anchor": "info('Launching browser...')", "budget_only": "info('[browser] Launching browser...')"}}
+{"id": "project_cc_python/8298", "repo": "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08", "predictions": {"anchor": "CreateTablStmtContext)):", "budget_only": "CreateTableStmtContext)):"}}
+{"id": "project_cc_python/3184", "repo": "ChuloAI-BrainChulo-cacf3ac", "predictions": {"anchor": "build_tools(conversation_id, self.tool_context)", "budget_only": "build_tools(conversation_id, self.tool_context)"}}
+{"id": "project_cc_python/789", "repo": "nobu-g-JGLUE-evaluation-scripts-2a39b31", "predictions": {"anchor": "valid_dataset", "budget_only": "valid_dataset"}}
+{"id": "project_cc_python/2713", "repo": "eimenhmdt-autoresearcher-5235ee7", "predictions": {"anchor": "split(\"\\n\")", "budget_only": "split(\"\\n\")"}}
+{"id": "project_cc_python/5265", "repo": "dishb-hive-f0bf4b5", "predictions": {"anchor": "geometry(\"300x100\")", "budget_only": "geometry(\"300x150\")"}}
+{"id": "project_cc_python/3955", "repo": "s41m0n-enid-227634a", "predictions": {"anchor": "info(\"Loading packets from {}...\".format(pcap))", "budget_only": "info(\"Loading packets from {}...\".format(pcap))"}}
+{"id": "project_cc_python/8792", "repo": "chunmeifeng-FedPR-f5c3e67", "predictions": {"anchor": "shape[-2] < crop_size[1]:", "budget_only": "shape[-2] < crop_size[1]:"}}
+{"id": "project_cc_python/6736", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"anchor": "selector.cfg[\"name\"]}.pkl')", "budget_only": "selector.cfg[\"name\"]}.pkl')"}}
+{"id": "project_cc_python/3303", "repo": "Stardust-hyx-Instruction_Tuning-62e36d0", "predictions": {"anchor": "dumps(output_dict, indent=2, sort_keys=True) + \"\\n\")", "budget_only": "dumps(output_dict, indent=2, sort_keys=True) + \"\\n\")"}}
+{"id": "project_cc_python/3855", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"anchor": "id} channel_id={self.channel.id}>'", "budget_only": "id} channel_id={self.channel.id} author={self.author!r}>'"}}
+{"id": "project_cc_python/6929", "repo": "google-lineax-4e8a44a", "predictions": {"anchor": "ZeroMatrixLinearOperator(3, 4)", "budget_only": "ZeroMatrixLinearOperator(3, 4)"}}
+{"id": "project_cc_python/6485", "repo": "liuzuxin-OSRL-6ede2c2", "predictions": {"anchor": "control(qc_val).detach()", "budget_only": "control(qc_val).detach()"}}
+{"id": "project_cc_python/1699", "repo": "imaginationtech-constrainedrandom-db5b49a", "predictions": {"anchor": "add_constraint(sum_gt_10, ('a', 'b'))", "budget_only": "add_constraint(sum_gt_10, ('a', 'b'))"}}
+{"id": "project_cc_python/9078", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"anchor": "state_load(\"ebook\", state)", "budget_only": "state_load(\"ebook\", state)"}}
+{"id": "project_cc_python/9424", "repo": "LineIndent-material_design_flet-bca5bd8", "predictions": {"anchor": "get(\"admonitions_title\", {})", "budget_only": "get(\"admonitions_title\", {})"}}
+{"id": "project_cc_python/8229", "repo": "utiasDSL-fmpc_socp-de13764", "predictions": {"anchor": "model.mean_and_cov_from_gammas(test_x)", "budget_only": "model.mean_and_cov_from_gammas(test_x)"}}
+{"id": "project_cc_python/7993", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"anchor": "deserialize(csv_str, Person)", "budget_only": "deserialize(csv_str, Person)"}}
+{"id": "project_cc_python/6742", "repo": "paulpanwang-Cas6D-245489d", "predictions": {"anchor": "transpose(0,1,4,2,3)).cuda() # rfn,3,h,w", "budget_only": "transpose(0,1,4,2,3)).cuda() # rfn,3,h,w"}}

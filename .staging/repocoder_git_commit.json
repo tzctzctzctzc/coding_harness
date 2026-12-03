@@ -1,0 +1,106 @@
+{
+  "sha": "35f54d60b152cc31d134b788e702878ad613d9f7",
+  "node_id": "C_kwDOHpcbM9oAKDM1ZjU0ZDYwYjE1MmNjMzFkMTM0Yjc4OGU3MDI4NzhhZDYxM2Q5Zjc",
+  "commit": {
+    "author": {
+      "name": "microsoft-github-policy-service[bot]",
+      "email": "77245923+microsoft-github-policy-service[bot]@users.noreply.github.com",
+      "date": "2023-06-12T18:41:18Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2023-06-12T18:41:18Z"
+    },
+    "message": "Auto merge mandatory file pr\n\nThis pr is auto merged as it contains a mandatory file and is opened for more than 10 days.",
+    "tree": {
+      "sha": "6fd364d4388d2093259d4fd3f96a261f84d9dad1",
+      "url": "https://api.github.com/repos/microsoft/CodeT/git/trees/6fd364d4388d2093259d4fd3f96a261f84d9dad1"
+    },
+    "url": "https://api.github.com/repos/microsoft/CodeT/git/commits/35f54d60b152cc31d134b788e702878ad613d9f7",
+    "comment_count": 1,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsBcBAABCAAQBQJkh2bOCRBK7hj4Ov3rIwAAtpAIAA7ZSZrXX98JmP8hCKoY6Lbl\n2gnnBgXQ2ZxMVfPP69tp6mT/YkhVuln0ZUJVkKT1em7+58x8utIfBmEgOJDIre2S\nk2uGf521+tIDkB0E+IH1JS+TA/23jVj0o5V+/+hb9spTwouiagPWatC3tiqrCvPa\nvFrMwozbBD6kvowhnRa+GiTn5jpxqmpMchmy/25eZ49AQBUdGAWDI4wPq9iZS5of\nm5M2WgTHnEnVNsh6PqYY82jQTpXEjlpLy/ibMhBeurSjiTz9d4gqePaD17DaM5FX\nmh16kC3rPS0O9zqlxgjRZRRrl/hCahBNWczR57c/A2gDu7XRQ3U6H/o3odaxpkw=\n=MT34\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 6fd364d4388d2093259d4fd3f96a261f84d9dad1\nparent 3a23f040247892695f4f494a3a2d75c46e7422ec\nparent 759af2e94e0a4077e2dcb10468f12be171906617\nauthor microsoft-github-policy-service[bot] <77245923+microsoft-github-policy-service[bot]@users.noreply.github.com> 1686595278 +0000\ncommitter GitHub <noreply@github.com> 1686595278 +0000\n\nAuto merge mandatory file pr\n\nThis pr is auto merged as it contains a mandatory file and is opened for more than 10 days.",
+      "verified_at": "2024-01-16T19:59:59Z"
+    }
+  },
+  "url": "https://api.github.com/repos/microsoft/CodeT/commits/35f54d60b152cc31d134b788e702878ad613d9f7",
+  "html_url": "https://github.com/microsoft/CodeT/commit/35f54d60b152cc31d134b788e702878ad613d9f7",
+  "comments_url": "https://api.github.com/repos/microsoft/CodeT/commits/35f54d60b152cc31d134b788e702878ad613d9f7/comments",
+  "author": {
+    "login": "microsoft-github-policy-service[bot]",
+    "id": 77245923,
+    "node_id": "MDM6Qm90NzcyNDU5MjM=",
+    "avatar_url": "https://avatars.githubusercontent.com/in/95686?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D",
+    "html_url": "https://github.com/apps/microsoft-github-policy-service",
+    "followers_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/followers",
+    "following_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/following{/other_user}",
+    "gists_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/subscriptions",
+    "organizations_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/orgs",
+    "repos_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/repos",
+    "events_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/microsoft-github-policy-service%5Bbot%5D/received_events",
+    "type": "Bot",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "3a23f040247892695f4f494a3a2d75c46e7422ec",
+      "url": "https://api.github.com/repos/microsoft/CodeT/commits/3a23f040247892695f4f494a3a2d75c46e7422ec",
+      "html_url": "https://github.com/microsoft/CodeT/commit/3a23f040247892695f4f494a3a2d75c46e7422ec"
+    },
+    {
+      "sha": "759af2e94e0a4077e2dcb10468f12be171906617",
+      "url": "https://api.github.com/repos/microsoft/CodeT/commits/759af2e94e0a4077e2dcb10468f12be171906617",
+      "html_url": "https://github.com/microsoft/CodeT/commit/759af2e94e0a4077e2dcb10468f12be171906617"
+    }
+  ],
+  "stats": {
+    "total": 41,
+    "additions": 41,
+    "deletions": 0
+  },
+  "files": [
+    {
+      "sha": "e138ec5d6a77c5e6e09346a69cbdc90c85a3806f",
+      "filename": "SECURITY.md",
+      "status": "added",
+      "additions": 41,
+      "deletions": 0,
+      "changes": 41,
+      "blob_url": "https://github.com/microsoft/CodeT/blob/35f54d60b152cc31d134b788e702878ad613d9f7/SECURITY.md",
+      "raw_url": "https://github.com/microsoft/CodeT/raw/35f54d60b152cc31d134b788e702878ad613d9f7/SECURITY.md",
+      "contents_url": "https://api.github.com/repos/microsoft/CodeT/contents/SECURITY.md?ref=35f54d60b152cc31d134b788e702878ad613d9f7",
+      "patch": "@@ -0,0 +1,41 @@\n+<!-- BEGIN MICROSOFT SECURITY.MD V0.0.8 BLOCK -->\n+\n+## Security\n+\n+Microsoft takes the security of our software products and services seriously, which includes all source code repositories managed through our GitHub organizations, which include [Microsoft](https://github.com/microsoft), [Azure](https://github.com/Azure), [DotNet](https://github.com/dotnet), [AspNet](https://github.com/aspnet), [Xamarin](https://github.com/xamarin), and [our GitHub organizations](https://opensource.microsoft.com/).\n+\n+If you believe you have found a security vulnerability in any Microsoft-owned repository that meets [Microsoft's definition of a security vulnerability](https://aka.ms/opensource/security/definition), please report it to us as described below.\n+\n+## Reporting Security Issues\n+\n+**Please do not report security vulnerabilities through public GitHub issues.**\n+\n+Instead, please report them to the Microsoft Security Response Center (MSRC) at [https://msrc.microsoft.com/create-report](https://aka.ms/opensource/security/create-report).\n+\n+If you prefer to submit without logging in, send email to [secure@microsoft.com](mailto:secure@microsoft.com).  If possible, encrypt your message with our PGP key; please download it from the [Microsoft Security Response Center PGP Key page](https://aka.ms/opensource/security/pgpkey).\n+\n+You should receive a response within 24 hours. If for some reason you do not, please follow up via email to ensure we received your original message. Additional information can be found at [microsoft.com/msrc](https://aka.ms/opensource/security/msrc). \n+\n+Please include the requested information listed below (as much as you can provide) to help us better understand the nature and scope of the possible issue:\n+\n+  * Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)\n+  * Full paths of source file(s) related to the manifestation of the issue\n+  * The location of the affected source code (tag/branch/commit or direct URL)\n+  * Any special configuration required to reproduce the issue\n+  * Step-by-step instructions to reproduce the issue\n+  * Proof-of-concept or exploit code (if possible)\n+  * Impact of the issue, including how an attacker might exploit the issue\n+\n+This information will help us triage your report more quickly.\n+\n+If you are reporting for a bug bounty, more complete reports can contribute to a higher bounty award. Please visit our [Microsoft Bug Bounty Program](https://aka.ms/opensource/security/bounty) page for more details about our active programs.\n+\n+## Preferred Languages\n+\n+We prefer all communications to be in English.\n+\n+## Policy\n+\n+Microsoft follows the principle of [Coordinated Vulnerability Disclosure](https://aka.ms/opensource/security/cvd).\n+\n+<!-- END MICROSOFT SECURITY.MD BLOCK -->"
+    }
+  ]
+}

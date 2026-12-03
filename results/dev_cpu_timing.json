@@ -1,0 +1,14 @@
+{
+  "n": 200,
+  "timing": "CPU seconds per sample for catalog and call examples; source files already in RAM",
+  "first_pass": {
+    "total_s": 4.232,
+    "median_ms": 10.47,
+    "p95_ms": 107.0
+  },
+  "second_pass": {
+    "total_s": 3.82,
+    "median_ms": 9.27,
+    "p95_ms": 89.45
+  }
+}

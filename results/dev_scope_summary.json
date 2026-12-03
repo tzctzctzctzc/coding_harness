@@ -1,0 +1,11 @@
+{
+  "development_tasks": 200,
+  "changed_inputs": 57,
+  "gained": 2,
+  "lost": 2,
+  "net_pp_all_200": 0.0,
+  "changed_only_correct": {
+    "left_newline_scope": 21,
+    "left_newline_uses": 21
+  }
+}

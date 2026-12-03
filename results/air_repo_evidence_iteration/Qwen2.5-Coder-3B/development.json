@@ -1,0 +1,22 @@
+{
+  "boundary": {
+    "n": 512,
+    "correct": 261,
+    "v1_correct": 257,
+    "net": 4,
+    "gain_pp": 0.78125,
+    "wins": 20,
+    "losses": 16,
+    "mean_input_tokens": 6983.201171875,
+    "metrics": {
+      "EM": 50.9765625,
+      "ES": 76.06873647671965,
+      "identifier_EM": 54.296875,
+      "identifier_F1": 77.90044828723359
+    },
+    "repo_ci95": [
+      -2.1484375,
+      3.125
+    ]
+  }
+}

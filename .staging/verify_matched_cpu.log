@@ -1,0 +1,20 @@
+Windows fatal exception: access violation
+
+Current thread 0x000127e4 (most recent call first):
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 128 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 129 in syntax_error
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 138 in is_parse_valid
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 153 in get_python_one_statement
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_utils.py", line 166 in postprocess_code_lines
+  File "D:\research\auto\rlcoder_harness\results\air_benchmark_sources\eval_metric.py", line 48 in process_examples
+  File "D:\research\auto\rlcoder_harness\air_benchmark_score.py", line 48 in evaluate
+  File "D:\research\auto\rlcoder_harness\air_check_publisher_labels.py", line 33 in verify
+  File "D:\research\auto\rlcoder_harness\air_check_publisher_labels.py", line 71 in <module>

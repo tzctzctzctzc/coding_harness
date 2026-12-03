@@ -1,0 +1,290 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "error_with_common_extraction": {
+      "air": {
+        "different_first_call": 397,
+        "exact": 599,
+        "no_call_on_first_line": 199,
+        "same_call_other_text": 405
+      },
+      "harness": {
+        "same_call_other_text": 409,
+        "different_first_call": 346,
+        "exact": 789,
+        "no_call_on_first_line": 56
+      }
+    },
+    "input_tokens_mean": {
+      "air": 6029.458125,
+      "harness": 6029.260625
+    },
+    "correct_by_output_policy": {
+      "air/raw": {
+        "full": 557,
+        "development": 158,
+        "confirmation": 97
+      },
+      "air/clean": {
+        "full": 557,
+        "development": 158,
+        "confirmation": 97
+      },
+      "air/echo": {
+        "full": 557,
+        "development": 158,
+        "confirmation": 97
+      },
+      "air/first_call": {
+        "full": 589,
+        "development": 170,
+        "confirmation": 101
+      },
+      "air/repo_call": {
+        "full": 599,
+        "development": 173,
+        "confirmation": 104
+      },
+      "harness/raw": {
+        "full": 743,
+        "development": 253,
+        "confirmation": 111
+      },
+      "harness/clean": {
+        "full": 743,
+        "development": 253,
+        "confirmation": 111
+      },
+      "harness/echo": {
+        "full": 771,
+        "development": 253,
+        "confirmation": 121
+      },
+      "harness/first_call": {
+        "full": 783,
+        "development": 256,
+        "confirmation": 126
+      },
+      "harness/repo_call": {
+        "full": 789,
+        "development": 257,
+        "confirmation": 127
+      }
+    }
+  },
+  "starcoder2-3b": {
+    "error_with_common_extraction": {
+      "air": {
+        "same_call_other_text": 458,
+        "different_first_call": 321,
+        "exact": 749,
+        "no_call_on_first_line": 72
+      },
+      "harness": {
+        "same_call_other_text": 471,
+        "different_first_call": 350,
+        "exact": 687,
+        "no_call_on_first_line": 92
+      }
+    },
+    "input_tokens_mean": {
+      "air": 6109.359375,
+      "harness": 6109.064375
+    },
+    "correct_by_output_policy": {
+      "air/raw": {
+        "full": 726,
+        "development": 230,
+        "confirmation": 117
+      },
+      "air/clean": {
+        "full": 726,
+        "development": 230,
+        "confirmation": 117
+      },
+      "air/echo": {
+        "full": 726,
+        "development": 230,
+        "confirmation": 117
+      },
+      "air/first_call": {
+        "full": 744,
+        "development": 235,
+        "confirmation": 123
+      },
+      "air/repo_call": {
+        "full": 749,
+        "development": 236,
+        "confirmation": 124
+      },
+      "harness/raw": {
+        "full": 670,
+        "development": 226,
+        "confirmation": 104
+      },
+      "harness/clean": {
+        "full": 670,
+        "development": 226,
+        "confirmation": 104
+      },
+      "harness/echo": {
+        "full": 670,
+        "development": 226,
+        "confirmation": 104
+      },
+      "harness/first_call": {
+        "full": 680,
+        "development": 227,
+        "confirmation": 107
+      },
+      "harness/repo_call": {
+        "full": 687,
+        "development": 231,
+        "confirmation": 108
+      }
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "error_with_common_extraction": {
+      "air": {
+        "same_call_other_text": 463,
+        "different_first_call": 332,
+        "exact": 706,
+        "no_call_on_first_line": 99
+      },
+      "harness": {
+        "same_call_other_text": 469,
+        "different_first_call": 361,
+        "exact": 677,
+        "no_call_on_first_line": 93
+      }
+    },
+    "input_tokens_mean": {
+      "air": 6140.51375,
+      "harness": 6140.105
+    },
+    "correct_by_output_policy": {
+      "air/raw": {
+        "full": 688,
+        "development": 223,
+        "confirmation": 109
+      },
+      "air/clean": {
+        "full": 688,
+        "development": 223,
+        "confirmation": 109
+      },
+      "air/echo": {
+        "full": 688,
+        "development": 223,
+        "confirmation": 109
+      },
+      "air/first_call": {
+        "full": 700,
+        "development": 226,
+        "confirmation": 112
+      },
+      "air/repo_call": {
+        "full": 706,
+        "development": 226,
+        "confirmation": 113
+      },
+      "harness/raw": {
+        "full": 636,
+        "development": 207,
+        "confirmation": 100
+      },
+      "harness/clean": {
+        "full": 636,
+        "development": 207,
+        "confirmation": 100
+      },
+      "harness/echo": {
+        "full": 668,
+        "development": 208,
+        "confirmation": 113
+      },
+      "harness/first_call": {
+        "full": 676,
+        "development": 210,
+        "confirmation": 114
+      },
+      "harness/repo_call": {
+        "full": 677,
+        "development": 210,
+        "confirmation": 115
+      }
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "error_with_common_extraction": {
+      "air": {
+        "same_call_other_text": 417,
+        "different_first_call": 282,
+        "exact": 827,
+        "no_call_on_first_line": 74
+      },
+      "harness": {
+        "same_call_other_text": 413,
+        "exact": 834,
+        "different_first_call": 278,
+        "no_call_on_first_line": 75
+      }
+    },
+    "input_tokens_mean": {
+      "air": 6029.458125,
+      "harness": 6029.260625
+    },
+    "correct_by_output_policy": {
+      "air/raw": {
+        "full": 787,
+        "confirmation": 128,
+        "development": 251
+      },
+      "air/clean": {
+        "full": 787,
+        "confirmation": 128,
+        "development": 251
+      },
+      "air/echo": {
+        "full": 787,
+        "confirmation": 128,
+        "development": 251
+      },
+      "air/first_call": {
+        "full": 813,
+        "confirmation": 135,
+        "development": 260
+      },
+      "air/repo_call": {
+        "full": 827,
+        "confirmation": 137,
+        "development": 264
+      },
+      "harness/raw": {
+        "full": 786,
+        "confirmation": 120,
+        "development": 271
+      },
+      "harness/clean": {
+        "full": 786,
+        "confirmation": 120,
+        "development": 271
+      },
+      "harness/echo": {
+        "full": 813,
+        "confirmation": 130,
+        "development": 271
+      },
+      "harness/first_call": {
+        "full": 827,
+        "confirmation": 136,
+        "development": 273
+      },
+      "harness/repo_call": {
+        "full": 834,
+        "confirmation": 137,
+        "development": 273
+      }
+    }
+  }
+}

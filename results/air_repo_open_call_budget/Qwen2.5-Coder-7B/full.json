@@ -1,0 +1,60 @@
+{
+  "n": 1600,
+  "selected": 113,
+  "prefix_mismatch": 4,
+  "previous": 834,
+  "correct": 875,
+  "net": 41,
+  "gain_pp": 2.5625,
+  "wins": 41,
+  "losses": 0,
+  "extra_decoded_tokens": 4324,
+  "simulated_mean_increment_tokens": 2.7025,
+  "by_repo": {
+    "huggingface_diffusers": [
+      200,
+      151,
+      156
+    ],
+    "nerfstudio-project_nerfstudio": [
+      200,
+      77,
+      82
+    ],
+    "awslabs_fortuna": [
+      200,
+      94,
+      117
+    ],
+    "huggingface_evaluate": [
+      200,
+      127,
+      129
+    ],
+    "google_vizier": [
+      200,
+      75,
+      76
+    ],
+    "alibaba_FederatedScope": [
+      200,
+      92,
+      94
+    ],
+    "pytorch_rl": [
+      200,
+      101,
+      104
+    ],
+    "opendilab_ACE": [
+      200,
+      117,
+      117
+    ]
+  },
+  "offline_statement_stopping": {
+    "correct": 875,
+    "baseline_mean_decoded_tokens": 38.5025,
+    "replay_mean_decoded_tokens": 24.518125
+  }
+}

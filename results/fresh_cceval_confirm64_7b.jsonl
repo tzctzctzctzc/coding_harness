@@ -1,0 +1,64 @@
+{"id": "project_cc_python/7214", "repo": "blurry-dev-blurry-1d20aad", "predictions": {"baseline": "startswith('<?xml version=\"1.0\" encoding=\"UTF-8\"?>')", "anchor": "startswith('<?xml version=\"1.0\" encoding=\"UTF-8\"?>')"}}
+{"id": "project_cc_python/8454", "repo": "llmapi-io-llmapi-server-cdae9ca", "predictions": {"baseline": "has_val(val):", "anchor": "has_val(val):"}}
+{"id": "project_cc_python/6473", "repo": "mp3guy-SymE3-445731e", "predictions": {"baseline": "findIdentifier(\"exp\")", "anchor": "wrapChildrenOf(\"exp\", \"LieAlgebra\")"}}
+{"id": "project_cc_python/4771", "repo": "dpasse-extr-f695d3c", "predictions": {"baseline": "tokens.sort(key=lambda token: token.order)", "anchor": "apply_entities(entities)"}}
+{"id": "project_cc_python/2983", "repo": "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12", "predictions": {"baseline": "add_result(probility.detach().cpu())", "anchor": "add_result(probility.detach().cpu())"}}
+{"id": "project_cc_python/5274", "repo": "ppoitier-sign-language-tools-46eadf9", "predictions": {"baseline": "get_img(frame_nb)", "anchor": "get_img(frame_nb)"}}
+{"id": "project_cc_python/9223", "repo": "slonogram-slonogram-9f86552", "predictions": {"baseline": "subtypes_match(subtypes, handler.fn.annotation):", "anchor": "subtypes & subtypes:"}}
+{"id": "project_cc_python/9447", "repo": "slawekradzyminski-personal-ai-assistant-2736d10", "predictions": {"baseline": "BLUE}Assistant:{bcolors.ENDC} {response}\")", "anchor": "ANSWER}Answer:{bcolors.ENDC}\")"}}
+{"id": "project_cc_python/3855", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"baseline": "id} channel_id={self.channel.id} author={self.author!r}>'", "anchor": "id} channel_id={self.channel.id}>'"}}
+{"id": "project_cc_python/4233", "repo": "radar-research-lab-MFGLib-7f12f9d", "predictions": {"baseline": "pi, stationary.pi)", "anchor": "L, stationary.L)"}}
+{"id": "project_cc_python/5726", "repo": "microsoft-gpt-review-b0b9842", "predictions": {"baseline": "load_command_table(self)", "anchor": "load_command_table(self)"}}
+{"id": "project_cc_python/7294", "repo": "stn-tap-jquants-336373c", "predictions": {"baseline": "create_for_stream(self)", "anchor": "create_for_stream(self)"}}
+{"id": "project_cc_python/8952", "repo": "tmori-generative-agents-81cabfd", "predictions": {"baseline": "detailed_strategy = new_strategy", "anchor": "set_strategy(new_strategy)"}}
+{"id": "project_cc_python/7327", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"baseline": "Text(\"1\", size=24)", "anchor": "Text(\"1\", size=24)"}}
+{"id": "project_cc_python/4511", "repo": "pitaya1001-hta-c83dc5c", "predictions": {"baseline": "Client(('127.0.0.1', 7777))", "anchor": "Client(('127.0.0.1', 7777))"}}
+{"id": "project_cc_python/7016", "repo": "piercefreeman-vectordb-orm-0b7fe7d", "predictions": {"baseline": "COSINE))", "anchor": "COSINE))"}}
+{"id": "project_cc_python/6883", "repo": "doublewinter0-auto-dns-d9e3a40", "predictions": {"baseline": "ONE)))", "anchor": "ZERO)))"}}
+{"id": "project_cc_python/6929", "repo": "google-lineax-4e8a44a", "predictions": {"baseline": "ZeroMatrixLinearOperator(jnp.zeros((3, 3)))", "anchor": "ZeroMatrixLinearOperator(jnp.zeros((3, 3)))"}}
+{"id": "project_cc_python/6864", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"baseline": "int2hex(cert.serial_number)", "anchor": "int2hex(cert.serial_number)"}}
+{"id": "project_cc_python/6847", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"baseline": "button('Cover', 'book', {'class': 'btn btn-neutral float-right', 'href': f'{root}/cover.html', 'target': '_blank'})", "anchor": "remove(['.md-sidebar.md-sidebar--primary', '.md-sidebar.md-sidebar--secondary', 'header.md-header', '.md-container > nav', 'nav.md-tags'])"}}
+{"id": "project_cc_python/4963", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"baseline": "qkv.init_weight_from_full_attn(blk.attn.qkv.weight)", "anchor": "qkv.init_weight_from_full_attn(blk.attn.qkv.weight)"}}
+{"id": "project_cc_python/776", "repo": "shijiuchen-Nodens-5589567", "predictions": {"baseline": "rpc_get_profile(v)", "anchor": "getProfile(v,\"\")"}}
+{"id": "project_cc_python/9424", "repo": "LineIndent-material_design_flet-bca5bd8", "predictions": {"baseline": "get(\"admonitions_title\", {})", "anchor": "get(\"admonitions_title\", {})"}}
+{"id": "project_cc_python/2091", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"baseline": "info(f\"Waiting for events... (runs forever, press Ctrl+C to stop)\")", "anchor": "info(f\"Waiting for events... (runs forever, press Ctrl+C to stop)\")"}}
+{"id": "project_cc_python/6645", "repo": "RobertoCorti-gptravel-bcf49dd", "predictions": {"baseline": "warning(\"Check failed\")", "anchor": "warning(\"Check failed\")"}}
+{"id": "project_cc_python/4579", "repo": "evalplus-evalplus-8b713cd", "predictions": {"baseline": "new_inputs) < num and self.iteration >= 0:", "anchor": "new_inputs) < num and self.iteration >= 0:"}}
+{"id": "project_cc_python/3067", "repo": "bazingagin-npc_gzip-928659e", "predictions": {"baseline": "_cd", "anchor": "_ncd(self.float_a, self.float_b, self.float_ab)"}}
+{"id": "project_cc_python/3843", "repo": "AdaptChat-adapt.py-9e079c0", "predictions": {"baseline": "production().api", "anchor": "production().api"}}
+{"id": "project_cc_python/1759", "repo": "K024-chatglm-q-eab6472", "predictions": {"baseline": "apply_weights_(q_weight, scale)", "anchor": "apply_weights_(q_weight, scale)"}}
+{"id": "project_cc_python/9739", "repo": "Hxyou-IdealGPT-54f5acf", "predictions": {"baseline": "caption(img_path, prompt=caption_prompt)", "anchor": "caption(img_path, prompt=caption_prompt)"}}
+{"id": "project_cc_python/4682", "repo": "thismlguy-code-genie-58f789c", "predictions": {"baseline": "plz(instructions=\"group by y and sum x\", additional_inputs={\"multiplier\": multiplier})", "anchor": "plz(instructions=\"group by y\", additional_inputs={\"multiplier\": multiplier})"}}
+{"id": "project_cc_python/7978", "repo": "SolarisNeko-suger-python-67383eb", "predictions": {"baseline": "dict_to_class(obj, clazz)", "anchor": "dict_to_class(obj, clazz)"}}
+{"id": "project_cc_python/4589", "repo": "evalplus-evalplus-8b713cd", "predictions": {"baseline": "new_inputs) < num:", "anchor": "new_inputs) < num:"}}
+{"id": "project_cc_python/5027", "repo": "ironwoodcall-TagTracker-bb1e3d9", "predictions": {"baseline": "DATE_RE, date)", "anchor": "_DATE_RE, date)"}}
+{"id": "project_cc_python/6925", "repo": "google-lineax-4e8a44a", "predictions": {"baseline": "MatrixLinearOperator(a)", "anchor": "MatrixLinearOperator(a)"}}
+{"id": "project_cc_python/1764", "repo": "K024-chatglm-q-eab6472", "predictions": {"baseline": "cuda(), ab_q, atol=1e-4, rtol=1e-4))", "anchor": "cuda(), ab_q, atol=1e-4, rtol=1e-4))"}}
+{"id": "project_cc_python/9046", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"baseline": "WIDTH - size) / 2)", "anchor": "WIDTH - size) / 2)"}}
+{"id": "project_cc_python/3670", "repo": "kraemer-lab-GRAPEVNE-1d241a8", "predictions": {"baseline": "nodes[0].name == name", "anchor": "nodes[0].name == name"}}
+{"id": "project_cc_python/6857", "repo": "knrdl-acme-ca-server-53598ad", "predictions": {"baseline": "external_url}/acme/directory>;rel=\"index\"'}", "anchor": "external_url}/acme/directory>;rel=\"index\"'}"}}
+{"id": "project_cc_python/780", "repo": "nobu-g-JGLUE-evaluation-scripts-2a39b31", "predictions": {"baseline": "setup(stage=TrainerFn.TESTING)", "anchor": "setup(stage=TrainerFn.TESTING)"}}
+{"id": "project_cc_python/4575", "repo": "TheStageAI-TorchIntegral-baf578b", "predictions": {"baseline": "to(device)", "anchor": "to(device)"}}
+{"id": "project_cc_python/2086", "repo": "Cybereason-eztw-94a0ae9", "predictions": {"baseline": "info(f\"Consuming provider {provider_guid} with keywords {hex(keywords)}\")", "anchor": "info(f\"Consuming provider {provider_guid} with keywords {hex(keywords)}\")"}}
+{"id": "project_cc_python/6844", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"baseline": "update_links(base, root)", "anchor": "update_links(base, root)"}}
+{"id": "project_cc_python/6838", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"baseline": "info(f'Generating PDF for {page.file.src_path}...')", "anchor": "info(f\"Rendering {page.file.src_path}...\")"}}
+{"id": "project_cc_python/893", "repo": "zmzhang2000-HybRank-b68bd2f", "predictions": {"baseline": "meters['loss'].avg))", "anchor": "meters['loss'].avg))"}}
+{"id": "project_cc_python/8226", "repo": "utiasDSL-fmpc_socp-de13764", "predictions": {"baseline": "init_with_hyperparam( config.output_dir)", "anchor": "init_with_hyperparam( config.gp_v_from_u.output_dir)"}}
+{"id": "project_cc_python/4964", "repo": "KimmiShi-TorchDistPackage-cc385cc", "predictions": {"baseline": "proj.init_weight_from_full(blk.attn.proj.weight)", "anchor": "proj.init_weight_from_full(blk.attn.proj.weight)"}}
+{"id": "project_cc_python/3985", "repo": "0xDebabrata-citrus-3621143", "predictions": {"baseline": "Index(space=\"cosine\", dim=dim)", "anchor": "Index(space=\"cosine\", dim=dim)"}}
+{"id": "project_cc_python/3331", "repo": "pycob-pyvibe-1c1c138", "predictions": {"baseline": "Table()", "anchor": "Table()"}}
+{"id": "project_cc_python/4240", "repo": "cupidbow20000-cosmos20000-049e193", "predictions": {"baseline": "json_dict_to_block(result) for result in results]", "anchor": "json_dict_to_block(result) for result in results]"}}
+{"id": "project_cc_python/6746", "repo": "NKI-AI-STAPLER-bf072e9", "predictions": {"baseline": "info(f\"Instantiating datamodule <{config.datamodule._target_}>\")", "anchor": "info(f\"Instantiating datamodule <{config.datamodule._target_}>\")"}}
+{"id": "project_cc_python/9856", "repo": "meh9-game-of-life-8767f07", "predictions": {"baseline": "_filename, \"w\", encoding=\"UTF-8\")", "anchor": "_filename, \"w\", encoding=\"UTF-8\")"}}
+{"id": "project_cc_python/9846", "repo": "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7", "predictions": {"baseline": "time(test_obj, \"Europe/Moscow\")", "anchor": "datetime(test_obj, \"Europe/Moscow\")"}}
+{"id": "project_cc_python/6834", "repo": "adrienbrignon-mkdocs-exporter-bdbd7b5", "predictions": {"baseline": "warning(f'Could not teleport element \"{element.name}\" to \"{selector}\".')", "anchor": "warning(f'Could not teleport element \"{element.name}\" to \"{selector}\".')"}}
+{"id": "project_cc_python/2991", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"baseline": "a_dim, self.a_dim), dtype=torch.float32)", "anchor": "a_dim, self.a_dim), dtype=torch.float32)"}}
+{"id": "project_cc_python/1954", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"baseline": "predict()", "anchor": "predict()"}}
+{"id": "project_cc_python/9465", "repo": "motherofcoconuts-async-dramatiq-b9512a1", "predictions": {"baseline": "stop()", "anchor": "stop()"}}
+{"id": "project_cc_python/1961", "repo": "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13", "predictions": {"baseline": "save_score()", "anchor": "save_score()"}}
+{"id": "project_cc_python/4703", "repo": "RangiLyu-llama.mmengine-1887d56", "predictions": {"baseline": "generate_prompt(instruction, input)", "anchor": "generate_prompt(instruction, input)"}}
+{"id": "project_cc_python/4130", "repo": "stac-utils-stac-asset-a83c660", "predictions": {"baseline": "from_config() as client:", "anchor": "from_config() as client:"}}
+{"id": "project_cc_python/8561", "repo": "celluloseai-sdk-9bb71fb", "predictions": {"baseline": "config_loader.export_config.enable_torchscript:", "anchor": "config_loader.export_config.enable_torchscript:"}}
+{"id": "project_cc_python/2994", "repo": "omron-sinicx-action-constrained-RL-benchmark-47b85fb", "predictions": {"baseline": "a_dim, self.a_dim, self.a_dim), device = device)", "anchor": "a_dim -1, self.a_dim))"}}
+{"id": "project_cc_python/9048", "repo": "pimoroni-badger2040-24d6eb6", "predictions": {"baseline": "state_load(\"qrgen\", state)", "anchor": "state_load(\"qrgen\", state)"}}
+{"id": "project_cc_python/7338", "repo": "SKbarbon-swoopyui-a4fb25d", "predictions": {"baseline": "Text(\"0\", size=24)", "anchor": "Text(\"0\", size=24)"}}

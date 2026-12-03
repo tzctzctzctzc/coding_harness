@@ -1,0 +1,70 @@
+{
+  "Qwen2.5-Coder-3B": {
+    "dev": {
+      "n": 512,
+      "current": 257,
+      "any_generated_line": 265
+    },
+    "confirm": {
+      "n": 256,
+      "current": 127,
+      "any_generated_line": 128
+    },
+    "full": {
+      "n": 1600,
+      "current": 789,
+      "any_generated_line": 805
+    }
+  },
+  "starcoder2-3b": {
+    "dev": {
+      "n": 512,
+      "current": 231,
+      "any_generated_line": 236
+    },
+    "confirm": {
+      "n": 256,
+      "current": 108,
+      "any_generated_line": 109
+    },
+    "full": {
+      "n": 1600,
+      "current": 687,
+      "any_generated_line": 702
+    }
+  },
+  "deepseek-coder-1.3b-base": {
+    "dev": {
+      "n": 512,
+      "current": 210,
+      "any_generated_line": 215
+    },
+    "confirm": {
+      "n": 256,
+      "current": 115,
+      "any_generated_line": 117
+    },
+    "full": {
+      "n": 1600,
+      "current": 677,
+      "any_generated_line": 693
+    }
+  },
+  "Qwen2.5-Coder-7B": {
+    "dev": {
+      "n": 512,
+      "current": 273,
+      "any_generated_line": 280
+    },
+    "confirm": {
+      "n": 256,
+      "current": 137,
+      "any_generated_line": 138
+    },
+    "full": {
+      "n": 1600,
+      "current": 834,
+      "any_generated_line": 850
+    }
+  }
+}

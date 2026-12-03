@@ -1,0 +1,388 @@
+{
+  "routes_verified_from_visible_cursor": {
+    "member": "cceval",
+    "next_statement": "repoapi"
+  },
+  "input_token_limit": 8000,
+  "decodes": 1,
+  "shared_crosscodeeval_fallback": 21,
+  "member": {
+    "max_output_tokens": 48,
+    "source_context": true,
+    "member_prior": false
+  },
+  "next_statement": {
+    "initial_token_limit": 48,
+    "open_call_token_limit": 96,
+    "early_stop_at_closed_call": true
+  },
+  "scorer_sha256": "255d781d44e2815804e8df38cac17c34479f40514db700df502c4c4e0133cb41",
+  "frozen_table_sha256": "1292d5dc23309dc1b0ee2a24600d68fb3d343aa11ee75d6c1780703686113519",
+  "summary": {
+    "crosscodeeval_mean_em_gain_to_published": 2.5887194774859266,
+    "repoeval_mean_em_gain_to_same_prompt_fixed_48": 2.625,
+    "repoeval_mean_emitted_tokens": 30.279375,
+    "repoeval_fixed_mean_emitted_tokens": 45.13296875
+  },
+  "table": {
+    "Qwen2.5-Coder-3B": {
+      "cceval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 34.45,
+          "ES": 68.83,
+          "identifier_EM": 45.74,
+          "identifier_F1": 69.05
+        },
+        "method": {
+          "EM": 37.3358348968105,
+          "ES": 70.34401453054794,
+          "identifier_EM": 48.630393996247655,
+          "identifier_F1": 71.18929425331105
+        },
+        "gain_to_published": {
+          "EM": 2.8858348968105005,
+          "ES": 1.5140145305479393,
+          "identifier_EM": 2.890393996247653,
+          "identifier_F1": 2.13929425331105
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "repoapi": {
+        "n": 1600,
+        "published_reference": {
+          "EM": 49.62,
+          "ES": 74.03,
+          "identifier_EM": 54.0,
+          "identifier_F1": 75.84
+        },
+        "same_prompt_fixed_48": {
+          "EM": 49.3125,
+          "ES": 74.22402245764215,
+          "identifier_EM": 53.0625,
+          "identifier_F1": 76.17306447713389
+        },
+        "method": {
+          "EM": 51.24999999999999,
+          "ES": 75.22400310594492,
+          "identifier_EM": 55.25,
+          "identifier_F1": 76.89879882747417
+        },
+        "gain_to_same_prompt_fixed_48": {
+          "EM": 1.937499999999993,
+          "ES": 0.9999806483027669,
+          "identifier_EM": 2.1875,
+          "identifier_F1": 0.7257343503402751
+        },
+        "strict_repoeval_scoring": {
+          "control": 784,
+          "method": 815
+        },
+        "repo_ci95_em_gain": [
+          0.0625,
+          5.125
+        ],
+        "mean_emitted_tokens": 26.673125,
+        "fixed_mean_emitted_tokens": 46.029375,
+        "prediction_sha256": "c6d801820f52dc1e6bcc77bd12a7120497fe91506bfcb8faafa9010e84227320",
+        "result_source": "air_repo_streaming_budget\\Qwen2.5-Coder-3B\\full.json"
+      }
+    },
+    "starcoder2-3b": {
+      "cceval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 33.77,
+          "ES": 68.12,
+          "identifier_EM": 43.75,
+          "identifier_F1": 68.06
+        },
+        "method": {
+          "EM": 36.92307692307693,
+          "ES": 69.79788551462761,
+          "identifier_EM": 47.95497185741088,
+          "identifier_F1": 70.92441259773759
+        },
+        "gain_to_published": {
+          "EM": 3.1530769230769238,
+          "ES": 1.6778855146276044,
+          "identifier_EM": 4.204971857410882,
+          "identifier_F1": 2.8644125977375836
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "repoapi": {
+        "n": 1600,
+        "published_reference": {
+          "EM": 46.38,
+          "ES": 72.14,
+          "identifier_EM": 50.88,
+          "identifier_F1": 74.48
+        },
+        "same_prompt_fixed_48": {
+          "EM": 46.8125,
+          "ES": 73.47910521121909,
+          "identifier_EM": 50.74999999999999,
+          "identifier_F1": 75.70597360605184
+        },
+        "method": {
+          "EM": 49.0625,
+          "ES": 75.53638489672728,
+          "identifier_EM": 53.37499999999999,
+          "identifier_F1": 77.07174088784838
+        },
+        "gain_to_same_prompt_fixed_48": {
+          "EM": 2.25,
+          "ES": 2.057279685508192,
+          "identifier_EM": 2.625,
+          "identifier_F1": 1.3657672817965363
+        },
+        "strict_repoeval_scoring": {
+          "control": 743,
+          "method": 781
+        },
+        "repo_ci95_em_gain": [
+          1.5625,
+          3.0625
+        ],
+        "mean_emitted_tokens": 32.546875,
+        "fixed_mean_emitted_tokens": 48,
+        "prediction_sha256": "e2244c67e4a37ca1823ae130c7daf2654fd721905681f97453515f801e046432",
+        "result_source": "air_repo_streaming_budget\\starcoder2-3b\\full.json"
+      }
+    },
+    "deepseek-coder-1.3b-base": {
+      "cceval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 31.26,
+          "ES": 66.63,
+          "identifier_EM": 41.84,
+          "identifier_F1": 66.63
+        },
+        "method": {
+          "EM": 32.870544090056285,
+          "ES": 65.16804253723399,
+          "identifier_EM": 43.03939962476548,
+          "identifier_F1": 65.48711083324184
+        },
+        "gain_to_published": {
+          "EM": 1.6105440900562833,
+          "ES": -1.4619574627660086,
+          "identifier_EM": 1.1993996247654763,
+          "identifier_F1": -1.1428891667581524
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "repoapi": {
+        "n": 1600,
+        "published_reference": {
+          "EM": 43.94,
+          "ES": 70.41,
+          "identifier_EM": 48.25,
+          "identifier_F1": 72.7
+        },
+        "same_prompt_fixed_48": {
+          "EM": 44.125,
+          "ES": 71.31290109309226,
+          "identifier_EM": 48.4375,
+          "identifier_F1": 73.8035981551037
+        },
+        "method": {
+          "EM": 48.0625,
+          "ES": 73.77997254107656,
+          "identifier_EM": 52.25,
+          "identifier_F1": 75.27772533503509
+        },
+        "gain_to_same_prompt_fixed_48": {
+          "EM": 3.9375,
+          "ES": 2.4670714479842957,
+          "identifier_EM": 3.8125,
+          "identifier_F1": 1.4741271799313864
+        },
+        "strict_repoeval_scoring": {
+          "control": 700,
+          "method": 763
+        },
+        "repo_ci95_em_gain": [
+          1.8125,
+          6.3125
+        ],
+        "mean_emitted_tokens": 36.915,
+        "fixed_mean_emitted_tokens": 48,
+        "prediction_sha256": "cefbe7045b6bd6d8f8e63f07031ac7327d83efe3170c6c2c0b4774c1edf4754a",
+        "result_source": "air_repo_streaming_budget\\deepseek-coder-1.3b-base\\full.json"
+      }
+    },
+    "Qwen2.5-Coder-7B": {
+      "cceval": {
+        "n": 2665,
+        "published_reference": {
+          "EM": 37.97,
+          "ES": 71.35,
+          "identifier_EM": 48.67,
+          "identifier_F1": 71.28
+        },
+        "method": {
+          "n": 2665,
+          "correct": 1084,
+          "EM": 40.675422,
+          "ES": 72.64398,
+          "identifier_EM": 51.482176,
+          "identifier_F1": 72.89541
+        },
+        "gain_to_published": {
+          "EM": 2.7054219999999987,
+          "ES": 1.2939800000000048,
+          "identifier_EM": 2.812176000000001,
+          "identifier_F1": 1.6154099999999971
+        },
+        "result_source": "air_table1_v1.json"
+      },
+      "repoapi": {
+        "n": 1600,
+        "published_reference": {
+          "EM": 50.69,
+          "ES": 74.91,
+          "identifier_EM": 54.69,
+          "identifier_F1": 76.85
+        },
+        "same_prompt_fixed_48": {
+          "EM": 52.125,
+          "ES": 77.3279226841178,
+          "identifier_EM": 56.25,
+          "identifier_F1": 79.52232356367314
+        },
+        "method": {
+          "EM": 54.50000000000001,
+          "ES": 78.55602252362365,
+          "identifier_EM": 59.06249999999999,
+          "identifier_F1": 80.19185667230884
+        },
+        "gain_to_same_prompt_fixed_48": {
+          "EM": 2.375000000000007,
+          "ES": 1.2280998395058589,
+          "identifier_EM": 2.812499999999993,
+          "identifier_F1": 0.6695331086357044
+        },
+        "strict_repoeval_scoring": {
+          "control": 830,
+          "method": 868
+        },
+        "repo_ci95_em_gain": [
+          0.5625,
+          5.1875
+        ],
+        "mean_emitted_tokens": 24.9825,
+        "fixed_mean_emitted_tokens": 38.5025,
+        "prediction_sha256": "fc28b53244d7e503efe022ab11d52fab9a684cc08c75ccc0ca6e74283852b787",
+        "result_source": "air_repo_streaming_budget\\Qwen2.5-Coder-7B\\full.json"
+      }
+    }
+  },
+  "crosscodeeval_same_budget_and_cursor_controls": {
+    "Qwen2.5-Coder-7B": {
+      "phase": "full",
+      "n": 2665,
+      "gain_pp": 5.8161,
+      "repo_ci95": [
+        3.831269349845201,
+        7.8936770036246475
+      ],
+      "control": {
+        "EM": 34.859287054409,
+        "ES": 69.32905828895824,
+        "identifier_EM": 44.9906191369606,
+        "identifier_F1": 68.23745863220748
+      },
+      "source_harness": {
+        "EM": 40.67542213883677,
+        "ES": 72.64397964885273,
+        "identifier_EM": 51.48217636022514,
+        "identifier_F1": 72.8954103564057
+      },
+      "result_source": "air_table1_cursor_control.json"
+    },
+    "Qwen2.5-Coder-3B": {
+      "phase": "confirmation",
+      "n": 256,
+      "control": {
+        "EM": 31.25,
+        "ES": 68.1063473449639,
+        "identifier_EM": 44.53125,
+        "identifier_F1": 70.50153737194178
+      },
+      "source_harness": {
+        "EM": 36.71875,
+        "ES": 70.38915178301963,
+        "identifier_EM": 50.390625,
+        "identifier_F1": 74.42449260808635
+      },
+      "gain_pp": 5.46875,
+      "wins": 21,
+      "losses": 7,
+      "repo_ci95": [
+        1.680672268907563,
+        9.426229508196721
+      ],
+      "matched_prompt_token_counts": 256,
+      "matched_cursor_token_sequences": 256,
+      "shared_fallback": 0,
+      "result_source": "air_cross_matched_backbones\\Qwen2.5-Coder-3B\\confirmation.json"
+    },
+    "starcoder2-3b": {
+      "phase": "confirmation",
+      "n": 256,
+      "control": {
+        "EM": 32.8125,
+        "ES": 68.64365564510607,
+        "identifier_EM": 44.53125,
+        "identifier_F1": 71.09144978285603
+      },
+      "source_harness": {
+        "EM": 34.765625,
+        "ES": 70.26873585548036,
+        "identifier_EM": 48.046875,
+        "identifier_F1": 73.87176408660784
+      },
+      "gain_pp": 1.953125,
+      "wins": 13,
+      "losses": 8,
+      "repo_ci95": [
+        -1.4492753623188406,
+        5.6
+      ],
+      "matched_prompt_token_counts": 256,
+      "matched_cursor_token_sequences": 256,
+      "shared_fallback": 0,
+      "result_source": "air_cross_matched_backbones\\starcoder2-3b\\confirmation.json"
+    },
+    "deepseek-coder-1.3b-base": {
+      "phase": "confirmation",
+      "n": 256,
+      "control": {
+        "EM": 29.296875,
+        "ES": 65.66201902515424,
+        "identifier_EM": 40.625,
+        "identifier_F1": 66.45277038372167
+      },
+      "source_harness": {
+        "EM": 30.078125,
+        "ES": 65.90522487727691,
+        "identifier_EM": 42.578125,
+        "identifier_F1": 67.4418658598346
+      },
+      "gain_pp": 0.78125,
+      "wins": 16,
+      "losses": 14,
+      "repo_ci95": [
+        -3.272727272727273,
+        5.038759689922481
+      ],
+      "matched_prompt_token_counts": 256,
+      "matched_cursor_token_sequences": 256,
+      "shared_fallback": 0,
+      "result_source": "air_cross_matched_backbones\\deepseek-coder-1.3b-base\\confirmation.json"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "Path": "config.json",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 691,
+    "Sha256": "a7c07558348da020fb6055541fd593f21a6f0142a398da17bc452d50d3aef927"
+  },
+  {
+    "Path": "configuration.json",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 76,
+    "Sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd"
+  },
+  {
+    "Path": "merges.txt",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 444183,
+    "Sha256": "3b84414c9f8804a621da0fd4bfe77104ef536c350baaaf3c99003356b0cc85f4"
+  },
+  {
+    "Path": "pytorch_model.bin",
+    "Revision": "84183cf1a9f1e929f3c63506e7b1c5eec79502e0",
+    "Size": 503809527,
+    "Sha256": "6732b60037b086557e4c731c3748c99b4fec735d9ffe3c4c70061fd142e6b9d9"
+  },
+  {
+    "Path": "special_tokens_map.json",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 772,
+    "Sha256": "c611b1f7d416eb001ee4f293d903ea8c88e703463f1d403f1866a0352743fd00"
+  },
+  {
+    "Path": "tokenizer_config.json",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 1113,
+    "Sha256": "44b6e7a4fd703a619b6f8c297a8799f71ac14fdcb7f2d1ad8d8211649abed5e4"
+  },
+  {
+    "Path": "vocab.json",
+    "Revision": "5814518cedb624c606f6ca0b7fbdbb3c3d08659a",
+    "Size": 937652,
+    "Sha256": "81c76e8f61bb1df102044d9b3d72070e3b2ac4d484b087ecb23b8633d6874f4b"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "model": "Qwen2.5-Coder-7B",
+  "initial_result": "50/128 vs 52/128, first 128 already inspected",
+  "followup": "same fixed treatments and decoding; report manifest positions 128 through 399 (zero based) separately, plus the combined 400 as an extension",
+  "overlap": "new task IDs; some repositories are shared with the initial 128",
+  "contrast": [
+    "left_newline",
+    "left_newline_uses"
+  ],
+  "score": "same first-line exact match and repository bootstrap"
+}

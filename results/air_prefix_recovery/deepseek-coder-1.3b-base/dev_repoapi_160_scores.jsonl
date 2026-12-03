@@ -1,0 +1,160 @@
+{"id": "awslabs_fortuna/169", "scores": [{"forward": -2.9989352226257324, "recover": -1.0662294626235962}]}
+{"id": "pytorch_rl/196", "scores": [{"forward": -1.28725004196167, "recover": -1.8898085355758667}]}
+{"id": "awslabs_fortuna/135", "scores": [{"forward": -2.5000219345092773, "recover": -0.13714110851287842}]}
+{"id": "pytorch_rl/51", "scores": [{"forward": -2.04974627494812, "recover": -3.213894844055176}, {"forward": -1.1418617963790894, "recover": -3.4061508178710938}]}
+{"id": "awslabs_fortuna/184", "scores": [{"forward": -2.12793231010437, "recover": -0.06208299100399017}]}
+{"id": "awslabs_fortuna/121", "scores": [{"forward": -1.059187412261963, "recover": -0.28203123807907104}, {"forward": -0.966407060623169, "recover": -0.341152548789978}]}
+{"id": "huggingface_diffusers/43", "scores": [{"forward": -1.6803925037384033, "recover": -3.307508945465088}, {"forward": -6.319024085998535, "recover": -3.652919054031372}, {"forward": -3.1233534812927246, "recover": -3.785670280456543}]}
+{"id": "awslabs_fortuna/182", "scores": [{"forward": -3.564265727996826, "recover": -1.0142508745193481}]}
+{"id": "google_vizier/179", "scores": [{"forward": -2.588864326477051, "recover": -1.6640222072601318}, {"forward": -1.408770203590393, "recover": -1.3326090574264526}, {"forward": -1.4821454286575317, "recover": -0.809948742389679}]}
+{"id": "huggingface_diffusers/32", "scores": [{"forward": -2.5900862216949463, "recover": -0.36933571100234985}, {"forward": -0.7562370300292969, "recover": -0.7535457015037537}, {"forward": -4.038577556610107, "recover": -0.6968620419502258}]}
+{"id": "huggingface_diffusers/136", "scores": [{"forward": -2.3787477016448975, "recover": -0.27440541982650757}, {"forward": -2.161776542663574, "recover": -0.246123269200325}, {"forward": -2.0510687828063965, "recover": -0.21182681620121002}, {"forward": -2.3132147789001465, "recover": -0.5098375082015991}]}
+{"id": "awslabs_fortuna/84", "scores": [{"forward": -0.647483766078949, "recover": -0.5751382112503052}]}
+{"id": "huggingface_diffusers/145", "scores": [{"forward": -1.258684515953064, "recover": -1.2720341682434082}, {"forward": -1.900348424911499, "recover": -1.2266361713409424}]}
+{"id": "awslabs_fortuna/56", "scores": [{"forward": -1.9202651977539062, "recover": -2.0602824687957764}, {"forward": -1.4769706726074219, "recover": -2.124480724334717}, {"forward": -2.56978440284729, "recover": -2.0871546268463135}]}
+{"id": "awslabs_fortuna/90", "scores": [{"forward": -1.8342607021331787, "recover": -1.0843570232391357}]}
+{"id": "awslabs_fortuna/78", "scores": [{"forward": -2.946730852127075, "recover": -0.16956540942192078}, {"forward": -5.270187854766846, "recover": -0.9338080286979675}]}
+{"id": "google_vizier/113", "scores": [{"forward": -2.3296468257904053, "recover": -0.29202795028686523}]}
+{"id": "google_vizier/167", "scores": [{"forward": -2.4375813007354736, "recover": -1.0952552556991577}]}
+{"id": "huggingface_diffusers/22", "scores": [{"forward": -2.008392810821533, "recover": -0.2792975604534149}, {"forward": -1.905844807624817, "recover": -0.24518708884716034}, {"forward": -1.9040576219558716, "recover": -1.079753041267395}]}
+{"id": "awslabs_fortuna/157", "scores": [{"forward": -0.7958319187164307, "recover": -0.09943719208240509}, {"forward": -1.818487286567688, "recover": -0.0982348769903183}, {"forward": -1.610486388206482, "recover": -0.10245075821876526}]}
+{"id": "pytorch_rl/67", "scores": [{"forward": -1.4926562309265137, "recover": -0.7729163765907288}, {"forward": -0.48300838470458984, "recover": -0.8062281608581543}, {"forward": -1.0158376693725586, "recover": -0.8693092465400696}]}
+{"id": "pytorch_rl/64", "scores": [{"forward": -1.6319890022277832, "recover": -1.409508466720581}]}
+{"id": "google_vizier/86", "scores": [{"forward": -1.4672750234603882, "recover": -2.6485049724578857}, {"forward": -1.970780611038208, "recover": -2.5470926761627197}]}
+{"id": "pytorch_rl/190", "scores": [{"forward": -2.4280574321746826, "recover": -0.8713457584381104}, {"forward": -4.231644630432129, "recover": -0.7133632302284241}, {"forward": -14.202972412109375, "recover": -0.7820703387260437}, {"forward": -6.262104034423828, "recover": -1.1827285289764404}]}
+{"id": "pytorch_rl/116", "scores": [{"forward": -0.7829271554946899, "recover": -2.3492534160614014}]}
+{"id": "huggingface_diffusers/144", "scores": [{"forward": -0.7040761709213257, "recover": -0.00784073956310749}, {"forward": -0.5506755113601685, "recover": -0.010866404511034489}, {"forward": -0.4846068322658539, "recover": -0.00869235023856163}, {"forward": -0.4036669433116913, "recover": -0.010011201724410057}]}
+{"id": "google_vizier/158", "scores": [{"forward": -1.1358819007873535, "recover": -0.021632462739944458}, {"forward": -1.225640892982483, "recover": -0.0210393276065588}]}
+{"id": "huggingface_diffusers/97", "scores": [{"forward": -0.600347101688385, "recover": -2.2969119548797607}, {"forward": -0.2819732129573822, "recover": -0.44661372900009155}]}
+{"id": "awslabs_fortuna/105", "scores": [{"forward": -1.8613548278808594, "recover": -0.3215335011482239}]}
+{"id": "awslabs_fortuna/7", "scores": [{"forward": -1.7610034942626953, "recover": -0.47251397371292114}, {"forward": -0.69925856590271, "recover": -0.4743543267250061}, {"forward": -0.6888405680656433, "recover": -0.5094600915908813}]}
+{"id": "google_vizier/122", "scores": [{"forward": -1.7690402269363403, "recover": -1.1581625938415527}, {"forward": -1.5323623418807983, "recover": -1.123607873916626}, {"forward": -2.8798375129699707, "recover": -1.149803876876831}, {"forward": -3.3659863471984863, "recover": -1.253060221672058}]}
+{"id": "pytorch_rl/199", "scores": [{"forward": -2.825544595718384, "recover": -1.2913737297058105}, {"forward": -0.9135869741439819, "recover": -0.9843268990516663}]}
+{"id": "huggingface_diffusers/129", "scores": [{"forward": -4.633995532989502, "recover": -2.009826421737671}, {"forward": -2.0409655570983887, "recover": -0.8481557965278625}, {"forward": -2.0436480045318604, "recover": -1.8213152885437012}]}
+{"id": "huggingface_diffusers/107", "scores": [{"forward": -1.4435354471206665, "recover": -0.48242026567459106}]}
+{"id": "google_vizier/160", "scores": [{"forward": -0.37575262784957886, "recover": -0.10517909377813339}, {"forward": -0.32297492027282715, "recover": -0.08634570986032486}, {"forward": -0.40539565682411194, "recover": -0.09993987530469894}, {"forward": -4.148318767547607, "recover": -0.11754989624023438}]}
+{"id": "google_vizier/43", "scores": [{"forward": -4.257905960083008, "recover": -0.471280962228775}]}
+{"id": "huggingface_diffusers/124", "scores": [{"forward": -1.2955758571624756, "recover": -0.09680382907390594}]}
+{"id": "awslabs_fortuna/140", "scores": [{"forward": -1.5350849628448486, "recover": -0.2863876223564148}]}
+{"id": "google_vizier/64", "scores": [{"forward": -2.808993339538574, "recover": -0.17280690371990204}]}
+{"id": "pytorch_rl/150", "scores": [{"forward": -4.096045017242432, "recover": -0.4300251007080078}]}
+{"id": "awslabs_fortuna/113", "scores": [{"forward": -0.8829344511032104, "recover": -0.04405265673995018}, {"forward": -1.8300445079803467, "recover": -0.04581569507718086}]}
+{"id": "huggingface_diffusers/153", "scores": [{"forward": -1.1577296257019043, "recover": -1.5907952785491943}, {"forward": -1.7533029317855835, "recover": -1.6483213901519775}]}
+{"id": "pytorch_rl/140", "scores": [{"forward": -1.4952174425125122, "recover": -0.6864782571792603}]}
+{"id": "awslabs_fortuna/139", "scores": [{"forward": -3.046461820602417, "recover": -2.4286386966705322}]}
+{"id": "google_vizier/155", "scores": [{"forward": -2.0207884311676025, "recover": -1.84636390209198}]}
+{"id": "pytorch_rl/85", "scores": [{"forward": -0.9400769472122192, "recover": -1.1519458293914795}]}
+{"id": "huggingface_diffusers/59", "scores": [{"forward": -2.4229137897491455, "recover": -0.13760702311992645}, {"forward": -1.9755254983901978, "recover": -0.18101553618907928}, {"forward": -0.7581900358200073, "recover": -0.142985999584198}, {"forward": -1.5439825057983398, "recover": -0.13420537114143372}]}
+{"id": "huggingface_diffusers/81", "scores": [{"forward": -0.8838249444961548, "recover": -0.16720566153526306}]}
+{"id": "pytorch_rl/35", "scores": [{"forward": -0.9694607853889465, "recover": -0.6697869300842285}]}
+{"id": "huggingface_diffusers/173", "scores": [{"forward": -1.0770792961120605, "recover": -0.18410812318325043}]}
+{"id": "awslabs_fortuna/31", "scores": [{"forward": -2.3966643810272217, "recover": -1.4022877216339111}, {"forward": -1.2189507484436035, "recover": -1.4475136995315552}]}
+{"id": "huggingface_diffusers/105", "scores": [{"forward": -3.146836996078491, "recover": -0.613067626953125}, {"forward": -4.045566082000732, "recover": -0.63798987865448}]}
+{"id": "google_vizier/6", "scores": [{"forward": -1.303255558013916, "recover": -0.2814442813396454}, {"forward": -0.905990719795227, "recover": -0.2907178997993469}]}
+{"id": "huggingface_diffusers/23", "scores": [{"forward": -1.640285611152649, "recover": -1.2321635484695435}]}
+{"id": "pytorch_rl/114", "scores": [{"forward": -1.3565529584884644, "recover": -0.8131788372993469}, {"forward": -2.6789145469665527, "recover": -0.8454452157020569}, {"forward": -2.328840732574463, "recover": -0.7970046997070312}]}
+{"id": "huggingface_diffusers/174", "scores": [{"forward": -2.3750100135803223, "recover": -3.1654882431030273}, {"forward": -6.542170524597168, "recover": -3.561999559402466}, {"forward": -3.4925012588500977, "recover": -3.6083900928497314}]}
+{"id": "google_vizier/45", "scores": [{"forward": -1.7315120697021484, "recover": -2.3121466636657715}, {"forward": -2.398498773574829, "recover": -2.298830986022949}, {"forward": -2.430328607559204, "recover": -2.297565221786499}, {"forward": -3.2505807876586914, "recover": -2.258744955062866}, {"forward": -3.5774149894714355, "recover": -2.224134922027588}]}
+{"id": "awslabs_fortuna/95", "scores": [{"forward": -2.15826416015625, "recover": -0.08933903276920319}]}
+{"id": "huggingface_diffusers/118", "scores": [{"forward": -1.2819546461105347, "recover": -1.792853832244873}]}
+{"id": "awslabs_fortuna/82", "scores": [{"forward": -1.0428675413131714, "recover": -0.07905848324298859}, {"forward": -1.2923789024353027, "recover": -0.08342765271663666}, {"forward": -1.3485321998596191, "recover": -0.08602355420589447}, {"forward": -1.9632501602172852, "recover": -0.09884719550609589}]}
+{"id": "huggingface_diffusers/7", "scores": [{"forward": -1.8581159114837646, "recover": -0.381544291973114}, {"forward": -2.7611873149871826, "recover": -0.30614185333251953}, {"forward": -1.9243910312652588, "recover": -0.5191937685012817}, {"forward": -2.879051685333252, "recover": -0.41329440474510193}, {"forward": -2.4239237308502197, "recover": -0.42118602991104126}]}
+{"id": "google_vizier/149", "scores": [{"forward": -1.0164235830307007, "recover": -0.6049953103065491}, {"forward": -0.8676384687423706, "recover": -0.554172933101654}, {"forward": -1.9254785776138306, "recover": -1.3955355882644653}]}
+{"id": "pytorch_rl/39", "scores": [{"forward": -2.560006618499756, "recover": -0.8395607471466064}]}
+{"id": "google_vizier/148", "scores": [{"forward": -1.2560131549835205, "recover": -0.20969361066818237}, {"forward": -3.7315027713775635, "recover": -0.22245611250400543}, {"forward": -4.731960773468018, "recover": -0.2329736351966858}, {"forward": -1.8329347372055054, "recover": -0.21109169721603394}]}
+{"id": "huggingface_diffusers/193", "scores": [{"forward": -1.4492673873901367, "recover": -0.5868147015571594}]}
+{"id": "awslabs_fortuna/23", "scores": [{"forward": -1.3919466733932495, "recover": -0.39106425642967224}, {"forward": -1.0774500370025635, "recover": -0.22215916216373444}, {"forward": -1.8267265558242798, "recover": -0.3485163450241089}]}
+{"id": "pytorch_rl/156", "scores": [{"forward": -0.46308279037475586, "recover": -1.7277191877365112}, {"forward": -4.426778316497803, "recover": -1.7992831468582153}, {"forward": -4.973413944244385, "recover": -2.1381921768188477}, {"forward": -5.205077171325684, "recover": -2.1556193828582764}]}
+{"id": "google_vizier/38", "scores": [{"forward": -1.6024143695831299, "recover": -0.9135074615478516}, {"forward": -1.7343934774398804, "recover": -0.3584050238132477}]}
+{"id": "google_vizier/145", "scores": [{"forward": -1.8199912309646606, "recover": -1.936395287513733}]}
+{"id": "google_vizier/191", "scores": [{"forward": -1.2282671928405762, "recover": -0.08119169622659683}, {"forward": -4.011978626251221, "recover": -0.09973875433206558}]}
+{"id": "pytorch_rl/124", "scores": [{"forward": -0.641499936580658, "recover": -0.003924501594156027}, {"forward": -1.0636043548583984, "recover": -0.006510258186608553}, {"forward": -0.4306660592556, "recover": -0.003713391488417983}, {"forward": -0.47650638222694397, "recover": -0.004815525375306606}]}
+{"id": "awslabs_fortuna/19", "scores": [{"forward": -1.4111216068267822, "recover": -0.6260582208633423}, {"forward": -1.9296786785125732, "recover": -0.6931852698326111}]}
+{"id": "huggingface_diffusers/122", "scores": [{"forward": -1.3099509477615356, "recover": -0.7731537818908691}, {"forward": -1.1395620107650757, "recover": -0.8514851331710815}]}
+{"id": "google_vizier/47", "scores": [{"forward": -0.5206112861633301, "recover": -0.06008651852607727}]}
+{"id": "pytorch_rl/101", "scores": [{"forward": -0.4520407021045685, "recover": -0.029941152781248093}]}
+{"id": "pytorch_rl/169", "scores": [{"forward": -2.8575637340545654, "recover": -1.97179114818573}]}
+{"id": "huggingface_diffusers/177", "scores": [{"forward": -1.9359955787658691, "recover": -1.3479746580123901}, {"forward": -1.2429167032241821, "recover": -1.2661858797073364}]}
+{"id": "huggingface_diffusers/46", "scores": [{"forward": -0.9752345681190491, "recover": -0.11280588805675507}]}
+{"id": "awslabs_fortuna/59", "scores": [{"forward": -3.1018853187561035, "recover": -1.1711294651031494}, {"forward": -1.769043207168579, "recover": -1.6162192821502686}, {"forward": -1.230654001235962, "recover": -1.5774364471435547}]}
+{"id": "huggingface_diffusers/100", "scores": [{"forward": -1.080321192741394, "recover": -0.6721698641777039}, {"forward": -2.497633934020996, "recover": -0.6394473910331726}, {"forward": -2.247610330581665, "recover": -0.5587979555130005}]}
+{"id": "pytorch_rl/100", "scores": [{"forward": -2.419569253921509, "recover": -1.2595455646514893}]}
+{"id": "huggingface_diffusers/143", "scores": [{"forward": -1.9965890645980835, "recover": -2.3858563899993896}, {"forward": -4.118780136108398, "recover": -2.370252847671509}]}
+{"id": "huggingface_diffusers/73", "scores": [{"forward": -0.8710925579071045, "recover": -0.02951453998684883}, {"forward": -0.7075690031051636, "recover": -0.028576165437698364}]}
+{"id": "huggingface_diffusers/80", "scores": [{"forward": -1.3804491758346558, "recover": -0.801697313785553}, {"forward": -1.3435828685760498, "recover": -0.6835251450538635}, {"forward": -1.2965898513793945, "recover": -0.7701725363731384}, {"forward": -1.0598347187042236, "recover": -0.6838677525520325}]}
+{"id": "google_vizier/132", "scores": [{"forward": -1.3135626316070557, "recover": -0.987912118434906}, {"forward": -4.254147529602051, "recover": -1.3133760690689087}, {"forward": -1.9874467849731445, "recover": -0.903635561466217}, {"forward": -2.577943801879883, "recover": -0.8502286076545715}]}
+{"id": "awslabs_fortuna/10", "scores": [{"forward": -0.591489851474762, "recover": -0.23400460183620453}, {"forward": -0.9161614775657654, "recover": -0.3460305631160736}]}
+{"id": "pytorch_rl/128", "scores": [{"forward": -2.1960716247558594, "recover": -0.7680285573005676}, {"forward": -2.30359148979187, "recover": -0.8081076145172119}]}
+{"id": "huggingface_diffusers/175", "scores": [{"forward": -3.634441375732422, "recover": -0.6329421401023865}, {"forward": -2.4149043560028076, "recover": -0.6594905257225037}, {"forward": -2.175524950027466, "recover": -0.7024920582771301}]}
+{"id": "google_vizier/77", "scores": [{"forward": -1.048840045928955, "recover": -0.3694555461406708}, {"forward": -2.359285593032837, "recover": -0.3588615357875824}]}
+{"id": "huggingface_diffusers/48", "scores": [{"forward": -4.456695079803467, "recover": -1.5949820280075073}]}
+{"id": "awslabs_fortuna/191", "scores": [{"forward": -1.887370228767395, "recover": -3.1825289726257324}, {"forward": -3.5220513343811035, "recover": -2.9655280113220215}]}
+{"id": "awslabs_fortuna/130", "scores": [{"forward": -1.2976112365722656, "recover": -0.22368091344833374}, {"forward": -0.8964742422103882, "recover": -0.22231848537921906}, {"forward": -1.7813116312026978, "recover": -0.28147539496421814}, {"forward": -2.4880177974700928, "recover": -0.32902196049690247}]}
+{"id": "awslabs_fortuna/167", "scores": [{"forward": -2.254124402999878, "recover": -0.26720088720321655}, {"forward": -0.8051602244377136, "recover": -0.16516420245170593}]}
+{"id": "huggingface_diffusers/49", "scores": [{"forward": -0.3219016194343567, "recover": -1.1525903940200806}]}
+{"id": "pytorch_rl/149", "scores": [{"forward": -2.9432034492492676, "recover": -0.44585007429122925}]}
+{"id": "huggingface_diffusers/115", "scores": [{"forward": -2.0546982288360596, "recover": -3.029116153717041}]}
+{"id": "pytorch_rl/63", "scores": [{"forward": -2.0835728645324707, "recover": -1.8211580514907837}]}
+{"id": "awslabs_fortuna/112", "scores": [{"forward": -0.2933173179626465, "recover": -0.3787446618080139}, {"forward": -1.5475163459777832, "recover": -0.3608868718147278}, {"forward": -2.042253017425537, "recover": -0.39275363087654114}, {"forward": -2.2775325775146484, "recover": -0.4136596620082855}]}
+{"id": "google_vizier/78", "scores": [{"forward": -0.41644373536109924, "recover": -0.02416054904460907}, {"forward": -0.7628517746925354, "recover": -0.026041366159915924}]}
+{"id": "huggingface_diffusers/27", "scores": [{"forward": -1.0473787784576416, "recover": -1.3359700441360474}]}
+{"id": "google_vizier/95", "scores": [{"forward": -1.8674532175064087, "recover": -0.5191153883934021}]}
+{"id": "awslabs_fortuna/72", "scores": [{"forward": -0.7426789402961731, "recover": -0.30248525738716125}, {"forward": -1.1652696132659912, "recover": -0.36198246479034424}, {"forward": -1.9498398303985596, "recover": -0.22717231512069702}, {"forward": -0.5775529742240906, "recover": -0.3038390278816223}]}
+{"id": "pytorch_rl/118", "scores": [{"forward": -4.245022296905518, "recover": -0.3116624355316162}, {"forward": -2.999420642852783, "recover": -0.32459941506385803}]}
+{"id": "huggingface_diffusers/197", "scores": [{"forward": -2.433166265487671, "recover": -0.5386281609535217}, {"forward": -1.3210937976837158, "recover": -0.46438083052635193}, {"forward": -1.3792587518692017, "recover": -0.48057761788368225}]}
+{"id": "huggingface_diffusers/131", "scores": [{"forward": -1.976824164390564, "recover": -0.9151501655578613}, {"forward": -4.768528938293457, "recover": -0.8734146356582642}, {"forward": -4.733573913574219, "recover": -0.9147070050239563}]}
+{"id": "google_vizier/189", "scores": [{"forward": -3.396188974380493, "recover": -0.49482235312461853}, {"forward": -2.3684020042419434, "recover": -0.4598139524459839}, {"forward": -3.9402575492858887, "recover": -0.5851670503616333}]}
+{"id": "pytorch_rl/65", "scores": [{"forward": -1.618045449256897, "recover": -1.3743059635162354}]}
+{"id": "huggingface_diffusers/181", "scores": [{"forward": -1.1025794744491577, "recover": -0.3759165108203888}, {"forward": -3.1394107341766357, "recover": -0.3439215123653412}]}
+{"id": "google_vizier/75", "scores": [{"forward": -1.3352090120315552, "recover": -0.48609045147895813}]}
+{"id": "pytorch_rl/98", "scores": [{"forward": -1.4665446281433105, "recover": -2.3589227199554443}, {"forward": -1.6929218769073486, "recover": -2.3278050422668457}]}
+{"id": "pytorch_rl/187", "scores": [{"forward": -1.5108762979507446, "recover": -0.926221489906311}]}
+{"id": "awslabs_fortuna/165", "scores": [{"forward": -1.2346223592758179, "recover": -0.40589532256126404}, {"forward": -5.162921905517578, "recover": -0.3715434670448303}, {"forward": -6.3977508544921875, "recover": -0.4681479036808014}, {"forward": -3.539104461669922, "recover": -0.41046738624572754}]}
+{"id": "pytorch_rl/94", "scores": [{"forward": -1.9021621942520142, "recover": -1.3837897777557373}, {"forward": -2.5281713008880615, "recover": -1.2395347356796265}]}
+{"id": "huggingface_diffusers/180", "scores": [{"forward": -1.0846182107925415, "recover": -0.08106435090303421}]}
+{"id": "awslabs_fortuna/21", "scores": [{"forward": -1.5663055181503296, "recover": -2.103510618209839}, {"forward": -0.8786700367927551, "recover": -0.47458940744400024}, {"forward": -1.654242753982544, "recover": -2.182422399520874}]}
+{"id": "awslabs_fortuna/62", "scores": [{"forward": -1.8700926303863525, "recover": -0.6676155924797058}, {"forward": -2.2864818572998047, "recover": -0.7104849219322205}]}
+{"id": "pytorch_rl/52", "scores": [{"forward": -1.115630030632019, "recover": -0.4130809009075165}]}
+{"id": "awslabs_fortuna/122", "scores": [{"forward": -1.0752925872802734, "recover": -0.5821714997291565}, {"forward": -0.8538213968276978, "recover": -0.5420523881912231}, {"forward": -2.127026319503784, "recover": -0.7374551296234131}]}
+{"id": "huggingface_diffusers/108", "scores": [{"forward": -1.535935401916504, "recover": -0.2633754014968872}, {"forward": -1.8246759176254272, "recover": -0.25620394945144653}, {"forward": -3.2951431274414062, "recover": -0.27761194109916687}, {"forward": -2.8878839015960693, "recover": -0.2865094840526581}, {"forward": -2.4058330059051514, "recover": -0.3173074424266815}]}
+{"id": "pytorch_rl/72", "scores": [{"forward": -1.9588404893875122, "recover": -3.097529649734497}]}
+{"id": "pytorch_rl/6", "scores": [{"forward": -3.2101500034332275, "recover": -0.494284063577652}]}
+{"id": "pytorch_rl/130", "scores": [{"forward": -0.39079582691192627, "recover": -0.21332208812236786}]}
+{"id": "google_vizier/8", "scores": [{"forward": -1.4895564317703247, "recover": -1.1327787637710571}, {"forward": -4.977636814117432, "recover": -1.1988091468811035}]}
+{"id": "huggingface_diffusers/4", "scores": [{"forward": -2.1827330589294434, "recover": -1.3572444915771484}, {"forward": -4.094438076019287, "recover": -1.2877197265625}]}
+{"id": "huggingface_diffusers/113", "scores": [{"forward": -4.633995532989502, "recover": -2.009826421737671}, {"forward": -2.0409655570983887, "recover": -0.8481557965278625}, {"forward": -2.0436480045318604, "recover": -1.8213152885437012}]}
+{"id": "pytorch_rl/36", "scores": [{"forward": -2.6122303009033203, "recover": -0.9088393449783325}, {"forward": -1.816148042678833, "recover": -0.9465529322624207}]}
+{"id": "awslabs_fortuna/48", "scores": [{"forward": -2.454275369644165, "recover": -0.07843264937400818}]}
+{"id": "google_vizier/92", "scores": [{"forward": -1.5091445446014404, "recover": -0.20269480347633362}, {"forward": -3.4710781574249268, "recover": -0.22946317493915558}, {"forward": -3.000648260116577, "recover": -0.16847051680088043}, {"forward": -14.0620756149292, "recover": -0.18906226754188538}]}
+{"id": "huggingface_diffusers/10", "scores": [{"forward": -5.813709259033203, "recover": -1.8942656517028809}, {"forward": -0.5454553961753845, "recover": -0.5294392108917236}, {"forward": -0.7389838695526123, "recover": -0.5361168384552002}, {"forward": -1.0847951173782349, "recover": -0.5613986253738403}]}
+{"id": "awslabs_fortuna/85", "scores": [{"forward": -2.875833749771118, "recover": -0.3796384334564209}, {"forward": -1.161542296409607, "recover": -0.24666178226470947}]}
+{"id": "awslabs_fortuna/3", "scores": [{"forward": -0.3643302321434021, "recover": -0.6041982769966125}]}
+{"id": "awslabs_fortuna/16", "scores": [{"forward": -1.0676331520080566, "recover": -0.13230644166469574}]}
+{"id": "pytorch_rl/22", "scores": [{"forward": -3.5741631984710693, "recover": -1.7578016519546509}, {"forward": -3.67639422416687, "recover": -1.6786531209945679}, {"forward": -3.637396812438965, "recover": -1.7987403869628906}]}
+{"id": "google_vizier/66", "scores": [{"forward": -1.5121569633483887, "recover": -0.5094504356384277}, {"forward": -2.8141043186187744, "recover": -0.48588672280311584}]}
+{"id": "pytorch_rl/119", "scores": [{"forward": -1.2011620998382568, "recover": -2.327423334121704}, {"forward": -1.1497867107391357, "recover": -2.3705894947052}]}
+{"id": "awslabs_fortuna/39", "scores": [{"forward": -1.8752686977386475, "recover": -0.6716632843017578}]}
+{"id": "pytorch_rl/171", "scores": [{"forward": -2.9450297355651855, "recover": -0.32432112097740173}, {"forward": -1.6434766054153442, "recover": -0.27913784980773926}]}
+{"id": "pytorch_rl/123", "scores": [{"forward": -1.9885599613189697, "recover": -0.49245935678482056}, {"forward": -3.0405056476593018, "recover": -0.5011706352233887}]}
+{"id": "google_vizier/51", "scores": [{"forward": -1.4208030700683594, "recover": -1.133590579032898}, {"forward": -2.692768096923828, "recover": -0.7129361629486084}]}
+{"id": "awslabs_fortuna/14", "scores": [{"forward": -2.731635808944702, "recover": -1.3924429416656494}]}
+{"id": "huggingface_diffusers/117", "scores": [{"forward": -1.1049505472183228, "recover": -0.5852739214897156}]}
+{"id": "pytorch_rl/97", "scores": [{"forward": -2.115065574645996, "recover": -0.12685129046440125}]}
+{"id": "huggingface_diffusers/26", "scores": [{"forward": -2.0510687828063965, "recover": -0.21182681620121002}, {"forward": -2.3132147789001465, "recover": -0.5098375082015991}]}
+{"id": "pytorch_rl/37", "scores": [{"forward": -1.3827165365219116, "recover": -0.30391842126846313}, {"forward": -2.3045156002044678, "recover": -0.5049903988838196}]}
+{"id": "huggingface_diffusers/6", "scores": [{"forward": -1.5336389541625977, "recover": -1.0793293714523315}, {"forward": -1.236512541770935, "recover": -1.0354734659194946}]}
+{"id": "google_vizier/17", "scores": [{"forward": -1.3981196880340576, "recover": -0.8462614417076111}]}
+{"id": "awslabs_fortuna/118", "scores": [{"forward": -2.4356038570404053, "recover": -3.024672031402588}, {"forward": -3.5283586978912354, "recover": -3.0834639072418213}, {"forward": -3.9848716259002686, "recover": -3.1480064392089844}]}
+{"id": "google_vizier/41", "scores": [{"forward": -2.2035481929779053, "recover": -0.4550727605819702}]}
+{"id": "pytorch_rl/41", "scores": [{"forward": -1.1391191482543945, "recover": -2.47424578666687}]}
+{"id": "awslabs_fortuna/198", "scores": [{"forward": -1.2931054830551147, "recover": -0.46154800057411194}, {"forward": -3.1209819316864014, "recover": -0.4639623165130615}, {"forward": -2.6531589031219482, "recover": -0.4753429889678955}, {"forward": -6.8142242431640625, "recover": -0.6452271938323975}]}
+{"id": "awslabs_fortuna/8", "scores": [{"forward": -1.2855199575424194, "recover": -1.1247771978378296}, {"forward": -2.076995611190796, "recover": -1.178613543510437}]}
+{"id": "huggingface_diffusers/160", "scores": [{"forward": -0.8555563688278198, "recover": -0.597413957118988}, {"forward": -2.3737192153930664, "recover": -0.6624441742897034}, {"forward": -2.1449649333953857, "recover": -0.6181542873382568}]}
+{"id": "pytorch_rl/43", "scores": [{"forward": -1.6341670751571655, "recover": -0.42080044746398926}, {"forward": -1.7417341470718384, "recover": -0.42037516832351685}]}
+{"id": "google_vizier/125", "scores": [{"forward": -0.963315486907959, "recover": -0.7542217373847961}]}
+{"id": "google_vizier/120", "scores": [{"forward": -0.572716236114502, "recover": -0.1743500530719757}, {"forward": -0.986980140209198, "recover": -0.3561595678329468}]}
+{"id": "huggingface_diffusers/39", "scores": [{"forward": -1.1386046409606934, "recover": -1.6896322965621948}]}
+{"id": "awslabs_fortuna/60", "scores": [{"forward": -1.549896001815796, "recover": -0.6746415495872498}, {"forward": -4.890283107757568, "recover": -1.0247429609298706}, {"forward": -2.331824779510498, "recover": -0.4152902364730835}]}
+{"id": "huggingface_diffusers/102", "scores": [{"forward": -2.4009852409362793, "recover": -0.9008250832557678}]}
+{"id": "pytorch_rl/160", "scores": [{"forward": -1.3030999898910522, "recover": -0.7569630146026611}, {"forward": -2.0417380332946777, "recover": -0.7956201434135437}, {"forward": -3.081554889678955, "recover": -0.8118806481361389}, {"forward": -4.897811412811279, "recover": -0.9390708804130554}]}
+{"id": "pytorch_rl/69", "scores": [{"forward": -1.352637767791748, "recover": -0.5631041526794434}, {"forward": -2.339354991912842, "recover": -0.6272003650665283}]}

@@ -1,0 +1,20 @@
+{
+  "cceval": {
+    "original_items": 2665,
+    "rlcoder_items": 2665,
+    "shared_ids": 2665,
+    "exact_answer_equal": 2665,
+    "stripped_answer_equal": 2665,
+    "original_git_blob_sha1": "d838b2795a5b314fb7580c652c4df98f4c61d2c9",
+    "archive_member": "python/line_completion.jsonl"
+  },
+  "repoapi": {
+    "original_items": 1600,
+    "rlcoder_items": 1600,
+    "shared_ids": 1600,
+    "exact_answer_equal": 1600,
+    "stripped_answer_equal": 1600,
+    "original_git_blob_sha1": "0f8a50199e2a3c38ab5322302138ac026f6255a6",
+    "archive_member": "api_level_completion_2k_context_codegen.test.jsonl"
+  }
+}

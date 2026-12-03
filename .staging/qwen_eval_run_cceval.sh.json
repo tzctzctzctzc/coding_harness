@@ -1,0 +1,18 @@
+{
+  "name": "run_cceval.sh",
+  "path": "qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh",
+  "sha": "ed8bf4c46046606d9de46354367db3f023373d72",
+  "size": 692,
+  "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+  "html_url": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh",
+  "git_url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/ed8bf4c46046606d9de46354367db3f023373d72",
+  "download_url": "https://raw.githubusercontent.com/QwenLM/Qwen3-Coder/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh",
+  "type": "file",
+  "content": "ZXhwb3J0IExDX0FMTD0iUE9TSVgiCgoKSU5QVVRfTU9ERUw9JDEKT1VUUFVU\nX0RJUj0kMgpUUD0kMwoKZXhwb3J0IFRPS0VOSVpFUlNfUEFSQUxMRUxJU009\nZmFsc2UKZXhwb3J0IFZMTE1fQUxMT1dfTE9OR19NQVhfTU9ERUxfTEVOPTEK\nCmVjaG8gIlJ1bm5pbmcgQ3Jvc3NDb2RlRXZhbCIKbWtkaXIgLXAgJHtPVVRQ\nVVRfRElSfS9jY2V2YWwKcHl0aG9uIGNjZXZhbC9jY2V2YWwucHkgXAogICAg\nLS10YXNrIGxpbmVfY29tcGxldGlvbiBcCiAgICAtLW1vZGVsX3R5cGUgY29k\nZWxtX3JpZ2h0X2NmY19sZWZ0IFwKICAgIC0tbW9kZWxfbmFtZV9vcl9wYXRo\nICR7SU5QVVRfTU9ERUx9IFwKICAgIC0tY2ZjX3NlcV9sZW5ndGggMjA0OCBc\nCiAgICAtLXJpZ2h0X2NvbnRleHRfbGVuZ3RoIDIwNDggXAogICAgLS1wcm9t\ncHRfZmlsZSBjY2V2YWwvcHJvY2Vzc2VkX2RhdGEvTEFOR1VBR0UvbGluZV9j\nb21wbGV0aW9uX29yYWNsZV9ibTI1Lmpzb25sIFwKICAgIC0tZ2VuX2xlbmd0\naCA1MCBcCiAgICAtLW1heF9zZXFfbGVuZ3RoIDgxOTIgXAogICAgLS1vdXRw\ndXRfZGlyICR7T1VUUFVUX0RJUn0gXAogICAgLS1kYXRhc2V0IGNjZXZhbCBc\nCiAgICAtLXRwICR7VFB9IFwKICAgIC0tdHNfbGliIGJ1aWxkL0xBTkdVQUdF\nLWxhbmctcGFyc2VyLnNvIFwKICAgIC0tbGFuZ3VhZ2UgcHl0aG9uIGphdmEg\nY3NoYXJwIHR5cGVzY3JpcHQ=\n",
+  "encoding": "base64",
+  "_links": {
+    "self": "https://api.github.com/repos/QwenLM/Qwen3-Coder/contents/qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh?ref=f20915b77910de5ba8463547e7654beb056ec7d0",
+    "git": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/blobs/ed8bf4c46046606d9de46354367db3f023373d72",
+    "html": "https://github.com/QwenLM/Qwen3-Coder/blob/f20915b77910de5ba8463547e7654beb056ec7d0/qwencoder-eval/base/benchmarks/fim-bench/run_cceval.sh"
+  }
+}

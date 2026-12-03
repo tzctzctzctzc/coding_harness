@@ -1,0 +1,56 @@
+{
+  "development_leave_project_out": {
+    "Qwen2.5-Coder-3B": {
+      "n": 512,
+      "baseline": 257,
+      "ranked": 261,
+      "wins": 6,
+      "losses": 2,
+      "changed": 30,
+      "oracle": 278
+    },
+    "starcoder2-3b": {
+      "n": 512,
+      "baseline": 236,
+      "ranked": 235,
+      "wins": 3,
+      "losses": 4,
+      "changed": 36,
+      "oracle": 259
+    },
+    "deepseek-coder-1.3b-base": {
+      "n": 512,
+      "baseline": 226,
+      "ranked": 236,
+      "wins": 13,
+      "losses": 3,
+      "changed": 62,
+      "oracle": 246
+    },
+    "Qwen2.5-Coder-7B": {
+      "n": 512,
+      "baseline": 273,
+      "ranked": 277,
+      "wins": 4,
+      "losses": 0,
+      "changed": 29,
+      "oracle": 289
+    }
+  },
+  "coefficients": [
+    0.564995602614969,
+    1.644247695071498,
+    0.5102797937438212,
+    2.1266979882111,
+    1.5848350014643988,
+    -0.24059962697250858,
+    -0.006806839447269099,
+    0.0,
+    0.6604428349312256,
+    0.7122170082837905,
+    0.22896303401796472,
+    0.2965877443872438,
+    0.6377107482161561,
+    0.15871755604827711
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "confirmation": {
+    "n": 256,
+    "wins": 16,
+    "losses": 14,
+    "gain_pp": 0.78125
+  },
+  "full": {
+    "n": 2665,
+    "wins": 241,
+    "losses": 111,
+    "gain_pp": 4.878048780487805
+  }
+}

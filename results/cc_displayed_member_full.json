@@ -1,0 +1,40 @@
+{
+  "definition": "Post-hoc lexeme membership anywhere in decoded cross-file tokens, excluding the current file path and local prefix. An occurrence alone does not establish semantic relevance or causation.",
+  "groups": {
+    "all": {
+      "n": 2665,
+      "baseline_correct": 824,
+      "anchor_correct": 971,
+      "gained": 225,
+      "lost": 78
+    },
+    "newly_visible": {
+      "n": 455,
+      "baseline_correct": 45,
+      "anchor_correct": 163,
+      "gained": 121,
+      "lost": 3
+    },
+    "both": {
+      "n": 1771,
+      "baseline_correct": 709,
+      "anchor_correct": 740,
+      "gained": 93,
+      "lost": 62
+    },
+    "neither": {
+      "n": 399,
+      "baseline_correct": 60,
+      "anchor_correct": 65,
+      "gained": 11,
+      "lost": 6
+    },
+    "removed": {
+      "n": 40,
+      "baseline_correct": 10,
+      "anchor_correct": 3,
+      "gained": 0,
+      "lost": 7
+    }
+  }
+}

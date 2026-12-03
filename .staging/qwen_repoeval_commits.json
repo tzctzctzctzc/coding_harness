@@ -1,0 +1,166 @@
+[
+  {
+    "sha": "77666161b9edc783c5c0b456272f2ca9eb1ef701",
+    "node_id": "C_kwDOLu5JmNoAKDc3NjY2MTYxYjllZGM3ODNjNWMwYjQ1NjI3MmYyY2E5ZWIxZWY3MDE",
+    "commit": {
+      "author": {
+        "name": "Speakn0w",
+        "email": "zhangjiajun519@gmail.com",
+        "date": "2024-11-27T10:06:49Z"
+      },
+      "committer": {
+        "name": "Speakn0w",
+        "email": "zhangjiajun519@gmail.com",
+        "date": "2024-11-27T10:06:49Z"
+      },
+      "message": "add fim benchmarks",
+      "tree": {
+        "sha": "9dcfadf17ffb2b76fc0658e188c7992df2ee95c4",
+        "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/trees/9dcfadf17ffb2b76fc0658e188c7992df2ee95c4"
+      },
+      "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/commits/77666161b9edc783c5c0b456272f2ca9eb1ef701",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/77666161b9edc783c5c0b456272f2ca9eb1ef701",
+    "html_url": "https://github.com/QwenLM/Qwen3-Coder/commit/77666161b9edc783c5c0b456272f2ca9eb1ef701",
+    "comments_url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/77666161b9edc783c5c0b456272f2ca9eb1ef701/comments",
+    "author": {
+      "login": "Speakn0w",
+      "id": 99595631,
+      "node_id": "U_kgDOBe-1bw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99595631?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Speakn0w",
+      "html_url": "https://github.com/Speakn0w",
+      "followers_url": "https://api.github.com/users/Speakn0w/followers",
+      "following_url": "https://api.github.com/users/Speakn0w/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Speakn0w/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Speakn0w/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Speakn0w/subscriptions",
+      "organizations_url": "https://api.github.com/users/Speakn0w/orgs",
+      "repos_url": "https://api.github.com/users/Speakn0w/repos",
+      "events_url": "https://api.github.com/users/Speakn0w/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Speakn0w/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Speakn0w",
+      "id": 99595631,
+      "node_id": "U_kgDOBe-1bw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99595631?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Speakn0w",
+      "html_url": "https://github.com/Speakn0w",
+      "followers_url": "https://api.github.com/users/Speakn0w/followers",
+      "following_url": "https://api.github.com/users/Speakn0w/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Speakn0w/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Speakn0w/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Speakn0w/subscriptions",
+      "organizations_url": "https://api.github.com/users/Speakn0w/orgs",
+      "repos_url": "https://api.github.com/users/Speakn0w/repos",
+      "events_url": "https://api.github.com/users/Speakn0w/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Speakn0w/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a154af32c66097341856e689a3cfe26ee7f9e062",
+        "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/a154af32c66097341856e689a3cfe26ee7f9e062",
+        "html_url": "https://github.com/QwenLM/Qwen3-Coder/commit/a154af32c66097341856e689a3cfe26ee7f9e062"
+      }
+    ]
+  },
+  {
+    "sha": "a80903190c91a9be5b548f70baec1683e6287f00",
+    "node_id": "C_kwDOLu5JmNoAKGE4MDkwMzE5MGM5MWE5YmU1YjU0OGY3MGJhZWMxNjgzZTYyODdmMDA",
+    "commit": {
+      "author": {
+        "name": "Speakn0w",
+        "email": "zhangjiajun519@gmail.com",
+        "date": "2024-11-27T09:51:10Z"
+      },
+      "committer": {
+        "name": "Speakn0w",
+        "email": "zhangjiajun519@gmail.com",
+        "date": "2024-11-27T09:51:10Z"
+      },
+      "message": "add fim benchmarks",
+      "tree": {
+        "sha": "43c411241dcc8ab6c4ee5fc4f9d57e72f1f54d9f",
+        "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/trees/43c411241dcc8ab6c4ee5fc4f9d57e72f1f54d9f"
+      },
+      "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/git/commits/a80903190c91a9be5b548f70baec1683e6287f00",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/a80903190c91a9be5b548f70baec1683e6287f00",
+    "html_url": "https://github.com/QwenLM/Qwen3-Coder/commit/a80903190c91a9be5b548f70baec1683e6287f00",
+    "comments_url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/a80903190c91a9be5b548f70baec1683e6287f00/comments",
+    "author": {
+      "login": "Speakn0w",
+      "id": 99595631,
+      "node_id": "U_kgDOBe-1bw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99595631?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Speakn0w",
+      "html_url": "https://github.com/Speakn0w",
+      "followers_url": "https://api.github.com/users/Speakn0w/followers",
+      "following_url": "https://api.github.com/users/Speakn0w/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Speakn0w/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Speakn0w/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Speakn0w/subscriptions",
+      "organizations_url": "https://api.github.com/users/Speakn0w/orgs",
+      "repos_url": "https://api.github.com/users/Speakn0w/repos",
+      "events_url": "https://api.github.com/users/Speakn0w/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Speakn0w/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Speakn0w",
+      "id": 99595631,
+      "node_id": "U_kgDOBe-1bw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/99595631?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Speakn0w",
+      "html_url": "https://github.com/Speakn0w",
+      "followers_url": "https://api.github.com/users/Speakn0w/followers",
+      "following_url": "https://api.github.com/users/Speakn0w/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Speakn0w/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Speakn0w/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Speakn0w/subscriptions",
+      "organizations_url": "https://api.github.com/users/Speakn0w/orgs",
+      "repos_url": "https://api.github.com/users/Speakn0w/repos",
+      "events_url": "https://api.github.com/users/Speakn0w/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Speakn0w/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a0d9a79da8a9ac6a3af0a1a3a95e616b38a7f1b0",
+        "url": "https://api.github.com/repos/QwenLM/Qwen3-Coder/commits/a0d9a79da8a9ac6a3af0a1a3a95e616b38a7f1b0",
+        "html_url": "https://github.com/QwenLM/Qwen3-Coder/commit/a0d9a79da8a9ac6a3af0a1a3a95e616b38a7f1b0"
+      }
+    ]
+  }
+]

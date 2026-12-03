@@ -1,0 +1,165 @@
+{
+  "cceval": {
+    "expanded": [
+      "air",
+      "typed_air",
+      "cursor_air",
+      "native_air",
+      "compact_fim_air",
+      "matched_compact_air",
+      "compact_fim_joint",
+      "source_native",
+      "native_joint",
+      "small_receiver",
+      "resolved_source",
+      "resolved_source_control"
+    ],
+    "pilot": {
+      "air": {
+        "correct": 21,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "analogy_fim": {
+        "correct": 49,
+        "n": 126,
+        "tokens": 1554.3650793650793
+      },
+      "compact_fim_air": {
+        "correct": 30,
+        "n": 126,
+        "tokens": 1491.388888888889
+      },
+      "compact_fim_joint": {
+        "correct": 48,
+        "n": 126,
+        "tokens": 1554.3650793650793
+      },
+      "cursor_air": {
+        "correct": 57,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "cursor_joint": {
+        "correct": 58,
+        "n": 126,
+        "tokens": 5455.3015873015875
+      },
+      "evidence": {
+        "correct": 24,
+        "n": 126,
+        "tokens": 5215.626984126984
+      },
+      "gate": {
+        "correct": 21,
+        "n": 126,
+        "tokens": 5331.230158730159
+      },
+      "native_air": {
+        "correct": 55,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "native_joint": {
+        "correct": 61,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "source_native": {
+        "correct": 64,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "typed_air": {
+        "correct": 42,
+        "n": 126,
+        "tokens": 5361.436507936508
+      },
+      "typed_cursor_joint": {
+        "correct": 56,
+        "n": 126,
+        "tokens": 5455.3015873015875
+      },
+      "typed_fim_joint": {
+        "correct": 47,
+        "n": 126,
+        "tokens": 1554.3650793650793
+      },
+      "typed_witness_fim": {
+        "correct": 50,
+        "n": 126,
+        "tokens": 1554.3650793650793
+      },
+      "witness_fim": {
+        "correct": 53,
+        "n": 126,
+        "tokens": 1554.3650793650793
+      }
+    }
+  },
+  "repoapi": {
+    "expanded": [
+      "copy_air",
+      "copy_boundary",
+      "analogy_boundary",
+      "air",
+      "boundary",
+      "compact_fim_air",
+      "matched_compact_air",
+      "restore_long",
+      "reuse_or_restore"
+    ],
+    "pilot": {
+      "air": {
+        "correct": 63,
+        "n": 128,
+        "tokens": 6249.0234375
+      },
+      "analogy_boundary": {
+        "correct": 66,
+        "n": 128,
+        "tokens": 6923.6640625
+      },
+      "boundary": {
+        "correct": 68,
+        "n": 128,
+        "tokens": 6923.6640625
+      },
+      "compact_fim_joint": {
+        "correct": 63,
+        "n": 128,
+        "tokens": 1987.8359375
+      },
+      "compact_plain_air": {
+        "correct": 66,
+        "n": 128,
+        "tokens": 1974.40625
+      },
+      "compact_plain_joint": {
+        "correct": 62,
+        "n": 128,
+        "tokens": 1986.5234375
+      },
+      "copy_air": {
+        "correct": 62,
+        "n": 128,
+        "tokens": 6249.0234375
+      },
+      "copy_boundary": {
+        "correct": 68,
+        "n": 128,
+        "tokens": 6923.6640625
+      },
+      "evidence": {
+        "correct": 59,
+        "n": 128,
+        "tokens": 5902.0625
+      },
+      "gate": {
+        "correct": 63,
+        "n": 128,
+        "tokens": 6249.0234375
+      }
+    }
+  }
+}

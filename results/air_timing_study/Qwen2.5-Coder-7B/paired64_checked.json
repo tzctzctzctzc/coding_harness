@@ -1,0 +1,83 @@
+{
+  "model": "Qwen2.5-Coder-7B",
+  "concurrency": 4,
+  "index_build_seconds": 10.712868558999617,
+  "prepared_prompt_to_response": {
+    "fixed48": {
+      "n": 64,
+      "p50_s": 6.313479776494205,
+      "p95_s": 6.956372182280756,
+      "mean_ttft_s": 3.4974646104574276,
+      "mean_model_tokens": 38.359375,
+      "requests_per_second": 0.6202809880871721,
+      "mean_source_s": 0.0010455344408910605,
+      "correct": 31,
+      "extra_requests": 0,
+      "alternate_selected": 0
+    },
+    "fixed96": {
+      "n": 64,
+      "p50_s": 6.706530140014365,
+      "p95_s": 8.05039610126696,
+      "mean_ttft_s": 3.4950181342528595,
+      "mean_model_tokens": 63.21875,
+      "requests_per_second": 0.5422469004442196,
+      "mean_source_s": 0.0001107040934584802,
+      "correct": 32,
+      "extra_requests": 0,
+      "alternate_selected": 0
+    },
+    "adaptive": {
+      "n": 64,
+      "p50_s": 6.0056596740323585,
+      "p95_s": 7.44675152558193,
+      "mean_ttft_s": 3.4925866962994405,
+      "mean_model_tokens": 29.515625,
+      "requests_per_second": 0.6103191885682547,
+      "mean_source_s": 8.142495971696917e-06,
+      "correct": 32,
+      "extra_requests": 0,
+      "alternate_selected": 0
+    },
+    "fixed96_retry": {
+      "n": 64,
+      "p50_s": 7.391631326987408,
+      "p95_s": 9.660192926673329,
+      "mean_ttft_s": 3.5005621549034913,
+      "mean_model_tokens": 67.71875,
+      "requests_per_second": 0.498934104939017,
+      "mean_source_s": 0.00011887065556948073,
+      "correct": 32,
+      "extra_requests": 6,
+      "alternate_selected": 0,
+      "full_run_comparison": {
+        "same_text": 57,
+        "same_em": 64,
+        "same_retry_decision": 64,
+        "same_secondary_accepted": 64,
+        "live_correct": 32,
+        "replay_correct": 32
+      }
+    },
+    "adaptive_retry": {
+      "n": 64,
+      "p50_s": 6.076924038992729,
+      "p95_s": 8.91058098236972,
+      "mean_ttft_s": 3.4938867669370666,
+      "mean_model_tokens": 34.765625,
+      "requests_per_second": 0.540247674599685,
+      "mean_source_s": 3.0179674467945006e-05,
+      "correct": 32,
+      "extra_requests": 7,
+      "alternate_selected": 0,
+      "full_run_comparison": {
+        "same_text": 62,
+        "same_em": 64,
+        "same_retry_decision": 64,
+        "same_secondary_accepted": 64,
+        "live_correct": 32,
+        "replay_correct": 32
+      }
+    }
+  }
+}

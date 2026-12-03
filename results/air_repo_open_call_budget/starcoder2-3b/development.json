@@ -1,0 +1,40 @@
+{
+  "n": 512,
+  "selected": 71,
+  "prefix_mismatch": 2,
+  "previous": 236,
+  "correct": 250,
+  "net": 14,
+  "gain_pp": 2.734375,
+  "wins": 14,
+  "losses": 0,
+  "extra_decoded_tokens": 3408,
+  "simulated_mean_increment_tokens": 6.65625,
+  "by_repo": {
+    "awslabs_fortuna": [
+      128,
+      53,
+      58
+    ],
+    "pytorch_rl": [
+      128,
+      56,
+      57
+    ],
+    "huggingface_diffusers": [
+      128,
+      83,
+      87
+    ],
+    "google_vizier": [
+      128,
+      44,
+      48
+    ]
+  },
+  "offline_statement_stopping": {
+    "correct": 250,
+    "baseline_mean_decoded_tokens": 48.0,
+    "replay_mean_decoded_tokens": 32.07421875
+  }
+}

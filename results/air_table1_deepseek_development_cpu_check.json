@@ -1,0 +1,15 @@
+{
+  "model": "deepseek-coder-1.3b-base",
+  "phase": "development",
+  "predictions_sha256": "ac2dfb52671f4fe64a363a5fd22167417710fc87c3e48dd99b46af1490c06c97",
+  "verified": {
+    "cceval": {
+      "n": 512,
+      "validated_metric_rows": 1024
+    },
+    "repoapi": {
+      "n": 512,
+      "validated_metric_rows": 2048
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "groups": {
+    "all": {
+      "n": 512,
+      "paper": {
+        "short": 269,
+        "long": 272,
+        "routed": 272,
+        "wins": 12,
+        "losses": 9
+      },
+      "benchmark": {
+        "short": 269,
+        "long": 268,
+        "routed": 270,
+        "wins": 11,
+        "losses": 12
+      }
+    },
+    "extra_under_one_chunk": {
+      "n": 311,
+      "paper": {
+        "short": 159,
+        "long": 159,
+        "routed": 159,
+        "wins": 6,
+        "losses": 6
+      },
+      "benchmark": {
+        "short": 159,
+        "long": 157,
+        "routed": 159,
+        "wins": 5,
+        "losses": 7
+      }
+    },
+    "extra_at_least_one_chunk": {
+      "n": 201,
+      "paper": {
+        "short": 110,
+        "long": 113,
+        "routed": 113,
+        "wins": 6,
+        "losses": 3
+      },
+      "benchmark": {
+        "short": 110,
+        "long": 111,
+        "routed": 111,
+        "wins": 6,
+        "losses": 5
+      }
+    }
+  },
+  "repos": {
+    "awslabs_fortuna": {
+      "n": 128,
+      "paper": {
+        "short": 66,
+        "long": 64,
+        "routed": 66,
+        "wins": 1,
+        "losses": 3
+      },
+      "benchmark": {
+        "short": 66,
+        "long": 63,
+        "routed": 66,
+        "wins": 1,
+        "losses": 4
+      }
+    },
+    "google_vizier": {
+      "n": 128,
+      "paper": {
+        "short": 52,
+        "long": 52,
+        "routed": 51,
+        "wins": 3,
+        "losses": 3
+      },
+      "benchmark": {
+        "short": 52,
+        "long": 51,
+        "routed": 51,
+        "wins": 2,
+        "losses": 3
+      }
+    },
+    "huggingface_diffusers": {
+      "n": 128,
+      "paper": {
+        "short": 90,
+        "long": 92,
+        "routed": 91,
+        "wins": 3,
+        "losses": 1
+      },
+      "benchmark": {
+        "short": 90,
+        "long": 90,
+        "routed": 89,
+        "wins": 3,
+        "losses": 3
+      }
+    },
+    "pytorch_rl": {
+      "n": 128,
+      "paper": {
+        "short": 61,
+        "long": 64,
+        "routed": 64,
+        "wins": 5,
+        "losses": 2
+      },
+      "benchmark": {
+        "short": 61,
+        "long": 64,
+        "routed": 64,
+        "wins": 5,
+        "losses": 2
+      }
+    }
+  }
+}

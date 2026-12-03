@@ -1,0 +1,42 @@
+[
+  {
+    "model": "Qwen2.5-Coder-1.5B-F16",
+    "device": "RTX 4060 Laptop",
+    "benchmark": "CrossCodeEval Python",
+    "panel": "dev",
+    "methods": [
+      "rg1_budget",
+      "rg1_evidence"
+    ],
+    "paired_tasks": 512,
+    "new_generations": 895,
+    "seconds": 296
+  },
+  {
+    "model": "Qwen2.5-Coder-1.5B-F16",
+    "device": "RTX 4060 Laptop",
+    "benchmark": "CrossCodeEval Python",
+    "panel": "confirm",
+    "methods": [
+      "rg1_budget",
+      "rg1_evidence"
+    ],
+    "paired_tasks": 256,
+    "new_generations": 449,
+    "seconds": 148
+  },
+  {
+    "model": "Qwen2.5-Coder-7B-F16",
+    "device": "RTX 3090 48GB",
+    "benchmark": "CrossCodeEval Python",
+    "panel": "dev",
+    "methods": [
+      "role",
+      "surface"
+    ],
+    "paired_tasks": 512,
+    "new_generations": 582,
+    "seconds": 1530,
+    "other_evaluations_shared_device": true
+  }
+]

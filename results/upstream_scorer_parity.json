@@ -1,0 +1,34 @@
+{
+  "eval_metric.py": {
+    "git_blob_sha1": "453a9ce4600f87a12b58274428d1a37cb5860072",
+    "identical_function_asts": {
+      "process_examples": true,
+      "compute_edit_sim": true
+    }
+  },
+  "eval_utils.py": {
+    "git_blob_sha1": "f33543a675016545fe591aaa942a3e49d569a278",
+    "identical_function_asts": {
+      "cal_edit_sim": true,
+      "split_identifier_into_parts": true,
+      "is_identifier": true,
+      "extract_identifiers": true,
+      "tokenize_string": true,
+      "get_bracket_lang_statement": true,
+      "get_ast": true,
+      "remove_comments": true,
+      "is_parse_valid": true,
+      "is_code_parseable": true,
+      "get_python_one_statement": true,
+      "postprocess_code_lines": true,
+      "compute_mean_logp": true
+    }
+  },
+  "repoeval_compute_score.py": {
+    "git_blob_sha1": "ba13d530e5c795f3e7747a456414f7ddcb3c270a",
+    "identical_function_asts": {
+      "compute_EM": true,
+      "compute_ES": true
+    }
+  }
+}

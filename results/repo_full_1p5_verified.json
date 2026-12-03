@@ -1,0 +1,128 @@
+{
+  "benchmark": "repoapi",
+  "split": "full",
+  "sources": [
+    "qwen15_utf8_f16/panel_repoapi_full_primary.jsonl"
+  ],
+  "n": 1600,
+  "repositories": 8,
+  "methods": {
+    "baseline": {
+      "correct": 630,
+      "em": 39.375,
+      "es": 66.8588
+    },
+    "anchor": {
+      "correct": 719,
+      "em": 44.9375,
+      "es": 70.1487
+    }
+  },
+  "against_baseline": {
+    "anchor": {
+      "delta_pp": 5.5625,
+      "gained": 125,
+      "lost": 36,
+      "cluster_ci95": [
+        3.75,
+        7.38
+      ]
+    }
+  },
+  "outside_panels_and_early_scores_against_baseline": {
+    "n": 812,
+    "repositories": 8,
+    "methods": {
+      "baseline": {
+        "correct": 324,
+        "em": 40.7325,
+        "es": 68.2725
+      },
+      "anchor": {
+        "correct": 363,
+        "em": 46.545,
+        "es": 71.3375
+      }
+    },
+    "comparisons": {
+      "anchor": {
+        "delta_pp": 5.8125,
+        "gained": 63,
+        "lost": 24,
+        "cluster_ci95": [
+          3.02,
+          8.6
+        ]
+      }
+    }
+  },
+  "no_literal_target_in_other_files_against_baseline": {
+    "n": 1181,
+    "repositories": 8,
+    "methods": {
+      "baseline": {
+        "correct": 349,
+        "em": 29.2462,
+        "es": 62.2912
+      },
+      "anchor": {
+        "correct": 411,
+        "em": 34.4125,
+        "es": 65.4425
+      }
+    },
+    "comparisons": {
+      "anchor": {
+        "delta_pp": 5.1663,
+        "gained": 82,
+        "lost": 20,
+        "cluster_ci95": [
+          3.63,
+          6.85
+        ]
+      }
+    }
+  },
+  "correct_by_repository": {
+    "huggingface_diffusers": {
+      "baseline": 124,
+      "anchor": 137,
+      "n": 200
+    },
+    "nerfstudio-project_nerfstudio": {
+      "baseline": 58,
+      "anchor": 65,
+      "n": 200
+    },
+    "awslabs_fortuna": {
+      "baseline": 79,
+      "anchor": 94,
+      "n": 200
+    },
+    "huggingface_evaluate": {
+      "baseline": 102,
+      "anchor": 116,
+      "n": 200
+    },
+    "google_vizier": {
+      "baseline": 47,
+      "anchor": 59,
+      "n": 200
+    },
+    "alibaba_FederatedScope": {
+      "baseline": 82,
+      "anchor": 87,
+      "n": 200
+    },
+    "pytorch_rl": {
+      "baseline": 56,
+      "anchor": 76,
+      "n": 200
+    },
+    "opendilab_ACE": {
+      "baseline": 82,
+      "anchor": 85,
+      "n": 200
+    }
+  }
+}

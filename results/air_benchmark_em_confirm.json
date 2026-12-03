@@ -1,0 +1,75 @@
+{
+  "source_git_blobs": {
+    "eval_metric.py": "453a9ce4600f87a12b58274428d1a37cb5860072",
+    "eval_utils.py": "f33543a675016545fe591aaa942a3e49d569a278",
+    "repoeval_compute_score.py": "ba13d530e5c795f3e7747a456414f7ddcb3c270a"
+  },
+  "stage": "confirm",
+  "scope": "verified repositories",
+  "datasets": {
+    "cceval": {
+      "air": {
+        "correct": 44,
+        "n": 256,
+        "em": 17.1875,
+        "wins_vs_arm": 54,
+        "losses_vs_arm": 4
+      },
+      "resolved_source_control": {
+        "correct": 86,
+        "n": 256,
+        "em": 33.59375,
+        "wins_vs_arm": 16,
+        "losses_vs_arm": 8
+      },
+      "source_native": {
+        "correct": 94,
+        "n": 256,
+        "em": 36.71875,
+        "wins_vs_arm": 0,
+        "losses_vs_arm": 0
+      },
+      "native_joint": {
+        "correct": 92,
+        "n": 256,
+        "em": 35.9375,
+        "wins_vs_arm": 8,
+        "losses_vs_arm": 6
+      },
+      "native_air": {
+        "correct": 85,
+        "n": 256,
+        "em": 33.203125,
+        "wins_vs_arm": 17,
+        "losses_vs_arm": 8
+      }
+    },
+    "repoapi": {
+      "air": {
+        "correct": 99,
+        "n": 256,
+        "em": 38.671875,
+        "wins_vs_arm": 38,
+        "losses_vs_arm": 6
+      },
+      "boundary": {
+        "correct": 131,
+        "n": 256,
+        "em": 51.171875,
+        "wins_vs_arm": 0,
+        "losses_vs_arm": 0
+      }
+    }
+  },
+  "repoapi_line_extent_transitions": {
+    "both_wrong -> both_wrong": 115,
+    "both_wrong -> exact_line": 12,
+    "both_wrong -> other_paper_only_match": 1,
+    "exact_after_skipping_comments -> both_wrong": 2,
+    "exact_after_skipping_comments -> exact_line": 23,
+    "exact_line -> both_wrong": 6,
+    "exact_line -> exact_line": 93,
+    "extra_text_on_last_line -> both_wrong": 1,
+    "other_paper_only_match -> exact_line": 3
+  }
+}

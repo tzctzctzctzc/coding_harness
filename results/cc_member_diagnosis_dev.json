@@ -1,0 +1,67 @@
+{
+  "all": {
+    "n": 512,
+    "baseline_em": 169,
+    "anchor_em": 210,
+    "baseline_first_name": 333,
+    "anchor_first_name": 381,
+    "gained": 57,
+    "gained_different_or_missing_member": 36,
+    "lost": 16,
+    "lost_same_correct_member": 9,
+    "gained_same_correct_member": 21,
+    "lost_different_or_missing_member": 7
+  },
+  "no_owner_match": {
+    "n": 186,
+    "baseline_em": 60,
+    "anchor_em": 66,
+    "baseline_first_name": 123,
+    "anchor_first_name": 129,
+    "gained": 10,
+    "gained_different_or_missing_member": 4,
+    "gained_same_correct_member": 6,
+    "lost": 4,
+    "lost_same_correct_member": 2,
+    "lost_different_or_missing_member": 2
+  },
+  "owner_match": {
+    "n": 326,
+    "baseline_em": 109,
+    "anchor_em": 144,
+    "baseline_first_name": 210,
+    "anchor_first_name": 252,
+    "gained": 47,
+    "gained_different_or_missing_member": 32,
+    "lost": 12,
+    "lost_same_correct_member": 7,
+    "gained_same_correct_member": 15,
+    "lost_different_or_missing_member": 5
+  },
+  "reference_member_missing": {
+    "n": 68,
+    "baseline_em": 17,
+    "anchor_em": 18,
+    "baseline_first_name": 38,
+    "anchor_first_name": 37,
+    "lost": 2,
+    "lost_same_correct_member": 1,
+    "lost_different_or_missing_member": 1,
+    "gained": 3,
+    "gained_different_or_missing_member": 1,
+    "gained_same_correct_member": 2
+  },
+  "reference_member_in_catalog": {
+    "n": 258,
+    "baseline_em": 92,
+    "anchor_em": 126,
+    "baseline_first_name": 172,
+    "anchor_first_name": 215,
+    "gained": 44,
+    "gained_different_or_missing_member": 31,
+    "lost": 10,
+    "lost_same_correct_member": 6,
+    "gained_same_correct_member": 13,
+    "lost_different_or_missing_member": 4
+  }
+}

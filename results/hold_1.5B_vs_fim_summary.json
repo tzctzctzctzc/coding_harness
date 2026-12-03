@@ -1,0 +1,32 @@
+{
+  "split": "hold",
+  "model": "1.5B",
+  "n": 400,
+  "repositories": 171,
+  "metrics": {
+    "fim": {
+      "correct": 155,
+      "em": 38.75,
+      "member_correct": 267,
+      "comment_stripped_correct": 156
+    },
+    "fim_uses": {
+      "correct": 169,
+      "em": 42.25,
+      "member_correct": 289,
+      "comment_stripped_correct": 170
+    }
+  },
+  "paired": {
+    "fim_uses": {
+      "baseline": "fim",
+      "gained": 20,
+      "lost": 6,
+      "delta_pp": 3.5,
+      "cluster_ci95": [
+        1.03,
+        5.92
+      ]
+    }
+  }
+}

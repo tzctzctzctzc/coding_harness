@@ -1,0 +1,264 @@
+{
+  "n": 1600,
+  "policies": {
+    "fixed48": {
+      "raw": 46.8125,
+      "source": 48.5,
+      "tokens": 48,
+      "reserved_extensions": 0,
+      "assignments_different_from_open": 204
+    },
+    "uniform_expected": {
+      "raw": 47.183125,
+      "source": 48.8146875,
+      "open_minus_policy_by_repo": {
+        "alibaba_FederatedScope": [
+          200,
+          0.835
+        ],
+        "awslabs_fortuna": [
+          200,
+          10.950000000000003
+        ],
+        "google_vizier": [
+          200,
+          2.81
+        ],
+        "huggingface_diffusers": [
+          200,
+          1.78
+        ],
+        "huggingface_evaluate": [
+          200,
+          0.0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          200,
+          1.63
+        ],
+        "opendilab_ACE": [
+          200,
+          -0.04
+        ],
+        "pytorch_rl": [
+          200,
+          0.0
+        ]
+      },
+      "open_minus_policy_repo_ci95": [
+        0.2603125,
+        2.482187500000001
+      ],
+      "tokens": 54.12,
+      "reserved_extensions": 203.99999999999864
+    },
+    "longest_line": {
+      "raw": 47.4375,
+      "source": 48.75,
+      "open_minus_policy_by_repo": {
+        "alibaba_FederatedScope": [
+          200,
+          0
+        ],
+        "awslabs_fortuna": [
+          200,
+          13
+        ],
+        "google_vizier": [
+          200,
+          2
+        ],
+        "huggingface_diffusers": [
+          200,
+          2
+        ],
+        "huggingface_evaluate": [
+          200,
+          0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          200,
+          2
+        ],
+        "opendilab_ACE": [
+          200,
+          0
+        ],
+        "pytorch_rl": [
+          200,
+          0
+        ]
+      },
+      "open_minus_policy_repo_ci95": [
+        0.25,
+        2.8125
+      ],
+      "tokens": 54.12,
+      "reserved_extensions": 204,
+      "assignments_different_from_open": 330
+    },
+    "bracket_count": {
+      "raw": 47.6875,
+      "source": 48.8125,
+      "open_minus_policy_by_repo": {
+        "alibaba_FederatedScope": [
+          200,
+          0
+        ],
+        "awslabs_fortuna": [
+          200,
+          12
+        ],
+        "google_vizier": [
+          200,
+          2
+        ],
+        "huggingface_diffusers": [
+          200,
+          2
+        ],
+        "huggingface_evaluate": [
+          200,
+          0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          200,
+          2
+        ],
+        "opendilab_ACE": [
+          200,
+          0
+        ],
+        "pytorch_rl": [
+          200,
+          0
+        ]
+      },
+      "open_minus_policy_repo_ci95": [
+        0.25,
+        2.625
+      ],
+      "tokens": 54.12,
+      "reserved_extensions": 204,
+      "assignments_different_from_open": 262
+    },
+    "literal_open_paren": {
+      "raw": 47.5625,
+      "source": 48.8125,
+      "open_minus_policy_by_repo": {
+        "alibaba_FederatedScope": [
+          200,
+          0
+        ],
+        "awslabs_fortuna": [
+          200,
+          12
+        ],
+        "google_vizier": [
+          200,
+          2
+        ],
+        "huggingface_diffusers": [
+          200,
+          2
+        ],
+        "huggingface_evaluate": [
+          200,
+          0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          200,
+          2
+        ],
+        "opendilab_ACE": [
+          200,
+          0
+        ],
+        "pytorch_rl": [
+          200,
+          0
+        ]
+      },
+      "open_minus_policy_repo_ci95": [
+        0.25,
+        2.625
+      ],
+      "tokens": 54.12,
+      "reserved_extensions": 204,
+      "assignments_different_from_open": 288
+    },
+    "first_statement_open": {
+      "raw": 49.0625,
+      "source": 49.9375,
+      "open_minus_policy_by_repo": {
+        "alibaba_FederatedScope": [
+          200,
+          0
+        ],
+        "awslabs_fortuna": [
+          200,
+          0
+        ],
+        "google_vizier": [
+          200,
+          0
+        ],
+        "huggingface_diffusers": [
+          200,
+          0
+        ],
+        "huggingface_evaluate": [
+          200,
+          0
+        ],
+        "nerfstudio-project_nerfstudio": [
+          200,
+          0
+        ],
+        "opendilab_ACE": [
+          200,
+          0
+        ],
+        "pytorch_rl": [
+          200,
+          0
+        ]
+      },
+      "open_minus_policy_repo_ci95": [
+        0.0,
+        0.0
+      ],
+      "tokens": 54.12,
+      "reserved_extensions": 204,
+      "assignments_different_from_open": 0
+    },
+    "open_call": {
+      "raw": 49.0625,
+      "source": 49.9375,
+      "tokens": 54.12,
+      "reserved_extensions": 204,
+      "assignments_different_from_open": 0
+    },
+    "fixed96": {
+      "raw": 49.0625,
+      "source": 49.9375,
+      "tokens": 96,
+      "reserved_extensions": 1600,
+      "assignments_different_from_open": 1396
+    }
+  },
+  "outside_development_repositories": {
+    "n": 800,
+    "source_em": {
+      "fixed48": 48.0,
+      "uniform_expected": 48.071875,
+      "longest_line": 48.125,
+      "bracket_count": 48.125,
+      "literal_open_paren": 48.125,
+      "first_statement_open": 48.375,
+      "open_call": 48.375,
+      "fixed96": 48.5
+    }
+  },
+  "protocol": "Shared archived fixed-48/96 generations, no early stop; random assignment expectation conditional on the number eligible and extended in each repository."
+}

@@ -1,0 +1,4 @@
+{
+  "cceval": ["air", "evidence", "gate", "typed_air", "compact_fim_air", "compact_fim_joint", "typed_fim_joint"],
+  "repoapi": ["air", "evidence", "gate", "boundary", "compact_plain_air", "compact_plain_joint", "compact_fim_joint"]
+}

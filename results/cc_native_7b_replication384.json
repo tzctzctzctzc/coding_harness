@@ -1,0 +1,2301 @@
+{
+  "benchmark": "cceval",
+  "split": "replication384",
+  "sources": [
+    "panel_cceval_replication384_reference.jsonl",
+    "panel_cceval_replication384_native.jsonl"
+  ],
+  "n": 384,
+  "repositories": 372,
+  "methods": {
+    "anchor": {
+      "correct": 129,
+      "em": 33.5938,
+      "es": 77.4974
+    },
+    "baseline": {
+      "correct": 110,
+      "em": 28.6458,
+      "es": 74.7891
+    },
+    "native_evidence": {
+      "correct": 131,
+      "em": 34.1146,
+      "es": 77.4323
+    }
+  },
+  "against_baseline": {
+    "anchor": {
+      "delta_pp": 4.948,
+      "gained": 31,
+      "lost": 12,
+      "cluster_ci95": [
+        1.57,
+        8.29
+      ]
+    },
+    "native_evidence": {
+      "delta_pp": 5.4688,
+      "gained": 34,
+      "lost": 13,
+      "cluster_ci95": [
+        2.09,
+        8.9
+      ]
+    }
+  },
+  "against_anchor": {
+    "baseline": {
+      "delta_pp": -4.948,
+      "gained": 12,
+      "lost": 31,
+      "cluster_ci95": [
+        -8.29,
+        -1.57
+      ]
+    },
+    "native_evidence": {
+      "delta_pp": 0.5208,
+      "gained": 11,
+      "lost": 9,
+      "cluster_ci95": [
+        -1.84,
+        2.82
+      ]
+    }
+  },
+  "correct_by_repository": {
+    "lwb2099-stable_diffusion_pytorch-dbdb663": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "egrinstein-gnn_ssl-74c7b5a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Tlntin-ChatGLM2-6B-TensorRT-bd55117": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 2
+    },
+    "google-lineax-4e8a44a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 2
+    },
+    "ches-001-metatune-278c315": {
+      "baseline": 2,
+      "anchor": 2,
+      "native_evidence": 2,
+      "n": 2
+    },
+    "yangbang18-ZeroNLG-bbd3f33": {
+      "baseline": 2,
+      "anchor": 2,
+      "native_evidence": 2,
+      "n": 2
+    },
+    "uezo-aiavatarkit-37d28f7": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 2
+    },
+    "dmemsys-SMART-dc4de6f": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 2
+    },
+    "OHDSI-Apollo-57fa612": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 2
+    },
+    "speedb-io-log-parser-d600b0e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 2
+    },
+    "TheStageAI-TorchIntegral-baf578b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "thuliu-yt16-dualvector-e5ae56e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 2
+    },
+    "OpenGSL-OpenGSL-b40738c": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 2
+    },
+    "Zhendong-Wang-Patch-Diffusion-929b0c0": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 2
+    },
+    "graphcore-PopTransformer-1314598": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 2
+    },
+    "BrianPugh-tamp-85634f4": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "esnya-lm-talkbot-f072b85": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "scottjiao-SlotGAT_ICML23-4aa4583": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "dpasse-extr-f695d3c": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Gage-Technologies-embedding-server-6b66d47": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Adeon18-Mori-Bazius-Backend-f33b8ba": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Adam-Vandervorst-PyBHV-ff5dcca": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "epfml-landmark-attention-111ee30": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "uripeled2-llm-client-sdk-66af541": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ryongithub-GatedPromptTuning-1de14b5": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "david-stan-dagfed-chain-0a60a23": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "AlexGidiotis-gpt-light-ae75a5e": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "omron-sinicx-action-constrained-RL-benchmark-47b85fb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ppoitier-sign-language-tools-46eadf9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "evalplus-evalplus-8b713cd": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "yairl-r1xbot-5323f61": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "JunbongJang-contour-tracking-1219b66": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "GenBench-genbench_cbt-caa63fb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "weaweawe01-luajit_decompile-2b32d4b": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "JuniusLuo-VecLucene-8a47c91": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "shijiuchen-Nodens-5589567": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "tarsil-databasez-01b23b0": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "phac-nml-rebar-aef5b97": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Ying1123-llm-caching-multiplexing-2dc7e69": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "salesforce-AuditNLG-c473044": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "minyoungg-vqtorch-d0022ea": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "GChristensen-deepfloyd_if_lab-4644b93": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "thismlguy-code-genie-58f789c": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "apple-ml-tract-ad25296": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "congtuong-docile-44e4fce": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "willleeney-ugle-7cfe1b3": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "build-aau-lcabyg_web_api_doc-b001c5d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pygfx-gfxmorph-0a3a9d9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "smpanaro-more-ane-transformers-d5aec6f": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "YangXiaocui1215-GMP-d3cb04f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Innocentsax-AirBnB_clone-a48e44b": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "argus-hdps-rico-426daa0": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "OpenGVLab-VideoMAEv2-9492db0": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "axelmunch-laser-tag-38f6fc0": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "elementsinteractive-twyn-4517d87": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "devchat-ai-devchat-a8c53d2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "yotakayama-STLCCP-edcfad4": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "prophecy-io-spark-ai-fd52ad1": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "AdaptChat-adapt.py-9e079c0": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Stevenic-promptrix-py-6ed7059": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "yangalan123-Amortized-Interpretability-13e3500": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "entangled-entangled.py-4dcbb63": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "GoogleCloudPlatform-alloydb-python-connector-a397ea7": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "sprite-neu-SPREAD-API-a2ee03a": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "jdum-asciinema-scene-82f586d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "marcpage-pylavi-90a3e81": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "vectara-vectara-ingest-0a867f1": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "deepmatterltd-rdfreader-a811645": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Mattie-chatsnack-94305b2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "blurry-dev-blurry-1d20aad": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Mikanwolfe-Kuro-55d0744": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "cibere-kick.py-03541c0": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "theneonwhale-frt-photo-share-6659afb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "odtuyzt-chrono-kit-923b505": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "knrdl-acme-ca-server-53598ad": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "wolfhoundgelert-xman-1da4d2d": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "jamescalam-ask-lex-plugin-3769174": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "SEIAROTg-autobean-format-2a51179": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "adrienbrignon-mkdocs-exporter-bdbd7b5": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Cerlancism-faster-whisper-webui-884f5fd": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "mboot-github-WhoisDomain-0b5dbb3": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "orsinium-labs-pytypest-80c40ed": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "FabienRoger-concistency-lenses-6500b44": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "jiggy-ai-jiggybase-068b82b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "husisy-arxiv-gpt-ef98efb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pro470-Live-Save-for-Blender-3b5c1c2": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "heshuting555-PAP-FZS3D-e3fc6cb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "run-llama-llama-lab-3364c9e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "questdb-questdb-connect-459ecb6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "microsoft-gpt-review-b0b9842": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "krishnaik06-Text-Summarization-NLP-Project-3308112": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tongyuantongyu-cycmunet-3c34dbe": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "shug2k-content-review-tool-93305bb": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "chrisli-kw-AutoTradingPlatform-e59fcfe": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "mlfoundations-dataset2metadata-a673a83": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "anarchy-ai-LLM-VM-83da960": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "NVIDIA-ISAAC-ROS-ros2_benchmark-d7725da": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tmori-generative-agents-81cabfd": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "K024-chatglm-q-eab6472": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "voneiden-ocp-freecad-cam-4813dc9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "paulpanwang-Cas6D-245489d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "inWeb3ai-chatWeb3-cf1c933": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "danilonumeroso-dar-64e8631": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "amazon-science-ope-learn-action-embeddings-4ff26bf": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "continue-revolution-sd-webui-segment-anything-5df716b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "nobu-g-JGLUE-evaluation-scripts-2a39b31": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "dbt-labs-dbt-meshify-a11e507": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "techonomydev-django-crispy-tableselect-e2e7016": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "maxvanspengler-hyperbolic_learning_library-f6cfca3": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pycob-pyvibe-1c1c138": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "lskyset-priconne-asset-extractor-3d54812": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "aws-samples-amazon-codewhisperer-immersion-day-7b3dc66": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Open-Swarm-Net-GPT-Swarm-edfddce": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tungduongbk-airflow-custom-plugins-f0f571d": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Facico-Chinese-Vicuna-1c4cbfc": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "remixer-dec-botality-ii-f8402d5": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "chunbolang-R2Net-856e1cc": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "xbpeng-rl_assignments-cdb92a8": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "medley56-space_packet_parser-d94290c": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "last-war-photoshare-fastapi-67888ff": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "jfamestad-TexasHoldemAgents-a171a13": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "v-mikhaylov-tfold-release-e2bae1f": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "gnbonney-SymLogos-08a26af": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "iqmo-org-magic_duckdb-62e6fcc": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bytedance-uss-0c15a08": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bond-anton-BDPotentiometer-872a7e2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "callowayproject-bump-my-version-0cf1cb5": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pimoroni-badger2040-24d6eb6": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "taptorestart-forms-40b1a91": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "francoismdj-netbox-kea-dhcp-f53d9df": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "dSupertramp-PubGPT-253ec52": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "viper-framework-viper2-bd8aa34": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "oriyor-reasoning-on-cots-9ae01ce": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "deadblue-py115-ecdcb93": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Typing-Monkeys-complex-network-link-prediction-cf69190": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "netorc-community-netorc-324512e": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Donkie-Spoolman-2fcfc38": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "kiran94-prfiesta-c37e012": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "nccgroup-libslub-7732a54": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "IntelLabs-GraVi-T-08d95be": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "libsql-libsql-client-py-484c7d3": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "graphcore-research-unit-scaling-demo-9d9daed": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tricktreat-PromptNER-3857235": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "BioMag-mtbi_meeg-b757aa8": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "EdwardLeeLPZ-PowerBEV-7ead4ce": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "czczup-GPTrans-1f6f651": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "RobertoCorti-gptravel-bcf49dd": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "SAIC-iSmart-API-saic-python-client-29b99ad": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "JohnnyIrvin-shell-craft-26a7af7": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "javiber-scrat-748926a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "brdav-cma-fdae11a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "f-inc-dynamic-e4036a7": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "crypto-jobs-fyi-crawler-b0596e6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "decodableco-dbt-decodable-8ef941c": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "deep-diver-PingPong-7ace26b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "FrancescoSaverioZuppichini-LinkedInGPT-e0c1552": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "HiPer0-HiPer-48a2f6e": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "imaginationtech-constrainedrandom-db5b49a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bytewax-rt-embed-7069fc6": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "davisyoshida-qax-34f0905": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "DAMO-NLP-SG-MT-LLaMA-c72f7db": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "s41m0n-enid-227634a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "opensean-kedro-graphql-75c7dae": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "crowdgames-sturgeon-pub-a235e6d": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "DFilyushin-habr-project-inn-0465f4f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "gabacode-chatGPDP-4701532": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "manoskary-vocsep_ijcai2023-ae7bef9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "yoheinakajima-babyagi-d10b08c": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ingra14m-mipnerf360-pytorch-bfc1e77": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "RTIInternational-teehr-2bd727d": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ansys-pyaedt-toolkit-template-73b2fc9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "david-a-jetter-pydantic-dynamo-ff0aa6d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "neo4j-NaLLM-ca04662": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "awslabs-decode-answer-logical-form-08d5790": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "irgolic-AutoPR-10e2891": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "facebookresearch-AudioDec-9b49838": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "teelinsan-parallel-decoding-b16a009": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "livekit-client-sdk-python-b14fa6c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "geoffwhittington-meshtastic-matrix-relay-ffe969f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "continuum-llms-acad-gpt-9513178": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "microsoft-DPSDA-79f0868": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ZX-Yin-ms-nerf-9009137": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ortursucceeh-Project-PhotoShare-1942d61": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "AICPS-RS2G-b4e985f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "kumitterer-matrix-gptbot-d2c6682": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "microsoft-deep-language-networks-e7accd0": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "babylm-baseline-pretraining-43acf2a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "mihirh19-todo_web_app-fed9043": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "StigLidu-AutoTruss-ffb5707": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "opticore-netbox-celery-553cbe6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "EmbedInAI-EmbedInDB-b2d7852": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "JerryYLi-svitt-c8806b3": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "sweetice-PEER-CVPR23-142442f": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "freddyaboulton-gradio-tools-f0297df": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "jfc43-stratified-adv-rej-bfdc043": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "mp3guy-SymE3-445731e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "cupidbow20000-cosmos20000-049e193": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "IntelligenzaArtificiale-Free-Auto-GPT-095e991": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Genentech-walk-jump-3cfaa37": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "davidmaamoaix-singleline-311d35f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Jackory-RPBT-dbf3696": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "diptanu-indexify-216ecf2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "kaiko-ai-typedspark-cf5bc65": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "nyaarium-blender-nyaatools-4fc69af": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "slonogram-slonogram-9f86552": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ZhengPeng7-CoSOD_fps_collection-bee3764": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "aiplan4eu-UP4ROS-59c1358": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "alteryx-locust-grasshopper-632db06": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "liuzuxin-OSRL-6ede2c2": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "fuzzylabs-matcha-examples-c780c2e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "obahamonde-aiofauna-67993d2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Sygil-Dev-muse-maskgit-pytorch-7d7c00c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "rosemary666-chatgpt-3adfb2d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pomponchik-instld-1df14ba": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "lhenault-simpleAI-1ac4954": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "rgbkrk-chatlab-c126c9f": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "wheretrue-biobear-5be051c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "hyp3rd-telegram-discord-bridge-24fa2fb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "LLukas22-llm-rs-python-90e5e70": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "swan-utokyo-deir-385d351": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "mecene-studio-debugGpt-20e9b61": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Materials-Data-Science-and-Informatics-somesy-a47ca93": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "dichem-django-excel-report-686e1da": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "EleutherAI-concept-erasure-0d4dbcb": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "iryna-kondr-scikit-llm-38ad5e9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "log10-io-log10-d605f37": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bxdoan-venom-auto-da0fcfa": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ini-multigrid-01ee811": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ergodicio-adept-2c7eee5": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Cybereason-eztw-94a0ae9": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "wm-pxel-langchain-testbench-53701f9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Herta-villa-Herta-villa-SDK-c862c3b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "eimenhmdt-autoresearcher-5235ee7": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "LeoMo-27-FastAPI-template-f19c7aa": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pitaya1001-hta-c83dc5c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "patio-python-patio-f65bd65": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "chainstacklabs-chainbench-177c49e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Lightning-AI-lit-llama-da71ade": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Textualize-frogmouth-965b92e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "lxjmaster-ja3requests-90a33e6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "hcmlab-GANonymization-a917aba": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "20171130-llmux-249dcdb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "paulromano-endf-python-745bbb5": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "satyapravin-Deribit-Option-Arb-c6fead7": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ch3njust1n-generative-api-a2ac928": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "lambrou-SemTerm-b57ef90": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "kit-cel-mokka-8a555d9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "isayahc-Semi-Automated-Youtube-Channel-80b0201": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "iuiaoin-wechat-gptbot-b379085": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Kubenew-ChaosGPT-2c40353": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "chrisdewa-ardilla-312a373": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "light1726-BetaVAE_VC-08902f2": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "kabachuha-sd-webui-text2video-20ead10": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "griffinbholt-decisionmaking-code-py-e08645e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "slewie-HypONIC-5b95063": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bufbuild-protovalidate-python-2eee9ba": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "datasig-ac-uk-RoughPy-fbd9016": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ironwoodcall-TagTracker-bb1e3d9": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "AntonOsika-gpt-engineer-fc80507": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "OvO1111-EfficientSubclassLearning-afdd90e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "hugofloresgarcia-vampnet-6de4eeb": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "HelsinkiUniCollab-WeatherBasedRecommender-cfd21fd": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "drubinstein-python-compose-f3ab44c": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "leandl-wvalidate-8cb9603": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "xrcyz-dpg-swisscontrols-9412ad4": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "microsoft-seqrecord-55c8d91": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "dmlc-tl2cgen-9d135f4": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "SindiLab-scANNA-b65b3d8": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Priesemann-Group-nninfo-8289154": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Stardust-hyx-Instruction_Tuning-62e36d0": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "eloimoliner-BABE-777b624": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "sauljabin-kayak-9fc4a65": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "dropreg-ChatMLM-273477a": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "thb1314-maskrcnn-tensorrt-1bafff6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "lucmos-powermanim-1bcf62a": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "BlueBrain-Currentscape-29753e8": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "gdsfactory-kplugins-7a5f7b4": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "vladkens-twscrape-4f2ee7f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Thetacz-nautobot-plugin-device-resources-4caef01": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "nicolasebastianelli-speech-ai-323473b": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "metalbobinou-python-ListComparator-00b6794": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ChuloAI-BrainChulo-cacf3ac": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "quarkslab-pastis-d790def": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "wxian3-NeuroLens-380d68c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "continuum-llms-chatgpt-memory-ee08ccc": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "solo-spice-sospice-64c941b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "melMass-comfy_mtb-3b07984": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "utiasDSL-fmpc_socp-de13764": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tigrisdata-tigris-client-python-667d484": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "piercefreeman-vectordb-orm-0b7fe7d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "fivexl-terraform-aws-sso-elevator-fd46f09": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "usecakework-async-backend-c288d0b": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "jannerm-ddpo-f0b6ca7": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bazingagin-npc_gzip-928659e": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "adobe-aepp-0e23c55": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Arbol-Project-gridded-etl-tools-320efc1": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "vsiegel-thoughttree-84b1498": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "amd-Open-Field-Health-Check-415e8a6": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "deep-diver-TFX-WandB-05c63c4": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "NREL-BuildingsBench-cc4b03d": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "chunmeifeng-FedPR-f5c3e67": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "chatnoir-eu-web-content-extraction-benchmark-221b650": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "virtualzx-nad-easy_llm_agents-8a29505": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "knexer-ai-storyteller-86da1d3": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "KimmiShi-TorchDistPackage-cc385cc": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "open-mmlab-Multimodal-GPT-9c73e47": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "hbqjzx-wxxiaozhi-dfc4a65": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "somaonishi-MTR-33b87b3": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "kadirnar-segment-anything-video-039392c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "doublewinter0-auto-dns-d9e3a40": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "canpool-QxRibbon-4bbd7f5": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "FizzleDorf-AIT-ad34668": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "valentingol-cliconfig-c772180": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "3dlg-hcvc-M3DRef-CLIP-420419e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "probcomp-LLaMPPL-56ef219": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "kaiokendev-superbig-be5500b": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "fbdp1202-tts_data_engine-02353ab": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "alex-zaikman-fastapi-postgres-tmpl-cc200aa": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "UMEssen-matrix-scala-bd97a56": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "janghyuk-choi-slot-attention-lightning-2993443": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "camenduru-minigpt4-439e050": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "doccano-doccano-mini-0ef6c33": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "edsaav-nail-64acdc6": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pawelkn-xapi-python-788a721": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Zhang-Zhiyuan-zzy-hotpot-3a13089": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "xsfa-pointstorm-ede28ec": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "Hxyou-IdealGPT-54f5acf": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "google-research-precondition-861d2da": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "penvm-penvm-1846b0f": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "blurgyy-jaxngp-adbe49e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "bharatsubedi-PARseq_torch-8ffcb95": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "pnkraemer-matfree-9b88279": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ZJUM3-LLMEval_RCC-a731888": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "mobarski-aidapter-48fd7a8": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "KyGao-ABGNN-1832ca7": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "jtext-103-jddb-077b729": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "sebastienrousseau-pain001-86a271f": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "happen2me-subgraph-retrieval-toolkit-5655cb3": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "maybelinot-yamx-5e304a5": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "IBM-domain-adaptive-attribution-robustness-b4c2bee": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "UKPLab-nlpeer-f81f4bb": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "entbappy-cnnClassifier-acadb8a": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "rmihaylov-falcontune-6bd029e": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "steklyashka33-Minecraft-Mod-Translator-92de64d": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "chrisrude-oobabot-fa234d6": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "peach-db-peachdb-0fb089b": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "jborean93-dpapi-ng-57143c3": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "edarchimbaud-systematic-trading-a9fec02": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "gorarakelyan-langchain-chatbot-72a8678": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "tricktreat-DiffusionNER-cb095cd": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "quarkslab-tritondse-9805288": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "pp-mo-ncdata-555ff35": {
+      "baseline": 1,
+      "anchor": 0,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "ml-research-SLASH-8d0f42d": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "ycc140-fastapi_messaging-bed8c86": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "CERT-EDF-generaptor-e71eb4c": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "CircuitSacul-io-775ac7c": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "briandelmsft-STAT-Function-f91d421": {
+      "baseline": 1,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    },
+    "hq0709-Depth-NeuS-49d93d4": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "roboflow-cvevals-4d29537": {
+      "baseline": 0,
+      "anchor": 0,
+      "native_evidence": 0,
+      "n": 1
+    },
+    "colindecourt-darod-ab4878e": {
+      "baseline": 0,
+      "anchor": 1,
+      "native_evidence": 1,
+      "n": 1
+    }
+  }
+}

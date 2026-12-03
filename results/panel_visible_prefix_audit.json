@@ -1,0 +1,87 @@
+{
+ "cceval": {
+  "stats": {
+   "n": 768,
+   "raw_equal": 768
+  },
+  "discrepant": {}
+ },
+ "repoapi": {
+  "stats": {
+   "n": 768,
+   "raw_equal": 500
+  },
+  "discrepant": {
+   "huggingface_evaluate/11": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/22": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/25": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/34": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/61": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/73": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/99": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/125": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/127": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/144": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/179": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/182": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/185": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ],
+   "huggingface_evaluate/191": [
+    "baseline",
+    "budget_only",
+    "anchor"
+   ]
+  }
+ }
+}

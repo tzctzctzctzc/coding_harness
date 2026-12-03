@@ -1,0 +1,64 @@
+{
+  "split": "hold",
+  "model": "1.5B",
+  "n": 400,
+  "repositories": 171,
+  "metrics": {
+    "left_newline": {
+      "correct": 113,
+      "em": 28.25,
+      "member_correct": 240,
+      "comment_stripped_correct": 114
+    },
+    "left_newline_uses": {
+      "correct": 127,
+      "em": 31.75,
+      "member_correct": 272,
+      "comment_stripped_correct": 128
+    },
+    "left_newline_api": {
+      "correct": 127,
+      "em": 31.75,
+      "member_correct": 269,
+      "comment_stripped_correct": 128
+    },
+    "left_newline_flat": {
+      "correct": 126,
+      "em": 31.5,
+      "member_correct": 271,
+      "comment_stripped_correct": 127
+    }
+  },
+  "paired": {
+    "left_newline_uses": {
+      "baseline": "left_newline",
+      "gained": 21,
+      "lost": 7,
+      "delta_pp": 3.5,
+      "cluster_ci95": [
+        0.96,
+        6.17
+      ]
+    },
+    "left_newline_api": {
+      "baseline": "left_newline",
+      "gained": 19,
+      "lost": 5,
+      "delta_pp": 3.5,
+      "cluster_ci95": [
+        1.17,
+        6.08
+      ]
+    },
+    "left_newline_flat": {
+      "baseline": "left_newline",
+      "gained": 20,
+      "lost": 7,
+      "delta_pp": 3.25,
+      "cluster_ci95": [
+        0.8,
+        5.79
+      ]
+    }
+  }
+}
