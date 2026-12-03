@@ -1,0 +1,68 @@
+[
+  {
+    "Path": "LICENSE",
+    "Revision": "fba804f0186a9191465292adc520b273956ff35c",
+    "Size": 7388,
+    "Sha256": "ef52482bb785733093dc9a2e8edd8e764c77d12d8e9d8f10a80c9b547d32d0f9"
+  },
+  {
+    "Path": "config.json",
+    "Revision": "ac059254f4aa58c1078b15635a33f6de9b96f0fa",
+    "Size": 661,
+    "Sha256": "b65e3c13e0ce243782cb02c6643cec2dfa404d44237993a1acf3fee38edf369d"
+  },
+  {
+    "Path": "configuration.json",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 73,
+    "Sha256": "f888421726665e8a84b738eed42a64875aed79de8be7daade851ac8bf4c0cef9"
+  },
+  {
+    "Path": "generation_config.json",
+    "Revision": "ac059254f4aa58c1078b15635a33f6de9b96f0fa",
+    "Size": 139,
+    "Sha256": "215d4506cf90f3590fe821bee47dc92e99caa06f2c1b36076693b5209980009c"
+  },
+  {
+    "Path": "merges.txt",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 1671839,
+    "Sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+  },
+  {
+    "Path": "model-00001-of-00002.safetensors",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 4957560304,
+    "Sha256": "f4528d2c6caa86a8f922f26675abff773a9b7dd1ccf255eb97255ae76373ada9"
+  },
+  {
+    "Path": "model-00002-of-00002.safetensors",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 1214366696,
+    "Sha256": "007c3310312712a7762fd0d1db92de9be7cedb2e6eb6dc0afff74f143a9dbb23"
+  },
+  {
+    "Path": "model.safetensors.index.json",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 35581,
+    "Sha256": "7b85f79fd7612df2e5d7f03d7f92d65c8967f790a331146ca7f45658823060d3"
+  },
+  {
+    "Path": "tokenizer.json",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 7031645,
+    "Sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  {
+    "Path": "tokenizer_config.json",
+    "Revision": "ac059254f4aa58c1078b15635a33f6de9b96f0fa",
+    "Size": 7228,
+    "Sha256": "283ec39d07ebfd1904aa2dee3c7d73524ed96c489fdb3915629900d3ab3ac319"
+  },
+  {
+    "Path": "vocab.json",
+    "Revision": "e0665fd916802132574762d09d211908d381bdc0",
+    "Size": 2776833,
+    "Sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  }
+]

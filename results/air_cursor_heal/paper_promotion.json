@@ -1,0 +1,16 @@
+{
+  "expanded_development": {
+    "n": 504,
+    "baseline": 231,
+    "healed": 238,
+    "wins": 17,
+    "losses": 10,
+    "gain_pp": 1.3888888888888888,
+    "repo_interval": [
+      -0.40816326530612246,
+      3.3783783783783785
+    ]
+  },
+  "development_min_gain_pp": 2,
+  "confirmation_min_gain_pp": 1.5
+}

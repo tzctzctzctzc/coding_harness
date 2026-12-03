@@ -1,0 +1,384 @@
+{"key": "cceval-92bdabcc77226ea61db96e99dd862cb6e8c1dd71696a64fa23abb8c8fb36d4a1", "text": "zeros((len(examples), max_length), dtype=torch.long)", "n": 13}
+{"key": "cceval-be54d0c5e40fb1e0320653426c1d1af40148b392c866e75b4c306514ccd7d178", "text": "misc.graph_utils.get_all_convergence(graph, graph.nodes()[0], None)", "n": 16}
+{"key": "cceval-58186dc42399f62c98c66d685b2a303fdb76cb68a82410a13dfaaa43431bd18c", "text": "_rand_int(room_top[1] + 1, room_top[1] + room_size[1] - 1)", "n": 26}
+{"key": "cceval-c05181a82d87fecee13e77a1e344accb2ec8db4c82d913a81731d3977893d4ce", "text": "query(query_input=query, modality=\"text\", namespace=None, top_k=top_k)", "n": 18}
+{"key": "cceval-daf6c560451d7e4135b073acab90268e1145d4249388cdfc8eefb08fc853d0d4", "text": "Transformer(self.ctx))", "n": 4}
+{"key": "cceval-1207a34db882d5a7247746c4106e2fa729239264fd9bc6350cfd7e38ebbd8789", "text": "send_matrix_message(", "n": 4}
+{"key": "cceval-f876a23877121d17934f624d211cc7b1704a05c8f392331b01d01b3c9f862435", "text": "_end_time_label", "n": 4}
+{"key": "cceval-739ddc7bec7a0e212d80fb12d439c366d6b6f2e9a2c87df2c6ba0c489c2f3fa8", "text": "tokenizer_by_name(), **Pythia.tokenizer_by_name()}", "n": 13}
+{"key": "cceval-5c0cf81c13ad46b4d2e3a28667af1856f1c7fd3de4378b868a6d2f215a377965", "text": "fori_loop(lower, upper, body_fun, init_val)", "n": 13}
+{"key": "cceval-738475fb7120d72b10dbbffe40916214461d5ac4793fd2be5622929c03538333", "text": "get(\"suffix_forward\")", "n": 5}
+{"key": "cceval-c8ee11e30245e5bfb357d8c31ce91803c0fc6fb95f4094d68b7c13b251bbde7a", "text": "model.encode(text)", "n": 4}
+{"key": "cceval-033b1c7dd02aa58375e1cbc1a0c5bcff5636c92533fd764f02ae9624e1e585b3", "text": "write(decompressed)", "n": 4}
+{"key": "cceval-def3f4b46681d486dd7fd3c473d909c5eda3064d3d9339c3efe55af061162fa2", "text": "bind(\"<<NotebookTabChanged>>\", update_notebook_height)", "n": 15}
+{"key": "cceval-8b2268d40aaaceed99928135f525e27a49ae03db51c7a6e6f6a4701718ea3c65", "text": "id, component_id=component_text.id, answer=\"This is answer.\")", "n": 15}
+{"key": "cceval-15f3318cf952c8a766cafc01ec744f2355c3a9cc5c67d8310dea81c7bf89a55d", "text": "ImageButton.value):", "n": 3}
+{"key": "cceval-d01e67fb12512095c04ec07422b6f004402dd14cceac10bbaf790dc9ff28e116", "text": "GrpcServiceServicer):", "n": 6}
+{"key": "cceval-5d82e92b33d154f18f67684e15d7f005b3f29228f6221a00079e98aaf9175f48", "text": "filter(f'c.release == \"{release_version}\"')", "n": 11}
+{"key": "cceval-48f30fc303dd84a6827a205a2b8f50d2a3b07450e07ae4b1ef616462feac12f9", "text": "update(", "n": 2}
+{"key": "cceval-7cb9dacbf884adda66a0fd6972885954b84dc5ac6497ca5bc064e2ac2c9751e0", "text": "get_roberta_func()", "n": 6}
+{"key": "cceval-4c5f55b04409172a92be60ad7d89c9a94bd0ee2c3bfe88eb4cf805740c152a11", "text": "add(Message(self.human_prefix, input_str), Message(self.ai_prefix, output_str))", "n": 18}
+{"key": "cceval-6c08ca5ba2127e5e8a828e20a0290aae9aa31bbb3bc2d954b03dbd5e7c35263f", "text": "run_swarm(1500)", "n": 9}
+{"key": "cceval-18510c20284ece7ab1fb77c26996dcb4fb1bc939c7ede07a3a53130b22714e2e", "text": "info(f\"Found {len(contents)} contents\")", "n": 10}
+{"key": "cceval-c5d9badfd4cec94ca1a217ccbebc2eff990659dfc1ab8b161c666d908a4bb490", "text": "format_value([1, None, 2]) == [1, 2]", "n": 17}
+{"key": "cceval-15f09e80cc1f38d83018238f5e9fe18cd402235bf27620cfe23166187b0a55b3", "text": "split(num_proposals_per_img, 0)", "n": 10}
+{"key": "cceval-8ae0649cf354cb3693b9d07bb5e2656a9de25ce87e6e73d02d906b5355ab24fd", "text": "Molecule.read_from(os.path.join(hp.hp_root, '..', 'test', 'inputs', 'struct', 'abnormal_output.log'), 'g16log')", "n": 34}
+{"key": "cceval-023e9c47ff6fcdefdcb8257becfbba7e2a831cdc5422b8d4bbfc876814057e39", "text": "raise_count < self.raise_limit:", "n": 7}
+{"key": "cceval-74590b01e4610db2957ef364c02ad1f0dffb6938c92b74804847cc684deb1a11", "text": "model", "n": 2}
+{"key": "cceval-862bc7e557071975b469562c89cb09d9443a2eca6ee23f87539abb8546dced56", "text": "edge_index, hg.num_nodes, 16)", "n": 11}
+{"key": "cceval-7fd831caa1d4432b54dba01b0e457084224951bb00922b8acceffc61bcc762ba", "text": "parameters()) == sum(", "n": 5}
+{"key": "cceval-9b4ccd8114bd50347aa7b7f2ff6e37369a86619214d224839f035b13c8f59385", "text": "_hash)}\"", "n": 2}
+{"key": "cceval-ede94d55941e49d74456ef1eefd93b2323c8026e834310b1a64889272345379c", "text": "filter_text_by_list(x_word_segments,swear_word_list)", "n": 13}
+{"key": "cceval-1b86ad1940970ef25315e1a724227c2d830dbb50f9fdb4d68d28c4f40617efd1", "text": "info('Computing histogram')", "n": 6}
+{"key": "cceval-16d01ece663cef2cbd4d9534f1beaa7e445ab5a6714f24067327e54e21a0481b", "text": "spark.createDataFrame([r(ts, msg, thread_ts) for ts, msg, thread_ts in msgs])", "n": 22}
+{"key": "cceval-2200949f25a2b0bd95b704f57503e590d8aa16c7fa2c737c3c4f55892cdab615", "text": "get_grad_norm_(model.parameters())", "n": 7}
+{"key": "cceval-ebabc211c55133366a10efaf20ead553d8be3623a9084965eae77db26dc49ac7", "text": "configure_logger(self._root_folder, self._log_verbosity)", "n": 14}
+{"key": "cceval-489e225c430953bbb907afe91a7f4de4ce9bec83564ace27cf8dad40443ad1e8", "text": "CdmDataWithLabels):", "n": 6}
+{"key": "cceval-8f9a7e3b71271eecd6ba4f99aadbb71bb7e467ce5c9c209e8195f2ac1c72e439", "text": "get_relevant(\"Sample\", 1)", "n": 9}
+{"key": "cceval-50d223643dc2ff22f4d13c0c27dec589a9aa02ec99fc3a38cc340779608cf960", "text": "order(coin, True, sz, px, {\"limit\": {\"tif\": \"Gtc\"}})", "n": 21}
+{"key": "cceval-31d0190efea1e5331916dc5fed6e0ba8359edfe259e6d1a13159a68f0c6a21b7", "text": "ensure_branch_exists()", "n": 4}
+{"key": "cceval-26956552dbb62486082504e8d385748922d706564668e68a10d720808d765c70", "text": "api_key_header, auto_error=False)", "n": 8}
+{"key": "cceval-d86e1137d40e14aab24f88cbcd0a7f32516e206bb872059505fab2ab1db0e2f6", "text": "build_agent(expert_config, self._env, self._device)", "n": 14}
+{"key": "cceval-c1e57de0522602202cd0c3c19fac604f94bbcdbaa035b061355ffe2646388cbb", "text": "get_user_by_email(body.email, db)", "n": 9}
+{"key": "cceval-651f66d2e9114ccb0c669b9a0b79a01a8df0e95395c6415a68c99b1d3684e712", "text": "one, contents))", "n": 4}
+{"key": "cceval-6a5e5a94c588ab05c967e87fda60ad379df739302fc111a0236dff47244df1d5", "text": "lambda_handler(event, context=None)", "n": 7}
+{"key": "cceval-fd8c134bb23fdf51e5198bc535eab77c075f9ec0c0790dc5b2f7e71bdab71122", "text": "estimate_score_bw_embs(input_test_embs, nmr_embs)", "n": 15}
+{"key": "cceval-7670c9014ce2a53872bb486452b465f0e37a5452231d269697a57fdd79994c16", "text": "DEBUG):", "n": 2}
+{"key": "cceval-59c76090be7c995393c28b4df04702c8fbac5f61ef4883f4a4f87244508efc35", "text": "add_conversation(Memory(conversation_id=\"test_conversation\"))", "n": 13}
+{"key": "cceval-10c7f3a6db7d7492c0fc5873c36a8eb9909d6220940f21cfe01d2e81139cf5af", "text": "Embedding.create(input=input, model=self.model)[\"data\"][0][", "n": 15}
+{"key": "cceval-9d1cb33ba02aaf5af6d4484372bad7a3fdafcea301282bb972d4b62d8fa97bf8", "text": "query(", "n": 2}
+{"key": "cceval-598e43c56b17bf0ac9a33f546a1cbe2cfcac4e89f1a7b8bc0fa1b22903ad81ed", "text": "dump_to_string(ConditionalData(None))", "n": 8}
+{"key": "cceval-16b49315591f8b09d9e119c0eee726abf5b636cf29c54cb52626fc4bc88b18c9", "text": "slash_slot_attention('shapeworld4', experiments['shapeworld4'])", "n": 17}
+{"key": "cceval-57f1f9adce4c5e4ffa1754254c6f6b256c4b37ef7840c814a45922a8d3cbe8d1", "text": "get_path(\"cache_root\"), rel_path))", "n": 9}
+{"key": "cceval-853954bcc66264f1a79e73ff2377321eeb554a7e90adadb303e13ed9bd8e3d26", "text": "_outdoor_score(temperature, wind_speed, humidity, precipitation, clouds, sunrise, sunset, cur_time)", "n": 22}
+{"key": "cceval-6f8d40177b3ff1f87cddae064817e45a0095795cd1ef67dd2e7c9625d8eaa645", "text": "cdr_types])", "n": 4}
+{"key": "cceval-5f6a2abbea5c287b75ac86f29ff0c5e608c761d7f125acba37ec8f9b0eb971fb", "text": "LOG_DIR, 'visualise'), exist_ok=True)", "n": 11}
+{"key": "cceval-637467d1a5d1bd22a56cb4364518030963bf45efa1e453ca4d5f322b533cf98e", "text": "metric_name}_iou_25\": iou_25_results, f\"{self.metric_name}_iou_50\": iou_50_results}", "n": 33}
+{"key": "cceval-e6581f9f7377d192375f1dd4aab7acc725fb2a7155c2c2a169fd711e220371eb", "text": "debug(f\"LOG10: Anthropic response: {response}\")", "n": 14}
+{"key": "cceval-02d7b74158bd59e319b509fc7c0027076ed6756de1413270f594f39e40d4b4e2", "text": "idxs, [0, 1])", "n": 10}
+{"key": "cceval-0d1e297b6e8deded92ad127e706711f52c3f3820edb731b429998f945d955c8c", "text": "get_output_path(experiment_name, trial.name) + \"/figs\"", "n": 15}
+{"key": "cceval-29b12692dced6978e95d67a9c84b0ab5b58d5c60b5cd0a7e4d1ab871e10563c5", "text": "default_label == \"Random\":", "n": 6}
+{"key": "cceval-33b08b83bebde4488fc1782659f517434c68cb6a06c095ce1c9451412c545117", "text": "add_constraint(abc, (\"a\", \"b\", \"c\"))", "n": 14}
+{"key": "cceval-16501000874f50f0232c775a52e7d1da198cca503c8beea49893431e8306bc97", "text": "DEFAULT_GROUP_SIZE):", "n": 4}
+{"key": "cceval-347ee6d5304f8424a0d8f8f52c81d5f706650f3d74c7e937a07596292b216c8d", "text": "Procgen:", "n": 3}
+{"key": "cceval-c210875dd8f1cf9158093c3c7e89d5aa69012bfc659c1a5a60208cf1926bc5cf", "text": "client.get(\"/ping\", headers=self.headers.auth)", "n": 10}
+{"key": "cceval-dadaf1a64edeb9b3aac0146fd93818755016274f28b929d2c8e4364e265c8d47", "text": "nn.VectorQuant:", "n": 4}
+{"key": "cceval-91d2c4ee0314e20100079b4a32a4ac15aafcf6fa3ae64efc7a30300baf3c29f3", "text": "info(f\"changing key to {openai.api_key}\")", "n": 12}
+{"key": "cceval-a1e9924a43653de52b1bcd05ac08deacae8a4df262ced32358d2a983dccf3cfa", "text": "pad_2d(relative_embeddings, pad=(0, 0, pad_length, pad_length), axis=1))", "n": 24}
+{"key": "cceval-5eda7d086526ea6c85c50e5a344c6442a47a3ab9587ad99f8430bd2f75d21096", "text": "select([name])]", "n": 4}
+{"key": "cceval-03b39644b854112d10211bbcac666f468b849752b3c7d03b560f91e523baa598", "text": "execute(query, variable_values={\"id\": str(mock_pipeline.id)})", "n": 13}
+{"key": "cceval-3b205b323f2f23a6bc3bd11d90b1a56d870a725614a477458b1c2b51a0cb2147", "text": "from_jsonnet(task_dir / \"config.jsonnet\")", "n": 11}
+{"key": "cceval-82f45ee9526dac1ff1388c5688afc2d5c04364d63ca3082d26c49bc900c6a075", "text": "update(loss=loss.item())", "n": 6}
+{"key": "cceval-20029f1f673cba254666ad4c52a1715ad9bd5db855fe46fe25e213eafa2ea370", "text": "update_base_model()", "n": 4}
+{"key": "cceval-92dcf98081add175d66718ebb935f589c5b8d1883dc5198fb695fd18d2287750", "text": "id}/collections\", model=CollectionPostRequest(display_name=display_name, description=description))", "n": 19}
+{"key": "cceval-c34c6210957fedd5e6f60624ee2cc88330f4423039130bdb7ec2624e2b4da501", "text": "store_by_text(text, entities)", "n": 7}
+{"key": "cceval-6c3f43984cc6362b79fa90bb70370fa051e165702325853774a11b513c2f1eff", "text": "NegativeCrossEntropyLoss()(preds_f, soft_fine)", "n": 13}
+{"key": "cceval-5515e4d9ff7f9d38a29688f9893c546e0d5588257cf5484accf6a2a347fcb09f", "text": "from_buffer_copy(self.consume(16)))", "n": 9}
+{"key": "cceval-87c74a00b4b90d16998de492a6409920c40afab7186b60ed083333727bb5f768", "text": "get_chain_id()", "n": 4}
+{"key": "cceval-5bd637e3bc096b700ea48d6628794c0b3fdd01942ecb09454c5991c76a776e1a", "text": "cprint('\\n=====[TEST] Loss: %.4f | Mean IoU: %f  =====\\n' % (test_loss, mean_IoU))", "n": 36}
+{"key": "cceval-18a44ed8cd5095ab322adc3c6f03c9e6cad88630a6b2015ec0b25ca42d5d74f3", "text": "is_debug_mode():", "n": 4}
+{"key": "cceval-b5f4e232aea8aacd9f4570ef9ceabfc19e24726b1a9f33d5f8a7aae759cd89a9", "text": "mle()", "n": 3}
+{"key": "cceval-bdfa2fca8fad0422722fceb470ad4eb4ea0f068b79e3b7129864421f52e96c91", "text": "Client(os.getenv(\"COHERE_API_KEY\"))", "n": 9}
+{"key": "cceval-1ba7cf3f47192902f5f26cb5433a913d1e1fcd69fb6380fcbc6f59c0c50fc159", "text": "scraper_type().getJobs(driver, company.jobs_url, company.company_name)", "n": 16}
+{"key": "cceval-1f662a23ba3809c3786c22da3b51797712d7449c5fe8d8c2bd1c3f2683d3f7b3", "text": "setup(\"fit\")", "n": 4}
+{"key": "cceval-e905a3d013060bbfc432074e1ef30224ba789c55ec1994823c0fd5e3c6eb2e9f", "text": "convert(response.plan_result.plan, upf_problem)", "n": 10}
+{"key": "cceval-43519a09080a8c8ea29325854133132923bcd10a98ff8793e7658c15b95dbe20", "text": "info('Training DAEGC')", "n": 7}
+{"key": "cceval-ed16cbd094f14d647e512c7e36a727ccd4a05055b4fd0f982a743e045015241c", "text": "EmbeddingModel):", "n": 4}
+{"key": "cceval-0f58ba52b6e7d9647a15ca59979882d8b4646bdcb624d8a281965e73740d1d5b", "text": "lerp(x, acc_w / acc_w[-1], ps / 100)", "n": 20}
+{"key": "cceval-7c58ac7cf8badd3f58a7c5ba6653494e8428dd13b58d24afb76814f35a3ebba9", "text": "client.submit(img, question, fn_index=0)", "n": 12}
+{"key": "cceval-dd9d19527369f355ef6b35d3c53ae21da63c4516875aa328bd15d3a56cbda723", "text": "rd_mol is None", "n": 6}
+{"key": "cceval-cf434b347ef192d8a41bf5c3bff3b4e2c73a37985f19a5ab0d64c7192ab0f7f4", "text": "conv_after_itp:", "n": 5}
+{"key": "cceval-ad7a7c784efff0c4c3592460b012626a7a437f7022d208b22afddbe2d6a3ec38", "text": "readRadarInstances(gt_filename)", "n": 7}
+{"key": "cceval-3e308f06602b7c617be00d7062779272540c547fa51028530ed0d9a00c21433c", "text": "get_model_parallel_rank())", "n": 5}
+{"key": "cceval-57c760284f38e0d1082bc74bacf9f4ff576f10509907eb08cbb53d732064da0b", "text": "retryOnNotReadyException(dataflow_id = \"test\", dataset_id= \"test\") == self.adhoc_success_response)", "n": 25}
+{"key": "cceval-64fd5bd62894803ffe844481e60a3023cce465d53778128fd9d6a814d0af9641", "text": "reset()", "n": 2}
+{"key": "cceval-1aa1408bfd96f9bdcf4442fae48052212a3f19b751ec7779bfbd74fc1d9aa396", "text": "to_polymorphic()", "n": 5}
+{"key": "cceval-bac7965de8d7374e574f15152294538de5020362789ec5af9f9025f947c459a8", "text": "file_extension_format())", "n": 4}
+{"key": "cceval-94078da7db5249330d6639f60d0677898b09a6b6f0393392a600ea94662891bb", "text": "add_CakeworkServicer_to_server(Cakework(), server)", "n": 14}
+{"key": "cceval-1877284dfdb92aadc95aa5d2c8e4d22c6f2c963ea24279f1fa4c67bf1108e719", "text": "email == admin.get('email')))", "n": 7}
+{"key": "cceval-60b5d185d0b4556e7ce8d4346ac05562fb0a91b4bba4ff104409e0419344c84c", "text": "generate(prompt_identification, max_length=1000)", "n": 13}
+{"key": "cceval-dd905168983f478f46cfac44911aaf45c4ff5fd4d7a1bdc0976e2ae5f687d9f1", "text": "convert_author(person)", "n": 4}
+{"key": "cceval-f0d6738ca895d92ccf49528570e4c178f5987b7e3a4b74b432bb92169c92d0a3", "text": "flow_to_warp(flow_uv)", "n": 7}
+{"key": "cceval-c732b0238451a3494abf9bfc31b15d1e98fd67b85777b3bcf3ec215b3cc5d8a0", "text": "replace(database=\"newdatabase\")", "n": 6}
+{"key": "cceval-d74efff6b0cb4ef40637690b336d6140e2ace6a4a21304cc0cc5464e43b76f9a", "text": "_alloydb_api_endpoint == \"https://alloydb.googleapis.com\"", "n": 15}
+{"key": "cceval-aa745b466fa0a00d00829af94ecd57bf4484327945e568388db203f2c0006a2d", "text": "format(research_question=research_question)", "n": 8}
+{"key": "cceval-6f595671c20e53ef035234524ebaeeec2cc4b56d5af75ee7e4a0f5a0ebde3c01", "text": "MI, {'k': 40})", "n": 9}
+{"key": "cceval-3a17452213f5bbaf908c70b0ee25bc39f989431423e43db8d9a0b3d8afda9b17", "text": "make_recommendation(verbose=True)", "n": 6}
+{"key": "cceval-e5dc6315c9f6fc1b9820d93613450bafda6294aa1176e88dc098ef382aa2d6e9", "text": "Button(\"Classify\")", "n": 5}
+{"key": "cceval-ddbfe0745c98bc6668a7da847d189870a7d32c01b1b2b3333fb70b4d053c7fc9", "text": "network(gene_scores)", "n": 5}
+{"key": "cceval-b9d674e0427a3c3d6748ead44c659f9196b94cf00d4624b680cf2548f8487bef", "text": "chat(content, tag_reset=False, tag_print=False, tag_return=True)", "n": 15}
+{"key": "cceval-c9f86b23af4c28657c01786bd5058e8db2314c5f39407e738147e813e623af73", "text": "subj not in grouped_entity_triples:", "n": 8}
+{"key": "cceval-db073ce253fc25bce77f79afeeda9eb5fbf0947d3f3f3bdc5fb3aafb2dc3c32a", "text": "eval, open(scores_file, 'w'))", "n": 9}
+{"key": "cceval-5ca34eabb9293fb8ee8cdb92389a6d336e9e2ef2c67bd319ca7e3a03bc46a630", "text": "update(**loss_msg_dict)", "n": 6}
+{"key": "cceval-c072cd09d4e97cf603411f41f2e895a9bb26dd9b425edb2acaa960cbe0c6a099", "text": "is_valid([]) == ValidatorReturn(True)", "n": 9}
+{"key": "cceval-a1347a31c0f9abb92b615d11fa6bc68256b8141e4c0b50be54206ae006272486", "text": "post_job, job.to_json())", "n": 7}
+{"key": "cceval-2450f58448fa64a85578e213100cc4a51f7ede8ee6fd766c65ecc0e89285a819", "text": "eval().to(args.device)", "n": 6}
+{"key": "cceval-0f164e181d80ca3b0562fb45a598544ad0181035d3185d2099fb59d6033f181e", "text": "_clm(self.float_a, self.float_b, self.float_ab)", "n": 14}
+{"key": "cceval-6094c4a43737741a247de9ae90b8b0e3b4b3d3cce15f30bc8af0f79df2dac469", "text": "get_users_with_username(\"artur\", session)", "n": 10}
+{"key": "cceval-1d7c93ebc4fdfbb6e5fc98d9bc82343234263965c37dc59528c99a16df0da71e", "text": "update(loss.item(), DCE.size(0))", "n": 10}
+{"key": "cceval-376dbdc1950670088acc311285b35dc0a67ae8395aa01bee08793336fff6c385", "text": "root_path, \"projects\", self.name)", "n": 9}
+{"key": "cceval-84e01567ec9f3de51710c5c403f8beec7e5be49df71c6c0d287d182a87f6e728", "text": "max_M)", "n": 3}
+{"key": "cceval-9dd1952176ce18374abb65e906aaeeb226bf98523c79296f5965ed5d49750f29", "text": "get_last_N_minute_stats(player_id, last_minutes)", "n": 11}
+{"key": "cceval-1732c3f6276d3f6c164f056215cd7e677c55d98e621757ac8252d1def8f0fe00", "text": "view(-1,1)}", "n": 6}
+{"key": "cceval-5d157b2c539f1396d84c1d735f6c03c183bd13b9a381e0cd60112f9a3e18bc2e", "text": "step(requests[t], cost_dist)", "n": 8}
+{"key": "cceval-31c961b62f073f6fe20085c02f9187f1e75720da6bba08deb1a7f50e1a711262", "text": "info(f\"Searching for: {input} in LTM\")", "n": 13}
+{"key": "cceval-1d32c9a805daa5f3d29988361915bf6b3ba08dd6cb98dc9d4d4415956575d5ad", "text": "cfg.s3_crawler.folder", "n": 7}
+{"key": "cceval-e2991dfe1473a6cbbd686006b65c6e2690fc7de19701502d3059b1438923632e", "text": "Model(", "n": 2}
+{"key": "cceval-e85693ad6d8f4ff87c9b7234b8bd1763c43ebebfc7c1d6097f54b2adda66697d", "text": "post_message(self.Goto(event.path))", "n": 9}
+{"key": "cceval-cd70a12e083d180b12b562d282666cc6ea79b2a1dd36f013d9d9bca5c76abd24", "text": "items(), key=lambda x: x[0], reverse=False)", "n": 13}
+{"key": "cceval-542a440c15e95e66499a938b37210c256f6246dea6773bcd14d08ba1a780c0a6", "text": "run(params)", "n": 3}
+{"key": "cceval-203e17ffed07d39327b919fd7aaa98224cc9c2048b838cd4d86324da4cd8062f", "text": "PREFIX_TUNING, PeftType.PROMPT_TUNING, PeftType.PROMPT_TUNING_BATCH_NORM):", "n": 25}
+{"key": "cceval-ee0da4020d9d441918c4ec69b778def82670760e46307052bbe9865e680966e1", "text": "path_length == 260", "n": 8}
+{"key": "cceval-f37fd5a35a6bec056f6e8caed3ebf14fef3f81ccf5c3ed2dc9e38abec51ef712", "text": "Page(\"Component Reference\", navbar=navbar, footer=footer, sidebar=sidebar)", "n": 17}
+{"key": "cceval-323db073a2e6e8820fd027182818e23398342e8f6e48b37f4d46138205cae8a4", "text": "device) <= (8, 9)):", "n": 9}
+{"key": "cceval-b449ceda6dccdfc63b060ae3678803ec9b8173d0aac48c280b1a56eecb0cfb4b", "text": "operator: gen}", "n": 4}
+{"key": "cceval-87967fbbeb6cc480644c5e8a0c8222f46a4e6de92b0b346b29988a618c19abb6", "text": "rx_encoder.lookup(x)", "n": 5}
+{"key": "cceval-a45eb073b283f47add6f723e4a90242491234d84dbe8358efa539af8d354741c", "text": "u == se.u)", "n": 5}
+{"key": "cceval-5c172fe4d8ef79e7a81c9418da9bd9170bd35d48c439996203f921a577bf9f76", "text": "from_pretrained(args.pretrained_model_name, scheduler=scheduler, torch_dtype=torch.float16).to(\"cuda\")", "n": 24}
+{"key": "cceval-210a4360934f18f40e4d39ddc9660e2cd0767ce71416f8ea9bb4b58d4599bf82", "text": "role, \"user\")", "n": 5}
+{"key": "cceval-16eb0fe7fad71fa554a556f5558b377a7e052dda0eddabe2a31f8ac8bedc0297", "text": "info(\"Logging operation\", extra={\"audit_entry\": audit_entry})", "n": 13}
+{"key": "cceval-e16a04552d588ed0163c51fd465ef5a2bb74852f405163f297ccebd501244996", "text": "square(graph, variance)", "n": 5}
+{"key": "cceval-0ee785f9f7b58b964a440fc9dbfc07b7fd32cbb9cabf10be2537fc1c69793fdb", "text": "query_from_postgres(sql)", "n": 6}
+{"key": "cceval-5d8f79be1c07398248e8801b41f17f0ffe0043ff13a9fbd9d71ae15ef7d54460", "text": "call(\"unknown\")", "n": 4}
+{"key": "cceval-1028c45c3e463cf41498d62781338858b56599b9252d2fbafe1978ac2bf9f73e", "text": "Graph())", "n": 3}
+{"key": "cceval-fde4f70e43774fedcac0d71c207e9933dbcc338502fc202ee13c9e01f6906f27", "text": "info(f\"Creating directory: {filedir} for the file {filename}\")", "n": 16}
+{"key": "cceval-ef2093242bb105e87ab02da1ecd2aea4c1eb0b32d65bd992b00727c3d18d7b13", "text": "id} recipient_id={self.recipient_id}>'", "n": 12}
+{"key": "cceval-52e4440eac0242e712015af4748b3db50f79c888b6437c78672cb45748ccd7a2", "text": "CompletionResponse(predicted=predicted)", "n": 9}
+{"key": "cceval-a4024d849e7da5157d2a69ca0c7247f6001b309ac27fcfbcfc505b58becd6a80", "text": "get_FIR_lowpass(order,fc, beta, self.args.exp.sample_rate)", "n": 17}
+{"key": "cceval-cceaf2d1fcf3748dd5c6f774fd77a8952d4bb5aa647d566c348e283c01ff0e19", "text": "critical(\"failed to generate collector\")", "n": 7}
+{"key": "cceval-60cc0217f9a2c08012992ff0604d90e2e95b9964b151e2bb2e5f292507addfb4", "text": "additional_params, tmp.key_cls, tmp.time_window)", "n": 11}
+{"key": "cceval-4981bc79253055dedf81516a0ad5f200467cc0386c8d8c15dbbab7b687902981", "text": "debug(\"Starting in debug mode\")", "n": 7}
+{"key": "cceval-a3886af1b7c33e08adb26ac4b7d28a5459d7b6837c0c66d935c59251bb394b85", "text": "replace(1.16, \"new\")", "n": 10}
+{"key": "cceval-efde6a3dd75a9b28fe7566b8db9f9e989c8356a0e0daf6210c7bf3dd63c6945c", "text": "get_urlpatterns())", "n": 5}
+{"key": "cceval-ee9c039fa959310ecf8982d0cae76977ed0228e031d7cd814983bea0bda100b2", "text": "embedding_dim", "n": 3}
+{"key": "cceval-c5ae63c1b09dc062af9cec089f706ce66d78709af9513954874f0f8d6fb5b521", "text": "info(f\"IP changed from {current_ip} to {ip_address_now}\")", "n": 16}
+{"key": "cceval-36efa99296566ea8e3f36b2e0552fb94312d26a9dcb96ec2d3ccfdae38d02675", "text": "robot.bot_id):", "n": 4}
+{"key": "cceval-68e17f7d2f705a4ad4d1e4dc521ef0a7afe4a8b086545442ef9d83d38ea75b85", "text": "FORMAT, width: int, height: int) -> None:", "n": 13}
+{"key": "cceval-84e0cdcea61db683b9437e8f33e0402ebcc6a9d67a8d5fedd73a2efc670a30cb", "text": "rmsd_by_chainmap(structure,structure_ref,chainmaps[cl],verbose=False)", "n": 19}
+{"key": "cceval-67da4087dc0444c2c8d35f91945dbf24fd61d255a0a08b028d6d0a756e6cf9c7", "text": "objects.filter(cpu=instance).count()", "n": 8}
+{"key": "cceval-91296c309f415b73e23fced684de08b5920c6118a4d8512c2fb1d376b0905257", "text": "transaction_to_dict(transaction))", "n": 5}
+{"key": "cceval-9964c11087ecfb568b8fed2b6168d6ca7b5b64bd99519cefc777ad47aa776002", "text": "handle.arun(input)", "n": 5}
+{"key": "cceval-fdcc1d3413f77e7d6e6ccbcf028d1aecbd50079637468b982298261674ee8c68", "text": "select_vertices_over_surface(i1, 1.0)", "n": 12}
+{"key": "cceval-d74dd32ea95c49857bec17fd47f48dd1f41f83bc11d21f0c25c8110dd82d5011", "text": "parent = None", "n": 4}
+{"key": "cceval-3c428cc0f61b7b4a62ba220b5b12850ee511e16090072eb7a73f756e3f9571ad", "text": "info(f\"Running migration v{i}\")", "n": 8}
+{"key": "cceval-69c6ec5d2b595419f4148fbe2ad5d64683a106f331eccee20505b69e20d56fb5", "text": "load_from_checkpoint(model_file, classes=db_seg.classes,", "n": 11}
+{"key": "cceval-5341c1f285511812e379c3bec9a7c0407270b3139ee9f5d75c4673985c3c2cde", "text": "misc.DynDict(", "n": 5}
+{"key": "cceval-4b5b92c6f856fa53985e2de5052c9636f840c1683b11caf17631ffda4f3e9968", "text": "classes():", "n": 2}
+{"key": "cceval-83810c0d7685357fdd9abae64979ff87cb2aa3afda77f5b71ddcd3cd392549e6", "text": "tick:05d}\"]", "n": 7}
+{"key": "cceval-842db31459fa3dd54460a232cab3eb415b2dbe85b78ed8bc44407f2972da60f5", "text": "with_score(score)", "n": 4}
+{"key": "cceval-74af2200d36108a206aaa966c54ecbd04b28f52a249e9ef01e3e729b4060eaef", "text": "update({\"linear.weight\": [0]})", "n": 8}
+{"key": "cceval-0bd072a421f64b9a77d39e907e1b1e0b06d58147c9d752f8bd1951d15a0993a5", "text": "lower() == \"true\":", "n": 6}
+{"key": "cceval-b3213f7cb5e421214ffb2c0cb432803fc1f544fa848b7e169f279fdeb319eef1", "text": "query(\"1\")", "n": 4}
+{"key": "cceval-76f2ffe6482259c986c01df00ee395bbb20102c793577e3511372d0e4226e668", "text": "ServerJoin(0, 'Bob', samp.Color(255, 0, 0)))", "n": 21}
+{"key": "cceval-9fdbceb5f6470a30b8a2839c213816e08f9998bb559448ff392677e1649ab3f3", "text": "DebugInformation()", "n": 3}
+{"key": "cceval-011a6842915ab920e115ff0480dd89b0910d1ff7b47f25f1cfa92e118a94a6db", "text": "TOKEN, intents=INTENTS)", "n": 7}
+{"key": "cceval-a6d308caf409e96ab04b9900005bd4f75aa1a4785c0d2045d339ec4362721864", "text": "explain_functions:", "n": 3}
+{"key": "cceval-893ce7810578b01d43aec439a2ea60103baa3b6d00f3c6f1ffa17cd627972a2e", "text": "random.normal(key, [num_points, num_dims])", "n": 11}
+{"key": "cceval-89df1bd0ef1d7fcb2f9760586a883349011b375fed5a4bcfbb7d00528173a49e", "text": "ingredients) < num:", "n": 5}
+{"key": "cceval-2c30556b58455da250fdb91acb4c2ac291993cc26f91107ec6f49a6e4e1f210f", "text": "load(\"test-pipe.json\")", "n": 7}
+{"key": "cceval-32b2fc1ad378cffaf7426af871c7bd8d5361929da32be6c33a36161f5112e06c", "text": "decoders['c']", "n": 5}
+{"key": "cceval-c711009b5097e5e837eba090781bb1e52b8b5d4b52340221c3120ab4198c66e0", "text": "initial_prompt", "n": 3}
+{"key": "cceval-78abf9f0500f74e739c16243677ab4cf6cab83d5943c0a6a23761b9ab271ee5d", "text": "set_lr(optimizer, args.lr * liner_warm_rate)", "n": 12}
+{"key": "cceval-cb62687400ed7970368555f420b121dff7d70dbc7f64e44747565bbb9ffc95ac", "text": "make_packbits_descriptor(n_bits, n_bytes)", "n": 10}
+{"key": "cceval-52c00b71d921f11a28b2a430f3be18257cd8d7920ab6b9aea595dd9809781867", "text": "__schema__ == complex_schema", "n": 7}
+{"key": "cceval-bee1119323034cfea7d99a28df12124e90dbed6efc2f79f817956c5205b0c8a2", "text": "annotate('Ted is a Pitcher.', entities)", "n": 10}
+{"key": "cceval-f0ba8d317c3bc00a48b819c0596fb71898cada50b3d2f20e654e90cf7403997d", "text": "get_annotations(img)", "n": 4}
+{"key": "cceval-aa37813142789412baa760742af8b487955c7781cadd79cbecd395431eff1576", "text": "loc[gdf['Group'] == 1]", "n": 10}
+{"key": "cceval-f515829c1a748a42d3da8cc2205a6f6cdf290cfe8a159b3963173f40166e3aa9", "text": "get_name_from_mode(mode))", "n": 6}
+{"key": "cceval-2df30088f12cb9dfd0a461ea871bbe4b51c17b27f9ce59761f6498002012da9b", "text": "only_next())", "n": 3}
+{"key": "cceval-c0982e26d44aa0596cac53bf250714c0c01ab73336cb118d367b7ee8125a2a17", "text": "run_any_test_case(pool, result)", "n": 8}
+{"key": "cceval-0db43f5992144d8cc088bd5835a0a788bc15f93b91f96c6f51d6b53a50ce6ea9", "text": "cek_generate(\"1.2\")", "n": 8}
+{"key": "cceval-34b201c55574fc4a747018d40be8310d148e7efb28790e2e3ca26e932afd772c", "text": "save_huggingface_model(args.save_model_path)", "n": 10}
+{"key": "cceval-953b4a8b7181499b15a9d771d6805fbce1b59587f93d34ddad09a880df8b03a5", "text": "get_prev_global_rank(\"pipe\")", "n": 7}
+{"key": "cceval-7fca8b5d57bc1e89fa9ec789c5a07187c435ea941f286d0b2a3be7c5c65a3169", "text": "calc_events(date, as_of_when=VTime(\"2359\"))", "n": 16}
+{"key": "cceval-011fc4a58bd3c50087b3caf00cd6dcdc260fcf3f9099e549574b936a04ef0fba", "text": "dimensions == ()", "n": 3}
+{"key": "cceval-1747b56ff8baa4f55d5fb1851e125b206c27d86390b4f1cb06dbfc48f02cf6fa", "text": "forward(input_tensors)", "n": 4}
+{"key": "cceval-051644b866e5e17263774d77268e4117b48a8c0e96fcd9a3fca2763a4b7e4dfc", "text": "from_float_value(", "n": 4}
+{"key": "cceval-c0a8149b0c09c343d853b41d59b37490b67ea9026318dc94939e9b15ce8b335b", "text": "setLargeButtonType(RibbonButton.Lite)", "n": 9}
+{"key": "cceval-5def14163b7af7e9bce2071d7abef7e7b09a3f72dda1088fe7dbc9fa341e0c1a", "text": "get_target(\"machine1\")", "n": 6}
+{"key": "cceval-d81665a26f44ec05e008e91f9a2a5144d59001517d08a1d5c60196fc9aff7a47", "text": "restore_from_path(ego_dir, epoch='latest')", "n": 11}
+{"key": "cceval-c5d0c8713b06a82800d38cd0d190742dad649ca51b26b737830434f720e05c72", "text": "EFFECTS, \"current_effect\", self.currentEffect)", "n": 12}
+{"key": "cceval-28e204b7a1b569b005ee1b5c86f0d888d2646702373fc7e59535b084cd10a3dc", "text": "sync_interface(1)", "n": 5}
+{"key": "cceval-401ba897067a64fbc7bf9be061340043077e4f74f468e467876047334bfc79fd", "text": "sendall(context.message.encode())", "n": 6}
+{"key": "cceval-d44adcd4c14f295823cfe6e7d6d0719e817bd92adf2027cc549660ba2cea7a51", "text": "to_kili(self.tgt_kili_project_id)", "n": 11}
+{"key": "cceval-60d6bd35f509076f17a6d75fe244965eb9d47b2fa31aadbde546c3c80a15b8ba", "text": "download_reference_sequence(params, accession)", "n": 7}
+{"key": "cceval-a798323b84f09fdca23911b774975a397f9861b240c6210b6f0cae256de1f5ad", "text": "get(\"PROJ_ROOT_DIR\")", "n": 7}
+{"key": "cceval-bc22e958fdf5ecf3386f8663620e9169dd10d1961f795d2a9f950ab4a8a372cf", "text": "model.named_modules():", "n": 4}
+{"key": "cceval-38541f6aedba4adf4a206ce9d2176a2644c0a799de528cc02f7a2f74028ea233", "text": "settings.TESTING:", "n": 4}
+{"key": "cceval-b6e1b02f3d3ae0484e6f420ad04806c6228eb76c7244c065e24acbe824025ed7", "text": "profile(box.faces(\"<Z\"), tool, dressups=[Dogbone()])", "n": 14}
+{"key": "cceval-0c05fe7043946e0b97440cd848fac3a145c23192cb019e8339e8b18f5e189e69", "text": "enter_scope()", "n": 3}
+{"key": "cceval-9a94407d0c0855bfc3b6303ea1ab8a580dea904cbc15757b9725d2840c587f20", "text": "add_pose(", "n": 3}
+{"key": "cceval-9e00d43fd1a35426fb0b3ad7f454c30a75fe7bf08d078c9bd150cc58dc734e6f", "text": "random(z, 0.5)", "n": 8}
+{"key": "cceval-6768e7534e96ff7782ce37661108a5d0aa233fd7939b0e6758a41742b6ba3f0c", "text": "transformer.blocks[0].attn.qkv.in_features", "n": 13}
+{"key": "cceval-174679add008c3d8204a9b91a672c4ee5ae6d7e22ec48dfed9613fb59af2c6bc", "text": "request.content == \"request\"", "n": 6}
+{"key": "cceval-3a0b3ecffd999cb72981a83040ece3dbc219d9a93c26146c022da1bfc82d560e", "text": "compile(_model, dirpath)", "n": 8}
+{"key": "cceval-573de7bbc3a0ebb73359b0cc5b510c2656fd587b60d9f075ae21b1a0f5dbbe68", "text": "MAX_SERIAL", "n": 3}
+{"key": "cceval-4a01bbc994b242f85f999d7df40a283ca0c867661379c94fc1a3bffd1a6f0793", "text": "info(\"=> loading checkpoint '{}'\".format(weight_path))", "n": 11}
+{"key": "cceval-79cb40198f025f5c249b1c2f37046fd4791242b42864994fc40ef91c37cca082", "text": "sample_patches(img_src, idx_patch_pixels_src, sampling_mode = 'nearest')", "n": 16}
+{"key": "cceval-217bb469d82bdaa3a33660f10f824a8d2289c4eeb698baf16ba2819374c5e455", "text": "MA(KDay, 'Close', 5)", "n": 10}
+{"key": "cceval-21ceb084947a4e1f601c35bcd4a646a06d707875289a4c7e2847d685a730f42d", "text": "fetch_reply_content(query, context)", "n": 8}
+{"key": "cceval-2df4fd016d01d47715320d160e33ecbe7bbc09d4d535c1efa94b34962999200d", "text": "get(da.units, da.units)", "n": 7}
+{"key": "cceval-d409a3f77671d69518b43553c0d95e624096437ab8ba316b568bad5eac3f9c49", "text": "float32) for i in yuv)", "n": 10}
+{"key": "cceval-cf7ac145a7d832c71098a59bd69f6b9b759159c151456b8efe3b93f9f1f7baf1", "text": "join(df_b, Person.a == Job.a)", "n": 10}
+{"key": "cceval-030fcd3fca2a84d88b3e41a8a4dabd96d5712b0d1cc4a61228b1c239d6e93022", "text": "load_arguments(self)", "n": 4}
+{"key": "cceval-42e38a16d2d7a8b3d1f0d230609eefb64b2f31159c90ee725788887a1251ba8e", "text": "log(manager_class_method_statement, level=level)", "n": 10}
+{"key": "cceval-5f2c5112b37030dfeb5aba5953d1968d73780c31717031092b488f4a736d38f5", "text": "map(self.optimal_transport).coalesce()", "n": 10}
+{"key": "cceval-7cd1cb3594b58218c5909356d2e87e49796777631832637753221b7de6560594", "text": "target_manifold == Euclidean()", "n": 7}
+{"key": "cceval-fd6c37d681d620e72527e2a62f5a5933f60e7820a10ce4cafeeff11d14576c99", "text": "detect_anomaly(test_features)", "n": 6}
+{"key": "cceval-892444518bfefd9daeac33d6b4e8a928372a98d0c3ee68c7ffdc4e8ab0014aca", "text": "create_table('Messages',", "n": 5}
+{"key": "cceval-f5a7be5e04efe0c062b8fef08d5a922b5eb1a81195be607dab09e58367d5fced", "text": "dep_var.shape)", "n": 4}
+{"key": "cceval-850c1aa6e68d1eba82af225932a4c944434d73dbb3e450df11e7044070102e80", "text": "method.GSL):", "n": 4}
+{"key": "cceval-a38d631c5a5b030601bdd022f35164f112c1b0cc01c0554b03d6d2b0c8a9418b", "text": "print_statistics()", "n": 3}
+{"key": "cceval-9da9610c4300f38bb6363428f8a8d5ceef70c281758f7956a702b96a893ab4c1", "text": "get_relevant_code_chunks(task_description, task_isolated_context)", "n": 13}
+{"key": "cceval-5702c6212facfdfa94369c2776aa5a43170b92ad6197afb419c26b6abb1857de", "text": "predictiondogcat()", "n": 4}
+{"key": "cceval-f2f3855e1444e00170cad2fa783aa4c5601b0a057afc8863ea7703365390e558", "text": "_bias_greenlist_logits(scores, green_tokens_mask, greenlist_bias)", "n": 14}
+{"key": "cceval-3ae2da38304755eff73ef4d24a2e5911d2d8effff0aed862f876d7e046698232", "text": "pydbg(debugger)", "n": 5}
+{"key": "cceval-6c282c29088c81d82ce4199e061e6c19ab3205107c03eac2730e81d28e8210e9", "text": "is_hdf5(loadpath):", "n": 7}
+{"key": "cceval-c0ad911a681f3228ccdfa3cba7a35ceb4d3949e8ea65600572f86feb531f4c0d", "text": "converse(message=user_message, conversation_id=conversation_id)", "n": 12}
+{"key": "cceval-b57bf8c7028d3cea092e406ca210632712a542e4a77ff70f07eb7905f9ce93c2", "text": "get_data(), indent=4)", "n": 7}
+{"key": "cceval-e93e04dabe35c94ec3f90e4c107a46d4bbe4b11ceb123bca59f1fb3440cbf093", "text": "init_state(defaults)", "n": 5}
+{"key": "cceval-69e526bd3c188fe4dbe7589d5645e2ae49466660645f13327cbc7dc470a3e9ed", "text": "tolist() + [cell_thickness / 2 - tpml] if is_3d else xy_shifted", "n": 23}
+{"key": "cceval-03e523a41b5fe73399b71e18234e096533d09e60288002c46704f5f6d53322eb", "text": "human", "n": 2}
+{"key": "cceval-1c0a0c0f18208e0e09d5943220e33be0a10af1cf81032961cd709d60e5ea5bda", "text": "extract_feat(trg)", "n": 5}
+{"key": "cceval-ce3bb77aae806447ebef4d68f5d6de35f2fe9afc12723943a6ee1fd33b01e04d", "text": "_call(inputs)", "n": 3}
+{"key": "cceval-f03ee34a003fcaeed160b9e81ce88673afdac50bfced05ecc4f0f55ed93038f1", "text": "parse_file(yaml_path)).units", "n": 8}
+{"key": "cceval-c1d447a066f54fed52c903d79985c912872d2c38cf1fccf8d7b6d8d757652dbe", "text": "create_channel(channel, allowed)", "n": 6}
+{"key": "cceval-9fe24dd0c39442565a99eaec33ff5ea7c29098146ff2897e25dced074f25801a", "text": "save_dict(self._log_path, self.args, \"args\")", "n": 13}
+{"key": "cceval-2fa105c45228d50726be0d2884651b82e4b136c9858b8df7d3d96755b3c85209", "text": "trim_silence_by_trial(wav_arr, top_db=20., lower_db=25.)", "n": 22}
+{"key": "cceval-70335f9f0f61a12e0e0d79ebcbbfccdca666628806aecc72e1f9a6cf4670e307", "text": "autodiscover_tasks(lambda: settings.INSTALLED_APPS)", "n": 13}
+{"key": "cceval-e805c80789aa1ccdaf88532a1662485430ed4770201c21277826084a26c813e8", "text": "managed:", "n": 2}
+{"key": "cceval-38b809ddbab2b0aec40820ba1b01425c6557599303c91d214d1f61c903181f68", "text": "load_profiles()", "n": 3}
+{"key": "cceval-e0a616de1eb0d1d109ae5e7ca98330f69d5ce39077f1550cd7876a6b7a15fb11", "text": "std_apart(maj, r) for r in s))", "n": 13}
+{"key": "cceval-4adab9c872dcfb80bcdb8b574f9e96bec41c5ffae93890cda39505b71ddef3f0", "text": "debug(f\"Loading all images from {path}\")", "n": 10}
+{"key": "cceval-a7a4c8bdf1caec96e46cc05d9e35ffb138e354bc0eef21fee3c869f48628e9c1", "text": "tomatrix() * tangent) * fx", "n": 9}
+{"key": "cceval-f3dd39cd81d6f0d58651aa288f3c268de2235fd78b0552e3f4cffb99b71c8a25", "text": "ApiException(api.find_error_code(result))", "n": 8}
+{"key": "cceval-09491450113f8aa3322b81dabb8bb7923334364547919e81d375cad656bc8594", "text": "train_one_step(observations, actions)", "n": 8}
+{"key": "cceval-d498b6b29ae39dafc3aa1bd4945e324a7b1ca4bf7a6f77689f0b713a971203da", "text": "get(\"instructions\", {}).get(key, \"\")", "n": 9}
+{"key": "cceval-9c95602ce86bb6fdcd272fb2e7c290c00192a60ab2ae1d41515140bfbf9eacc5", "text": "IvimModelSIVIM(gtab, bounds=bounds_mm_sivim, initial_guess=initial_guess_mm_sivim, rescale_units=rescale_units)", "n": 34}
+{"key": "cceval-f1d35d9f7a7d3a2f4ffe751afb3ccfaaaf997260d6cfb14a86f60359e766075d", "text": "IvimModelVP(gtab, bounds=bounds_mm, initial_guess=initial_guess_mm, rescale_units=rescale_units)", "n": 26}
+{"key": "cceval-3a9973b66aae7e8916e35f730aa2dcd9ee034ac9d94e66e7ae6b488327e0c666", "text": "from_dict(field) for field in self.content[\"fields\"]]", "n": 13}
+{"key": "cceval-ef1d16ddfc3f7ee62a7a8dc5f070a2e8a33af1b80880bcf37e54d2f8908c453f", "text": "create_server_socket(server_dag)", "n": 7}
+{"key": "cceval-6e778b4afe6eb77e5ee57a14d80dabb133cce65e9408a67280ec9d0f8516e870", "text": "save_metadata(dir_path=dataset_dir)", "n": 9}
+{"key": "cceval-cdb4dcc0e23d5046d381a1150c2bef65cb6eae2ad7ee8c53bf79d54d28169274", "text": "debug(\"Calling HuggingFace API: Start\")", "n": 10}
+{"key": "cceval-9035b50b20d2752900aff60f7aae744b7a4e4954018f513c666a469e44d9e608", "text": "wrap()", "n": 2}
+{"key": "cceval-60db945867c1ddab1aa5ce2fdb9e37a36a27667413aee820de08069ee2dee367", "text": "predict(img, K, need_refiner=False)", "n": 10}
+{"key": "cceval-cc1d3db1347ef4cab24aa5bee9b5d573c372487a9cec99db9edb8fb8eb0a874a", "text": "data_clip(avg_data, SNR_MIN, SNR_MAX)", "n": 13}
+{"key": "cceval-4b07a8b6162c1565803d523cc0d12edbe96dc82cc26c95acebc6c7419b837e05", "text": "save(samples)", "n": 4}
+{"key": "cceval-e58e280a96c712a4d4ae016c3410443fe1ec72c1349ea2f0317661cd012865f0", "text": "_from_asset_src(data=self._data[\"image\"], http=self.http)", "n": 14}
+{"key": "cceval-35953e837b945531abdb28977dd13f6279ef87a78541e188a3aa4ffb937796e3", "text": "metadata[\"root name\"]]=this_sequence", "n": 9}
+{"key": "cceval-9b1f0b36a8c6b3d9aa200606f4e3ede5f0b20a6e489ce972d441a6d6c910dd64", "text": "next(token):", "n": 3}
+{"key": "cceval-9c7ab309e9b84fe0ca9f2e4d638c1a3da96e33ce7f75ffd307a7ba196537ea40", "text": "start_listening(),), daemon=True)", "n": 8}
+{"key": "cceval-e5b4f602c7e5dea90a71162a9831396a8de0437a54edff2d6865a9de57160bb5", "text": "render(html)", "n": 3}
+{"key": "cceval-96444694b0c58ca6079c0d74b065be055a60119bb58e4ac5745ebf02d75a6d99", "text": "logger.warning(f\"Unknown face: {name}\")", "n": 10}
+{"key": "cceval-8b774e0454f8a275cf9279d3cb2f389f30de258b5b021ecd04814b1fbff73d26", "text": "intersection(boxlist1.get_coordinates(),", "n": 7}
+{"key": "cceval-80ab8ab6962e94812022949e25d75216b2be086e1a01fa7377f441d263a542e9", "text": "external_url}/acme/accounts/{protected_data.kid}'", "n": 12}
+{"key": "cceval-554623f59729bb6d31098366df50893bf22b4ec42de2f9990af883a6f6567400", "text": "next(messages, \"Please review the specs and reiterate them if necessary.\")", "n": 15}
+{"key": "cceval-12764b618ba4ccad136a834e9fb548bfdfd12187f92b3709088251fc14e82c70", "text": "sample_with_weight(seq_len_i, paired_sampling=False, guide_weight=output_batch_i)", "n": 17}
+{"key": "cceval-03020eb0143055dfc4bf9469f1ff135b6fb5237f3e45b4a81a40fdec4b3edfba", "text": "UTF8) as f:", "n": 6}
+{"key": "cceval-7de13a9af00e0b3a04ceac12e035b20fc66641c08321006bf2453e0a3d416599", "text": "linear_solve(op, jnp.arange(3)).value", "n": 12}
+{"key": "cceval-e24d728fb6385efa133b383db5bb5c7b9a213c2b47ffa4fc19434c54bda668eb", "text": "printing(\"x\")(x))", "n": 6}
+{"key": "cceval-d80d4c320e27754c1761075ed831a32633daeb70f98d9f025f999ca82034d490", "text": "GMRES(atol=1e-5, rtol=1e-5, restart=2))", "n": 22}
+{"key": "cceval-71ab186a051db3b2aadaa78c87ab16732004648106008ea1f6a5b24c1d3d3e1d", "text": "BingChatAgent(cookiepath=cookie_path)", "n": 11}
+{"key": "cceval-a2ee3648db8fa7a461e5d399d71e8e07dae117e97e8b757ce11f4cc2c9693977", "text": "on(EventType.MESSAGE_RECEIVED, instance.did_receive_message)", "n": 11}
+{"key": "cceval-7e097358c493d97edc47ab46adfaccbb6154490745a6b3f0631eb128a2f6b945", "text": "add(doc_path, doc_id)", "n": 7}
+{"key": "cceval-91d8fef8c96ff8d349d4ea55368be09aef3a6b972563fce5a17fae248371a12a", "text": "embedding, np.array([True] * 128)).all()", "n": 15}
+{"key": "cceval-00a4ea670bad7a083d86b8144ce56df7a9d8a7554d96069ff909ffb1d4f02c9e", "text": "detect_faces(x)", "n": 5}
+{"key": "cceval-83f69ccbeab36e7546d575fe7b40bb33e495099a4fb8677384b0489de09f4720", "text": "get_columns(table, schema=schema)", "n": 8}
+{"key": "cceval-c00205d7aebbeab20371dfd8b0ea114a5c04d74145a6062adc4dc620024edef4", "text": "loss(output, y, mean_reduce=False)", "n": 9}
+{"key": "cceval-07eb3f7c7e5d0496b1462a4355834ef60236eae30b0b55d6386a287bfd7fa70a", "text": "check_call(event.from_user.id, function_name, cooldown_seconds):", "n": 13}
+{"key": "cceval-b74b0714b412f1024fbfab0d126da21d0917d3a55f4e201841f20af3ed317158", "text": "head(x), new_target", "n": 6}
+{"key": "cceval-4b38d57519eda3244ed39120a720ac95dae433f743768c8453677d3951d63b67", "text": "find_prefixsum_idx(mass)", "n": 7}
+{"key": "cceval-d949c6e374dacaaff6ee929d58b5917b2f57e5eca7830eccfffaf38f1cd900a8", "text": "__enter__()", "n": 3}
+{"key": "cceval-85b13503bf1e1cb6c859c0d906deaa283613d8d8b09346b2486ac2d7de7dcf7e", "text": "print_config_tree(cfg, resolve=True)", "n": 8}
+{"key": "cceval-c2220f3a5b2237d68675a194539ef183865da43d083c25b013ce3e98e07da622", "text": "plot_with_one_ax(data, fig_name, custom_style)", "n": 12}
+{"key": "cceval-2aaf1211ae66774de59384e35f141e2381c2dcff7e0a4b8ccf159881e10e7bb8", "text": "load_remote_lats(lat_dir_path, CN_num, start_epoch, target_epoch - start_epoch + 1)", "n": 23}
+{"key": "cceval-6fd6c887764b7e9ab498bc9a911017b37510227c333ae8beac8e5a2a1dd98db7", "text": "endswith(\"</urlset>\")", "n": 6}
+{"key": "cceval-6f42365c888c38851fc5e0fa3d9ce1064167d16c4b2d9046267c9c3c5be0ee28", "text": "from_pretrained(model_repo, subfolder=model_subdir)", "n": 12}
+{"key": "cceval-5447a5859d6d3371af1b6f27dec15e36963d9ac78e29411e7146e1f8f1c75ad8", "text": "get_yaml_files()", "n": 4}
+{"key": "cceval-2159e48533c97c1befed3f8a20a774068593266a95d99fe123123118aeb777af", "text": "main()", "n": 2}
+{"key": "cceval-aed1a1f8a22d48a5ae25b38774f0fb82688554843a021e17e2a283d6701c81c6", "text": "join(icd_df[\"icd9_code\"].unique())", "n": 12}
+{"key": "cceval-ecc29a5226edf925819339954b7411613bfc5c31aa6a9cb2127db48d0d7a0a94", "text": "XtcePacketDefinition(xtce_document=suda_xtce)", "n": 14}
+{"key": "cceval-1ee4d07f61bb2f048ed36dc3194e0744d87a5f8fcd6298e94f0f505d7a7e6560", "text": "main(args=runner_args)", "n": 6}
+{"key": "cceval-e6fa9a8189f142f49949ca1331dc491e311f8c136f2be4c3ac536816434ba367", "text": "get_score(self.para)", "n": 6}
+{"key": "cceval-a3b91fbd9cc7b027285baaea55becce10235d0e81e022e47fd05d658ab853ea0", "text": "put_frame(item, is_seq_start=True)", "n": 9}
+{"key": "cceval-4fdd765edadfab4ca6e7241694046b5327371229080540c795e094d131bce228", "text": "ChatCompletion.acreate(headers=self._headers, **kwargs)", "n": 12}
+{"key": "cceval-6ff79a33b26e67f727825c28339f6b9bc680745e0ed3256172ad14ddb70743c1", "text": "objects.get(id=base_decision_tree.id)", "n": 9}
+{"key": "cceval-f7617864f16bd9e4bb69ceaceb1344c4a89d8298bb03ea50950cdb2f4e15460e", "text": "task_id)", "n": 3}
+{"key": "cceval-3985e88ea9ecff0259b385ddc33992ec38ac8d85caff50f03a110a4301c117b6", "text": "minmax == 'min':", "n": 6}
+{"key": "cceval-bda7d0e3eb6a13b2d2842be772153a1c4490a64851096164f3fe84964152e5fd", "text": "gtype_tree(grd.gtype):", "n": 8}
+{"key": "cceval-8b29bba633b6dd725c47a7adcb164e31f5dcd68fbf29a65e67d5b804eca99c96", "text": "evaluate_sampled_model(\"regression\", SVR, params)", "n": 13}
+{"key": "cceval-031e4e7877c391654a304f1d2351d004ec3fef23203b7daca877a02ee6b011be", "text": "evaluate_sampled_model(\"classification\", GaussianNB, params)", "n": 12}
+{"key": "cceval-9ef6762dc4decce354e79aaf435c450fb3b9918ad19bb2cddc47821cfb5b0025", "text": "last_idx == 1", "n": 6}
+{"key": "cceval-aad3a918f3140382b8b3762c6ce08883ebcec4e9a75e20069ef537a128cd72d2", "text": "recreate_child(self, num)", "n": 7}
+{"key": "cceval-98ca68a7978a0005c022276febae51cc8793c6139401c4df8ca892a0a37579c5", "text": "run", "n": 2}
+{"key": "cceval-127b96bd7bc8b4648a3b020812f170c927681134df77cf71d467df7d24e35067", "text": "set_log_level(0)", "n": 6}
+{"key": "cceval-b66c7da7e6afe132f785634ae88aaa5d4844cef4b84eb2f450d5dbbf807d0074", "text": "save_meta(exp_info,\"exp_info\")", "n": 8}
+{"key": "cceval-69656610ee59145a643d4bc6ad5ca9b560bbcb3653698b1299e96c32bb0a9ece", "text": "create_client(http_url) as client:", "n": 8}
+{"key": "cceval-81e05461bd2613b908a9055d7e8eab723edc1204d92a513f28e565f53cd401a8", "text": "find_files_by_date_range(\"2023-02-01\", \"2023-02-02\")", "n": 29}
+{"key": "cceval-3a5b12cd3499f74ecc0a3c489a620fcb94c897efdcad207be67ad2711cc8f804", "text": "bump(\"1\").value == \"2\"", "n": 10}
+{"key": "cceval-0bc06baeb4357f36e99966730ce4abffbd5d41df090ca626905cb5c5498bbfd9", "text": "close_aedt(close_projects, close_on_exit)", "n": 11}
+{"key": "cceval-6139160a0b457d695fa8560b2d054a06f6c48e6d092684cb36c9942dd9698a48", "text": "from_file(\"path\") == json_configuration()", "n": 10}
+{"key": "cceval-10e5d23fb58d1cc8d348fe05eb2b13dea1f080cd82559a9c9f0a230845f83b70", "text": "reference_generator(t, Amp, omega, ref_type='increasing_freq')", "n": 15}
+{"key": "cceval-092febd3f2146a89501874b99f7fdc7de7c59b7d458170daaece74725e4ec00b", "text": "CreateRowStmtContext, LangParser.CreateTablStmtContext)):", "n": 13}
+{"key": "cceval-275759ec3d5bef09232e01cb576a7a22c8aa4d94af1272e3e12f604a8a2979a3", "text": "embeddings})\")", "n": 4}
+{"key": "cceval-8b71d17f8a116709998fe29bcdc860812da666a44e49d782b23da1de1af66a90", "text": "last_incomplete_k, indices=torch.arange(self.last_incomplete_len, device=q.device))", "n": 18}
+{"key": "cceval-0084cdff6e3b58955865880918d8cb1ba2ce5c3e56e768f41f22c6504f733701", "text": "ColourizedFormatter(", "n": 4}
+{"key": "cceval-a1aa954d1c35ae23ba0065845e475a54fc4881855c1382a81eba2a8e33a45234", "text": "parse() == {\"charset-normalizer\", \"click\", \"rich\", \"rapidfuzz\"}", "n": 19}
+{"key": "cceval-5cb48a3061f44607b97c34f89e4b21c0417f530ab8f28afa07f3ca79aca46ebd", "text": "sqrt(torch.sum(p * torch.abs(c) ** 2))", "n": 13}
+{"key": "cceval-022bd7c07208b92a14c8a17a94c51c2fc776b0513170c797ed94aa6432e19bec", "text": "Agent(\"\", tools, verbose=1)", "n": 8}
+{"key": "cceval-31b6ea47adac158dde1c66d59f6785191207cb57519394e79c5a5dfe1360b28d", "text": "income += cost", "n": 4}
+{"key": "cceval-b5428cc429c6c3155015982f43134caf701556a34db35ae887227a872f9ee99c", "text": "lower()", "n": 2}
+{"key": "cceval-dc252a4a36eca462d403b41fbc33d2cabe3a546719ae42b3de58d2e52dfcc7d5", "text": "cat([tensor_h, tensor_l], dim=0)", "n": 13}
+{"key": "cceval-75f21f27b9593b4895cde8553e1e772b6c5370ac9519bdc35a7499dc9fc06f32", "text": "get_filenames(args.INPUT)):", "n": 5}
+{"key": "cceval-45a1af4fb6976dc388656f9f394361c57cefd846099522769d8a7b5cede121c6", "text": "logger.error('Retry times exceeded', request_id=request_id)", "n": 12}
+{"key": "cceval-b4fdce33ab963df480354cbf3a0bf3e1c14fba7045e4d3f62db6179644e4f0ec", "text": "insert()", "n": 3}
+{"key": "cceval-50fc45456c0e916c17e0e3d15a8aa14ceef2f416af8daf3aea469c788528541d", "text": "step()", "n": 3}
+{"key": "cceval-801c96f6de7dd2adeefc7b7856956151165ac2160b80272fbf3e0b56c2063fac", "text": "send_message(msg, SERVICE)", "n": 6}
+{"key": "cceval-8aaec0d51cecaf43115a8721e397ab6b3fda4ed17d3a2cd1303333a0bc9251db", "text": "add_unet_args(model_group)", "n": 7}
+{"key": "cceval-044ec63d9188e07155a16b4502841706ade02126926804c60e0a3cb11aac8a20", "text": "OutputMode.STDOUT:", "n": 6}
+{"key": "cceval-2d3b818a7062cea7b22a89f394568a3d76b804171cbef002131c27a9e82a9227", "text": "DEFAULT_AGENT_PREAMBLE, openaichat, const.SEARCH_RESULTS_TEMPLATE)", "n": 17}
+{"key": "cceval-061406dbcfda37b6ae7491ba75a052efeae3d3da53295d890ee0589ee0e76419", "text": "OUTPUT_DIR, cfg.DATA.DATA_NAME, cfg.DATA.FEATURE_TYPE, f\"lr{lr}_wd{wd}\"", "n": 24}
+{"key": "cceval-dc79df1db8eaba3922c98f63fb7009c4d6b95d4db52db25cd076f857b576029e", "text": "name}, I am your bot. I am ready to help you.')", "n": 14}
+{"key": "cceval-a8522d08f2e2569204b417c299a09bf6bfe2b6bc8f959d42bbaa2b8a3c45e8f6", "text": "b, 2)", "n": 5}
+{"key": "cceval-1a0e762519f57124bbd9defaebf19ed7daff10e402aeb78b37fe46fb9e0be046", "text": "avg,", "n": 2}
+{"key": "cceval-116c8a627150988802e43d4453b085cee2410d35edb186b0a362083d8178aaf6", "text": "tree_flatten_with_implicit(pytree)", "n": 9}
+{"key": "cceval-d548ca656e21cdec980d553ca99e9a004fe0329b71658d861f7ef071b83026a9", "text": "mc_predict(stamps, 100)", "n": 10}
+{"key": "cceval-d0d72137b15a0b8df2fbe0763e2277d00031b0b49229898733de69beb500b67d", "text": "register(TxtStrFormat)", "n": 7}
+{"key": "cceval-08402ed534054a5889d441de239a860f2ec37f4e289eef1854996321dc228d7b", "text": "CRASH: self.CRASH_DIR, SeedType.HANG: self.HANGS_DIR}", "n": 19}
+{"key": "cceval-a3077da2a24f8418540e4601db63f96f8532a7a8f63a8a91a22a7aad6cb5b2a2", "text": "filter_modules(sys.platform, sd, comfy.model_management.get_cuda_device(), batch_size, resolution, model_type, largest=True)", "n": 25}
+{"key": "cceval-fadee0af6f65693a141e41c36fa942342a99bf7b83959a1dcd8ada7888bc7923", "text": "set('xmlns:xs', 'http://www.w3.org/2001/XMLSchema')", "n": 20}
+{"key": "cceval-2f8be1a3ddd06f6223f7ef47294e5925c6f7dc2b434187e7d138ba50fd06897b", "text": "text_to_speech(text, save_to) == save_to", "n": 13}
+{"key": "cceval-e9d372533070399c76c11decf8aae2bca0111f16cfd86fc57e0c3a388f729012", "text": "Result = self.client.query(query)", "n": 7}
+{"key": "cceval-128127be36d3f9017e9aaaa156390c9c0894b40b03fa13fc1ae4e5353710cbf7", "text": "unproject_points(proj)", "n": 5}
+{"key": "cceval-e58fdad0d46144fb677e564fe0b4e705bcaf8f410e9b9a0e9cb83b1be70b92d0", "text": "tools_init + p.agents_init + p.tools_n_agents_init + p.tech_rules + p.tech_stack + p.reevaluateAtEachStep + p.good_n_bad_examples + p.remember", "n": 40}
+{"key": "cceval-bd7d2213666f267240cfc9778da7db559e209aa759648cf4d5098b24295f2afd", "text": "make_quant_linear(model, layers, wbits, groupsize)", "n": 14}
+{"key": "cceval-35fa699dc8ef1de36d267d57dd482c3c61207797ef65180ec60ee3d72e658675", "text": "WIDTH, 1.5)", "n": 7}
+{"key": "cceval-f820a132407cf1daace5623637a7ba3efcdf6001af5eea67152a58e9071dca69", "text": "get() for ui in self.uis]", "n": 9}
+{"key": "cceval-c98acb4ad0bb61074cba6c5c84dacf632a673f33914cd47a3cedf9531357bf8e", "text": "add_data(entry[\"DocumentID\"], entry[\"Purpose\"], entry[\"Perspectives\"])", "n": 16}
+{"key": "cceval-da97c95c0adb2b083476b698bdd8e89edebba9404ddc9b295a33b3304e5ca645", "text": "parse_known_args()", "n": 5}
+{"key": "cceval-2c6600cb77e17d121a5d2340340cbca1d32fff76bf855f5a3bf7ea1770576352", "text": "tensor_to_image(target, path_prefix + '_rec.png')", "n": 12}
+{"key": "cceval-b7d4739fe736422589f3d7bff3793a16d5769c82ac2e04c906858921b214063c", "text": "cache_key != hash:", "n": 5}
+{"key": "cceval-8bd515b3322ea1d70cdefb45b95b6413debdadb519231761a99c8ae96749a62f", "text": "tensor_to_image(img_render[0], 'tmp.png'))", "n": 12}
+{"key": "cceval-e64993bbce2126164285a522ca52e3c445d03afae4e2fffcd0be0c3ea20ae119", "text": "apply(node)]", "n": 4}
+{"key": "cceval-f05220ec18b3f3a81c6296ba2b3981276d8db2036e87a26e5c8742c046826ac2", "text": "project_ball(array, epsilon=epsilon, ord=ord)", "n": 12}
+{"key": "cceval-74c18b52ee7a5397b2338ea48c3e25d792d3da01a0a3a22f4e43558e629da836", "text": "EDITED in subtypes:", "n": 6}
+{"key": "cceval-548a77ec30fb89f9f3ae8f49e4ef04ba2513a3cbf0a59837fe5995c87c844cf4", "text": "set_voltage_out(\"V_CTRL\", 2.5)", "n": 12}
+{"key": "cceval-695a7bd17c1f093fe97947ecc18fa9838e3668753fab7b16ef8039529ec4e45d", "text": "get_msg() == \"DB SUMMARY\"", "n": 8}
+{"key": "cceval-7f7a5d8c497430aeaac295abac53ca693c78ece3542e0bf04795491178235d64", "text": "learn()", "n": 2}
+{"key": "cceval-bf5e6a234c5f4ac355aab2ad9246484b2793169227c11900810477d7e729bd01", "text": "anti_aliased_text, color)", "n": 9}
+{"key": "cceval-653cedb90755aaf664ab7c54e02db397691e265101b415e82691a59f36c7e296", "text": "Q4_0,container:ContainerType=ContainerType.GGJT,callback:Optional[Callable[[str],None]]=None)->str: ...", "n": 30}
+{"key": "cceval-e82d4b7a69c5424462374ab85ce1ffd872ee1c81fcd7c68eafea92c989ede4a9", "text": "is_entry_start(\"Dummy text\")", "n": 7}
+{"key": "cceval-662ceb2c6c231235e982eed284cf5574d098548cf7c8cc0b882ea6b5aba524c7", "text": "from_endf(subsection['data'])", "n": 8}
+{"key": "cceval-ca00cd69970da32a5dfd2206f4e581a7c0d7895d26be103bfb29a8fd7a01032a", "text": "getChartRangeRequest(\"symbol\", 123, 456, PeriodCode.PERIOD_H4, 789)", "n": 29}
+{"key": "cceval-1f2f430018db099ba12a0ac3f2988318dcb3ce6548a7a3d6269de89f5c281784", "text": "create_train_sample(doc, random_mask = self.random_mask_word, tokenizer = self._tokenizer, processor = self._processor, repeat_gt_entities = self._repeat_gt_entities)", "n": 35}
+{"key": "cceval-f1d8740bf02e29533eed716a36b5e995e7ca280d640232efc7c7573801b2aa5b", "text": "as_dict(), json_file, indent=4, ensure_ascii=False)", "n": 14}
+{"key": "cceval-5caa7ec4777d3f5abcfb5ec641949c4e25ca4be4679be67999212d08a408e91f", "text": "FileHashes.append({'FileHash': file_hash, 'Algorithm': hash_alg, 'RawEntity': raw_entity})", "n": 24}
+{"key": "cceval-0840ac804b065e8e1c4b18ce601632ac38f2cccc68e5974b6b2de6019c979d04", "text": "datasets_cfg['default_vis_processor']", "n": 7}
+{"key": "cceval-58b100010cb49c17ba940bf8dd4a68b70f992e9118f8a88ef8f3e763e309a02a", "text": "mean_, ss.std_)", "n": 6}
+{"key": "cceval-4a277867b167e6721ea2418efc65fe03a37d5755b90311b67e05ce3a42302282", "text": "makeInsOrUpdSqlPsl(xx[\"header\"], [tld, n, section])", "n": 20}
+{"key": "cceval-ecec12d454ef316bf88e46009854d6e1cc6d4200172b6deb9387dc8087f37187", "text": "collect(*collect_users, **collect_params)", "n": 9}
+{"key": "cceval-1d80178004c64370557f295906b95ee47eb95e2a03f7c0b5fbef7d8d110e2ff7", "text": "always(0, self.T) & \\", "n": 9}
+{"key": "cceval-6cb413f35f901b592f40fc7f8de39e05e3168eb7f31b98891ff44511c8aa97c8", "text": "hash(args=args, kwargs=kwargs, func=func)", "n": 12}
+{"key": "cceval-07782ffd513f55b80b9e440190ed27ac00f9c5548fcaa94f318bc627716e05eb", "text": "create_unique_constraint(None, 'activities', ['id'])", "n": 11}
+{"key": "cceval-62cb25ee407bcb170d585ffb71b5168bb947997b963ad97ed61240384770981e", "text": "from_dict(sample_data_dict)", "n": 6}
+{"key": "cceval-61e94609e126277b479546486e9d8d0d09f2db623cf9fd70da54fdf2a5cff0fc", "text": "locust_task_weight == 1, \"Weight was not transferred\"", "n": 14}

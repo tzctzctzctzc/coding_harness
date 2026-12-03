@@ -1,0 +1,25 @@
+{
+  "0": {
+    "n": 128,
+    "eligible": 82,
+    "original": 46,
+    "empty": 46,
+    "arguments": 47,
+    "arguments_changed": 2
+  },
+  "0.65": {
+    "n": 128,
+    "eligible": 82,
+    "original": 46,
+    "empty": 46,
+    "arguments": 47,
+    "arguments_changed": 1
+  },
+  "0.85": {
+    "n": 128,
+    "eligible": 82,
+    "original": 46,
+    "empty": 46,
+    "arguments": 46
+  }
+}

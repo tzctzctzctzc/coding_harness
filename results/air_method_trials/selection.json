@@ -1,0 +1,20 @@
+{
+  "arms": {
+    "cceval": [
+      "source_native"
+    ],
+    "repoapi": [
+      "boundary",
+      "long_local_native"
+    ]
+  },
+  "choices": {
+    "cceval": "source_native/raw",
+    "repoapi": "long_local_native/repo_call"
+  },
+  "controls": {
+    "cceval": "source_native/raw",
+    "repoapi": "boundary/repo_call"
+  },
+  "selection": "sum of publisher and AIRCoder EM on fixed development IDs"
+}

@@ -1,0 +1,12 @@
+2026-11-28 07:59:39.899 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /dev/shm/air-models/deepseek-coder-1.3b-base
+2026-11-28 07:59:39.987 +08:00 | INFO     | utils_transformer:get_special_tokens:40 - tokenizer `/dev/shm/air-models/deepseek-coder-1.3b-base` do not support fim
+deepseek-coder-1.3b-base alibaba_FederatedScope prepared 200 prompts
+deepseek-coder-1.3b-base awslabs_fortuna prepared 200 prompts
+deepseek-coder-1.3b-base google_vizier prepared 200 prompts
+Token indices sequence length is longer than the specified maximum sequence length for this model (32322 > 16384). Running this sequence through the model will result in indexing errors
+deepseek-coder-1.3b-base huggingface_diffusers prepared 200 prompts
+deepseek-coder-1.3b-base huggingface_evaluate prepared 200 prompts
+deepseek-coder-1.3b-base nerfstudio-project_nerfstudio prepared 200 prompts
+deepseek-coder-1.3b-base opendilab_ACE prepared 200 prompts
+deepseek-coder-1.3b-base pytorch_rl prepared 200 prompts
+deepseek-coder-1.3b-base prepared 1600 paired source prompts

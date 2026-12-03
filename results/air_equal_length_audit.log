@@ -1,0 +1,2 @@
+INFO 11-27 11:27:18 [__init__.py:216] Automatically detected platform cuda.
+Counter({'equal_length_air': 504, 'equal_length_joint': 504, 'equal_length_witness': 375, 'verified_copy_regex': 122})

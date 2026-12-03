@@ -1,0 +1,15 @@
+2026-11-27 18:31:26.496 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 18:31:26.930 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+SentenceTransformer(
+  (0): Transformer({'max_seq_length': 1024, 'do_lower_case': False, 'architecture': 'RobertaModel'})
+  (1): Pooling({'word_embedding_dimension': 768, 'pooling_mode_cls_token': True, 'pooling_mode_mean_tokens': False, 'pooling_mode_max_tokens': False, 'pooling_mode_mean_sqrt_len_tokens': False, 'pooling_mode_weightedmean_tokens': False, 'pooling_mode_lasttoken': False, 'include_prompt': True})
+)
+2026-11-27 18:31:28.109 +08:00 | INFO     | retriever:__init__:116 - Init StructRetriever
+same released RepoEval queries huggingface_diffusers 200
+same released RepoEval queries nerfstudio-project_nerfstudio 200
+same released RepoEval queries awslabs_fortuna 200
+same released RepoEval queries huggingface_evaluate 200
+same released RepoEval queries google_vizier 200
+same released RepoEval queries alibaba_FederatedScope 200
+same released RepoEval queries pytorch_rl 200
+same released RepoEval queries opendilab_ACE 200

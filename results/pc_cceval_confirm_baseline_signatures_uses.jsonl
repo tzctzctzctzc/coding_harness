@@ -1,0 +1,87 @@
+{"key": "cceval-037267ccd8f7d22dff87ae2ed55a9c3242194985d0bfcd2ea03c0a9889ff07c3", "text": "exp(v)", "n": 3}
+{"key": "cceval-3ebc9787369b69120eb7d09dff11621fdc0eebf041cb00d9067d020d2d3d9ef2", "text": "Hex(pci_device_id)", "n": 7}
+{"key": "cceval-26b3215da794034a6d4a14a42570f3f8363b3e13f8d3cf61550c765dd28b7059", "text": "_run(table_names=table_names, mode=\"local\")", "n": 11}
+{"key": "cceval-a3816833999563a95f0a85bc202685a54a44069b296d2934d212ae4f2f5fd020", "text": "proj.init_weight_from_full(blk.attn.proj.weight)", "n": 13}
+{"key": "cceval-838c2dd8b175dadc58bd01a30be7ce1f857608d6895fe22f7e11739856e53490", "text": "get(\"nornir_settings\", {}).get(\"global_options\", {})", "n": 14}
+{"key": "cceval-56a182e3387b91692742cdd3706538aee8c5911f2a39d7740fe8f989e3dfee74", "text": "update_action_set_object(Document(title=\"Legal Analysis of Business Idea\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))", "n": 29}
+{"key": "cceval-1390d2447eb898fee7a66dfa0193d3075d32ecec51da22000a0c400c03e5fc3e", "text": "apply_weights_(q_weight, scale)", "n": 8}
+{"key": "cceval-b31aee67da12437ed460c13987eba91d0ee760d2619d4ae5917df13699f91998", "text": "add_constraint(sum_lt_val, ('listvar',))", "n": 11}
+{"key": "cceval-c742c8c1783f16c648fa2e5104080872ec000dd0c90cfeb4ca35bfba82f85833", "text": "get_response(output)", "n": 4}
+{"key": "cceval-c15e167b5931d6ceded4c6553f7e5306a938a2efe690d5b6b1b45c1d1d023100", "text": "attributes == {}", "n": 3}
+{"key": "cceval-f23ba3c9ae9fa6d271d3fe7211aea75744d3b9728fec4f38180d042d221f0116", "text": "remove(['.md-sidebar.md-sidebar--primary', '.md-sidebar.md-sidebar--secondary', 'header.md-header', '.md-container > nav', 'nav.md-tags'])", "n": 34}
+{"key": "cceval-62f69d42d46e1094d003a0b3a39f62ff9f757809463b1b719db6f53a26c85224", "text": "state_load(\"qrgen\", state)", "n": 10}
+{"key": "cceval-0c72a3b114183458da22d0fc817fedda0c899672e5c75c340bae14e761bd57ce", "text": "cfg[\"name\"]}-{ref_split}.pkl')", "n": 11}
+{"key": "cceval-0af39988c72feace4ee95e39ac3214e5d1edcc1c52521cf796ac740bd58f77ca", "text": "get_img(frame_nb)", "n": 5}
+{"key": "cceval-f620cb80d43dbad2cd460083ca3fdd2b23aed6fb276b0ef7352bdb700219c78c", "text": "sqrt(bias_correction2) / bias_correction1", "n": 11}
+{"key": "cceval-7dfa86ed2fd2eccb7c0b20523c4d446ce1bfa21d0b1026429b8eea68ab1e4a9e", "text": "compute(basis)", "n": 5}
+{"key": "cceval-2d26a9055a24daee1465230b3623d2c71e11d17de7f2e29b005f913bf7bf9783", "text": "warning(", "n": 2}
+{"key": "cceval-c8988227e0b41d58d0965f9824866c11c81fc52b038e699d951a5c38e764ad9c", "text": "POINTH:", "n": 3}
+{"key": "cceval-5c07f48f5b1651ccf69900f68b74da63cf63b5e0e23afdd2d23e463bf27898c2", "text": "GetContentOfIndentBlock(block_index, 0)", "n": 11}
+{"key": "cceval-8067944623d77cc71558ecee723536a82129e8fe0719cbeab07a6fdcd398f3cc", "text": "refresh(jws.headers['nonce'])", "n": 8}
+{"key": "cceval-b006c51daab2aee98a6780f52b38ea25eaa7d8ebf433ba7e89c8cd4797fa8478", "text": "state_load(\"news\", state)", "n": 8}
+{"key": "cceval-1f1a39833950291b6b7be0bb0d7f93355c540c0ef8f5e3150cf607ce7a53efa2", "text": "revoke_cert(serial_number, revocations)", "n": 10}
+{"key": "cceval-87203305fe863d7cf3aeb0ca25651036528db7436d96148cb62185b54f74ed9c", "text": "nodes[0].name == name", "n": 8}
+{"key": "cceval-b9b481c044f05fd3de298c5cc82cab800f5f48e72305ca079458935747627640", "text": "WIDTH - size) / 2)", "n": 8}
+{"key": "cceval-2d7ff67809ac4e942b79373f4275e58a981188771d954e863b6c1663ec737438", "text": "process_list, [])", "n": 5}
+{"key": "cceval-cce48eaffe0ec543bba7f79456a4e4202db59f002c362cf5743d9134d34e2251", "text": "update(loss.item(), DCE.size(0))", "n": 10}
+{"key": "cceval-eb42356c8baaae5ed6915ecb1697043cf75efa7aee6e1af991641bb32f1baee1", "text": "get_name(foo)", "n": 4}
+{"key": "cceval-4261a987f4aa6378bf082d4fb1365373f4a0df545d09bf5a4d18ce4b3e115f3b", "text": "_datetime_columns]:", "n": 3}
+{"key": "cceval-fbe70b8d94edc83207fac752a059205c917d1f56e699e31a910d51f58f038752", "text": "INTYPE_UINT32:", "n": 6}
+{"key": "cceval-0f0c879024f0e555c7c12759cd3bdcf7b6d5036a48ff490e40146d2d760cfe76", "text": "update_action_set_object(Document(title=\"Technology and Society\", human_notes=human_notes, section_type=\"Section\", model_name=model_name))", "n": 27}
+{"key": "cceval-b66086fd154f0850c10446db03aff95c62b1124bc527c6452910d123945c299d", "text": "getProfile(v,\"\")", "n": 5}
+{"key": "cceval-3ee470c9a98f43ede6fdf9e5abe286902d9602afa2f6e2466c2eb7c8662325ba", "text": "removeChildrenFrom(\"_LieAlgebraExpr\", \"Integer\")", "n": 13}
+{"key": "cceval-5a05a42b261d4c97eb2cd0ecc0b09819d4c5e344a7618f06b768e6a282a58816", "text": "create_eval_sample(doc, processor = self._processor)", "n": 12}
+{"key": "cceval-ed380c8cf0b4e35da5fce481f14578cb46311cd71f33a300b3e6813dc66a0701", "text": "_mse(self.float_a, self.float_b)", "n": 10}
+{"key": "cceval-de8edbc6e6e40cdda449942ed19c711e5300f6281f9298c646bfd27a3dd1f4e3", "text": "read_datafile(filename, error_msgs)", "n": 9}
+{"key": "cceval-fe9f7fec8c40295f1bcd039836f7abbb7d4726c9639dec2ec7eb669962a202dc", "text": "int2hex(cert.serial_number)", "n": 8}
+{"key": "cceval-dc74752f9c10bae168e3b9849e5b11e0c93f0b47d0621eb74d8eb1bb4b31fbda", "text": "apply_entities(entities)", "n": 5}
+{"key": "cceval-786c8e2fac4ca38466824d9de52948e0fe7532fc85345449df2ef6525008f364", "text": "setup(stage=TrainerFn.TESTING)", "n": 10}
+{"key": "cceval-e0bc6d01f3af6d2ef24080d6c101475524ed2b0c64e62aeb7615d555076a6e7e", "text": "TXT not in output_formats:", "n": 6}
+{"key": "cceval-fe32b07cb2f353191f9950fa6528b7b179a44adf5f8bd3399accf029403d5857", "text": "add_input_seed(Seed(composite_data))", "n": 9}
+{"key": "cceval-933c93ef57fd70fae856c176d812108180fbfdc8a3fe615c0e7ac8e55a7ff476", "text": "generate_path(x_mask, h_mask)", "n": 9}
+{"key": "cceval-1c1998cf0071df048e7fc737293f1eff84ea5af09c085855d8f0353cfb1ded98", "text": "update_links(base, root)", "n": 6}
+{"key": "cceval-dc8c41e4fdb39eb05ec08bcb67af8d490c10343d45cf59f3f643ae2fa84ad4ef", "text": "qkv.init_weight_from_full_attn(blk.attn.qkv.weight)", "n": 16}
+{"key": "cceval-f1f21f879662e7ea146dc4de967542d8e7b9189191a54ffb803d5ade93111a81", "text": "_DATE_RE, date)", "n": 5}
+{"key": "cceval-ab50b04b9502b585d886e6060c1b5b7e1677b1d427eea07d3040f9768cfa87c0", "text": "create_collection(MilvusMyObject)", "n": 9}
+{"key": "cceval-ddfb1d21c0b54a5c572513b9cf5db2277f726f1cedac241614a16b08a3af5c29", "text": "soft_delete(self.event.customer)", "n": 7}
+{"key": "cceval-f820e287bf813eba8975a4d4c2906185c3435b4d575bdbfc3196b448af751ae8", "text": "cprint('=====[Train] Iter: %d | Loss: %.4f =====' % (global_iter, train_loss.item()))", "n": 28}
+{"key": "cceval-61ab75121bd61470b0a3cce7dd3bbb0f323188968a320fda72bc34cc3036c621", "text": "get_dataset_states()", "n": 5}
+{"key": "cceval-1a079b784821e3399402841d5013eb8b9c1380cbc24e9a16168e2629d36f8b70", "text": "info(f\"Closing trace session {self.session_name!r}\")", "n": 13}
+{"key": "cceval-248ba72c53646fd9fb3634316d3cd8da7799551052b3d6c076f9793b9348675c", "text": "push(b1)", "n": 4}
+{"key": "cceval-61663c7ed77f35307319f9384bd851506d7078fa71f65252d35f3e3e7b37ff29", "text": "info(f'Generating PDF for {page.file.src_path}...')", "n": 13}
+{"key": "cceval-05b8db5aa642505ac54b83e8adaad25e97f77fdac256338a98979d267e30b756", "text": "renameIdentifier(\"_LieGroupExpr\", \"_LieGroup\")", "n": 11}
+{"key": "cceval-1ee403c4ba0392a8024ac8124083cd92d008d507b4277326345ba8921368c74e", "text": "combine(tgt, inx4locator, self.pool_type)", "n": 13}
+{"key": "cceval-b307cb8b07d6df8375b4072e545e5fc46bb451ba00c3340e6dc3275d5c141053", "text": "dev_list: _()", "n": 6}
+{"key": "cceval-1874032b043c22e49450434bfe2fdd609802e16206caa7428b20c3627e30f2d4", "text": "add_result(probility.detach().cpu())", "n": 9}
+{"key": "cceval-307a8a9dea90888b92ebada50388c0bfd680efa5ace23c08334ef331b1fb0cf5", "text": "debug(\"Querying location: {}\".format(loc_name))", "n": 11}
+{"key": "cceval-7880b1d379a6563aa7be7159e468c6bc49574275ec62f817d8ed8ebf8f56ea48", "text": "open_file(self.config.path, 'r') as fin:", "n": 12}
+{"key": "cceval-5a0cff3b41cad054e22d2be5bdee481e65ede8bc93269cc3ba3571fc41cde79b", "text": "QUESTION}Question: {q}{bcolors.ENDC}\")", "n": 12}
+{"key": "cceval-8aeb65476ebfc214023ba5d2933fc2cdc4a8b77abde475f8e40f7701af35140c", "text": "add_result(idx, result)", "n": 7}
+{"key": "cceval-ea6a6d8edfd621ad5be12ab6344ed96f7eb07e7e2275c7d076b981f592467782", "text": "nu,),", "n": 2}
+{"key": "cceval-26cdc0e8b7fc2520ca689aa9dee9b4a6b08f5cd3f81b8af6c85761eed0350e4d", "text": "ElevatedButton(\"+\", width=40, bgcolor=\"orange\", on_click=on_p)", "n": 21}
+{"key": "cceval-253171160af31714f60c598c13203c2515938f423553a60739301eee385f8806", "text": "diff(d)", "n": 4}
+{"key": "cceval-324cea8344b7b73d4cbc4537ab0be2af62d4d53ad632e01d26bb8ca9263708f7", "text": "caption(img_path, prompt=caption_prompt)", "n": 9}
+{"key": "cceval-e781b2af2e5e4f09467671f995b5e50bda493c2bce55f3117495bb2296c5edc4", "text": "add_GrpcServiceServicer_to_server(TestService(), server)", "n": 13}
+{"key": "cceval-08ab0fb5070943578d8ddb1986be3e5a91bfae9d16f3cf717b741da86b85ba98", "text": "apply_weights_(q_weight, scale)", "n": 8}
+{"key": "cceval-8ba31f7c53a55ec18f3839958d0f42780b737019ac21b66708dbe44f0d1ddd34", "text": "sensor_dim[sensor]", "n": 5}
+{"key": "cceval-84eec93d90d8a92793c19cf05a556919d58d9bae203e1704612a758b499eb7e7", "text": "warning(\"Check failed\")", "n": 6}
+{"key": "cceval-149339c6446420b6204f9dab0d3c1e50b31ac750e2e255ea78e1af2ef2c363c6", "text": "put(country_entity)", "n": 5}
+{"key": "cceval-27195f544ba50a15db444a02f6fd1525b8c49eaecaffd113033dec174311df2b", "text": "init_with_hyperparam( config.output_dir)", "n": 10}
+{"key": "cceval-c9bd856b5b7e7604f80a6821e9cac9b9be77a527ee6cade950c6160874a26d46", "text": "set_strategy(new_strategy)", "n": 5}
+{"key": "cceval-0af5b6fda55c32708784a6ab36d137a5a013fe6fa95d56033b3c19c3402bf826", "text": "reshape(L, T * M), npca=sorting_parameters.npca)", "n": 17}
+{"key": "cceval-66656cd662d2f1d7b450b7cfd7604584c2064b3fe839a99e2991a567d796bdfe", "text": "add(", "n": 2}
+{"key": "cceval-3b11fb6c5621947ff1794e5f8a435a1ac0fb2ca60e10cf6600bccb5c1ba248cd", "text": "CreateColStmtContext, LangParser.CreateRowStmtContext, LangParser.CreateTablStmtContext)):", "n": 20}
+{"key": "cceval-616bde437aafc9eda1fc4384a95ae258ad41874e8108b60763d9654f81f47b9d", "text": "gt = sample_cells[0]", "n": 8}
+{"key": "cceval-dcb795fe11ca3a6ffe0ff3c60853ab5eef4ef24d229c9a1141e0880892b540a5", "text": "meters['loss'].avg))", "n": 7}
+{"key": "cceval-d316eee3233bcf8750c5cb659be9fa52786629ab65b6871c7c1b308d2f9cce2b", "text": "xavier_init()", "n": 4}
+{"key": "cceval-d381e7d5e915cf38f4c10a14e70677fef46ed1ba5c8d9d3d3f679a3558073b99", "text": "init_from_full(blk.mlp)", "n": 8}
+{"key": "cceval-b1fc31d2e8d1fe6b57e2670c08c8b4c5819d6a318db8018ed606e0b47e29aca7", "text": "BUTTON_A):", "n": 3}
+{"key": "cceval-e6ad6e04b6d704c51b0626237dcda4abfc55e0d08e1e10740ac7a40997382da9", "text": "callback_manager.register_pre_instruction_callback(trace_inst)", "n": 9}
+{"key": "cceval-493e96210ecbae799fd99b925876c3a7398a98e52cca0b4c2dc4482c5571ccde", "text": "arange(a.size()[dim]) * init_dim + numpy.arange(n_tile))", "n": 16}
+{"key": "cceval-1ca3d67c145c3762580c72e26b4abbb254383deae2220da965afd044d6b1d0a1", "text": "state_save(\"qrcodes\", state)", "n": 9}
+{"key": "cceval-30db3d9db2b0bef1d9ce47b7487d21ac251a62da90d3746076c49f0bcef53864", "text": "CreateTablStmtContext)):", "n": 6}
+{"key": "cceval-a941ffe8af0b5599f509713077fc46ee55d1fc0b91999ded86627a89da449714", "text": "selector.cfg[\"name\"]}.pkl')", "n": 10}
+{"key": "cceval-e5aaf27984dd263dc559e4c210c233e72d48ca3236fcd19dd22c06be3e75b261", "text": "add_constraint(sum_gt_10, ('a', 'b'))", "n": 14}
+{"key": "cceval-847dd9f52317b0eee50f4de04ea725c09ff106b53d2617c7e7013136e39fcb41", "text": "control(qc_val).detach()", "n": 7}
+{"key": "cceval-d68604f10fcc4109983e438823ea07e1662155cbe3d6890c771bb6a3f69e07d7", "text": "state_load(\"ebook\", state)", "n": 9}
+{"key": "cceval-d8a7884a4ee16dfcfa40b5283ad543b64e2b97144e1ed952cbd29ecc07e81490", "text": "model.mean_and_cov_from_gammas(test_x)", "n": 11}

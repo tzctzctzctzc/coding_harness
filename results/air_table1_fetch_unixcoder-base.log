@@ -1,0 +1,63 @@
+verified config.json 691
+verified configuration.json 76
+verified merges.txt 444183
+verified pytorch_model.bin 503809527
+verified special_tokens_map.json 772
+verified tokenizer_config.json 1113
+Traceback (most recent call last):
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 929, in _error_catcher
+    yield
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 1046, in _raw_read
+    data = self._fp_read(amt, read1=read1) if not fp_closed else b""
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 1029, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/root/miniconda3/lib/python3.10/http/client.py", line 465, in read
+    s = self.fp.read(amt)
+  File "/root/miniconda3/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "/root/miniconda3/lib/python3.10/ssl.py", line 1274, in recv_into
+    return self.read(nbytes, buffer)
+  File "/root/miniconda3/lib/python3.10/ssl.py", line 1130, in read
+    return self._sslobj.read(len, buffer)
+TimeoutError: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/requests/models.py", line 937, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 1291, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 1134, in read
+    data = self._raw_read(amt)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 1045, in _raw_read
+    with self._error_catcher():
+  File "/root/miniconda3/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/urllib3/response.py", line 934, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.") from e  # type: ignore[arg-type]
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='www.modelscope.cn', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/root/autodl-tmp/rlcoder_exp/air_weights.py", line 60, in main
+    offset+=len(buf)
+  File "/root/autodl-tmp/rlcoder_exp/air_weights.py", line 49, in fetch
+    try:
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/root/autodl-tmp/rlcoder_exp/air_weights.py", line 39, in one
+    if dest.exists() and digest(dest)==entry["Sha256"]:return
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/requests/models.py", line 943, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='www.modelscope.cn', port=443): Read timed out.

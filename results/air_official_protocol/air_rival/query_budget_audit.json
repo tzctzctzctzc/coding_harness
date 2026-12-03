@@ -1,0 +1,48 @@
+{
+  "cceval": {
+    "identical_released_queries": 2665,
+    "input_tokens": {
+      "air_2k": {
+        "mean": 1137.29,
+        "max": 1898
+      },
+      "rg1": {
+        "mean": 1128.57,
+        "max": 1899
+      },
+      "cursor_source": {
+        "mean": 1128.57,
+        "max": 1899
+      }
+    }
+  },
+  "repoapi": {
+    "identical_released_queries": 1600,
+    "input_tokens": {
+      "air_2k": {
+        "mean": 1374.93,
+        "max": 1862
+      },
+      "infile": {
+        "mean": 1093.1,
+        "max": 1783
+      },
+      "rg1": {
+        "mean": 1317.78,
+        "max": 1779
+      },
+      "cursor_rg1": {
+        "mean": 1317.78,
+        "max": 1779
+      },
+      "cursor_calls": {
+        "mean": 1317.78,
+        "max": 1779
+      },
+      "cursor_local": {
+        "mean": 1314.66,
+        "max": 1779
+      }
+    }
+  }
+}

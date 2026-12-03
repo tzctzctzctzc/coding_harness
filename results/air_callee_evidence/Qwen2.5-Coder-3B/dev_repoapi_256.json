@@ -1,0 +1,11 @@
+{
+  "n": 256,
+  "eligible": 184,
+  "counts": {
+    "original": 116,
+    "restart": 103,
+    "declaration": 105,
+    "wins": 2,
+    "losses": 13
+  }
+}

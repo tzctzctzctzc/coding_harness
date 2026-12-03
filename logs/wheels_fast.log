@@ -1,0 +1,114 @@
+DONE wheels/typing_extensions-4.12.2-py3-none-any.whl 37438
+DONE wheels/rank_bm25-0.2.2-py3-none-any.whl 8584
+DONE wheels/filelock-3.16.1-py3-none-any.whl 16163
+DONE wheels/fsspec-2024.12.0-py3-none-any.whl 183862
+DONE wheels/packaging-24.2-py3-none-any.whl 65451
+DONE wheels/tqdm-4.67.1-py3-none-any.whl 78540
+DONE wheels/tzdata-2025.1-py2.py3-none-any.whl 346762
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 16777216 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/mpmath-1.3.0-py3-none-any.whl 536198
+DONE wheels/fuzzywuzzy-0.18.0-py2.py3-none-any.whl 18272
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 33554432 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/regex-2024.11.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 781702
+range retry pandas-2.1.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/tree_sitter-0.20.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 488233
+range retry transformers-4.48.3-py3-none-any.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry rapidfuzz-3.9.7-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/safetensors-0.5.3-cp38-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 471642
+DONE wheels/sacrebleu-2.4.3-py3-none-any.whl 103964
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 16777216 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry networkx-3.2.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry huggingface_hub-0.28.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/portalocker-2.10.1-py3-none-any.whl 18423
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 25165824 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=18)
+range retry pandas-2.1.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry transformers-4.48.3-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/joblib-1.4.2-py3-none-any.whl 301817
+DONE wheels/tabulate-0.9.0-py3-none-any.whl 35252
+DONE wheels/colorama-0.4.6-py2.py3-none-any.whl 25335
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+DONE wheels/click-8.1.8-py3-none-any.whl 98188
+range retry sympy-1.13.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry transformers-4.48.3-py3-none-any.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry pandas-2.1.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry lxml-5.3.0-cp310-cp310-manylinux_2_28_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry huggingface_hub-0.28.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry transformers-4.48.3-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry networkx-3.2.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=18)
+failed ReadTimeout(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out. (read timeout=18)"))
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 33554432 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 92274688 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 33554432 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry nltk-3.9.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry rapidfuzz-3.9.7-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 25165824 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 41943040 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 109051904 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 0 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 25165824 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 16777216 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 8388608 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 75497472 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 83886080 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 50331648 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 8388608 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry pandas-2.1.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 67108864 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 16777216 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry pyarrow-16.1.0-cp310-cp310-manylinux_2_28_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 100663296 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 16777216 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 134217728 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry sympy-1.13.1-py3-none-any.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 58720256 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 117440512 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 176160768 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 201326592 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 184549376 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 192937984 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry lxml-5.3.0-cp310-cp310-manylinux_2_28_x86_64.whl 0 HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='files.pythonhosted.org', port=443): Read timed out."))
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 159383552 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 167772160 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 150994944 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 92274688 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+failed ConnectionError(ReadTimeoutError("HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out."))
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 75497472 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 83886080 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 226492416 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 0 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 100663296 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 268435456 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 41943040 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 209715200 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 285212672 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 276824064 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 125829120 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 109051904 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 293601280 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 167772160 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 234881024 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 67108864 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 243269632 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 184549376 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 150994944 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 159383552 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 218103808 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 310378496 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 301989888 [Errno 9] Bad file descriptor
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 16777216 [Errno 29] Illegal seek

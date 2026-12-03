@@ -1,0 +1,2179 @@
+{
+  "summary": {
+    "n": 128,
+    "greedy": 50,
+    "oracle": 64,
+    "exact": 50,
+    "medoid": 50,
+    "binding": 50,
+    "supported": 50
+  },
+  "cases": [
+    {
+      "id": "project_cc_python/6217",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3765",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8328",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1632",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1437",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2656",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/732",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8686",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8865",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1861",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/9440",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1648",
+      "choice": {
+        "exact": 0,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2488",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/7932",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/510",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1036",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1423",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1949",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8345",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/873",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3963",
+      "choice": {
+        "exact": 0,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8680",
+      "choice": {
+        "exact": 0,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5767",
+      "choice": {
+        "exact": 3,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 3
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4646",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1022",
+      "choice": {
+        "exact": 0,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6957",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1903",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1558",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/2941",
+      "choice": {
+        "exact": 2,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 2
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/24",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4887",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8773",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9317",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6293",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/3443",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4914",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/827",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1474",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/3764",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6672",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8625",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6909",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8819",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9212",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2247",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8970",
+      "choice": {
+        "exact": 0,
+        "medoid": 4,
+        "binding": 4,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8452",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/7140",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3547",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6251",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3602",
+      "choice": {
+        "exact": 0,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/517",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2585",
+      "choice": {
+        "exact": 3,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5123",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6430",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8451",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3757",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/5116",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/749",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6666",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9864",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8540",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6903",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/5694",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2577",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6963",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5125",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/9514",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/9428",
+      "choice": {
+        "exact": 0,
+        "medoid": 4,
+        "binding": 4,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1440",
+      "choice": {
+        "exact": 2,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 2
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8833",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8341",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1673",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5759",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4108",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7354",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/718",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6966",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9404",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/25",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/4915",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 0,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5235",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/676",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/9285",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4600",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6320",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6726",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9803",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/4741",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7431",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/3103",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8662",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6985",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/235",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7947",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7228",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1191",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/286",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/799",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1667",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/7052",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5133",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/9311",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2173",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1471",
+      "choice": {
+        "exact": 0,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7931",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7480",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6422",
+      "choice": {
+        "exact": 0,
+        "medoid": 2,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6764",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/7372",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1433",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/818",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3511",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8903",
+      "choice": {
+        "exact": 2,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 2
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/6607",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/3681",
+      "choice": {
+        "exact": 0,
+        "medoid": 4,
+        "binding": 4,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1214",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5525",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/2178",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8839",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/1166",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/5100",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/1183",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/102",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/7732",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/8904",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "project_cc_python/6932",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "project_cc_python/8168",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0
+      ]
+    }
+  ]
+}

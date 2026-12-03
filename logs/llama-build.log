@@ -1,0 +1,6 @@
+curl: (28) SSL connection timeout
+curl: (28) Operation timed out after 120000 milliseconds with 357211 out of 20873536 bytes received
+curl: (28) Resolving timed out after 8000 milliseconds
+curl: (28) Resolving timed out after 8000 milliseconds
+curl: (28) Resolving timed out after 8000 milliseconds
+curl: (28) Operation timed out after 120000 milliseconds with 128963 out of 20472918 bytes received

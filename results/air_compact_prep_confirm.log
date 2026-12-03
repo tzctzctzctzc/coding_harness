@@ -1,0 +1,5 @@
+INFO 11-27 12:01:28 [__init__.py:216] Automatically detected platform cuda.
+compact pack cceval confirm 256
+compact pack repoapi confirm 256
+identical local prefix and total length cceval 256
+identical local prefix and total length repoapi 256

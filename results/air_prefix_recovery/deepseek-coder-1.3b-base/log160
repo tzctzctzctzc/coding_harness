@@ -1,0 +1,11 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+deepseek-coder-1.3b-base cceval 32 160
+deepseek-coder-1.3b-base cceval 64 160
+deepseek-coder-1.3b-base cceval 96 160
+deepseek-coder-1.3b-base cceval 128 160
+deepseek-coder-1.3b-base cceval 160 160
+deepseek-coder-1.3b-base repoapi 32 160
+deepseek-coder-1.3b-base repoapi 64 160
+deepseek-coder-1.3b-base repoapi 96 160
+deepseek-coder-1.3b-base repoapi 128 160
+deepseek-coder-1.3b-base repoapi 160 160

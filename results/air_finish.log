@@ -1,0 +1,13 @@
+start Fri Nov 27 14:51:36 2026 air_benchmark_score.py confirm --jobs 4
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+publisher metrics 512 / 1305
+publisher metrics 1024 / 1305
+{"cceval": {"air": {"correct": 44, "n": 256, "em": 17.1875, "wins_vs_arm": 54, "losses_vs_arm": 4}, "resolved_source_control": {"correct": 86, "n": 256, "em": 33.59375, "wins_vs_arm": 16, "losses_vs_arm": 8}, "source_native": {"correct": 94, "n": 256, "em": 36.71875, "wins_vs_arm": 0, "losses_vs_arm": 0}, "native_joint": {"correct": 92, "n": 256, "em": 35.9375, "wins_vs_arm": 8, "losses_vs_arm": 6}, "native_air": {"correct": 85, "n": 256, "em": 33.203125, "wins_vs_arm": 17, "losses_vs_arm": 8}}, "repoapi": {"air": {"correct": 99, "n": 256, "em": 38.671875, "wins_vs_arm": 38, "losses_vs_arm": 6}, "boundary": {"correct": 131, "n": 256, "em": 51.171875, "wins_vs_arm": 0, "losses_vs_arm": 0}}}
+end Fri Nov 27 14:51:47 2026 air_benchmark_score.py confirm --jobs 4

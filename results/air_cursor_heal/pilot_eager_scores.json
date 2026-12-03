@@ -1,0 +1,26 @@
+{
+  "paper": {
+    "n": 126,
+    "baseline": 64,
+    "healed": 69,
+    "wins": 6,
+    "losses": 1,
+    "gain_pp": 3.9682539682539684,
+    "repo_interval": [
+      0.0,
+      8.264462809917354
+    ]
+  },
+  "official": {
+    "n": 128,
+    "baseline": 36,
+    "healed": 40,
+    "wins": 4,
+    "losses": 0,
+    "gain_pp": 3.125,
+    "repo_interval": [
+      0.7142857142857143,
+      6.666666666666667
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+curl: (28) Operation timed out after 20875 milliseconds with 889018 out of 8388608 bytes received
+hf accelerated HTTP=206 bytes=889018 speed=34445

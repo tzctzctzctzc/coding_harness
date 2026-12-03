@@ -1,0 +1,4 @@
+{'layout': 'both_before', 'seconds': 45.00706006598193, 'results_items_tokens_repoitems': {'7b': [28, 627, 10], '32b': [13, 96, 0]}}
+{'layout': '7b_only', 'seconds': 45.00668007999775, 'results_items_tokens_repoitems': {'7b': [50, 1158, 20], '32b': [0, 0, 0]}}
+{'layout': '32b_only', 'seconds': 45.04711951198988, 'results_items_tokens_repoitems': {'7b': [0, 0, 0], '32b': [19, 212, 0]}}
+{'layout': 'both_after', 'seconds': 45.04757611299283, 'results_items_tokens_repoitems': {'7b': [35, 823, 17], '32b': [14, 132, 0]}}

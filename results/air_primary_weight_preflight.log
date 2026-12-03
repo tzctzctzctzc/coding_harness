@@ -1,0 +1,4 @@
+deepseek-ai/deepseek-coder-1.3b-base 200 [('pytorch_model.bin', 2693014838)]
+AI-ModelScope/starcoder2-3b 200 [('model.safetensors', 12121539344)]
+Qwen/Qwen2.5-Coder-3B 200 [('model-00001-of-00002.safetensors', 4957560304), ('model-00002-of-00002.safetensors', 1214366696)]
+bigcode/starcoder2-3b 200 [('model.safetensors', 12121539344)]

@@ -1,0 +1,118 @@
+{
+  "air": {
+    "raw": {
+      "n": 256,
+      "correct": 99,
+      "paper_correct": 128,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 256,
+      "correct": 124,
+      "paper_correct": 128,
+      "changes": 246,
+      "wins": 25,
+      "losses": 0
+    },
+    "echo": {
+      "n": 256,
+      "correct": 124,
+      "paper_correct": 128,
+      "changes": 246,
+      "wins": 25,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 256,
+      "correct": 131,
+      "paper_correct": 135,
+      "changes": 254,
+      "wins": 32,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 256,
+      "correct": 133,
+      "paper_correct": 137,
+      "changes": 253,
+      "wins": 34,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 256,
+      "correct": 124,
+      "paper_correct": 127,
+      "changes": 246,
+      "wins": 28,
+      "losses": 3
+    },
+    "copy_agrees_long": {
+      "n": 256,
+      "correct": 122,
+      "paper_correct": 125,
+      "changes": 246,
+      "wins": 26,
+      "losses": 3
+    }
+  },
+  "boundary": {
+    "raw": {
+      "n": 256,
+      "correct": 131,
+      "paper_correct": 132,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 256,
+      "correct": 131,
+      "paper_correct": 132,
+      "changes": 15,
+      "wins": 0,
+      "losses": 0
+    },
+    "echo": {
+      "n": 256,
+      "correct": 131,
+      "paper_correct": 132,
+      "changes": 15,
+      "wins": 0,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 256,
+      "correct": 135,
+      "paper_correct": 136,
+      "changes": 43,
+      "wins": 4,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 256,
+      "correct": 137,
+      "paper_correct": 138,
+      "changes": 45,
+      "wins": 6,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 256,
+      "correct": 128,
+      "paper_correct": 129,
+      "changes": 30,
+      "wins": 0,
+      "losses": 3
+    },
+    "copy_agrees_long": {
+      "n": 256,
+      "correct": 128,
+      "paper_correct": 129,
+      "changes": 29,
+      "wins": 0,
+      "losses": 3
+    }
+  }
+}

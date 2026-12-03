@@ -1,0 +1,90 @@
+INFO 11-27 14:51:52 [__init__.py:216] Automatically detected platform cuda.
+paired study predictions 173 / 16420 seconds 0
+paired study predictions 339 / 16420 seconds 0
+paired study predictions 489 / 16420 seconds 0
+paired study predictions 637 / 16420 seconds 0
+paired study predictions 801 / 16420 seconds 0
+paired study predictions 939 / 16420 seconds 0
+paired study predictions 1106 / 16420 seconds 0
+paired study predictions 1256 / 16420 seconds 0
+paired study predictions 1396 / 16420 seconds 0
+paired study predictions 1543 / 16420 seconds 0
+paired study predictions 1713 / 16420 seconds 0
+2026-11-27 14:52:11.050 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+INFO 11-27 14:52:11 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B] to model_path [/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B]
+INFO 11-27 14:52:11 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B] to model_path [/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B]
+INFO 11-27 14:52:11 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'max_model_len': 10000, 'gpu_memory_utilization': 0.5, 'disable_log_stats': True, 'model': '/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B'}
+INFO 11-27 14:52:11 [model.py:547] Resolved architecture: Qwen2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-27 14:52:11 [model.py:1510] Using max model len 10000
+INFO 11-27 14:52:11 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:12 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:12 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B', speculative_config=None, tokenizer='/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=10000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":512,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:15 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=56709)[0;0m WARNING 11-27 14:52:15 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:15 [gpu_model_runner.py:2602] Starting to load model /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B...
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:16 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:16 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/4 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards:  25% Completed | 1/4 [00:01<00:04,  1.44s/it]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards:  50% Completed | 2/4 [00:01<00:01,  1.22it/s]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards:  75% Completed | 3/4 [00:03<00:01,  1.03s/it]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:04<00:00,  1.22s/it]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Loading safetensors checkpoint shards: 100% Completed | 4/4 [00:04<00:00,  1.15s/it]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m 
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:21 [default_loader.py:267] Loading weights took 4.68 seconds
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:22 [gpu_model_runner.py:2653] Model loading took 14.2488 GiB and 4.862392 seconds
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:28 [backends.py:548] Using cache directory: /root/.cache/vllm/torch_compile_cache/b9b681ca6d/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:28 [backends.py:559] Dynamo bytecode transform time: 5.05 s
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:29 [backends.py:164] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.494 s
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:30 [monitor.py:34] torch.compile takes 5.05 s in total
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:33 [gpu_worker.py:298] Available KV cache memory: 7.98 GiB
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:34 [kv_cache_utils.py:1087] GPU KV cache size: 149,376 tokens
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:34 [kv_cache_utils.py:1091] Maximum concurrency for 10,000 tokens per request: 14.94x
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/67 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   1%|▏         | 1/67 [00:00<00:09,  6.94it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   3%|▎         | 2/67 [00:00<00:09,  7.03it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   4%|▍         | 3/67 [00:00<00:08,  7.34it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   6%|▌         | 4/67 [00:00<00:08,  7.50it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   7%|▋         | 5/67 [00:00<00:08,  7.63it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   9%|▉         | 6/67 [00:00<00:07,  7.71it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  10%|█         | 7/67 [00:00<00:07,  7.77it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  12%|█▏        | 8/67 [00:01<00:07,  7.80it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  13%|█▎        | 9/67 [00:01<00:07,  7.81it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  15%|█▍        | 10/67 [00:01<00:07,  7.85it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▋        | 11/67 [00:01<00:07,  7.87it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  18%|█▊        | 12/67 [00:01<00:06,  7.89it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  19%|█▉        | 13/67 [00:01<00:06,  7.89it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  21%|██        | 14/67 [00:01<00:06,  7.90it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  22%|██▏       | 15/67 [00:01<00:06,  7.92it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  24%|██▍       | 16/67 [00:02<00:06,  7.91it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  25%|██▌       | 17/67 [00:02<00:06,  8.19it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  27%|██▋       | 18/67 [00:02<00:05,  8.39it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  28%|██▊       | 19/67 [00:02<00:05,  8.55it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  30%|██▉       | 20/67 [00:02<00:05,  8.66it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  31%|███▏      | 21/67 [00:02<00:05,  8.77it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  33%|███▎      | 22/67 [00:02<00:05,  8.78it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  34%|███▍      | 23/67 [00:02<00:04,  8.85it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  36%|███▌      | 24/67 [00:02<00:04,  8.90it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  37%|███▋      | 25/67 [00:03<00:04,  8.92it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  39%|███▉      | 26/67 [00:03<00:04,  8.95it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  40%|████      | 27/67 [00:03<00:04,  8.86it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  42%|████▏     | 28/67 [00:03<00:04,  8.91it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  43%|████▎     | 29/67 [00:03<00:04,  8.93it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  45%|████▍     | 30/67 [00:03<00:04,  8.95it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  46%|████▋     | 31/67 [00:03<00:04,  8.96it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  48%|████▊     | 32/67 [00:03<00:03,  8.97it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  51%|█████     | 34/67 [00:04<00:03, 10.04it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  54%|█████▎    | 36/67 [00:04<00:02, 10.85it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  57%|█████▋    | 38/67 [00:04<00:02, 11.63it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  60%|█████▉    | 40/67 [00:04<00:02, 12.15it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 42/67 [00:04<00:01, 12.72it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  66%|██████▌   | 44/67 [00:04<00:01, 13.25it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  69%|██████▊   | 46/67 [00:04<00:01, 13.59it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  72%|███████▏  | 48/67 [00:05<00:01, 13.94it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  76%|███████▌  | 51/67 [00:05<00:00, 16.02it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  81%|████████  | 54/67 [00:05<00:00, 17.30it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  84%|████████▎ | 56/67 [00:05<00:00, 17.03it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  88%|████████▊ | 59/67 [00:05<00:00, 19.21it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  93%|█████████▎| 62/67 [00:05<00:00, 20.98it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  97%|█████████▋| 65/67 [00:05<00:00, 22.25it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 67/67 [00:05<00:00, 11.33it/s]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/35 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):   6%|▌         | 2/35 [00:00<00:02, 11.44it/s]Capturing CUDA graphs (decode, FULL):  11%|█▏        | 4/35 [00:00<00:02, 11.73it/s]Capturing CUDA graphs (decode, FULL):  17%|█▋        | 6/35 [00:00<00:02, 12.14it/s]Capturing CUDA graphs (decode, FULL):  23%|██▎       | 8/35 [00:00<00:02, 12.52it/s]Capturing CUDA graphs (decode, FULL):  29%|██▊       | 10/35 [00:00<00:01, 12.92it/s]Capturing CUDA graphs (decode, FULL):  34%|███▍      | 12/35 [00:00<00:01, 13.36it/s]Capturing CUDA graphs (decode, FULL):  40%|████      | 14/35 [00:01<00:01, 13.69it/s]Capturing CUDA graphs (decode, FULL):  46%|████▌     | 16/35 [00:01<00:01, 13.98it/s]Capturing CUDA graphs (decode, FULL):  54%|█████▍    | 19/35 [00:01<00:00, 16.20it/s]Capturing CUDA graphs (decode, FULL):  63%|██████▎   | 22/35 [00:01<00:00, 17.82it/s]Capturing CUDA graphs (decode, FULL):  71%|███████▏  | 25/35 [00:01<00:00, 19.08it/s]Capturing CUDA graphs (decode, FULL):  80%|████████  | 28/35 [00:01<00:00, 21.26it/s]Capturing CUDA graphs (decode, FULL):  89%|████████▊ | 31/35 [00:01<00:00, 22.78it/s]Capturing CUDA graphs (decode, FULL):  97%|█████████▋| 34/35 [00:01<00:00, 23.97it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 35/35 [00:01<00:00, 17.52it/s]
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:43 [gpu_model_runner.py:3480] Graph capturing finished in 9 secs, took 0.59 GiB
+[1;36m(EngineCore_DP0 pid=56709)[0;0m INFO 11-27 14:52:43 [core.py:210] init engine (profile, create kv cache, warmup model) took 20.96 seconds
+INFO 11-27 14:52:44 [llm.py:306] Supported_tasks: ['generate']
+paired study predictions 1889 / 16420 seconds 97
+paired study predictions 2053 / 16420 seconds 209
+paired study predictions 2216 / 16420 seconds 349
+paired study predictions 2387 / 16420 seconds 476
+paired study predictions 2558 / 16420 seconds 625
+paired study predictions 2736 / 16420 seconds 756
+paired study predictions 2907 / 16420 seconds 924
+paired study predictions 3080 / 16420 seconds 1066
+paired study predictions 3254 / 16420 seconds 1225
+paired study predictions 3433 / 16420 seconds 1341
+paired study predictions 3604 / 16420 seconds 1477
+paired study predictions 3772 / 16420 seconds 1653
+paired study predictions 3944 / 16420 seconds 1783
+paired study predictions 4118 / 16420 seconds 1913
+paired study predictions 4292 / 16420 seconds 2061
+paired study predictions 4467 / 16420 seconds 2215
+paired study predictions 4630 / 16420 seconds 2349
+paired study predictions 4763 / 16420 seconds 2503
+paired study predictions 4891 / 16420 seconds 2667
+paired study predictions 5047 / 16420 seconds 2830
+paired study predictions 5217 / 16420 seconds 2976
+paired study predictions 5356 / 16420 seconds 3144
+paired study predictions 5484 / 16420 seconds 3313
+paired study predictions 5612 / 16420 seconds 3489
+paired study predictions 5775 / 16420 seconds 3634
+paired study predictions 5941 / 16420 seconds 3970
+paired study predictions 6104 / 16420 seconds 4260
+paired study predictions 6269 / 16420 seconds 4660
+paired study predictions 6437 / 16420 seconds 4989
+paired study predictions 6601 / 16420 seconds 5302
+paired study predictions 6761 / 16420 seconds 5647
+paired study predictions 6921 / 16420 seconds 6022
+paired study predictions 7094 / 16420 seconds 6287
+paired study predictions 7272 / 16420 seconds 6583
+paired study predictions 7442 / 16420 seconds 6827
+paired study predictions 7615 / 16420 seconds 7067

@@ -1,0 +1,70 @@
+{
+  "air": {
+    "unchanged": {
+      "n": 512,
+      "official": 260,
+      "paper": 264,
+      "changed": 0,
+      "won": 0,
+      "lost": 0
+    },
+    "cut": {
+      "n": 512,
+      "official": 261,
+      "paper": 265,
+      "changed": 6,
+      "won": 1,
+      "lost": 0
+    },
+    "prefix": {
+      "n": 512,
+      "official": 258,
+      "paper": 262,
+      "changed": 52,
+      "won": 1,
+      "lost": 3
+    },
+    "consensus": {
+      "n": 512,
+      "official": 260,
+      "paper": 264,
+      "changed": 20,
+      "won": 1,
+      "lost": 1
+    }
+  },
+  "boundary": {
+    "unchanged": {
+      "n": 512,
+      "official": 270,
+      "paper": 270,
+      "changed": 0,
+      "won": 0,
+      "lost": 0
+    },
+    "cut": {
+      "n": 512,
+      "official": 270,
+      "paper": 270,
+      "changed": 2,
+      "won": 0,
+      "lost": 0
+    },
+    "prefix": {
+      "n": 512,
+      "official": 267,
+      "paper": 267,
+      "changed": 47,
+      "won": 0,
+      "lost": 3
+    },
+    "consensus": {
+      "n": 512,
+      "official": 269,
+      "paper": 269,
+      "changed": 17,
+      "won": 0,
+      "lost": 1
+    }
+  }
+}

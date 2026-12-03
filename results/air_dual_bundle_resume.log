@@ -1,0 +1,18 @@
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+published_benchmark cceval cursor_source/raw 25.5535 20.5629 None
+published_benchmark repoapi cursor_rg1/repo_call 47.3125 8.9375 None
+aircoder_8k cceval source_native/raw 40.6754 24.3527 2.7054
+aircoder_8k repoapi long_local_native/repo_call 52.125 2.9375 1.435
+paper {'member': 'source_native/raw', 'next_statement': 'long_local_native/repo_call'} {'cceval': 2644, 'repoapi': 1600} fallback 21
+official {'member': 'cursor_source/raw', 'next_statement': 'cursor_rg1/repo_call'} {'cceval': 2665, 'repoapi': 1600} fallback 0
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/air_dual_summary.py", line 182, in <module>
+    if a.bundle:bundle(a.bundle)
+  File "/root/autodl-tmp/rlcoder_exp/air_dual_summary.py", line 117, in bundle
+    z.write(p,p.name)
+  File "/root/miniconda3/lib/python3.10/zipfile.py", line 1739, in write
+    zinfo = ZipInfo.from_file(filename, arcname,
+  File "/root/miniconda3/lib/python3.10/zipfile.py", line 502, in from_file
+    st = os.stat(filename)
+FileNotFoundError: [Errno 2] No such file or directory: '/root/autodl-tmp/rlcoder_exp/results/canonical_benchmark_parity.json'

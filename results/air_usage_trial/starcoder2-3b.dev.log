@@ -1,0 +1,44 @@
+INFO 11-29 00:57:49 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-29 00:57:51 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/starcoder2-3b] to model_path [/dev/shm/air-models/starcoder2-3b]
+INFO 11-29 00:57:51 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/starcoder2-3b] to model_path [/dev/shm/air-models/starcoder2-3b]
+INFO 11-29 00:57:51 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'max_model_len': 10000, 'gpu_memory_utilization': 0.43, 'max_num_seqs': 48, 'disable_log_stats': True, 'logits_processors': ['air_usage_prior:UsagePrior'], 'model': '/dev/shm/air-models/starcoder2-3b'}
+INFO 11-29 00:57:51 [model.py:547] Resolved architecture: Starcoder2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+ERROR 11-29 00:57:51 [config.py:278] Error retrieving safetensors: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/dev/shm/air-models/starcoder2-3b'. Use `repo_type` argument if needed., retrying 1 of 2
+ERROR 11-29 00:57:53 [config.py:276] Error retrieving safetensors: Repo id must be in the form 'repo_name' or 'namespace/repo_name': '/dev/shm/air-models/starcoder2-3b'. Use `repo_type` argument if needed.
+INFO 11-29 00:57:53 [model.py:1730] Downcasting torch.float32 to torch.bfloat16.
+INFO 11-29 00:57:53 [model.py:1510] Using max model len 10000
+INFO 11-29 00:57:53 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:53 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:53 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/dev/shm/air-models/starcoder2-3b', speculative_config=None, tokenizer='/dev/shm/air-models/starcoder2-3b', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=10000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/dev/shm/air-models/starcoder2-3b, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":96,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:56 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=2908)[0;0m WARNING 11-29 00:57:56 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:56 [gpu_model_runner.py:2602] Starting to load model /dev/shm/air-models/starcoder2-3b...
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:56 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:56 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=2908)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=2908)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:02<00:00,  2.29s/it]
+[1;36m(EngineCore_DP0 pid=2908)[0;0m Loading safetensors checkpoint shards: 100% Completed | 1/1 [00:02<00:00,  2.29s/it]
+[1;36m(EngineCore_DP0 pid=2908)[0;0m 
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:57:59 [default_loader.py:267] Loading weights took 2.58 seconds
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:00 [gpu_model_runner.py:2653] Model loading took 5.6778 GiB and 2.766463 seconds
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:05 [backends.py:548] Using cache directory: /root/.cache/vllm/torch_compile_cache/c7518c3ac8/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:05 [backends.py:559] Dynamo bytecode transform time: 4.75 s
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:06 [backends.py:164] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.400 s
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:07 [monitor.py:34] torch.compile takes 4.75 s in total
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:09 [gpu_worker.py:298] Available KV cache memory: 11.35 GiB
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:09 [kv_cache_utils.py:1087] GPU KV cache size: 396,576 tokens
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:09 [kv_cache_utils.py:1091] Maximum concurrency for 10,000 tokens per request: 39.59x
+[1;36m(EngineCore_DP0 pid=2908)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/15 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  20%|██        | 3/15 [00:00<00:00, 27.26it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  47%|████▋     | 7/15 [00:00<00:00, 30.20it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  73%|███████▎  | 11/15 [00:00<00:00, 27.90it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 15/15 [00:00<00:00, 28.83it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 15/15 [00:00<00:00, 28.72it/s]
+[1;36m(EngineCore_DP0 pid=2908)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/9 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  44%|████▍     | 4/9 [00:00<00:00, 33.95it/s]Capturing CUDA graphs (decode, FULL):  89%|████████▉ | 8/9 [00:00<00:00, 36.58it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 9/9 [00:00<00:00, 36.64it/s]
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:10 [gpu_model_runner.py:3480] Graph capturing finished in 1 secs, took 0.16 GiB
+[1;36m(EngineCore_DP0 pid=2908)[0;0m INFO 11-29 00:58:10 [core.py:210] init engine (profile, create kv cache, warmup model) took 10.88 seconds
+INFO 11-29 00:58:11 [llm.py:306] Supported_tasks: ['generate']
+starcoder2-3b dev_128_repoapi {'n': 128, 'requested': 128, 'wins': 1, 'losses': 0, 'correct': {'control': 62, 'prior': 63}}
+starcoder2-3b dev_128_cceval {'n': 126, 'requested': 128, 'wins': 1, 'losses': 4, 'correct': {'control': 48, 'prior': 45}}

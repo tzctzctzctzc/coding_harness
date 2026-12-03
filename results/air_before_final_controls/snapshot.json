@@ -1,0 +1,42 @@
+{
+  "selected": {
+    "cceval": {
+      "rows": 5288,
+      "arms": {
+        "air": 2644,
+        "source_native": 2644
+      },
+      "sha256": "7d39cdc297b25de7ccadab978db2170e08eeaacfac2533273a4e07b16f691aa8"
+    },
+    "repoapi": {
+      "rows": 4800,
+      "arms": {
+        "air": 1600,
+        "boundary": 1600,
+        "long_local_native": 1600
+      },
+      "sha256": "2d96e8a531004c35b0c624e7c3c85593388221ffb68b89a99ba45be79c4deb97"
+    }
+  },
+  "previous": {
+    "cceval": {
+      "rows": 9427,
+      "arms": {
+        "resolved_source_control": 1286,
+        "air": 2589,
+        "native_joint": 1578,
+        "source_native": 2589,
+        "native_air": 1385
+      },
+      "sha256": "86daa10a66a1f6ea0debdfbc48372082482c78a72ae6d2d13d60bd59526a1704"
+    },
+    "repoapi": {
+      "rows": 3200,
+      "arms": {
+        "air": 1600,
+        "boundary": 1600
+      },
+      "sha256": "7bd5ba366d2f8831560e85a88724ece569b2ba08ca63eb4ab902598351ce5d0e"
+    }
+  }
+}

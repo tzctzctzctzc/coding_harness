@@ -1,0 +1,10 @@
+2026-11-28 07:59:39.900 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /dev/shm/air-models/starcoder2-3b
+starcoder2-3b alibaba_FederatedScope prepared 200 prompts
+starcoder2-3b awslabs_fortuna prepared 200 prompts
+starcoder2-3b google_vizier prepared 200 prompts
+starcoder2-3b huggingface_diffusers prepared 200 prompts
+starcoder2-3b huggingface_evaluate prepared 200 prompts
+starcoder2-3b nerfstudio-project_nerfstudio prepared 200 prompts
+starcoder2-3b opendilab_ACE prepared 200 prompts
+starcoder2-3b pytorch_rl prepared 200 prompts
+starcoder2-3b prepared 1600 paired source prompts

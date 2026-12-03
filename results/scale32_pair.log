@@ -1,0 +1,25 @@
+cceval dev 512 new 949
+64 286
+128 508
+192 738
+256 995
+320 1237
+384 1477
+448 1712
+512 1949
+576 2178
+640 2405
+704 2632
+768 2876
+832 3109
+896 3350
+DONE /root/autodl-tmp/rlcoder_exp/results/qwen32_q4km/panel_cceval_dev_baseline_anchor.jsonl 512 3521
+cceval confirm 256 new 475
+64 237
+128 456
+192 675
+256 909
+320 1142
+384 1368
+448 1600
+DONE /root/autodl-tmp/rlcoder_exp/results/qwen32_q4km/panel_cceval_confirm_baseline_anchor.jsonl 256 1689

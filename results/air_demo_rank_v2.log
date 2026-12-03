@@ -1,0 +1,8 @@
+2026-11-27 10:35:55.920 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 10:35:56.230 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+SentenceTransformer(
+  (0): Transformer({'max_seq_length': 1024, 'do_lower_case': False, 'architecture': 'RobertaModel'})
+  (1): Pooling({'word_embedding_dimension': 768, 'pooling_mode_cls_token': True, 'pooling_mode_mean_tokens': False, 'pooling_mode_max_tokens': False, 'pooling_mode_mean_sqrt_len_tokens': False, 'pooling_mode_weightedmean_tokens': False, 'pooling_mode_lasttoken': False, 'include_prompt': True})
+)
+2026-11-27 10:35:57.742 +08:00 | INFO     | retriever:__init__:116 - Init StructRetriever
+ranked cceval demo turboderp-exllama-a544085 10

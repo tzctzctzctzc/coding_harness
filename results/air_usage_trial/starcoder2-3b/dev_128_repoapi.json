@@ -1,0 +1,1934 @@
+{
+  "summary": {
+    "n": 128,
+    "requested": 128,
+    "wins": 1,
+    "losses": 0,
+    "correct": {
+      "control": 62,
+      "prior": 63
+    }
+  },
+  "predictions": [
+    {
+      "id": "awslabs_fortuna/169",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "c3b03b056cc94e3b5345c4677d9a5a9745a6828e5ce1922a1bf2fd847284930b",
+      "control": {
+        "text": "\n            state = ADVIState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model_state.calib_params,\n                calib_mutable=init_prob_model_state.calib_mutable,\n            )\n\n        state, status = trainer.train(\n            rng=",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            state = ADVIState.init(\n                params=init_prob_model_state.params,\n                mutable=init_prob_model_state.mutable,\n                optimizer=fit_config.optimizer.method,\n                calib_params=init_prob_model_state.calib_params,\n                calib_mutable=init_prob_model_state.calib_mutable,\n            )\n\n        state, status = trainer.train(\n            rng=",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/196",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "2046576b447399826b26cd2c2c292e5d257ce03ec407b333c29410b68830d64a",
+      "control": {
+        "text": "\n        tensordict = tensordict.to(device)\n        world_model(tensordict)\n\n    # Create the model based environment\n    model_based_env = ModelBasedEnv(\n        proof_environment,\n        obs_encoder,\n        obs_decoder,\n        rssm_prior,\n        rssm_posterior,\n        reward_module,\n        action_key=action_key,\n        value_key=value_key,\n        use",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        tensordict = tensordict.to(device)\n        world_model(tensordict)\n\n    # Create the model based environment\n    model_based_env = ModelBasedEnv(\n        proof_environment,\n        obs_encoder,\n        obs_decoder,\n        rssm_prior,\n        rssm_posterior,\n        reward_module,\n        action_key=action_key,\n        value_key=value_key,\n        use",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/135",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "09d7439e307e38e024bee8a0b5600f829ff9ee1cee8f1bd122a1736afd519588",
+      "control": {
+        "text": "\n        s = self.joint.init(input_shape)\n        outputs = self.model_manager.apply(\n            params=s.params, inputs=np.zeros((1,) + input_shape), mutable=s.mutable\n        )\n        if outputs.shape[1]!= 2 * output_dim:\n            raise ValueError(\n                f\"\"\"The outputs dimension of both `model` and `likelihood_log_variance_model` must be the same",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        s = self.joint.init(input_shape)\n        outputs = self.model_manager.apply(\n            params=s.params, inputs=np.zeros((1,) + input_shape), mutable=s.mutable\n        )\n        if outputs.shape[1] != 2 * output_dim:\n            raise ValueError(\n                f\"\"\"The outputs dimension of both `model` and `likelihood_log_variance_model` must be the same",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/51",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "3755f16262a5eda2410bc692c57deca077ee4a56783dc89f88e26db59afbdc30",
+      "control": {
+        "text": "\n        elif samples > size and not drop_last:\n            idx, _ = sampler.sample(storage, samples)\n            assert idx.numel() == size\n        elif samples <= size:\n            idx, _ = sampler.sample(storage, samples)\n            assert idx.numel() == samples\n        else:\n            raise RuntimeError(\"should not be here\")\n        if _n_left == 0:\n            visited = True\n            break\n    assert visited\n\n",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        elif samples > size and not drop_last:\n            idx, _ = sampler.sample(storage, samples)\n            assert idx.numel() == size\n        elif samples <= size:\n            idx, _ = sampler.sample(storage, samples)\n            assert idx.numel() == samples\n        else:\n            raise RuntimeError(\"should not be here\")\n        if _n_left == 0:\n            visited = True\n            break\n    assert visited\n\n",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/184",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "8028eef7fc523f0d065e4dd7965096fcf01d9ef9926426634ac3d30f42dd242f",
+      "control": {
+        "text": "\n        self.state = DeepEnsemblePosteriorStateRepository(\n            ensemble_size=self.posterior_approximator.ensemble_size,\n            checkpoint_dir=checkpoint_dir,\n        )\n\n# fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_posterior.py\n    def save_state(\n        self, checkpoint_dir: Path, keep_top_n_checkpoints: int = 1\n   ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.state = DeepEnsemblePosteriorStateRepository(\n            ensemble_size=self.posterior_approximator.ensemble_size,\n            checkpoint_dir=checkpoint_dir,\n        )\n\n# fortuna/prob_model/posterior/deep_ensemble/deep_ensemble_posterior.py\n    def save_state(\n        self, checkpoint_dir: Path, keep_top_n_checkpoints: int = 1\n   ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/121",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "b64f1d84e1b734d03b5731b35cac55833def8eabc45f02daedc8f594578afe76",
+      "control": {
+        "text": "\n        self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )\n        super().__init__(seed=seed)\n\n    def calibrate(\n        self,\n        calib_outputs: Array,\n        calib_targets: Array,\n        val_outputs: Optional[Array] = None,\n        val_targets: Optional[Array]",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.predictive = RegressionPredictive(\n            output_calib_manager=self.output_calib_manager,\n            prob_output_layer=self.prob_output_layer,\n        )\n        super().__init__(seed=seed)\n\n    def calibrate(\n        self,\n        calib_outputs: Array,\n        calib_targets: Array,\n        val_outputs: Optional[Array] = None,\n        val_targets: Optional[Array]",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/43",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "6634a5cd9efac96e71c904795af503a07d62197551f3b71083041c81c0a01c81",
+      "control": {
+        "text": " and Decoder\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            norm_num_groups=norm_num_groups,\n            act_fn=act_fn,\n        )\n        self.decoder = Decoder",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": " and Decoder\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=True,\n       ",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/182",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "77beef7bdd775474ee13271f27bba98ba1346afd79ee57ce873a7104460d1b1a",
+      "control": {
+        "text": "\n        return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )\n\n    def calibrate(\n        self,\n        calib_data_loader: DataLoader,\n        val_data_loader: Optional[DataLoader] = None,\n        calib_config: CalibConfig = CalibConfig(),\n    ) ->",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        return super().train(\n            train_data_loader,\n            val_data_loader,\n            calib_data_loader,\n            fit_config,\n            calib_config,\n            **fit_kwargs,\n        )\n\n    def calibrate(\n        self,\n        calib_data_loader: DataLoader,\n        val_data_loader: Optional[DataLoader] = None,\n        calib_config: CalibConfig = CalibConfig(),\n    ) ->",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/179",
+      "repo": "google_vizier",
+      "prompt_sha256": "638c62a60620501d939bcf0d3b4bb4bb6c86996e8ebee23068b26905611eea71",
+      "control": {
+        "text": "\n    expected = np.array(\n        [\n            [1.1],\n            [2.1],\n            [np.nan],\n            [4.1],\n            [np.nan],\n        ],\n        dtype=float,\n    )\n    np.testing.assert_allclose(expected, ys)\n\n# vizier/pyvizier/converters/core_test.py\n  def test_to_safe_minimize_metrics_from_measurements(self",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    expected = np.array(\n        [\n            [1.1],\n            [2.1],\n            [np.nan],\n            [4.1],\n            [np.nan],\n        ],\n        dtype=float,\n    )\n    np.testing.assert_allclose(expected, ys)\n\n# vizier/pyvizier/converters/core_test.py\n  def test_to_safe_minimize_metrics_parametrized(\n      self,",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/32",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "52860c7d15ab63b3bb66880125d16579780ecfd9cf08147bf99e75b95747f728",
+      "control": {
+        "text": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def get_inputs(self, device=\"cpu\", dtype=torch.float32, seed=0):\n        generator = torch.Generator(device=device).manual_seed(seed)\n        init_image = load_image(\n            \"https://huggingface.co/datasets/hf-internal-testing/diffusers-images/resolve",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def get_inputs(self, device, generator_device=\"cpu\", dtype=torch.float32, seed=0):\n        generator = torch.Generator(device=generator_device).manual_seed(seed)\n        latents = np.random.RandomState(seed).standard_normal((1, 4, 64, 6",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/136",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "774858bbfebffb264314f401f2bf1c0d550edc89601c5c7deca34a8b62a85ffa",
+      "control": {
+        "text": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n# src/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion_k_diffusion.py\n    def prepare_latents(self, batch_size, num_channels_latents, height, width",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n    @torch.no_grad()\n    def __call__(\n        self,\n        prompt: Union[str, List[str]],\n        height: Optional[int] = None,\n        width: Optional[int] = None,\n        num_inference",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/84",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "be7081825cbe9750682251b13916cd68bbec5d56722066a1eec2f49ff66dea09",
+      "control": {
+        "text": "\n            optimizer=FitOptimizer(n_epochs=3),\n            monitor=FitMonitor(metrics=(accuracy,)),\n            checkpointer=FitCheckpointer(\n                save_dir=\"test_dir\",\n                save_every=1,\n                save_best_only=True,\n                save_best_metric=\"accuracy\",\n            ),\n        )\n        self.class_fit_config_dir_nodump = FitConfig(\n            optimizer=FitOptimizer(n_epochs=",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            optimizer=FitOptimizer(n_epochs=3), monitor=FitMonitor(metrics=(accuracy,))\n        )\n        self.class_fit_config_nodir_dump = FitConfig(\n            optimizer=FitOptimizer(n_epochs=3), monitor=FitMonitor(metrics=(accuracy,))\n        )\n        self.class_fit_config_nodir_dump = FitConfig(\n            optimizer=FitOptimizer(n_epochs=3), monitor=FitMonitor",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/145",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "8e2f54cd88ef3361068bc3d17f07a589e403bd749a826f08f2205d3f0935cc7e",
+      "control": {
+        "text": "\n            image = self.numpy_to_pil(image)\n\n        if not return_dict:\n            return (image,)\n\n        return ImagePipelineOutput(images=image)\n\n# src/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion.py\n    def __call__(\n        self,\n        prompt: Union[str, List[str]],\n        height: int = 512,\n        width: int = 512",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            image = self.numpy_to_pil(image)\n\n        if not return_dict:\n            return (image,)\n\n        return ImagePipelineOutput(images=image)\n\n# src/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion.py\n    def __call__(\n        self,\n        prompt: Union[str, List[str]],\n        height: int = 512,\n        width: int = 512",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/56",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "f54e5e52313b80f8cb94b009386a197fc8f3a6ee1a2e3de3017e5fed90c2eaad",
+      "control": {
+        "text": "\n            return self.model_manager.apply(\n                params, _inputs, mutable, **kwargs\n            )\n\n        outputs = vmap(fun)(inputs_loader.inputs)\n\n        if self.output_calib_manager is not None:\n            outputs = vmap(fun)(inputs_loader.inputs)\n            outputs = self.output_calib_manager.apply(\n                params=None,\n                mutable=None,\n                outputs=outputs,\n                **kwargs\n            )",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            return self.model_manager.apply(\n                params, _inputs, mutable, **kwargs\n            )\n\n        outputs = vmap(fun)(inputs_loader.inputs)\n\n        if self.output_calib_manager is not None:\n            outputs = self.output_calib_manager.apply(\n                params=calib_params[\"output_calibrator\"]\n                if calib_params is not None\n                else None,\n                mutable=calib_mutable[\"output",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/90",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "c2105b2846d01e5ecbee74030388333546af6273da73cb2122c59a8f17328a51",
+      "control": {
+        "text": "\n                status = prob_reg.train(\n                    train_data_loader=self.reg_train_data_loader,\n                    calib_data_loader=self.reg_val_data_loader,\n                    val_data_loader=self.reg_val_data_loader,\n                    fit_config=self.reg_fit_config_nodir_dump,\n                    calib_config=self.reg_calib_config_nodir_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                status = prob_reg.train(\n                    train_data_loader=self.reg_train_data_loader,\n                    calib_data_loader=self.reg_val_data_loader,\n                    val_data_loader=self.reg_val_data_loader,\n                    fit_config=self.reg_fit_config_nodir_dump,\n                    calib_config=self.reg_calib_config_nodir_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/78",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "8f2c81ebe0d79e6abc5884f8949f33dd78a38558611a9bb6dd13ac761961775b",
+      "control": {
+        "text": "\n        return cls.init(\n            params=map_state.params,\n            mutable=map_state.mutable,\n            tx=optimizer,\n            calib_params=map_state.calib_params,\n            calib_mutable=map_state.calib_mutable,\n            mean=map_state.mean,\n            std=map_state.std,\n            dev=map_state.dev,\n        )\n\n    @classmethod\n    def init_from_dict",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        return cls.init(\n            params=map_state.params,\n            mutable=map_state.mutable,\n            tx=optimizer,\n            calib_params=map_state.calib_params,\n            calib_mutable=map_state.calib_mutable,\n            mean=map_state.mean,\n            std=map_state.std,\n            dev=map_state.dev,\n        )\n\n    @classmethod\n    def init_from_dict",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/113",
+      "repo": "google_vizier",
+      "prompt_sha256": "55abae83b5db2f903a46aedc745900d26f2ccc2bb646ddf1a8fe455ed9a0421e",
+      "control": {
+        "text": "\n\n    parameters = py_study_config.trial_parameters(trial_proto)\n    expected = {\n        '_gin.ambient_net_exp_from_vec.block_type': [\n            'block_3x3', 'block_4x4', 'block_1x3_3x1_dw', 'block_identity',\n            'block_1x3_3x1'\n        ]\n    }\n    self.assertEqual(expected,",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n    parameters = py_study_config.trial_parameters(trial_proto)\n    expected = {\n        'block_type': [\n            'block_3x3', 'block_4x4', 'block_1x3_3x1_dw', 'block_identity',\n            'block_1x3_3x1'\n        ]\n    }\n    self.assertEqual(expected, parameters)\n\n# vizier/_src/pyviz",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/167",
+      "repo": "google_vizier",
+      "prompt_sha256": "0935e7320209133ab42d59ec3aafee0af5d136b60882adc4b29883b7393f2841",
+      "control": {
+        "text": "\n\n    # TODO: Support multi-objective.\n    if self.study_config.metric_information.of_type(\n        vz.MetricType.OBJECTIVE) > 1:\n      raise NotImplementedError('Multi-objective is not supported yet.')\n\n    # TODO: Support multi-objective.\n    if self.study_config.metric_information.of_type(\n        vz.MetricType.OBJECTIVE) == 1:\n      # Single-objective.",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n    # TODO: Support multi-objective.\n    if self.study_config.metric_information.of_type(\n        vz.MetricType.OBJECTIVE):\n      raise ValueError('Requires at least one objective metric.')\n\n    # TODO: Support multi-objective.\n    if self.study_config.metric_information.of_type(\n        vz.MetricType.OBJECTIVE):\n      raise ValueError('Requires at least one objective metric.')\n\n# viz",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/22",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "bc7925dab55d86391df4a5520996aa9d328cfa3451d8d8d0477c4c284458ffa5",
+      "control": {
+        "text": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n    @torch.no_grad()\n    @replace_example_docstring(EXAMPLE_DOC_STRING)\n\n# src/diffusers/pipelines/stable_diffusion/pipeline_stable_diffusion_img2img.py\n   ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            latents = latents.to(device)\n\n        # scale the initial noise by the standard deviation required by the scheduler\n        latents = latents * self.scheduler.init_noise_sigma\n        return latents\n\n    @torch.no_grad()\n    @replace_example_docstring(EXAMPLE_DOC_STRING)\n    def __call__(\n        self,\n        prompt: Union[str, List[str]],\n        height: int = 512",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/157",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "95e7e4df8685f26eee2f85356c53d5a690ce8e3f2caf32a763a0c9ac91c7c538",
+      "control": {
+        "text": "\n        self.reg_inputs_loader = InputsLoader.from_data_loader(self.reg_data_loader)\n\n        self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.reg_inputs_loader = InputsLoader.from_data_loader(self.reg_data_loader)\n\n        self.class_data_loader = DataLoader.from_array_data(\n            make_array_random_data(\n                n_data=self.n_inputs,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.output_dim,\n                output_type=\"discrete\",\n            )\n        )",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/67",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "40a00d07db853855092513fc213822a0794c1a88fbfe4df7cea8f55435fce241",
+      "control": {
+        "text": "\n        actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )\n        value = ValueOperator(\n            module=nn.Sequential(base_layer, nn.Linear(5, 1)),\n            in_keys=[\"observation\"],\n        )\n        return actor.to(device), value.to(device)\n\n    def _create_mock",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        actor = ProbabilisticActor(\n            module=module,\n            distribution_class=TanhNormal,\n            in_keys=[\"loc\", \"scale\"],\n            spec=action_spec,\n        )\n        return actor.to(device)\n\n    def _create_mock_data_ppo(\n        self, batch=8, obs_dim=3, action_dim=4, device=\"cpu\"\n    ):\n        # create a tensordict\n        obs",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/64",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "ae98b4b6092844feb1d1c2b1111be6b770bc7a022d06d88c2daa25fef4cc7177",
+      "control": {
+        "text": "\n        self.register_buffer(\"gamma\", torch.tensor(gamma))\n        self.loss_funtion = loss_function\n        self.priority_key = priority_key\n\n    def forward(self, tensordict: TensorDictBase) -> TensorDictBase:\n        \"\"\"Computes the DQN losses given a tensordict sampled from the replay buffer.\n\n        This function will also write a \"td_error\" key that can be used by priorit",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.register_buffer(\"gamma\", torch.tensor(gamma))\n        self.loss_funtion = loss_function\n        self.priority_key = priority_key\n\n    def forward(self, tensordict: TensorDictBase) -> TensorDictBase:\n        \"\"\"Computes the DQN losses given a tensordict sampled from the replay buffer.\n\n        This function will also write a \"td_error\" key that can be used by priorit",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/86",
+      "repo": "google_vizier",
+      "prompt_sha256": "2fc8c4749923ec07d2e6834b84a4f4f60a814b3603318de1c4bba12509c34091",
+      "control": {
+        "text": "\n        assigned_trial = new_trials.pop()\n        assigned_trial.state = study_pb2.Trial.State.ACTIVE\n        assigned_trial.client_id = request.client_id\n        assigned_trial.start_time.CopyFrom(start_time)\n        self.datastore.update_trial(assigned_trial)\n        output_trials.append(assigned_trial)\n\n      output_op.response.value = vizier_service_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assigned_trial = new_trials.pop()\n        assigned_trial.state = study_pb2.Trial.State.ACTIVE\n        assigned_trial.client_id = request.client_id\n        assigned_trial.start_time.CopyFrom(start_time)\n        self.datastore.update_trial(assigned_trial)\n        output_trials.append(assigned_trial)\n\n      if len(output_trials) == request.suggestion_count",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/190",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "86684d62bd0b3834332116ab2108b0de0b11366b1e8fb35c1a88f3b9d35b9bc9",
+      "control": {
+        "text": "\n\n        ms = MultiStep(gamma=gamma, n_steps_max=n).to(device)\n        ms_td = ms(td.clone())\n\n        with _check_td_steady(ms_td):\n            loss_ms = loss_fn(ms_td)\n\n        with torch.no_grad():\n            loss = loss_fn(td)\n        if n == 0:\n            assert_allclose_td(td, ms_td",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        ms = MultiStep(gamma=gamma, n_steps_max=n).to(device)\n        ms_td = ms(td.clone())\n\n        with _check_td_steady(ms_td):\n            loss_ms = loss_fn(ms_td)\n        assert loss_fn.priority_key in ms_td.keys()\n\n        with torch.no_grad():\n            loss = loss_fn(td)\n        if n",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/116",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "e74425666b4128a7221d3c0cb2f8c2f20f63656976e0a6768476e56676fb3e77",
+      "control": {
+        "text": ", _tree_unflatten\n\n        env = JumanjiEnv(envname, batch_size=batch_size)\n        env.set_seed(0)\n        tdreset = env.reset()\n        tdrollout = env.rollout(max_steps=50)\n        env.close()\n        del env\n\n        tdreset_jax = jax.tree_map(jnp.array, tdreset)\n        tdrollout_jax = jax.",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": ", _tree_unflatten\n\n        env = JumanjiEnv(envname, batch_size=batch_size)\n        env.set_seed(0)\n        tdreset = env.reset()\n        tdrollout = env.rollout(max_steps=50)\n        env.close()\n        del env\n        assert tdreset.batch_size == batch_size\n        assert tdrollout.batch_size[:-1] == batch_size\n\n       ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/144",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "d5b9522d1a5c4c484f83dbd987b504c9d869a9ec56f19ace0fb7142850e63356",
+      "control": {
+        "text": "\n\n            # Validate that the tokenizer safetensor exists and are of the correct format\n            tokenizer_path = os.path.join(tmpdirname, \"tokenizer\", \"tokenizer.safetensors\")\n            assert os.path.exists(tokenizer_path), f\"Could not find {tokenizer_path}\"\n            _ = safetensors.torch.load_file(tokenizer_path)\n\n            # Validate that the feature extractor safetensor exists and are of the correct format",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n            # Validate that the tokenizer safetensor exists and are of the correct format\n            tokenizer_path = os.path.join(tmpdirname, \"tokenizer\", \"tokenizer.safetensors\")\n            assert os.path.exists(tokenizer_path), f\"Could not find {tokenizer_path}\"\n            _ = safetensors.torch.load_file(tokenizer_path)\n\n            # Validate that the feature extractor safetensor exists and are of the correct format",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/158",
+      "repo": "google_vizier",
+      "prompt_sha256": "7bb38a0ec15c7e368e63b56d286e25ee7ed8de13c0d99608b5c422200fcc4518",
+      "control": {
+        "text": "\n              baseline_statement.metric_information.item()).convert(\n                  candidate_state.algorithm.supporter.GetTrials()))\n\n    baseline_curve = np.mean(baseline_curves, axis=0)\n    candidate_curve = np.mean(candidate_curves, axis=0)\n\n    comparator = benchmarks.ConvergenceCurveComparator(baseline_curve)\n    self.assert_better_efficiency_curve(\n        candidate_curve, comparator",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n              baseline_statement.metric_information.item()).convert(\n                  candidate_state.algorithm.supporter.GetTrials()))\n\n    baseline_curve = np.mean(baseline_curves, axis=0)\n    candidate_curve = np.mean(candidate_curves, axis=0)\n\n    comparator = benchmarks.ConvergenceCurveComparator(baseline_curve)\n    self.assert_better_efficiency_curve(\n        candidate_curve, comparator",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/97",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "ef35a293318ec820830bb373eb5cb0b91fccc31a461c26d5c4174f5021c684be",
+      "control": {
+        "text": "\n\n        self._test_inference_batch_single_identical(\n            test_max_difference=test_max_difference, relax_max_difference=relax_max_difference\n        )\n\n    def test_inference_batch_consistent(self):\n        if torch_device == \"mps\":\n            # TODO: MPS errors with larger batch sizes\n            batch_sizes = [2, 3]\n            self._test_inference_batch_consistent(batch_sizes",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        self._test_inference_batch_single_identical(\n            test_max_difference=test_max_difference, relax_max_difference=relax_max_difference\n        )\n\n    def test_inference_batch_consistent(self):\n        if torch_device == \"mps\":\n            # TODO: MPS errors with larger batch sizes\n            batch_sizes = [2, 3]\n            self._test_inference_batch_consistent(batch_sizes",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/105",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "1f80ea5dc1abccaea2206d99011ae417bf377f3b4790506cae26faba3afe5d2c",
+      "control": {
+        "text": "\n            observed = trainer.validation_epoch_end(losses_and_metrics)\n        m[\"_get_mean_losses_and_metrics\"].assert_called_once_with(losses_and_metrics)\n        m[\"early_stopping_update\"].assert_called_once_with(fake_out)\n        m[\"save_checkpoint\"].assert_called_once_with(\n            fake_out, \"tmp_dir\", keep=3, force",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            observed = trainer.validation_epoch_end(losses_and_metrics)\n        m[\"_get_mean_losses_and_metrics\"].assert_called_once_with(losses_and_metrics)\n        self.assertDictEqual(observed, fake_out)\n\n    def test_validation_epoch_end_early_stopping(self):\n        trainer = FakeTrainer(\n            predict_fn=lambda x: x,\n            disable_training_metrics",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/7",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "4340086ea0f54cb1e26a8c180a8fb19d478311b34ade35c31b402c2bf34c26d9",
+      "control": {
+        "text": "\n        \"\"\"\n        Compute the outputs and their calibrated version.\n\n        Parameters\n        ----------\n        params : Params\n            The random parameters of the probabilistic model.\n        inputs : Array\n            The input data points.\n        mutable : Optional[Mutable]\n            The mutable objects used to evaluate the models.\n        calib_params : Optional[CalibParams]\n            The calibration parameters of the probabilistic model.\n        calib_mutable : Optional[CalibMutable]\n            The",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        \"\"\"\n        Compute the outputs and their calibrated version.\n\n        Parameters\n        ----------\n        params : Params\n            The random parameters of the probabilistic model.\n        inputs_loader : InputsLoader\n            A loader of input data points.\n        mutable : Optional[Mutable]\n            The mutable objects used to evaluate the models.\n        calib_params : Optional[CalibParams]\n            The calibration parameters of the probabilistic model.\n        calib_mutable : Optional[Cal",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/122",
+      "repo": "google_vizier",
+      "prompt_sha256": "098967fd7ad6e2b15bb0cfd08f893e70ba31b14cd798f783551418c1ec9d1706",
+      "control": {
+        "text": "\n    root.add_float_param(\n        name='learning-rate',\n        scale_type=vz.ScaleType.LOG,\n        min_value=1e-4,\n        max_value=1e-2)\n    root.add_categorical_param(\n        name='optimizer',\n        feasible_values=['adagrad', 'adam', 'experimental'])\n    return ss\n\n  def test_search_space_created_from_vizier(",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    root.add_float_param('f1', 0.0, 15.0, scale_type=vz.ScaleType.LINEAR)\n    root.add_float_param('f2', 100.0, 200.0, scale_type=vz.ScaleType.LINEAR)\n    root.add_float_param('f3', 0.0, 15.0, scale_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/199",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "d74db9474d32f7351ee60a1ca90e4a294b39c8fac3794db674a5da8e7c2b1520",
+      "control": {
+        "text": "\n                    tensordict.set(out_key, torch.zeros_like(tensordict[\"reward\"]))\n                else:\n                    raise KeyError(\n                        f\"RewardSum transform received a non-reward key: {in_key}\"\n                    )\n        # Batched environments\n        else:\n            for in_key, out_key in zip(self.in_keys, self.out_keys):\n                if out_key in tensordict.keys",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                    tensordict.set(out_key, torch.zeros_like(tensordict[out_key]))\n                else:\n                    raise KeyError(\n                        f\"RewardSum transform expects a reward key in the input tensordict, but the key {in_key} is not present.\"\n                    )\n        # Batched environments\n        else:\n            for in_key, out_key in zip(self.in_keys, self.out_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/129",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "b14f3969d4127a257bc8f5749d226ec2bdb577f6b816ce2403246ad303075295",
+      "control": {
+        "text": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            mask_image=mask_image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/107",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "44a4086217f0949f0175ffcccbff219ae0c71e54eed2f99038c92233726a160b",
+      "control": {
+        "text": "\n            safety_checker_input = self.feature_extractor(self.numpy_to_pil(image), return_tensors=\"pt\").to(device)\n            image, has_nsfw_concept = self.safety_checker(\n                images=image, clip_input=safety_checker_input.pixel_values.to(dtype)\n            )\n        else:\n            has_nsfw_concept = None\n        return image, has_nsfw_concept",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            safety_checker_input = self.feature_extractor(self.numpy_to_pil(image), return_tensors=\"pt\").to(device)\n            image, has_nsfw_concept = self.safety_checker(\n                images=image, clip_input=safety_checker_input.pixel_values.to(dtype)\n            )\n        else:\n            has_nsfw_concept = None\n        return image, has_nsfw_concept",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/160",
+      "repo": "google_vizier",
+      "prompt_sha256": "4232e99cc5a8a122f0d92298dfa5c378d268cfeef8f390682987f2ca6223433f",
+      "control": {
+        "text": "\n        trials[0], pyvizier.TrialConverter.from_proto(self.active_trials[0])\n    )\n    self.assertEqual(\n        trials[1], pyvizier.TrialConverter.from_proto(self.active_trials[1])\n    )\n    self.assertEqual(\n        trials[2], pyvizier.TrialConverter.from_proto(self.active_trials[2])\n    )\n    self.assertEqual(",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        trials[0], pyvizier.TrialConverter.from_proto(self.active_trials[0])\n    )\n    self.assertEqual(\n        trials[1], pyvizier.TrialConverter.from_proto(self.active_trials[1])\n    )\n    self.assertEqual(\n        trials[2], pyvizier.TrialConverter.from_proto(self.active_trials[2])\n    )\n    self.assertEqual(",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/43",
+      "repo": "google_vizier",
+      "prompt_sha256": "40abc8598336b8a38907fd6a4abc8b954a196979892203784d3c5820866c22e5",
+      "control": {
+        "text": ".as_float\n      suggestion.parameters = new_parameter_dict\n\n    self._exptr.evaluate(suggestions)\n\n    for suggestion, old_parameter in zip(suggestions, old_parameters):\n      suggestion.parameters = old_parameter\n\n# vizier/_src/benchmarks/experimenters/normalizing_experimenter.py\n  def evaluate(self, suggestions: Sequence[pyvizier.Trial]):\n    self._exptr.evaluate(suggestions)",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": ".as_float\n      suggestion.parameters = new_parameter_dict\n\n    self._exptr.evaluate(suggestions)\n\n    for suggestion, old_parameter in zip(suggestions, old_parameters):\n      suggestion.parameters = old_parameter\n\n# vizier/_src/benchmarks/experimenters/normalizing_experimenter.py\n  def evaluate(self, suggestions: Sequence[pyvizier.Trial]) -> None:\n    \"\"\"Evaluate the trials after",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/124",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "d0c8cda0373cbf887853d8b5e4a4bf64c4dfcac42f8837c4a27c47394ac5d8e4",
+      "control": {
+        "text": "\n        assert local_path.endswith(\"hf-internal-testing-tiny-stable-diffusion-torch\")\n\n        pipe = StableDiffusionPipeline.from_pretrained(\n            \"hf-internal-testing/tiny-stable-diffusion-torch\", safety_checker=None\n        )\n        _, local_path = StableDiffusionPipeline.from_pretrained(\n            \"hf-internal-testing/tiny-stable-diffusion-torch\", safety_checker",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assert local_path.endswith(\"hf-internal-testing/tiny-stable-diffusion-torch\")\n        assert os.path.exists(local_path)\n        assert os.path.isdir(local_path)\n        assert os.path.exists(os.path.join(local_path, \"unet\"))\n        assert os.path.exists(os.path.join(local_path, \"scheduler\"))\n        assert os.path.",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/140",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "20b3d30b26dac310724867499e8c0bb9f1e09b0dd3325dcac9ed0fa407ec7b39",
+      "control": {
+        "text": "\n            ) = self.likelihood_log_variance_model.apply(\n                lik_log_var_variables,\n                inputs,\n                train=train,\n                mutable=lik_log_var_mutable,\n                rngs=lik_log_var_rngs,\n            )\n            aux.update({\"likelihood_log_variance_model\": lik_log_var_mutable})\n        else:\n            lik_log_var_outputs = self.likelihood_log",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            ) = self.likelihood_log_variance_model.apply(\n                lik_log_var_variables,\n                inputs,\n                train=train,\n                mutable=lik_log_var_mutable,\n                rngs=lik_log_var_rngs,\n            )\n            aux.update({\"likelihood_log_variance_model\": lik_log_var_mutable})\n        else:\n            lik_log_var_outputs = self.likelihood_log",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/64",
+      "repo": "google_vizier",
+      "prompt_sha256": "bd1e4e5a5944545ea72c37a58f5425c3bb001509a8a176da0af06b51c279f3a8",
+      "control": {
+        "text": "\n    optimizer = vb.VectorizedOptimizer(\n        strategy_factory=eagle_strategy_factory,\n        max_evaluations=evaluations,\n        suggestion_batch_size=5,\n    )\n    best_candidates = optimizer.optimize(\n        converter=converters.TrialToArrayConverter.from_study_config(problem),\n        score_fn=score_fn,\n        count=1,\n    )\n    logging.info('Finished a new convergence test (n_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    optimizer = vb.VectorizedOptimizer(\n        strategy_factory=eagle_strategy_factory,\n        max_evaluations=evaluations,\n        suggestion_batch_size=5,\n    )\n    best_candidates = optimizer.optimize(\n        converter=converters.TrialToArrayConverter.from_study_config(problem),\n        score_fn=score_fn,\n        count=1,\n    )\n    logging.info('Finished a new convergence test (n_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/150",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "f623a7e82b53153bfab536b34d9b5ae6ac94a080d8a10d9843dfd208b8f210b8",
+      "control": {
+        "text": "\n        with _check_td_steady(td):\n            loss = loss_fn(td)\n        assert loss_fn.priority_key in td.keys()\n\n        sum([item for _, item in loss.items()]).backward()\n        assert torch.nn.utils.clip_grad.clip_grad_norm_(actor.parameters(), 1.0) > 0.0\n\n        # Check param update effect on targets\n        target_value = loss",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        with _check_td_steady(td):\n            loss = loss_fn(td)\n        assert loss_fn.priority_key in td.keys()\n\n        sum([item for _, item in loss.items()]).backward()\n        assert torch.nn.utils.clip_grad.clip_grad_norm_(actor.parameters(), 1.0) > 0.0\n\n        # Check param update effect on targets\n        target_value = loss",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/113",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "638a0fb1eaa4d0496f91176b843c60320079ac5b01ec373ae896b3e2f58c3037",
+      "control": {
+        "text": "\n            trainer.training_step_end(1, state, {\"loss\": 1}, batch, (), {})\n        msc.assert_not_called()\n\n    def test_training_step_end_ok_with_training_metrics_computation(self):\n        trainer = FakeTrainer(\n            predict_fn=lambda x: x,\n            disable_training_metrics_computation=False,\n            save_checkpoint_dir=\"tmp_dir\",\n            save_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            trainer.training_step_end(1, state, {\"loss\": 1}, batch, (), {})\n        msc.assert_called_once_with(state, \"tmp_dir\", keep=3)\n\n        with unittest.mock.patch.object(trainer, \"save_checkpoint\") as msc:\n            trainer.training_step_end(\n                1, state, {\"loss\": 1, \"logging_kwargs\": None}, batch,",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/153",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "e38cd7994624cd210f646b6eedbf570dac2f87d70605952b39427e5983a04010",
+      "control": {
+        "text": "\n            self.upsamplers = nn.ModuleList([Upsample2D(out_channels, use_conv=True, out_channels=out_channels)])\n        else:\n            self.upsamplers = None\n\n    def forward(self, hidden_states):\n        for resnet in self.resnets:\n            hidden_states = resnet(hidden_states, temb=None)\n\n        if self.upsamplers is not None:\n           ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            self.upsamplers = nn.ModuleList([Upsample2D(out_channels, use_conv=True, out_channels=out_channels)])\n        else:\n            self.upsamplers = None\n\n    def forward(self, hidden_states):\n        for resnet in self.resnets:\n            hidden_states = resnet(hidden_states, temb=None)\n\n        if self.upsamplers is not None:\n           ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/140",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "0f6dbd20342882ed341bc739a1253ae0fed1a379efccf172573738e1fb26d636",
+      "control": {
+        "text": "\n        assert (ts.encode(np_r) == r).all()\n        assert (ts.encode(ts.to_numpy(r)) == r).all()\n\n\n@pytest.mark.parametrize(\n    \"ns\",\n    [\n        [\n            5,\n        ],\n        [5, 2, 3],\n        [4, 4, 1],\n    ],\n)\n@pytest.mark.parametrize(\n    \"shape\",\n    [",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assert (ts.encode(np_r) == r).all()\n        assert (ts.encode(ts.to_numpy(r)) == r).all()\n\n\n@pytest.mark.parametrize(\"dtype\", [torch.float32, torch.float16, torch.float64, None])\n@pytest.mark.parametrize(\n    \"shape\",\n    [\n        [],\n        torch.Size(\n            [\n                3,\n            ]",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/139",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "2ee038e0e7ed84b160e8ccb998154ffbf851aacee77e5c9d04181d040b88918d",
+      "control": {
+        "text": "\n                rng=self.rng.get(),\n                state=state,\n                fun=self.predictive._log_joint_prob,\n                n_epochs=calib_config.optimizer.n_epochs,\n                metrics=calib_config.monitor.metrics,\n                verbose=calib_config.monitor.verbose,\n            )\n\n            self.predictive.state = TrainStateRepository(\n                calib_config.checkpointer.save_checkpoint_dir\n                if cal",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                rng=self.rng.get(),\n                state=state,\n                fun=self.predictive._log_joint_prob,\n                n_epochs=calib_config.optimizer.n_epochs,\n                metrics=calib_config.monitor.metrics,\n                verbose=calib_config.monitor.verbose,\n            )\n\n            self.predictive.state = TrainStateRepository(\n                calib_config.checkpointer.save_checkpoint_dir\n                if cal",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/155",
+      "repo": "google_vizier",
+      "prompt_sha256": "10021c4b23ab5bdd5391af4bb1974d491dd6eacfdf431092eb89b2fe0b21cbc4",
+      "control": {
+        "text": "\n    _ = vz.StudyConfig.from_problem(sc.to_problem())  # smoke test.\n\n# vizier/_src/pyvizier/oss/study_config_test.py\n  def testCreationFromAndToProtoStudyWithPythiaEndpoint(self):\n    study_config_proto = study_pb2.StudySpec(\n        metrics=[\n            study_pb2.StudySpec.MetricSpec(\n                metric_",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    _ = vz.StudyConfig.from_problem(sc.to_problem())  # smoke test.\n\n  def testCreationFromAndToProtoMultiObjectiveStudyWithSingleObjective(self):\n    study_config_proto = study_pb2.StudySpec(\n        metrics=[\n            study_pb2.StudySpec.MetricSpec(\n                metric_id='pr-auc',\n                goal=study_pb2.StudySpec.MetricSpec.Goal",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/85",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "5c85755ae79cdee79520ebdccd04060efd3204342d8811d590f9005cadc4ec5c",
+      "control": {
+        "text": "\n        count_frames.register(trainer)\n\n        td = TensorDict(\n            {\n                \"tensor\": torch.randn(batch, 51),\n            },\n            [batch],\n        )\n        td_out = trainer._process_batch_hook(td)\n        assert td_out.shape[0] == batch // frame_skip\n        assert (td_out.get(\"tensor\") == td.get(\"tensor\")).all()\n\n    def test_countframes",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        count_frames.register(trainer)\n\n        td = TensorDict(\n            {\n                \"tensor\": torch.randn(batch, 51),\n            },\n            [batch],\n        )\n        td_out = trainer._process_batch_hook(td)\n        assert (td_out.get(\"tensor\") == td.get(\"tensor\")).all()\n        assert td_out.shape[0] == td.get(\"tensor\").shape[0] //",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/59",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "e2c67ac63d4bddbfec86dcc72d7526e9d4f10a66e30aa713f3dbe74e3a819c66",
+      "control": {
+        "text": "\n\n            output = scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n            new_output = new_scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n\n            assert torch.sum(torch.abs(output - new_output)) < 1e-5, \"Scheduler outputs are not identical\"\n\n            output = scheduler.step_plms(residual, time_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n            output = scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n            new_output = new_scheduler.step_prk(residual, time_step, sample, **kwargs).prev_sample\n\n            assert torch.sum(torch.abs(output - new_output)) < 1e-5, \"Scheduler outputs are not identical\"\n\n            output = scheduler.step_plms(residual, time_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/81",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "25f1da39d5d3ba064f7950874426ec95676233495fd11fb92075486422002aa7",
+      "control": {
+        "text": "\n        super().test_outputs_equivalence()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_from_save_pretrained(self):\n        super().test_from_save_pretrained()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_model_from_pretrained(self):\n        super",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        super().test_outputs_equivalence()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_from_save_pretrained(self):\n        super().test_from_save_pretrained()\n\n    @unittest.skipIf(torch_device == \"mps\", \"mish op not supported in MPS\")\n    def test_model_from_pretrained(self):\n        super",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/35",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "9df54d23feed99c7592dbc5a9658b1b99a61e25f488363e9cae7a6214a9c43c7",
+      "control": {
+        "text": "\n        assert ts.is_in(out_of_bounds_td)\n\n# test/test_specs.py\n    @pytest.mark.parametrize(\"shape\", [[], [3]])\n    def test_project_with_partial_spec(self, is_complete, device, dtype, shape):\n        ts = self._composite_spec(is_complete, device, dtype)\n        # Using normal distribution to get out of bounds\n        tensors = {\"",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assert ts.is_in(out_of_bounds_td)\n        ts.project(out_of_bounds_td)\n\n# test/test_specs.py\n    @pytest.mark.parametrize(\"shape\", [[], [3]])\n    def test_project(self, is_complete, device, dtype, shape):\n        ts = self._composite_spec(is_complete, device, dtype)\n        # Using normal distribution to get",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/173",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "11d9cee2218e97bde35393888a6dede2cf8508f6c4ac044ef73eebfdb0722a81",
+      "control": {
+        "text": "\n        components = self.get_dummy_components()\n        sd_pipe = StableDiffusionInstructPix2PixPipeline(**components)\n        sd_pipe = sd_pipe.to(device)\n        sd_pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(device)\n        negative_prompt = \"french fries\"\n        output = sd_pipe(**inputs, negative_prompt=",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        components = self.get_dummy_components()\n        sd_pipe = StableDiffusionInstructPix2PixPipeline(**components)\n        sd_pipe = sd_pipe.to(device)\n        sd_pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(device)\n        image = sd_pipe(**inputs).images\n        image_slice = image[0, -3:, -3",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/31",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "aa0b4db6b08b63ec6e6baf94728532e87927ecfe28926dca73afb3c8838fdddd",
+      "control": {
+        "text": "\n        self.prior = IsotropicGaussianPrior()\n        self.reg_prob_output_layer = RegressionTemperatureScaler()\n        self.class_prob_output_layer = ClassificationTemperatureScaler()\n        self.reg_prob_model = ProbRegressor(\n            model=self.model,\n            likelihood_log_variance_model=self.lik_log_var,\n            prior=self.prior,\n            posterior_approximator=None,\n            output_cal",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.prior = IsotropicGaussianPrior()\n        self.reg_prob_output_layer = RegressionTemperatureScaler()\n        self.class_prob_output_layer = ClassificationTemperatureScaler()\n        self.reg_prob_model = ProbRegressor(\n            model=self.model,\n            likelihood_log_variance_model=self.lik_log_var,\n            prior=self.prior,\n            posterior_approximator=None,\n            output_cal",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/105",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "ce369a872718a22865c98c5cf6a83824f83286801c995be34bb82b86c7a62a55",
+      "control": {
+        "text": "\n                ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                   ",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                ResnetBlock2D(\n                    in_channels=in_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor=output_scale_factor,\n                   ",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/6",
+      "repo": "google_vizier",
+      "prompt_sha256": "5200a1455e343bbd8b8f390c5904b908e208d3c0e21673fae6f4eafa22dd0149",
+      "control": {
+        "text": "\n    discrete = vz.ParameterConfig.factory('d1', feasible_values=[1, 2, 3])\n    new_value = self.utils.perturb_parameter(discrete, value, prob)\n    self.assertIsInstance(new_value, float)\n    self.assertEqual(new_value, target)\n'''\n# vizier/_src/algorithms/designers/eagle_strategy/eagle_strategy_utils_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    discrete = vz.ParameterConfig.factory('d1', feasible_values=[1, 2, 3])\n    new_value = self.utils.perturb_parameter(discrete, value, prob)\n    self.assertIsInstance(new_value, float)\n    self.assertAlmostEqual(new_value, target)\n\n  def test_perturb_parameter_categorical(self):\n    categorical = vz.ParameterConfig.factory(\n        '",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/23",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "f5a779c56a2b71907f91cc952e8c885f61c0431c8fc3b89c6da3b7c12c1c3212",
+      "control": {
+        "text": "\n\n        self.scheduler.set_timesteps(num_inference_steps)\n\n        for t in self.progress_bar(self.scheduler.timesteps):\n            sigma = self.scheduler.schedule[t]\n            sigma_prev = self.scheduler.schedule[t - 1] if t > 0 else 0\n\n            # 1. Select temporarily increased noise level sigma_hat\n            # 2. Add new noise to move from sample_i to",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        self.scheduler.set_timesteps(num_inference_steps)\n\n        for t in self.progress_bar(self.scheduler.timesteps):\n            sigma = self.scheduler.schedule[t]\n            sigma_prev = self.scheduler.schedule[t - 1] if t > 0 else 0\n\n            # 1. Select temporarily increased noise level sigma_hat\n            # 2. Add new noise to move from sample_i to",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/114",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "e696a63addad052b60ce77af5b55640ef2e53a9647af2624347a654a2ae465df",
+      "control": {
+        "text": "\n        rollout_jax = jax.tree_map(jnp.array, rollout)\n        rollout_np = onp.array(rollout)\n        for key in obs_keys:\n            assert_allclose_td(\n                rollout_jax[key],\n                rollout_np[key],\n                rtol=1e-4,\n                atol=1e-4,\n            )\n\n# test/test_libs.py\n@",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        rollout_jax = jax.tree_map(jnp.array, rollout)\n        rollout_np = onp.array(rollout)\n        for key in obs_keys:\n            assert_allclose_td(\n                rollout_jax[key],\n                rollout_np[key],\n                rtol=1e-4,\n                atol=1e-4,\n            )\n\n# test/test_libs.py\n@",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/174",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "b3a74eb12b6e314825a8754844235bd898720d93aba626c36f87bce11ebaa246",
+      "control": {
+        "text": "\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )\n\n       ",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.encoder = Encoder(\n            in_channels=in_channels,\n            out_channels=latent_channels,\n            down_block_types=down_block_types,\n            block_out_channels=block_out_channels,\n            layers_per_block=layers_per_block,\n            act_fn=act_fn,\n            norm_num_groups=norm_num_groups,\n            double_z=False,\n        )\n\n       ",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/45",
+      "repo": "google_vizier",
+      "prompt_sha256": "1dd20bf6ba805f43630627c760b686ca27cacb3a329959a7025e934b5c5902a3",
+      "control": {
+        "text": "\n        if not np.isfinite(scores[i]):\n          logging.warning('NaN score for trial %s', trial)\n          continue\n        trial.score = scores[i]\n      self._designer.update(vza.CompletedTrials(trials))\n    return self._designer.suggest(count)\n\n# vizier/_src/algorithms/optimizers/vectorized_base.py\nclass VectorizedStrategyFactory(abc.ABC):\n  \"\"\"A",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        if not np.isfinite(scores[i]):\n          logging.warning('NaN score for trial %s', trial)\n          continue\n        trial.score = scores[i]\n      self._designer.update(vza.CompletedTrials(trials))\n    return self._designer.suggest(count)\n\n# vizier/_src/algorithms/optimizers/vectorized_base.py\nclass VectorizedStrategyFactory(abc.ABC):\n  \"\"\"A",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/95",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "8aa8f04932e28c39decde87b52bfd56f94f05662381e6b5e3d31e95c214e3664",
+      "control": {
+        "text": "\n        calib_config: CalibConfig = CalibConfig(),\n    ) -> Status:\n        \"\"\"\n        Calibrate the model outputs.\n\n        Parameters\n        ----------\n        calib_outputs: Array\n            Calibration model outputs.\n        calib_targets: Array\n            Calibration target variables.\n        val_outputs: Optional[Array]\n            Validation model outputs.\n        val_targets: Optional[Array]\n            Validation target variables.\n        calib_config : CalibConfig\n           ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        calib_config: CalibConfig = CalibConfig(),\n    ) -> Status:\n        \"\"\"\n        Calibrate the model outputs.\n\n        Parameters\n        ----------\n        calib_outputs: Array\n            Calibration model outputs.\n        calib_targets: Array\n            Calibration target variables.\n        val_outputs: Optional[Array]\n            Validation model outputs.\n        val_targets: Optional[Array]\n            Validation target variables.\n        calib_config : CalibConfig\n           ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/118",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "f9f32965b0f8ff8383e6a5cf8faa74cb8debb776b5761292f8855337da51226a",
+      "control": {
+        "text": "\n                config = SchedulerObject2.load_config(tmpdirname)\n                new_obj_1 = SchedulerObject2.from_config(config)\n\n            with CaptureLogger(logger) as cap_logger_2:\n                config = SchedulerObject.load_config(tmpdirname)\n                new_obj_2 = SchedulerObject.from_config(config)\n\n            with CaptureLogger(logger) as cap_logger_3:\n                config = SchedulerObject3.load",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                config = SchedulerObject2.load_config(tmpdirname)\n                new_obj_1 = SchedulerObject2.from_config(config)\n\n            # now save a config parameter that is not expected\n            with open(os.path.join(tmpdirname, SchedulerObject.config_name), \"r\") as f:\n                data = json.load(f)\n                data[\"unexpected\"] = True\n\n            with open(os.path.join(tmpdirname",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/82",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "ec47a01c744fbd93d9c827361081e3ac2a84bf53d8e4c1f619faf7a868462ce7",
+      "control": {
+        "text": "\n        return super().aleatoric_entropy(\n            inputs_loader, n_posterior_samples, rng, distribute\n        )\n\n    def epistemic_entropy(\n        self,\n        inputs_loader: InputsLoader,\n        n_posterior_samples: int = 30,\n        rng: Optional[PRNGKeyArray] = None,\n        distribute: bool = True,\n    ) -> jnp.ndarray:\n        r\"\"\"\n        Estimate the",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        return super().aleatoric_entropy(\n            inputs_loader, n_posterior_samples, rng, distribute\n        )\n\n    def epistemic_entropy(\n        self,\n        inputs_loader: InputsLoader,\n        n_posterior_samples: int = 30,\n        rng: Optional[PRNGKeyArray] = None,\n        distribute: bool = True,\n    ) -> jnp.ndarray:\n        r\"\"\"\n        Estimate the",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/7",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "2f80feeedbba76644889a2071606b9707c92f13ca0261307d3a8f5eb9c8d5452",
+      "control": {
+        "text": "\n                return t.to(torch_device)\n            return torch.where(torch.isnan(t), torch.zeros_like(t), t)\n\n        init_dict, inputs_dict = self.prepare_init_args_and_inputs_for_common()\n\n        model = self.model_class(**init_dict)\n        model.to(torch_device)\n        model.eval()\n\n        with torch.no_grad():\n            output_1",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                return t.to(torch_device)\n            return torch.where(torch.isnan(t), torch.zeros_like(t), t)\n\n        init_dict, inputs_dict = self.prepare_init_args_and_inputs_for_common()\n\n        model = self.model_class(**init_dict)\n        model.to(torch_device)\n        model.eval()\n\n        with torch.no_grad():\n            output = model",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/149",
+      "repo": "google_vizier",
+      "prompt_sha256": "7e4ac8369725ef9c69d0f8d2f72638fe0c94023f27d17e0564c75f6b1e74e7cd",
+      "control": {
+        "text": "\n          candidates.append(\n              trial.final_measurement.metrics[self.metric_information.name])\n      if self.measurements_type in ('intermediate', 'all'):\n        for measurement in trial.measurements:\n          if (self.metric_information.name in measurement.metrics and\n              measurement.steps > 0):\n            candidates.append(\n                measurement.metrics[self.metric_information.name])\n      if self.flip_signs:",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n          candidates.append(\n              trial.final_measurement.metrics[self.metric_information.name])\n      if self.measurements_type in ('intermediate', 'all'):\n        for measurement in trial.measurements:\n          if (self.metric_information.name in measurement.metrics and\n              measurement.steps > 0):\n            candidates.append(\n                measurement.metrics[self.metric_information.name])\n      if self.flip_signs:",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/39",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "91b7bd5bae167cb6820603b13633e3861ae368d4c5e2a1bcd1ef2f0f77920d2c",
+      "control": {
+        "text": "\n    torch.manual_seed(0)\n    np.random.seed(0)\n    ts = DiscreteTensorSpec(n, device=device)\n    for _ in range(100):\n        r = ts.rand(shape)\n        assert r.shape == torch.Size(\n            [\n                *_shape,\n                n,\n            ]\n        )\n        assert ts.is_in(r)\n        assert (ts.encode(ts.to_numpy",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    torch.manual_seed(0)\n    np.random.seed(0)\n    ts = DiscreteTensorSpec(n, device=device)\n    for _ in range(100):\n        r = ts.rand(shape)\n        assert r.shape == torch.Size(\n            [\n                *shape,\n                n,\n            ]\n        )\n        assert ts.is_in(r)\n        assert ((r == 0) | (r ==",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/148",
+      "repo": "google_vizier",
+      "prompt_sha256": "0a14eddf09d556f6de29097bd3bef130fea90050787d06a00ad278f2cebfa854",
+      "control": {
+        "text": "\n        targets.append(trial_inter_func(self._target_step))\n    feature_matrix = np.array(feature_matrix)\n    targets = np.array(targets)\n    gbdt_cv = GridSearchCV(\n        lightgbm.LGBMRegressor(random_state=self._random_state),\n        self._gbdt_param_grid,\n        cv=self._cv)\n    gbdt_cv = gbdt_cv",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        targets.append(trial_inter_func(self._target_step))\n    feature_matrix = np.array(feature_matrix)\n    targets = np.array(targets)\n    gbdt_cv = GridSearchCV(\n        lightgbm.LGBMRegressor(random_state=self._random_state),\n        self._gbdt_param_grid,\n        cv=self._cv)\n    gbdt_cv = gbdt_cv",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/193",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "c037b3248829bf88c220ab3f6e371fd869ebaea467395bf9f4d2781073236da8",
+      "control": {
+        "text": "\n        components = self.get_dummy_components()\n        pipe = self.pipeline_class(**components)\n        pipe.to(torch_device)\n        pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(torch_device)\n        output = pipe(**inputs)[0]\n\n        with tempfile.TemporaryDirectory() as tmpdir:\n            pipe.save_pretrained(tmpdir)\n            pipe_loaded = self",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        components = self.get_dummy_components()\n        pipe = self.pipeline_class(**components)\n        pipe.to(torch_device)\n        pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(torch_device)\n        output = pipe(**inputs)[0]\n\n        with tempfile.TemporaryDirectory() as tmpdir:\n            pipe.save_pretrained(tmpdir)\n            pipe_loaded = self",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/23",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "ca064c6b1ed46a56c2feea4c8202c340cf3088248c21b69dbf7fe860ecdf4959",
+      "control": {
+        "text": "\n        calib_config: CalibConfig = CalibConfig(),\n    ) -> Status:\n        \"\"\"\n        Calibrate the probabilistic model.\n\n        Parameters\n        ----------\n        calib_data_loader : DataLoader\n            A calibration data loader.\n        uncertainty_fn : Callable[[jnp.ndarray, jnp.ndarray, Array], jnp.ndarray]\n            A function to compute the uncertainty of the calibration.\n        val_data_loader : Optional[DataLoader] =",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        calib_config: CalibConfig = CalibConfig(),\n        map_fit_config: Optional[FitConfig] = None,\n    ) -> Status:\n        \"\"\"\n        Calibrate the probabilistic model. This involves fitting the posterior distribution and calibrating the\n        probabilistic model. Calibration is performed only if (1) `calib_data_loader` is passed and (2) the\n        probabilistic model contains any calibrator.",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/156",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "1183df3e4b6f669dbf5846eb3f9f4fd134daab10c7a3fe3326cfa14d7e7ca671",
+      "control": {
+        "text": "\n                    GymEnv(env_name, frame_skip=frame_skip, device=device),\n                    transform=pixels.Wrapper(\n                        pixels.ObservationNorm(\n                            in_keys=(\"observation\",),\n                            out_keys=(\"observation\",),\n                            standard_normal=True,\n                        ),\n                        pixels.PixelToTensor(\n                            in_keys=(\"observation\",),\n                            out_keys=(\"observation\",),\n                            device=device,\n                        ),\n                    ),\n               ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                    GymEnv(env_name, frame_skip=frame_skip, device=device),\n                    transform=pixels.Wrapper(\n                        pixels.ObservationNorm(\n                            in_keys=(\"observation\",),\n                            out_keys=(\"observation\",),\n                            standard_normal=True,\n                        ),\n                        pixels.PixelToTensor(\n                            in_keys=(\"observation\",),\n                            out_keys=(\"observation\",),\n                            device=device,\n                        ),\n                    ),\n               ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/38",
+      "repo": "google_vizier",
+      "prompt_sha256": "bb9bbfd8b9524a0f8d54dc4e5f81044cbdc9545b41f6fe1a102c86a19b69a193",
+      "control": {
+        "text": "\n    return converters.DefaultModelInputConverter(\n        pc,\n        scale=True,\n        max_discrete_indices=sys.maxsize,\n        float_dtype=np.float64)\n\n  return [create_input_converter(pc) for pc in search_space.parameters]\n\n# vizier/_src/algorithms/evolution/nsga2.py\ndef _pareto_rank(\n    fitness: np.ndarray,\n",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    return converters.DefaultModelInputConverter(\n        pc,\n        scale=True,\n        max_discrete_indices=sys.maxsize,\n        float_dtype=np.float64)\n\n  return [create_input_converter(pc) for pc in search_space.parameters]\n\n# vizier/_src/algorithms/evolution/nsga2.py\ndef _pareto_rank(\n    fitness: np.ndarray,\n",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/145",
+      "repo": "google_vizier",
+      "prompt_sha256": "07bb4bc65589867aaa88e6d3fcf015370dcda09df1350e51b681a0c204bfe01f",
+      "control": {
+        "text": "\n    early_stop_request = pythia.EarlyStopRequest(\n        study_guid=self.policy_supporter.study_guid,\n        trial_ids=request_trial_ids,\n    )\n    early_stop_decisions = self.policy.early_stop(early_stop_request)\n    self.assertLen(early_stop_decisions.decisions, count)\n    for decision in early_stop_decisions.dec",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    early_stop_request = pythia.EarlyStopRequest(\n        study_guid=self.policy_supporter.study_descriptor().guid,\n        trial_ids=request_trial_ids,\n    )\n    early_stop_decisions = self.policy.early_stop(early_stop_request)\n    self.assertLen(early_stop_decisions.decisions, count)\n    for decision in early_stop_decisions",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/191",
+      "repo": "google_vizier",
+      "prompt_sha256": "98132613e946a7b662f95ea1a552c5de57436ff804fcc0e9fac9b5b3dee7e1b8",
+      "control": {
+        "text": "\n    actual = converter.convert(self._measurements)\n\n    expected = np.asarray([[1.1], [2.1], [4.1]], dtype)\n    np.testing.assert_allclose(expected, actual)\n    self.assertEqual(expected.dtype, actual.dtype)\n    self.assertEqual(\n        converter.metric_information,\n        pyvizier.MetricInformation(\n            name='metric2', goal=pyvizier.ObjectiveMetricGoal",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    actual = converter.convert(self._measurements)\n\n    expected = -np.asarray([[1.0], [2.0], [4.0]], dtype)\n    np.testing.assert_allclose(expected, actual)\n    self.assertEqual(expected.dtype, actual.dtype)\n    self.assertEqual(\n        converter.metric_information,\n        pyvizier.MetricInformation(\n            name='metric1', goal=pyvizier.ObjectiveMetric",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/124",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "c80162b39d3e124685c01f0d328f71be0be1f51fe43541b8d5d42da2d37d2f4f",
+      "control": {
+        "text": "\n        spec = UnboundedDiscreteTensorSpec(\n            shape=shape1, device=\"cpu\", dtype=torch.long\n        )\n        assert spec == spec.clone()\n        assert spec is not spec.clone()\n\n# test/test_specs.py\n    @pytest.mark.parametrize(\n        \"shape1\",\n        [\n            None,\n            (),\n            (5,),\n        ],\n    )\n    def test_discrete(\n        self,\n        shape1,\n    ):",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        spec = UnboundedDiscreteTensorSpec(shape=shape1, device=\"cpu\", dtype=torch.long)\n        assert spec == spec.clone()\n        assert spec is not spec.clone()\n\n    @pytest.mark.parametrize(\n        \"shape1\",\n        [\n            None,\n            (),\n            (5,),\n        ],\n    )\n    def test_bounded(\n        self,\n        shape1,\n    ):\n        if shape1 is None:\n            shape1 = (",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/19",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "3c8cc466b444158c7d9606d9623adbf9b638ced37825fa2794ef07674f444724",
+      "control": {
+        "text": "\n            _curr_sum -= jnp.mean(log_preds, 0)\n            return _curr_sum\n\n        curr_sum = fun(0, 0.0)\n        curr_sum = lax.fori_loop(1, n_posterior_samples, fun, curr_sum)\n        return curr_sum / n_posterior_samples\n\n# fortuna/prob_model/predictive/regression.py\n    def",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            _curr_sum -= jnp.mean(log_preds, 0)\n            return _curr_sum\n\n        curr_sum = fun(0, 0.0)\n        curr_sum = lax.fori_loop(1, n_posterior_samples, fun, curr_sum)\n        return curr_sum / n_posterior_samples\n\n    def epistemic_entropy(\n        self,\n        inputs_loader: Inputs",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/122",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "f16fe2f8fbcc0a0214b6c92f0e5c0b9e3118af5baf3db954a66ea437355118fb",
+      "control": {
+        "text": "\n        sample = torch.tensor(sample, dtype=torch.float).to(self.device)\n        if self.vqvae is not None:\n            sample = self.vqvae.encode(torch.unsqueeze(sample, 0)).latent_dist.sample()\n            sample = self.vqvae.config.scaling_factor * sample\n        noise = randn_tensor(\n            (\n                sample.shape[0],\n                self.unet",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        sample = torch.tensor(sample, dtype=torch.float).to(self.device)\n        if self.vqvae is not None:\n            sample = self.vqvae.encode(torch.unsqueeze(sample, 0)).latent_dist.sample(generator=None)[0]\n            sample = self.vqvae.config.scaling_factor * sample\n        noise = randn_tensor(\n            (\n                sample.shape[0",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/47",
+      "repo": "google_vizier",
+      "prompt_sha256": "ed478668c0b6a1a790f4e6dc2372f38e8acf14237e8ec5b5e3fa377dcb54c752",
+      "control": {
+        "text": "\n    proto.parameters.add(\n        parameter_id='str', value=struct_pb2.Value(string_value='3')\n    )\n    proto.final_measurement.metrics.add(metric_id='pr-auc', value=0.8)\n    proto.final_measurement.metrics.add(metric_id='latency', value=32)\n\n    proto.start_time.seconds = 15866496",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    proto.parameters.add(\n        parameter_id='str', value=struct_pb2.Value(string_value='3')\n    )\n    proto.final_measurement.metrics.add(metric_id='pr-auc', value=0.8)\n    proto.final_measurement.metrics.add(metric_id='latency', value=32)\n\n    proto.start_time.seconds = 15866496",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/101",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "e8115250e332a8001f9ca497bc6779c96d3aae48a6fe0c87a2964162e1062d07",
+      "control": {
+        "text": "\n        self.register_buffer(\n            \"max_log_alpha\", torch.tensor(max_alpha, device=device).log()\n        )\n        self.fixed_alpha = fixed_alpha\n        if fixed_alpha:\n            self.register_buffer(\n                \"log_alpha\", torch.tensor(math.log(alpha_init), device=device)\n            )\n        else:\n            self.register_parameter(\n                \"log_alpha\",\n                torch",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.register_buffer(\n            \"max_log_alpha\", torch.tensor(max_alpha, device=device).log()\n        )\n        self.fixed_alpha = fixed_alpha\n        if fixed_alpha:\n            self.register_buffer(\n                \"log_alpha\", torch.tensor(math.log(alpha_init), device=device)\n            )\n        else:\n            self.register_parameter(\n                \"log_alpha\",\n                torch",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/169",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "89118bc566eedc9af4675ecfca034d38b8c40545f21524f6bf51daa1b8386034",
+      "control": {
+        "text": "\n        exploratory_policy = AdditiveGaussianWrapper(\n            policy,\n            in_keys=[\"loc\", \"scale\"],\n            spec=given_spec,\n            spec_origin=spec_origin,\n            device=device,\n        )\n\n        tensordict = TensorDict(\n            batch_size=[batch],\n            source={\"observation\": torch.randn(batch, d_obs, device=device)},\n            device=device,\n        )\n        out_noexp = []",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        exploratory_policy = AdditiveGaussianWrapper(\n            policy,\n            in_keys=[\"loc\", \"scale\"],\n            distribution_class=TanhNormal,\n            default_interaction_mode=\"random\",\n            spec=given_spec,\n        )\n\n        tensordict = TensorDict(\n            batch_size=[batch],\n            source={\"observation\": torch.randn(batch, d_obs, device=device)},\n            device=device,\n        )\n        out_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/177",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "3d636619e395c2c8ddcda1555bf6132d642f956f3f7d328237c702ec7ea145fc",
+      "control": {
+        "text": "\n            sample = self.dummy_sample\n            noise_sigma = scheduler.init_noise_sigma\n            noise_sigma_device = noise_sigma.device\n            noise_sigma_dtype = noise_sigma.dtype\n            noise_sigma_shape = noise_sigma.shape\n            noise_sigma_value = noise_sigma.numpy()\n\n            # Check that noise_sigma is on the same device as sample\n            self.assertEqual(noise_sigma_device, sample.",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            sample = self.dummy_sample\n            noise_sigma = scheduler.init_noise_sigma\n            noise_sigma_device = noise_sigma.device\n            noise_sigma_dtype = noise_sigma.dtype\n            noise_sigma_shape = noise_sigma.shape\n            noise_sigma_value = noise_sigma.numpy()\n\n            # Check that noise_sigma is on the same device as sample\n            self.assertEqual(noise_sigma_device, sample.",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/46",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "76a25aed8f95a17bb7bb47e884cc7a5b1cc340295c12902c3b6a7bba0bdc2717",
+      "control": {
+        "text": "\n            scheduler._internal_dict = FrozenDict(new_config)\n\n        if requires_safety_checker and safety_checker is None:\n            logger.warning(\n                f\"You have disabled the safety checker for {self.__class__} by passing `safety_checker=None`. Ensure\"\n                \" that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered\"\n                \" results in services or applications open to the public.",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            scheduler._internal_dict = FrozenDict(new_config)\n\n        if requires_safety_checker and safety_checker is None:\n            logger.warning(\n                f\"You have disabled the safety checker for {self.__class__} by passing `safety_checker=None`. Ensure\"\n                \" that you abide to the conditions of the Stable Diffusion license and do not expose unfiltered\"\n                \" results in services or applications open to the public.",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/59",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "8b1fa65bfeff01922ad133c64a164272ebc68f4dee4b4ffe6a54ac81f84477f7",
+      "control": {
+        "text": "\n\n# tests/fortuna/prob_model/test_train.py\n            prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )\n            status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n               ",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n# tests/fortuna/prob_model/test_train.py\n            prob_class_map = ProbClassifier(\n                model=MyModel(self.class_output_dim),\n                posterior_approximator=MAPPosteriorApproximator(),\n                output_calibrator=ClassificationTemperatureScaler(),\n            )\n            status = prob_class_map.train(\n                train_data_loader=self.class_train_data_loader,\n               ",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/100",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "ec3fbc39a192869229478042e03e79b6330e2c5548bd40b771beb6efb8f40134",
+      "control": {
+        "text": "\n\n        prompt_embeds = prompt_embeds.to(dtype=self.text_encoder.dtype, device=device)\n\n        bs_embed, seq_len, _ = prompt_embeds.shape\n        # duplicate text embeddings for each generation per prompt, using mps friendly method\n        prompt_embeds = prompt_embeds.repeat(1, num_images_per_prompt, 1)\n\n# src/diffusers/pipelines/",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        prompt_embeds = prompt_embeds.to(dtype=self.text_encoder.dtype, device=device)\n\n        bs_embed, seq_len, _ = prompt_embeds.shape\n        # duplicate text embeddings for each generation per prompt, using mps friendly method\n        prompt_embeds = prompt_embeds.repeat(1, num_images_per_prompt, 1)\n\n# src/diffusers/pipelines/",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/100",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "a11f0a657d6a1752f44cf1227b11ea7940cee6ccbf6d8d4099036299a9f1550a",
+      "control": {
+        "text": "\n        assert spec2.rand().shape == spec2.shape\n        assert spec2.zero().shape == spec2.shape\n        spec2 = spec.expand(*shape2_real)\n        assert spec2 is not spec\n        assert spec2.dtype == spec.dtype\n        assert (spec2.zero() == spec.zero()).all()\n        assert spec2.rand().shape == spec2.shape\n        assert spec2.zero().shape == spec2.",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assert spec2.rand().shape == spec2.shape\n        assert spec2.zero().shape == spec2.shape\n        spec2 = spec.expand(*shape2_real)\n        assert spec2 is not spec\n        assert spec2.dtype == spec.dtype\n        assert (spec2.zero() == spec.zero()).all()\n        assert spec2.rand().shape == spec2.shape\n        assert spec2.zero().shape == spec2.",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/143",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "0de4d51e353bb77115386c5b916aefde8b363e85454b001df42c8f31464c48d7",
+      "control": {
+        "text": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def test_unclip_cpu(self):\n        device = \"cpu\"\n\n        components = self.get_dummy_components()\n\n        pipe = self.pipeline_class(**components)\n        pipe = pipe.to(device)\n\n        pipe.set_progress_bar_config(disable=None)\n\n        output = pipe(**self.get_dummy_inputs",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        super().tearDown()\n        gc.collect()\n        torch.cuda.empty_cache()\n\n    def test_unclip_image_variation_karlo(self):\n        input_image = load_image(\n            \"https://huggingface.co/datasets/hf-internal-testing/diffusers-images/resolve/main/unclip/cat.png\"\n        )\n        expected_image = load_numpy(\n            \"https://",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/73",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "396a9900e135a0c0e1e60fb9c567fc8fb9e308a48b1530caaa9bfe407938cce8",
+      "control": {
+        "text": "\n    vae = AutoencoderKL.from_pretrained(args.pretrained_model_name_or_path, subfolder=\"vae\", revision=args.revision)\n    unet = UNet2DConditionModel.from_pretrained(\n        args.pretrained_model_name_or_path, subfolder=\"unet\", revision=args.revision\n    )\n\n    # For mixed precision training we cast the text_encoder and vae weights to half-",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    vae = AutoencoderKL.from_pretrained(args.pretrained_model_name_or_path, subfolder=\"vae\", revision=args.revision)\n    unet = UNet2DConditionModel.from_pretrained(\n        args.pretrained_model_name_or_path, subfolder=\"unet\", revision=args.revision\n    )\n\n    # For mixed precision training we cast the text_encoder and vae weights to half-",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/80",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "0f6017c0dc3479d6737c4b73916afa7a500ccc516d99f38359e901c4aae28391",
+      "control": {
+        "text": "\n            new_pipe = self.pipeline_class.from_pretrained(tmpdir)\n            new_pipe.to(torch_device)\n            new_pipe.set_progress_bar_config(disable=None)\n\n            with torch.no_grad():\n                # Warmup pass when using mps (see #372)\n                if torch_device == \"mps\":\n                    _ = new_pipe(**self.get_dummy_inputs(torch_",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            new_pipe = self.pipeline_class.from_pretrained(tmpdir)\n            new_pipe.to(torch_device)\n            new_pipe.set_progress_bar_config(disable=None)\n\n            with torch.no_grad():\n                # Warmup pass when using mps (see #372)\n                if torch_device == \"mps\":\n                    _ = new_pipe(**self.get_dummy_inputs(torch_",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/132",
+      "repo": "google_vizier",
+      "prompt_sha256": "1835e85ca648292b852e7a8bd7dc78099cb9397b3d5278187344668cf228bff8",
+      "control": {
+        "text": "\n      min_vals.append(min_value)\n      max_vals.append(max_value)\n    self._min_vals = np.array(min_vals)\n    self._max_vals = np.array(max_vals)\n    self._num_normalization_samples = num_normalization_samples\n\n    self._converter = converters.TrialToArrayConverter.from_study_config(\n        study_config=self._problem_statement",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n      min_vals.append(min_value)\n      max_vals.append(max_value)\n    self._min_vals = np.array(min_vals)\n    self._max_vals = np.array(max_vals)\n    self._num_normalization_samples = num_normalization_samples\n\n    self._converter = converters.TrialToArrayConverter.from_study_config(\n        study_config=self._problem_statement",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/10",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "ac55c639d280b52193a0c599fe5b74ebba489e541d782f4239100fa01018af39",
+      "control": {
+        "text": "\n        self.class_inputs_arr = InputsLoader.from_data_loader(self.class_data_arr)\n\n        self.class_data_gen_fun = DataLoader.from_callable_iterable(\n            make_generator_fun_random_data(\n                n_batches=self.n_batches,\n                batch_size=self.batch_size,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.class_inputs_arr = InputsLoader.from_data_loader(self.class_data_arr)\n\n        self.class_data_gen_fun = DataLoader.from_callable_iterable(\n            make_generator_fun_random_data(\n                n_batches=self.n_batches,\n                batch_size=self.batch_size,\n                shape_inputs=self.shape_inputs,\n                output_dim=self.",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/128",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "7a55c84440ade3c1376cb40f04fa228be442f1dd1254a22def539d5b3311c069",
+      "control": {
+        "text": "\n        if self.unsqueeze:\n            observation = observation.unsqueeze(0)\n        observation = observation.to(self.dtype)\n        observation = observation.float() / 255.0\n        return observation\n\n# torchrl/envs/transforms/transforms.py\nclass ToTensor(ObservationTransform):\n    \"\"\"Transforms a numpy-like tensor to a pytorch tensor.\n\n    Transforms an observation tensor from a (... x ...) 0..255 uint8",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        if self.unsqueeze:\n            observation = observation.unsqueeze(0)\n        observation = observation.to(self.dtype)\n        observation = observation.float() / 255.0\n        return observation\n\n# torchrl/envs/transforms/transforms.py\nclass ToTensor(ObservationTransform):\n    \"\"\"Transforms a numpy-like image (3 x W x H) to a pytorch image (3 x W x H).\n\n    Transforms an observation image",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/175",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "56e31b2f08383811020331dcf88f5b955920865a96e2e19e2c9c30a292ce8618",
+      "control": {
+        "text": "\n        # swap the attention blocks back to the original state\n        temp_pipeline._swap_unet_attention_blocks()\n\n        return output\n'''\n# src/diffusers/pipelines/pipeline_utils.py\nclass PipelineOutput(dict):\n    r\"\"\"\n    A class to represent the output of a pipeline.\n\n    Args:\n        **kwargs:\n            The output of the pipeline.\n    \"\"\"\n\n    def __init__(self, **kwargs):\n        super().__init__(",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        # swap the attention blocks back to the original state\n        temp_pipeline._swap_unet_attention_blocks()\n\n        return output\n'''\n# src/diffusers/pipelines/pipeline_utils.py\nclass PipelineOutput(dict):\n    r\"\"\"\n    A class to represent the output of a pipeline.\n\n    Args:\n        **kwargs:\n            The output of the pipeline.\n    \"\"\"\n\n    def __init__(self, **kwargs):\n        super().__init__(",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/77",
+      "repo": "google_vizier",
+      "prompt_sha256": "6c04568251842b92f37453300c960a4535cd54d4e01f45c9dd3b7ab8780a0b15",
+      "control": {
+        "text": "\n      candidate_obj_values.append(\n          _run_one(\n              benchmark_state_factory=candidate_benchmark_state_factory,\n              num_trials=self.candidate_num_trials,\n              batch_size=self.candidate_suggestion_batch_size,\n              seed=idx))\n\n    self._conclude_test(baseline_obj_values, candidate_obj_values)\n\n# vizier/_src/algorithms/testing/comparator",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n      candidate_obj_values.append(\n          _run_one(\n              benchmark_state_factory=candidate_benchmark_state_factory,\n              num_trials=self.candidate_num_trials,\n              batch_size=self.candidate_suggestion_batch_size,\n              seed=idx))\n\n    self._conclude_test(baseline_obj_values, candidate_obj_values)\n\n  def assert_benchmark_state_better_simple_reg",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/48",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "8a36e7acb9e978402926b785f75fa7d5e22be41d6a493e98d05c47dd799c1c41",
+      "control": {
+        "text": "\n            Transformer2DModel(\n                in_channels=32,\n                num_attention_heads=1,\n                attention_head_dim=32,\n                dropout=0.5,\n                cross_attention_dim=None,\n            )\n            .to(torch_device)\n            .eval()\n        )\n        with torch.no_grad():\n            attention_scores = spatial_transformer_block(sample).sample\n\n        assert attention_scores.shape == (",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            Transformer2DModel(\n                in_channels=32,\n                num_attention_heads=1,\n                attention_head_dim=32,\n                dropout=0.5,\n                cross_attention_dim=None,\n            )\n            .to(torch_device)\n            .eval()\n        )\n        with torch.no_grad():\n            attention_scores = spatial_transformer_block(sample).sample\n\n        assert attention_scores.shape == (",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/191",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "880b8bec538118bd188cc3478ae801c75ea970885d20eb7b47188d692ecbf6f8",
+      "control": {
+        "text": "\n            status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_nod",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            status = prob_class.train(\n                train_data_loader=self.class_train_data_loader,\n                calib_data_loader=self.class_val_data_loader,\n                val_data_loader=self.class_val_data_loader,\n                map_fit_config=self.class_fit_config_nodir_nodump,\n                fit_config=self.class_fit_config_nod",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/130",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "984985833f442b45a2717ef2860d38a2e4b506d42173299879c150822eac836c",
+      "control": {
+        "text": "\n\n        log_probs = self.reg_lik.log_prob(params, self.reg_inputs_arr)\n        assert log_probs.shape == (self.n_inputs,)\n\n        log_probs = self.reg_lik.log_prob(params, self.reg_data_gen_fun)\n        assert log_probs.shape == (self.n_inputs,)\n\n        log_probs = self.reg_lik.log_prob",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        log_probs = self.reg_lik.log_prob(params, self.reg_data_arr)\n        assert log_probs.shape == (self.n_inputs,)\n\n        log_probs = self.reg_lik.log_prob(params, self.reg_data_arr)\n        assert log_probs.shape == (self.n_inputs,)\n\n        log_probs = self.reg_lik.log_prob(params",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/167",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "b74f0ba8ffe062ef7c07f08988c2c1996faeacd43ff4b3726b6b48599801a6e4",
+      "control": {
+        "text": "\n\n        trainer = FakeTrainerWithEarlyStopping(\n            early_stopping_monitor=\"metric1\",\n            early_stopping_min_delta=0,\n            early_stopping_patience=3,\n            early_stopping_mode=\"min\",\n        )\n        improved = trainer.early_stopping_update(validation_metrics_step1)\n        self.assertTrue(improved)\n        improved = trainer.early_stopping_update(validation_metrics_step2)\n       ",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        trainer = FakeTrainerWithEarlyStopping(\n            early_stopping_monitor=\"metric1\",\n            early_stopping_min_delta=0,\n            early_stopping_patience=3,\n            early_stopping_mode=\"min\",\n        )\n        improved = trainer.early_stopping_update(validation_metrics_step1)\n        self.assertTrue(improved)\n        improved = trainer.early_stopping_update(validation_metrics_step2)\n       ",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/49",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "0142b24ea34ae3b83b254612b4a0f36d3013bf48bb5ce5b8b4ffc784e9177648",
+      "control": {
+        "text": "\n        self.res2 = ResidualTemporalBlock1D(in_channels // 2, in_channels // 2, embed_dim=embed_dim)\n        self.down2 = Downsample1D(out_channels // 2, use_conv=True)\n        self.res3 = ResidualTemporalBlock1D(in_channels // 2, in_channels // 2, embed_dim=embed_dim)\n        self",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        self.res2 = ResidualTemporalBlock1D(in_channels // 2, in_channels // 2, embed_dim=embed_dim)\n        self.down2 = Downsample1D(out_channels // 2, use_conv=True)\n        self.res3 = ResidualTemporalBlock1D(in_channels // 2, in_channels // 2, embed_dim=embed_dim)\n        self",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/149",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "82407206da0ca542927546dec4fc90ee766e73aa6c068ec459babed55eb20fbf",
+      "control": {
+        "text": "\n\n            prob_module = SafeProbabilisticModule(\n                in_keys=[\"loc\", \"scale\"],\n                out_keys=[\"out\"],\n                spec=spec,\n                safe=safe,\n                **kwargs,\n            )\n            tdmodule = SafeProbabilisticSequential(\n                tdmodule1, dummy_tdmodule, tdmodule2, prob_module\n            )\n\n        params = make_functional(tdmodule, funs_to_decorate=[\"forward\", \"get_dist",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n            prob_module = SafeProbabilisticModule(\n                in_keys=[\"loc\", \"scale\"],\n                out_keys=[\"out\"],\n                spec=spec,\n                safe=safe,\n                **kwargs,\n            )\n            tdmodule = SafeProbabilisticSequential(\n                tdmodule1, dummy_tdmodule, tdmodule2, prob_module\n            )\n\n        params = make_functional(tdmodule, funs_to_decorate=[\"forward\", \"get_dist",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/115",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "1f3350c80849e8739eff9ef2ea82d29fc5ea8b01ce91a3d224ee9324cda55b68",
+      "control": {
+        "text": "\n        components = self.get_dummy_components()\n        sd_pipe = StableDiffusionImg2ImgPipeline(**components)\n        sd_pipe = sd_pipe.to(device)\n        sd_pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(device)\n        inputs[\"prompt\"] = [inputs[\"prompt\"]] * 2\n        inputs[\"image\"] = inputs[\"image\"].repeat(",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        components = self.get_dummy_components()\n        sd_pipe = StableDiffusionImg2ImgPipeline(**components)\n        sd_pipe = sd_pipe.to(device)\n        sd_pipe.set_progress_bar_config(disable=None)\n\n        inputs = self.get_dummy_inputs(device)\n        inputs[\"prompt\"] = [inputs[\"prompt\"]] * 2\n        inputs[\"image\"] = inputs[\"image\"].repeat(",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/63",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "f11e821f0e0fab175f0bfaffc7edc0f3d859f00780941bc42fe14969c617ea17",
+      "control": {
+        "text": "\n    update_weights.register(trainer)\n\n    batch = 10\n    td = TensorDict(\n        {\n            \"tensor\": torch.randn(batch, 51),\n        },\n        [batch],\n    )\n    td_out = trainer._process_batch_hook(td)\n    assert td_out.shape[0] == batch\n    assert (td[\"tensor\"] == td_out[\"tensor\"]).all()\n\n    td_out = trainer._process",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n    update_weights.register(trainer)\n\n    batch = 10\n    td = TensorDict(\n        {\n            (\"collector\", \"mask\"): torch.zeros(batch, dtype=torch.bool).bernoulli_(),\n            \"tensor\": torch.randn(batch, 51),\n        },\n        [batch],\n    )\n    td_out = trainer._process_batch_hook(td)\n    assert td_out.shape[0] == td",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/112",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "6c3dd44c93b00cf4fb1c0ef79b7a1d0c0caf9766bbc065c98d2e84253c896b1b",
+      "control": {
+        "text": "\n        assert self.class_lik.mode(params, self.class_inputs_gen_fun).shape == (\n            self.batch_size * self.n_batches,\n        )\n        assert (mode >= 0).all() and (mode <= 1).all()\n\n        variance = self.class_lik.variance(params, self.class_inputs_arr)\n        assert variance.shape == (self.n_inputs,)\n        assert self",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        assert self.class_lik.mode(params, self.class_inputs_gen_fun).shape == (\n            self.batch_size * self.n_batches,\n        )\n\n        assert self.class_lik.variance(params, self.class_inputs_arr).shape == (\n            self.n_inputs,\n        )\n        assert self.class_lik.variance(params, self.class_inputs_gen_fun).shape ==",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/78",
+      "repo": "google_vizier",
+      "prompt_sha256": "b5f7675cd9fbfa71dec5a2f7cee9dff58162db93d67a464bde0638e1fc191422",
+      "control": {
+        "text": "\n      candidate_obj_values.append(\n          trial[0].final_measurement.metrics['acquisition'].value)\n\n    baseline_obj_values = np.array(baseline_obj_values)\n    candidate_obj_values = np.array(candidate_obj_values)\n\n    p_value = simple_regret_score.t_test_mean_score(\n        baseline_obj_values, candidate_obj_values, self.goal)",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n      candidate_obj_values.append(\n          trial[0].final_measurement.metrics['acquisition'].value)\n\n    baseline_obj_values = np.array(baseline_obj_values)\n    candidate_obj_values = np.array(candidate_obj_values)\n\n    p_value = simple_regret_score.t_test_mean_score(\n        baseline_obj_values, candidate_obj_values, self.goal)",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/27",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "0ec31bc2275366074e16e0472409961b14dafdc5ebebae2f9fa3f258dce25ef8",
+      "control": {
+        "text": "\n        super().test_output(expected_slice)\n'''\n# tests/test_unet_2d_blocks.py\nclass CrossAttnUpBlock2DTests(UNetBlockTesterMixin, unittest.TestCase):\n    block_class = CrossAttnUpBlock2D  # noqa F405\n    block_type = \"up\"\n\n    def prepare_init_args_and_inputs_for_common(self):\n        init",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        super().test_output(expected_slice)\n\n\nclass CrossAttnDownBlock2DTests(UNetBlockTesterMixin, unittest.TestCase):\n    block_class = CrossAttnDownBlock2D  # noqa F405\n    block_type = \"down\"\n\n    def test_output(self):\n        expected_slice = [0.2440, -0.6953, -0.2140",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/95",
+      "repo": "google_vizier",
+      "prompt_sha256": "862f739e97857582e1889ba06f004edaa5cc8b210ac0f60470e50b746d3fed39",
+      "control": {
+        "text": "\n      # Value at the step into `features`.\n      features.append(trial.objective_values[end_index - j])\n    return features\n\n# vizier/_src/algorithms/regression/trial_regression_utils.py\ndef _sort_dedupe_measurements(steps: list[int],\n                              values: list[float]) -> tuple[list[int], list[float]]:\n  \"\"\"Sorts and de-duplicates measurements.\n\n  Args",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n      # Value at the step into `features`.\n      features.append(trial.objective_values[end_index - j])\n    return features\n\n# vizier/_src/algorithms/regression/trial_regression_utils.py\ndef _sort_dedupe_measurements(\n    steps: list[Union[int, float]],\n    values: list[float]) -> (list[Union[int, float]], list[float]):\n  \"\"\"Sort and",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/72",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "24f138c3ebf3e700543d2d815e42c5e6dd5ecaf0c898fedc1446348f7ab3b714",
+      "control": {
+        "text": "\n\n        samples = self.reg_lik.sample(params, self.reg_inputs_arr)\n        assert samples.shape == (self.n_inputs, self.batch_size, 2 * self.output_dim)\n\n        samples = self.reg_lik.sample(params, self.reg_inputs_gen_fun)\n        assert samples.shape == (self.n_batches * self.batch_size, 2 * self.",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        samples = self.reg_lik.sample(params, self.reg_data_arr)\n        assert samples.shape == (self.n_inputs, 2 * self.output_dim)\n\n    def test_lik_log_joint_prob(self):\n        params = FrozenDict(\n            dict(\n                model=self.reg_lik.model_manager.model.init(\n                    self.rng, jnp.zeros((1,)",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/118",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "db2543676c44049d0c677125bb2d97bdac22ad7d614c708a13722031f324679e",
+      "control": {
+        "text": "\n\n        policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )\n\n        value_net = MLP(\n            num_cells=[400, 300",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        policy_po = ProbabilisticActor(\n            actor_module,\n            spec=action_spec,\n            in_keys=dist_in_keys,\n            distribution_class=policy_distribution_class,\n            distribution_kwargs=policy_distribution_kwargs,\n            return_log_prob=True,\n            default_interaction_mode=\"random\",\n        )\n\n        value_net = MLP(\n            num_cells=[400, 300",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/197",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "d9afc1c02413e4e77db24dfb84787c1758e9f9a7815fdfb6f3ffe1cb925ffb1a",
+      "control": {
+        "text": "\n            image = image.to(dtype=dtype, device=device)\n            image = self.safety_checker(image)\n            image = image.to(dtype=self.dtype, device=self.device)\n        return image\n\n    # Copied from diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline.prepare_inputs_for_generation\n    def prepare_inputs_for_generation(self, prompt,",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            image = image.to(dtype=dtype, device=device)\n            image = self.safety_checker(image)\n            image = image.to(dtype=self.dtype, device=self.device)\n        return image\n\n    # Copied from diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline.prepare_inputs_for_generation\n    def prepare_inputs_for_generation(self, prompt,",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/131",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "b86f41d36dfb500f3640d74c54ee83408524021caaaf2bd7b4aab1e8841e8e96",
+      "control": {
+        "text": "\n\n        inputs = self.get_dummy_inputs(device)\n        image = sd_pipe(**inputs).images\n        image_slice = image[0, -3:, -3:, -1]\n\n        assert image.shape == (1, 64, 64, 3)\n        expected_slice = np.array([0.4717, 0.5376, 0.4568, 0.",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n        inputs = self.get_dummy_inputs(device)\n        output = sd_pipe(**inputs)\n        image = output.images\n        image_slice = image[0, -3:, -3:, -1]\n\n        assert image.shape == (1, 64, 64, 3)\n        expected_slice = np.array([0.4717, 0.5376, 0.456",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/189",
+      "repo": "google_vizier",
+      "prompt_sha256": "afa1faaa54b9742790baaaa98c03bd5c8d7d373bdf312511978da3e106ddc838",
+      "control": {
+        "text": "\n\n    # Perform q-stage Harmonica.\n    self._harmonica_q.regress(X, Y)\n\n    # Obtain the \"J\"-set (i.e. set of input indices that only affect the\n    # predictor function).\n    J = self._harmonica_q.index_set()\n\n    # Find the global optimizer over the J-set domain on the predictor function,\n    # and return it as a suggestion.\n    x",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n    # Perform q-stage Harmonica.\n    self._harmonica_q.regress(X, Y)\n\n    # Run acquisition optimization.\n    optimizer = self._acquisition_optimizer_factory(lin_reg, self._lamda)\n    x_new = optimizer.argmin()\n\n    parameters = vz.ParameterDict()\n    for i, p in enumerate(self._search_space.parameters):\n      parameters[p.name]",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/65",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "79fa5aa50900f95c354e7fdc3f4293c742ff8b7801ae5e97d2a68f8be1861b14",
+      "control": {
+        "text": "\n                else torch.device(\"cpu\"),\n            ),\n        )\n        for in_key in self.in_keys:\n            buffer_name = f\"_cat_buffers_{in_key}\"\n            buffer = getattr(self, buffer_name)\n            if buffer.device != _reset.device:\n                buffer = buffer.to(_reset.device)\n            buffer.fill_(_reset)\n        return tensordict\n\n    def _apply_transform(self, observation",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                else torch.device(\"cpu\"),\n            ),\n        )\n        for in_key in self.in_keys:\n            buffer_name = f\"_cat_buffers_{in_key}\"\n            setattr(\n                self,\n                buffer_name,\n                torch.nn.parameter.UninitializedBuffer(\n                    device=torch.device(\"cpu\"), dtype=torch.get_default_dtype()\n                ),\n            )\n        return _reset\n\n    def _apply_transform(self",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/181",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "ca7a8c949c27d20f13a46af34a3188857c9bd4e0defc597405270651936c6f1d",
+      "control": {
+        "text": "\n                ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                ResnetBlock2D(\n                    in_channels=resnet_in_channels + res_skip_channels,\n                    out_channels=out_channels,\n                    temb_channels=temb_channels,\n                    eps=resnet_eps,\n                    groups=resnet_groups,\n                    dropout=dropout,\n                    time_embedding_norm=resnet_time_scale_shift,\n                    non_linearity=resnet_act_fn,\n                    output_scale_factor",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/75",
+      "repo": "google_vizier",
+      "prompt_sha256": "2379044df2caec776bd152b22f623156af9c2ffa6ceefb10dda93aa2d6738751",
+      "control": {
+        "text": "\n      root.add_discrete_param(\n          'floating_point_param', [8., 16., 32.], auto_cast=False, index=index)\n\n    trial_proto = study_pb2.Trial(id=str(1))\n    trial_proto.parameters.add(\n        parameter_id='activation[0]', value=struct_pb2.Value(string_value='relu'))\n    trial_proto.parameters.",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n      root.add_discrete_param(\n          'floating_point_param', [8., 16., 32.], auto_cast=False, index=index)\n\n    trial_proto = study_pb2.Trial(id=str(1))\n    trial_proto.parameters.add(\n        parameter_id='activation', value=struct_pb2.Value(string_value='relu'))\n    trial_proto.parameters.add(",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/98",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "2b274d037010980406445447220bd506f31f2926b80af9dd6a5d81419ba4ae85",
+      "control": {
+        "text": "\n            else [md.to(device) for md in self.meta_data]\n        )\n        self.observation_spec = self.observation_spec.to(device)\n        self.reward_spec = self.reward_spec.to(device)\n        self.input_spec = self.input_spec.to(device)\n        self.shared_tensordict_parent = self.shared_tensordict_parent.to(",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            else [md.to(device) for md in self.meta_data]\n        )\n        self.observation_spec = self.observation_spec.to(device)\n        self.reward_spec = self.reward_spec.to(device)\n        self.input_spec = self.input_spec.to(device)\n        self.shared_tensordict_parent = self.shared_tensordict_parent.to(",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/187",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "81b558e0459bb723bb327cdb576153c2ce51d442fcbccceda5b5eaade710a949",
+      "control": {
+        "text": "\n        td1 = base_env.reset()\n        td2 = env.reset()\n        for key in td1.keys():\n            torch.testing.assert_close(td1[key], td2[key])\n        for i in range(10):\n            td1 = base_env.step(tensordicts[i].clone()).flatten_keys()\n            td2 = env.step(tensordicts[i].clone",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        td1 = base_env.reset()\n        td2 = env.reset()\n        for key in td1.keys():\n            torch.testing.assert_close(td1[key], td2[key])\n        for i in range(10):\n            td1 = base_env.step(tensordicts[i].clone()).flatten_keys()\n            td2 = env.step(tensordicts[i].clone",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/165",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "b81ff9e19c2110eea5ac1f72cfe63ca3791d61eb5c132feb1db6a0f81d750a96",
+      "control": {
+        "text": "\n        outputs = self._get_batched_calibrated_outputs(\n            params, inputs, mutable, calib_params, calib_mutable, **kwargs\n        )\n        return jnp.sum(outputs * (1 - outputs), -1)\n\n# fortuna/prob_model/likelihood/base.py\n    def _batched_mode(\n        self,\n        params: Params,\n        inputs: Array,\n        mutable: Optional[Mutable",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        outputs = self._get_batched_calibrated_outputs(\n            params, inputs, mutable, calib_params, calib_mutable, **kwargs\n        )\n        return jnp.sum(outputs * (1 - outputs), -1)\n\n# fortuna/prob_model/likelihood/base.py\n    def _batched_mode(\n        self,\n        params: Params,\n        inputs: Array,\n        mutable: Optional[Mutable",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/94",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "30a1a93ed77f3a57aaa5aafd284ae2b7ad7d725ec7b24b53d5203ef42200a927",
+      "control": {
+        "text": "\n        torch.manual_seed(self.seed)\n        env = self._create_mock_dreamer_env(device=device)\n        td = env.reset()\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        torch.manual_seed(self.seed)\n        env = self._create_mock_dreamer_env(device=device)\n        td = env.reset()\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step(td)\n        td = env.step",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/180",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "cea9ca743e8a9dd2ca31f77cdc7f655f023ab9312b6f2fef6554268fdab13225",
+      "control": {
+        "text": "\n                return torch.device(module._hf_hook.execution_device)\n        return self.device\n\n    # Copied from diffusers.pipelines.stable_diffusion.pipeline_stable_diffusion.StableDiffusionPipeline._encode_prompt\n    def _encode_prompt(\n        self,\n        prompt,\n        device,\n        num_images_per_prompt,\n        do_classifier_free_guidance,\n        negative_prompt=None,\n        prompt_",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                return torch.device(module._hf_hook.execution_device)\n        return self.device\n\n    def _encode_prompt(\n        self,\n        prompt,\n        device,\n        num_images_per_prompt,\n        do_classifier_free_guidance,\n        negative_prompt=None,\n        prompt_embeds: Optional[torch.FloatTensor] = None,\n        negative_prompt_embeds: Optional[torch.FloatTensor] = None",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/21",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "424328d68a943e1aabbd390f53269fb186700b1d49c52eb228bc1e374866901c",
+      "control": {
+        "text": "\n                calib_dict[\"output_calibrator\"] = self.output_calib_manager.init(\n                    output_dim=calib_ensemble_outputs_loader.output_dim\n                )\n                state = OutputCalibManagerState.init_from_dict(calib_dict)\n                state = CalibState.init(\n                    params=state.params,\n                    mutable=state.mutable,\n                    optimizer=calib_config.optimizer.method,\n                )",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                calib_dict[\"output_calibrator\"] = self.output_calib_manager.init(\n                    output_dim=calib_ensemble_outputs_loader.output_dim\n                )\n                state = OutputCalibManagerState.init_from_dict(calib_dict)\n                state = CalibState.init(\n                    params=state.params,\n                    mutable=state.mutable,\n                    optimizer=calib_config.optimizer.method,\n                )",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/62",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "9fefe75f7e592bc7b0c2016c6e3e9cc3356153dad15b104bc5d890db85e0108e",
+      "control": {
+        "text": "\n                if checkpoint_path\n                else self.get_path_latest_checkpoint(\n                    checkpoint_dir=checkpoint_path or self.checkpoint_dir,\n                    prefix=prefix,\n                )\n            )\n        else:\n            self.__state = None\n        return state\n'''\n# fortuna/calibration/state.py\nfrom __future__ import annotations\n\nfrom typing import Any, Dict, Optional, Union\n\nimport jax.numpy as jnp\nfrom fl",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                if checkpoint_path\n                else self.get_path_latest_checkpoint(\n                    checkpoint_dir=checkpoint_path or self.checkpoint_dir,\n                )\n            )\n        return state\n\n# fortuna/calibration/calibrator.py\nfrom __future__ import annotations\n\nfrom typing import Any, Callable, Dict, Optional, Tuple, Union\n\nimport jax.numpy as jnp\nfrom flax.core import FrozenDict\n\n",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/52",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "a556bbc37a15837c0d4706cd61f3ce1aab6cd772f047b3cbb055bbba9aa01d7a",
+      "control": {
+        "text": "\n            item.load_state_dict(state_dict[key])\n        self.collected_frames = state_dict[\"state\"][\"collected_frames\"]\n        self._last_log = state_dict[\"state\"][\"_last_log\"]\n        self._last_save = state_dict[\"state\"][\"_last_save\"]\n        self._optim_count = state_dict[\"state\"][\"_optim_count\"]\n'''\n# torchrl/trainers/",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            item.load_state_dict(state_dict[key])\n        self.collected_frames = state_dict[\"state\"][\"collected_frames\"]\n        self._last_log = state_dict[\"state\"][\"_last_log\"]\n        self._last_save = state_dict[\"state\"][\"_last_save\"]\n        self._optim_count = state_dict[\"state\"][\"_optim_count\"]\n'''\n# torchrl/trainers/",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/122",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "6a464f4a2e6b5c9262694613384c068494792a40e321157f22ece5146456805f",
+      "control": {
+        "text": "\n            data_loader = DeviceDimensionAugmentedDataLoader(data_loader)\n            fun2 = pmap(fun2)\n            return jnp.concatenate(\n                [self._unshard_array(fun2(batch)) for batch in data_loader], 0\n            )\n        fun2 = jit(fun2)\n        return jnp.concatenate([fun2(batch) for batch in data_loader], 0)\n\n# fortuna/prob",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            data_loader = DeviceDimensionAugmentedDataLoader(data_loader)\n            fun2 = pmap(fun2)\n            return jnp.concatenate(\n                [self._unshard_array(fun2(batch)) for batch in data_loader], 0\n            )\n        fun2 = jit(fun2)\n        return jnp.concatenate([fun2(batch) for batch in data_loader], 0)\n\n# fortuna/prob",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/108",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "2c81b852c2b198428d7213756950150cd1f4063ddf0d05e36340dd505d10a10d",
+      "control": {
+        "text": "\n\n    expanded_mask = mask[:, None, None, :].expand(bsz, 1, tgt_len, src_len).to(dtype)\n\n    inverted_mask = 1.0 - expanded_mask\n\n    return inverted_mask\n\n\nclass LDMBertModel(PreTrainedModel):\n    def __init__(self, config):\n        super().__init__(config)\n        self.config = config\n        self.wte = nn.Embedding",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n\n    expanded_mask = mask[:, None, None, :].expand(bsz, 1, tgt_len, src_len).to(dtype)\n\n    inverted_mask = 1.0 - expanded_mask\n\n    return inverted_mask\n\n\nclass LDMBertModel(PreTrainedModel):\n    def __init__(self, config):\n        super().__init__(config)\n        self.config = config\n        self.wte = nn.Embedding",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/72",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "dcb7961b38c1d4d39aff2e52c594e36cb791915dfd3e191d568fb1c424b79587",
+      "control": {
+        "text": "\n        for p in loss_fn.parameters():\n            p.data += torch.randn_like(p)\n            _i += 1\n            if _i < len(target_actor):\n                assert not (p.data == target_actor[_i]).any()\n            else:\n                assert not (p.data == target_value[_i - len(target_actor)]).any()\n\n        # check that policy is updated after parameter update\n        parameters = [",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        for p in loss_fn.parameters():\n            p.data += torch.randn_like(p)\n        for p in loss_fn.parameters():\n            p.data += torch.randn_like(p)\n        for p in loss_fn.parameters():\n            p.data += torch.randn_like(p)\n        for p in loss_fn.parameters():\n            p.data += torch.randn_like(p)\n        for p in",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/6",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "0140e704be4c740321562a1ba327dea8df8588b98a18d9b653de78ce48313fa7",
+      "control": {
+        "text": "\n        hook.register(trainer)\n\n        params_before = [torch.clone(p) for p in all_params]\n        td_out = trainer._optimizer_hook(td)\n        params_after = all_params\n\n        assert \"grad_norm_0\" in td_out.keys()\n        assert all(\n            not torch.equal(p_before, p_after)\n            for p_before, p_after in zip(params_before",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        hook.register(trainer)\n\n        params_before = [torch.clone(p) for p in all_params]\n        td_out = trainer._optimizer_hook(td)\n        params_after = all_params\n\n        assert \"grad_norm_0\" in td_out.keys()\n        assert all(\n            not torch.equal(p_before, p_after)\n            for p_before, p_after in zip(params_before",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/130",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "f20640eee2282acf67de6d392cabd061b79b93700abfd6554665c9bddd1a3d39",
+      "control": {
+        "text": "\n        tensordict.set(\"done\", done)\n        return tensordict\n\n# test/mocking_classes.py\n    def _reset(self, tensordict: TensorDictBase = None) -> TensorDictBase:\n        self.counter += 1\n        state = torch.zeros(self.size) + self.counter\n        if tensordict is None:\n            tensordict = TensorDict({}, self.batch_",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        tensordict.set(\"done\", done)\n        return tensordict\n\n# test/mocking_classes.py\n    def _reset(self, tensordict: TensorDictBase = None) -> TensorDictBase:\n        self.counter += 1\n        state = torch.zeros(self.size) + self.counter\n        if tensordict is None:\n            tensordict = TensorDict({}, self.batch_",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/8",
+      "repo": "google_vizier",
+      "prompt_sha256": "ca93c6a46e3f8ce7a6f1726eeadb7c7b9973f3b5327ee3047ddd371ee3c9c363",
+      "control": {
+        "text": "trial.parameters['ops_{}'.format(i)].value for i in range(\n        self._op_spots)]\n    return nats_bench.ModelSpec(\n        ops=_model_tss_spc(ops, self._num_nodes),\n        dataset=self._dataset_str,\n        validation_set_reporting_epoch=12)\n\n  def problem_statement(self) -> pyvizier.ProblemStatement:\n    problem_statement =",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "trial.parameters['ops_{}'.format(i)].value for i in range(\n        self._op_spots)]\n    return nats_bench.ModelSpec(\n        ops=_model_tss_spc(ops, self._num_nodes),\n        dataset=self._dataset_str,\n        validation_set_reporting_epoch=12)\n\n  def problem_statement(self) -> pyvizier.ProblemStatement:\n    problem_statement =",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/4",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "56d88428df591af4eda64502499be47a15309957433f707ea3a9c69547edb1f7",
+      "control": {
+        "text": "\n                self.numpy_to_pil(image), return_tensors=\"np\"\n            ).pixel_values.astype(image.dtype)\n            # safety_checker does not support batched inputs yet\n            images, has_nsfw_concept = [], []\n            for i in range(image.shape[0]):\n                image_i, has_nsfw_concept_i = self.safety_checker(\n                    clip_input=safety_checker_input[",
+        "em": 1,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n                self.numpy_to_pil(image), return_tensors=\"np\"\n            ).pixel_values.astype(image.dtype)\n\n            images, has_nsfw_concept = [], []\n            for i in range(image.shape[0]):\n                image_i, has_nsfw_concept_i = self.safety_checker(\n                    clip_input=safety_checker_input[i : i + 1], images=image[i",
+        "em": 1,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "huggingface_diffusers/113",
+      "repo": "huggingface_diffusers",
+      "prompt_sha256": "5e717ad4e4085cae650f8640abf4bcabf2b5abe1188ce62eb61e9097926441af",
+      "control": {
+        "text": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n           ",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        return self.__call__(\n            prompt=prompt,\n            negative_prompt=negative_prompt,\n            image=image,\n            num_inference_steps=num_inference_steps,\n            guidance_scale=guidance_scale,\n            strength=strength,\n            num_images_per_prompt=num_images_per_prompt,\n            eta=eta,\n            generator=generator,\n            max_embeddings_multiples=max_embeddings_multiples,\n           ",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "pytorch_rl/36",
+      "repo": "pytorch_rl",
+      "prompt_sha256": "92cefddeed61c0866f7563104fe1becd7db73d61ec4496d677762bb1bf9dbbc6",
+      "control": {
+        "text": "\n        hook.state_dict = lambda: {}\n        hook.load_state_dict = lambda state_dict: None\n        trainer.register_op(\"batch_process\", hook)\n        td_out = trainer._process_batch_hook(td)\n        assert key1 in td_out.keys()\n        assert key2 not in td_out.keys()\n\n\nclass TestUpdateWeights:\n    def test_update_weights(self):\n        trainer =",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n        hook.state_dict = lambda: {}\n        hook.load_state_dict = lambda state_dict: None\n        trainer.register_op(\"batch_process\", hook)\n        td_out = trainer._process_batch_hook(td)\n        assert key1 in td_out.keys()\n        assert key2 not in td_out.keys()\n\n    def test_selectkeys_statedict_error(self):\n        if not _has",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "awslabs_fortuna/48",
+      "repo": "awslabs_fortuna",
+      "prompt_sha256": "80c370a9f1ff1931f1fed4f55f088b1acb17a6a35e7a0bae4c07ff748988b90f",
+      "control": {
+        "text": "\n            checkpointer=FitCheckpointer(\n                save_dir=\"test_save_dir\",\n                save_every=1,\n                save_best_only=True,\n                save_best_metric=\"accuracy\",\n            ),\n        )\n        self.class_fit_config_dir_nodump = FitConfig(\n            optimizer=FitOptimizer(n_epochs=3),\n            monitor=FitMonitor(metrics=(accuracy,)),\n            checkpointer=FitCheckpointer(",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n            checkpointer=FitCheckpointer(\n                save_dir=\"test_save_dir\",\n                save_every=1,\n                save_best_only=True,\n                save_best_metric=\"accuracy\",\n            ),\n        )\n        self.class_fit_config_dir_nodump = FitConfig(\n            optimizer=FitOptimizer(n_epochs=3),\n            monitor=FitMonitor(metrics=(accuracy,)),\n            checkpointer=FitCheckpointer(",
+        "em": 0,
+        "emitted": 96
+      }
+    },
+    {
+      "id": "google_vizier/92",
+      "repo": "google_vizier",
+      "prompt_sha256": "952e800d3b71afaa30882f5db0d917731e8ae10f5839448628b98185cf4a192e",
+      "control": {
+        "text": "\n          targets.append(trial.objective_values[i])\n      feat_mat = np.array(feat_mat)\n      targets = np.array(targets)\n      gbm._model = lightgbm.LGBMRegressor(\n          max_depth=2,\n          n_estimators=50,\n          random_state=111).fit(feat_mat, targets)\n      gbm._best_params = {'max_depth': ",
+        "em": 0,
+        "emitted": 96
+      },
+      "prior": {
+        "text": "\n          targets.append(trial.objective_values[i])\n      feat_mat = np.array(feat_mat)\n      targets = np.array(targets)\n      gbm._model = lightgbm.LGBMRegressor(\n          max_depth=2,\n          n_estimators=50,\n          random_state=111).fit(feat_mat, targets)\n      gbm._best_params = {'max_depth': ",
+        "em": 0,
+        "emitted": 96
+      }
+    }
+  ]
+}

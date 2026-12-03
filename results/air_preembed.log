@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/air_preembed.py", line 6, in <module>
+    from air_rank import CACHE, ROOT, OUT, dataset, embeddings, get_tokenizer, load_snt_transformer, torch
+  File "/root/autodl-tmp/rlcoder_exp/air_rank.py", line 23, in <module>
+    from anchor import find
+ModuleNotFoundError: No module named 'anchor'

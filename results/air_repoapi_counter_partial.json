@@ -1,0 +1,38 @@
+{
+  "air": {
+    "raw": {
+      "n": 593,
+      "correct": 216,
+      "paper_correct": 272,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 593,
+      "correct": 276,
+      "paper_correct": 285,
+      "changes": 574,
+      "wins": 60,
+      "losses": 0
+    }
+  },
+  "boundary": {
+    "raw": {
+      "n": 593,
+      "correct": 300,
+      "paper_correct": 301,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 593,
+      "correct": 306,
+      "paper_correct": 307,
+      "changes": 63,
+      "wins": 6,
+      "losses": 0
+    }
+  }
+}

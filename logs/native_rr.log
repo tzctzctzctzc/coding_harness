@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/native_dl.py", line 71, in <module>
+    if __name__=='__main__':globals()[sys.argv[1]]()
+  File "/root/autodl-tmp/rlcoder_exp/native_dl.py", line 66, in rr
+    pull(['https://hf-mirror.com'+u,'https://huggingface.co'+u,'https://hf-mirror.com'+u+'?download=true'],'assets/RLRetriever/'+x['path'],x['size'],x['lfs']['oid'],16)
+  File "/root/autodl-tmp/rlcoder_exp/native_dl.py", line 35, in pull
+    list(e.map(part,range((size+block-1)//block)))
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 621, in result_iterator
+    yield _result_or_cancel(fs.pop())
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 319, in _result_or_cancel
+    return fut.result(timeout)
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/root/autodl-tmp/rlcoder_exp/native_dl.py", line 33, in part
+    raise RuntimeError(f'part {i} ended at {pos}')
+RuntimeError: part 20 ended at 43909120

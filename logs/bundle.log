@@ -1,0 +1,277 @@
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 33554432 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out. (read timeout=18)
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 260046848 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 192937984 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 176160768 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 58720256 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 142606336 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 0 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 67108864 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 109051904 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 159383552 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 276824064 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 16777216 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 25165824 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 167772160 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 150994944 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 285212672 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 201326592 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 92274688 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 134217728 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 125829120 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 234881024 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 100663296 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 41943040 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 75497472 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 83886080 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 50331648 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 218103808 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 209715200 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 251658240 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 184549376 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 243269632 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 8388608 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 293601280 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 192937984 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 444, in _error_catcher
+    yield
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 567, in read
+    data = self._fp_read(amt) if not fp_closed else b""
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 533, in _fp_read
+    return self._fp.read(amt) if amt is not None else self._fp.read()
+  File "/root/miniconda3/lib/python3.10/http/client.py", line 465, in read
+    s = self.fp.read(amt)
+  File "/root/miniconda3/lib/python3.10/socket.py", line 705, in readinto
+    return self._sock.recv_into(b)
+  File "/root/miniconda3/lib/python3.10/ssl.py", line 1274, in recv_into
+    return self.read(nbytes, buffer)
+  File "/root/miniconda3/lib/python3.10/ssl.py", line 1130, in read
+    return self._sslobj.read(len, buffer)
+TimeoutError: The read operation timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/root/miniconda3/lib/python3.10/site-packages/requests/models.py", line 816, in generate
+    yield from self.raw.stream(chunk_size, decode_content=True)
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 628, in stream
+    data = self.read(amt=amt, decode_content=decode_content)
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 566, in read
+    with self._error_catcher():
+  File "/root/miniconda3/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/root/miniconda3/lib/python3.10/site-packages/urllib3/response.py", line 449, in _error_catcher
+    raise ReadTimeoutError(self._pool, None, "Read timed out.")
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/root/autodl-tmp/rlcoder_exp/fastassets.py", line 39, in download
+    for f in cf.as_completed(fs):f.result()
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 451, in result
+    return self.__get_result()
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/root/miniconda3/lib/python3.10/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "/root/autodl-tmp/rlcoder_exp/fastassets.py", line 30, in fetch
+    for chunk in r.iter_content(262144):os.pwrite(fd,chunk,pos);pos+=len(chunk)
+  File "/root/miniconda3/lib/python3.10/site-packages/requests/models.py", line 822, in generate
+    raise ConnectionError(e)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 150994944 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 285212672 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 159383552 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 92274688 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 0 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 301989888 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 67108864 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 142606336 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 50331648 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 218103808 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 167772160 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 276824064 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 243269632 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 310378496 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 100663296 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 260046848 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 83886080 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 176160768 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 377487360 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 8388608 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 134217728 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 360710144 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 234881024 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 25165824 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 16777216 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 369098752 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 109051904 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 75497472 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 209715200 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 335544320 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 411041792 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 201326592 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 327155712 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 125829120 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 58720256 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 352321536 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 301989888 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 41943040 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 444596224 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 469762048 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 419430400 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 452984832 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 318767104 [Errno 9] Bad file descriptor
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 478150656 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 343932928 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 394264576 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 184549376 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 310378496 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 503316480 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 427819008 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 251658240 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 402653184 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 461373440 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 436207616 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 352321536 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 536870912 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 377487360 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 528482304 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 486539264 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 520093696 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out. (read timeout=18)
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 562036736 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 411041792 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 335544320 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 545259520 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 452984832 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 444596224 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 553648128 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 327155712 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 570425344 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 595591168 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 394264576 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 587202560 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 578813952 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 612368384 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 402653184 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 494927872 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 469762048 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 620756992 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 427819008 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 318767104 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 360710144 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 503316480 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 637534208 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 511705088 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 486539264 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 562036736 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 645922816 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 419430400 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 520093696 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 603979776 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 293601280 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 671088640 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 461373440 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 436207616 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 536870912 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 696254464 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 528482304 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 494927872 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 654311424 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 385875968 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out.
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 662700032 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 343932928 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 553648128 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 679477248 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out. (read timeout=18)
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 369098752 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 587202560 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 721420288 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 570425344 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 578813952 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 713031680 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 595591168 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 738197504 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 545259520 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 704643072 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 729808896 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 763363328 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 612368384 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 780140544 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 754974720 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 645922816 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 788529152 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 511705088 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 637534208 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 746586112 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 771751936 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 654311424 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 671088640 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 620756992 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 796917760 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 603979776 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 838860800 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 478150656 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 687865856 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 696254464 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 805306368 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 813694976 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 855638016 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 385875968 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 721420288 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 889192448 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 830472192 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 822083584 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 662700032 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 788529152 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 704643072 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 905969664 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 914358272 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 897581056 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 864026624 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 738197504 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 964689920 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 847249408 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 872415232 HTTPSConnectionPool(host='download.pytorch.org', port=443): Read timed out. (read timeout=18)
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 939524096 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 838860800 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 679477248 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 713031680 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 746586112 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 880803840 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 947912704 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 629145600 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 956301312 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 780140544 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 754974720 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 922746880 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 830472192 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 989855744 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 855638016 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 931135488 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 822083584 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 805306368 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 771751936 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 905969664 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 796917760 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 973078528 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 981467136 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 729808896 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1006632960 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 763363328 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 897581056 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 813694976 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 914358272 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 939524096 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1015021568 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1073741824 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 872415232 [Errno 9] Bad file descriptor
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 864026624 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1065353216 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1040187392 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 889192448 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1023410176 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 947912704 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 1115684864 [Errno 29] Illegal seek
+range retry torch-2.0.1+cu118-cp310-cp310-linux_x86_64.whl 998244352 [Errno 29] Illegal seek

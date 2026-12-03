@@ -1,0 +1,43 @@
+INFO 11-28 11:27:46 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-28 11:27:53 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/deepseek-coder-1.3b-base] to model_path [/dev/shm/air-models/deepseek-coder-1.3b-base]
+INFO 11-28 11:27:53 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/deepseek-coder-1.3b-base] to model_path [/dev/shm/air-models/deepseek-coder-1.3b-base]
+INFO 11-28 11:27:53 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'max_model_len': 10000, 'gpu_memory_utilization': 0.35, 'max_num_seqs': 64, 'disable_log_stats': True, 'logits_processors': ['air_member_prior:MemberPrior'], 'model': '/dev/shm/air-models/deepseek-coder-1.3b-base'}
+INFO 11-28 11:27:53 [model.py:547] Resolved architecture: LlamaForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-28 11:27:53 [model.py:1510] Using max model len 10000
+INFO 11-28 11:27:54 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:54 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:54 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/dev/shm/air-models/deepseek-coder-1.3b-base', speculative_config=None, tokenizer='/dev/shm/air-models/deepseek-coder-1.3b-base', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=10000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/dev/shm/air-models/deepseek-coder-1.3b-base, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":128,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:57 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=23167)[0;0m WARNING 11-28 11:27:57 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:57 [gpu_model_runner.py:2602] Starting to load model /dev/shm/air-models/deepseek-coder-1.3b-base...
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:58 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:27:58 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=23167)[0;0m Loading pt checkpoint shards:   0% Completed | 0/1 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=23167)[0;0m Loading pt checkpoint shards: 100% Completed | 1/1 [00:02<00:00,  2.69s/it]
+[1;36m(EngineCore_DP0 pid=23167)[0;0m Loading pt checkpoint shards: 100% Completed | 1/1 [00:02<00:00,  2.69s/it]
+[1;36m(EngineCore_DP0 pid=23167)[0;0m 
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:01 [default_loader.py:267] Loading weights took 2.69 seconds
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:02 [gpu_model_runner.py:2653] Model loading took 2.5584 GiB and 3.200704 seconds
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:07 [backends.py:548] Using cache directory: /root/.cache/vllm/torch_compile_cache/132cedd665/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:07 [backends.py:559] Dynamo bytecode transform time: 5.00 s
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:09 [backends.py:164] Directly load the compiled graph(s) for dynamic shape from the cache, took 1.743 s
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:10 [monitor.py:34] torch.compile takes 5.00 s in total
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:12 [gpu_worker.py:298] Available KV cache memory: 13.62 GiB
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:12 [kv_cache_utils.py:1087] GPU KV cache size: 74,352 tokens
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:12 [kv_cache_utils.py:1091] Maximum concurrency for 10,000 tokens per request: 7.44x
+[1;36m(EngineCore_DP0 pid=23167)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  11%|█         | 2/19 [00:00<00:01, 12.09it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  21%|██        | 4/19 [00:00<00:01, 12.63it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  32%|███▏      | 6/19 [00:00<00:00, 13.21it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  42%|████▏     | 8/19 [00:00<00:00, 13.13it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  53%|█████▎    | 10/19 [00:00<00:00, 13.32it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 12/19 [00:00<00:00, 13.51it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  74%|███████▎  | 14/19 [00:01<00:00, 13.98it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  84%|████████▍ | 16/19 [00:01<00:00, 14.01it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  95%|█████████▍| 18/19 [00:01<00:00, 14.18it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 19/19 [00:01<00:00, 13.51it/s]
+[1;36m(EngineCore_DP0 pid=23167)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/11 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  36%|███▋      | 4/11 [00:00<00:00, 31.55it/s]Capturing CUDA graphs (decode, FULL):  73%|███████▎  | 8/11 [00:00<00:00, 35.83it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 11/11 [00:00<00:00, 36.32it/s]
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:15 [gpu_model_runner.py:3480] Graph capturing finished in 3 secs, took 0.15 GiB
+[1;36m(EngineCore_DP0 pid=23167)[0;0m INFO 11-28 11:28:15 [core.py:210] init engine (profile, create kv cache, warmup model) took 13.09 seconds
+INFO 11-28 11:28:15 [llm.py:306] Supported_tasks: ['generate']
+deepseek-coder-1.3b-base development 128 362 prompts
+deepseek-coder-1.3b-base development 256 362 prompts
+deepseek-coder-1.3b-base development 362 362 prompts
+deepseek-coder-1.3b-base development {'n': 512, 'active': 362, 'wins': 4, 'losses': 9, 'net': -5, 'gain_pp': -0.9765625, 'repo_ci95': [-2.443991853360489, 0.4158004158004158], 'control': {'EM': 34.375, 'ES': 67.25421103907726, 'identifier_EM': 43.1640625, 'identifier_F1': 66.2132531479958}, 'method': {'EM': 33.3984375, 'ES': 67.1318983326883, 'identifier_EM': 42.1875, 'identifier_F1': 66.26385320663813}}

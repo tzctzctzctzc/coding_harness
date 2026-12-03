@@ -1,0 +1,85 @@
+2026-11-27 13:26:02.892 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 13:26:03.183 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+SentenceTransformer(
+  (0): Transformer({'max_seq_length': 1024, 'do_lower_case': False, 'architecture': 'RobertaModel'})
+  (1): Pooling({'word_embedding_dimension': 768, 'pooling_mode_cls_token': True, 'pooling_mode_mean_tokens': False, 'pooling_mode_max_tokens': False, 'pooling_mode_mean_sqrt_len_tokens': False, 'pooling_mode_weightedmean_tokens': False, 'pooling_mode_lasttoken': False, 'include_prompt': True})
+)
+2026-11-27 13:26:04.198 +08:00 | INFO     | retriever:__init__:116 - Init StructRetriever
+unavailable cache ansys-pyaedt-toolkit-template-73b2fc9 8
+unavailable cache bswck-configzen-42ed40f 2
+unavailable cache bytewax-rt-embed-7069fc6 9
+unavailable cache ml-opt-lab-sdmgrad-86963c6 1
+ranked cceval full satyapravin-Deribit-Option-Arb-c6fead7 16
+unavailable cache sauljabin-kayak-9fc4a65 1
+ranked cceval full scottjiao-SlotGAT_ICML23-4aa4583 22
+ranked cceval full sebastienrousseau-pain001-86a271f 23
+ranked cceval full shijiuchen-Nodens-5589567 26
+ranked cceval full shug2k-content-review-tool-93305bb 29
+ranked cceval full slawekradzyminski-personal-ai-assistant-2736d10 31
+ranked cceval full slewie-HypONIC-5b95063 53
+ranked cceval full slonogram-slonogram-9f86552 58
+ranked cceval full smpanaro-more-ane-transformers-d5aec6f 61
+ranked cceval full snu-mllab-Efficient-CNN-Depth-Compression-2828ae8 62
+ranked cceval full solo-spice-sospice-64c941b 66
+ranked cceval full somaonishi-MTR-33b87b3 70
+ranked cceval full sonic-net-sonic-platform-vpp-e8483f4 71
+ranked cceval full speedb-io-log-parser-d600b0e 87
+ranked cceval full sprite-neu-SPREAD-API-a2ee03a 91
+ranked cceval full sshh12-llm_oracle-79c8b59 92
+ranked cceval full stac-utils-stac-asset-a83c660 93
+ranked cceval full steklyashka33-Minecraft-Mod-Translator-92de64d 95
+ranked cceval full stn-tap-jquants-336373c 96
+ranked cceval full swan-utokyo-deir-385d351 101
+ranked cceval full sweetice-PEER-CVPR23-142442f 104
+ranked cceval full taptorestart-forms-40b1a91 110
+ranked cceval full tarsil-databasez-01b23b0 119
+ranked cceval full tconbeer-textual-textarea-24fab5a 120
+ranked cceval full techonomydev-django-crispy-tableselect-e2e7016 123
+ranked cceval full teelinsan-parallel-decoding-b16a009 127
+ranked cceval full thb1314-maskrcnn-tensorrt-1bafff6 128
+ranked cceval full theneonwhale-frt-photo-share-6659afb 130
+ranked cceval full thismlguy-code-genie-58f789c 134
+ranked cceval full thuliu-yt16-dualvector-e5ae56e 139
+ranked cceval full tigrisdata-tigris-client-python-667d484 142
+ranked cceval full tmori-generative-agents-81cabfd 146
+ranked cceval full tongyuantongyu-cycmunet-3c34dbe 164
+ranked cceval full traas-stack-holoinsight-ai-b235643 170
+ranked cceval full tricktreat-DiffusionNER-cb095cd 179
+ranked cceval full tricktreat-PromptNER-3857235 184
+ranked cceval full tungduongbk-airflow-custom-plugins-f0f571d 190
+ranked cceval full turboderp-exllama-a544085 214
+ranked cceval full twopointone-stripe-integrations-ec992eb 215
+ranked cceval full uezo-aiavatarkit-37d28f7 217
+ranked cceval full uripeled2-llm-client-sdk-66af541 223
+ranked cceval full usecakework-async-backend-c288d0b 225
+ranked cceval full utiasDSL-fmpc_socp-de13764 228
+ranked cceval full v-mikhaylov-tfold-release-e2bae1f 243
+ranked cceval full valentingol-cliconfig-c772180 245
+ranked cceval full vectara-vectara-ingest-0a867f1 260
+ranked cceval full vetka925-llms-lora-8bit-4bit-finetuning-lit-eb1b149 261
+ranked cceval full viper-framework-viper2-bd8aa34 266
+ranked cceval full virtualzx-nad-easy_llm_agents-8a29505 273
+ranked cceval full vladkens-twscrape-4f2ee7f 297
+ranked cceval full voneiden-ocp-freecad-cam-4813dc9 299
+ranked cceval full vsiegel-thoughttree-84b1498 315
+ranked cceval full weaweawe01-luajit_decompile-2b32d4b 316
+ranked cceval full wheretrue-biobear-5be051c 317
+ranked cceval full willleeney-ugle-7cfe1b3 337
+ranked cceval full wm-pxel-langchain-testbench-53701f9 358
+ranked cceval full wolfhoundgelert-xman-1da4d2d 381
+ranked cceval full wxian3-NeuroLens-380d68c 383
+ranked cceval full xbpeng-rl_assignments-cdb92a8 395
+ranked cceval full xrcyz-dpg-swisscontrols-9412ad4 398
+ranked cceval full xsfa-pointstorm-ede28ec 402
+ranked cceval full yairl-r1xbot-5323f61 409
+ranked cceval full yangalan123-Amortized-Interpretability-13e3500 412
+ranked cceval full yangbang18-ZeroNLG-bbd3f33 417
+ranked cceval full yanqingmen-ask-api-69926aa 418
+ranked cceval full yarrow-id-diagrams-9cbd653 420
+ranked cceval full ycc140-fastapi_messaging-bed8c86 428
+ranked cceval full ycyy-faster-whisper-webui-fe432f8 431
+ranked cceval full yoheinakajima-babyagi-d10b08c 435
+ranked cceval full yotakayama-STLCCP-edcfad4 437
+ranked cceval full yuvalkirstain-PickScore-5fa69e8 439
+ranked cceval full yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7 459
+ranked cceval full zmzhang2000-HybRank-b68bd2f 462

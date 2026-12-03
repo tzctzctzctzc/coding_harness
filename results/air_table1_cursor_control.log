@@ -1,0 +1,25 @@
+INFO 11-28 02:42:02 [__init__.py:216] Automatically detected platform cuda.
+paired study predictions 128 / 2644 seconds 0
+paired study predictions 256 / 2644 seconds 0
+paired study predictions 384 / 2644 seconds 0
+paired study predictions 512 / 2644 seconds 0
+paired study predictions 640 / 2644 seconds 0
+paired study predictions 768 / 2644 seconds 0
+paired study predictions 896 / 2644 seconds 0
+paired study predictions 1024 / 2644 seconds 0
+paired study predictions 1152 / 2644 seconds 0
+paired study predictions 1280 / 2644 seconds 0
+paired study predictions 1408 / 2644 seconds 0
+paired study predictions 1536 / 2644 seconds 0
+paired study predictions 1664 / 2644 seconds 0
+paired study predictions 1792 / 2644 seconds 0
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/air_table1_cursor_control.py", line 134, in <module>
+    generate()
+  File "/root/autodl-tmp/rlcoder_exp/air_table1_cursor_control.py", line 34, in generate
+    run("full", {"cceval": [BASELINE]}, output_dir=OUT, shared=shared)
+  File "/root/autodl-tmp/rlcoder_exp/air_study.py", line 331, in run
+    from generator import Generator
+  File "/root/autodl-tmp/rlcoder_exp/assets/RLCoder-main/generator.py", line 7, in <module>
+    from utils.eval_utils import is_identifier
+ModuleNotFoundError: No module named 'utils.eval_utils'; 'utils' is not a package

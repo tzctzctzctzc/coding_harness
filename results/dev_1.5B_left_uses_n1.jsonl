@@ -1,0 +1,64 @@
+{"id": "project_cc_python/1245", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/2021", "predictions": ["tate(\"step\", step)"], "completion_tokens": 8}
+{"id": "project_cc_python/9704", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/6783", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/4176", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/4882", "predictions": ["unclear().highlight([self.highlighted - 1])"], "completion_tokens": 12}
+{"id": "project_cc_python/7533", "predictions": ["EdgePath(path_edges)])"], "completion_tokens": 5}
+{"id": "project_cc_python/9738", "predictions": ["boxes_)"], "completion_tokens": 3}
+{"id": "project_cc_python/5550", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/6016", "predictions": ["e"], "completion_tokens": 3}
+{"id": "project_cc_python/2252", "predictions": ["ROBOT_SESSION.get(feed.url) as response:"], "completion_tokens": 10}
+{"id": "project_cc_python/5984", "predictions": ["HELP)"], "completion_tokens": 2}
+{"id": "project_cc_python/6085", "predictions": [" get_channel_setting(ctx.channel.id, \"config_temp\", default=config['default_temp'])"], "completion_tokens": 17}
+{"id": "project_cc_python/452", "predictions": ["let(matfun, eigvals)"], "completion_tokens": 7}
+{"id": "project_cc_python/599", "predictions": ["raid_sub_cycle(**json.loads(_raid_sub_cycle))"], "completion_tokens": 11}
+{"id": "project_cc_python/9347", "predictions": ["STATS_COUNTERS_AND_HISTOGRAMS, line)"], "completion_tokens": 13}
+{"id": "project_cc_python/6516", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/3816", "predictions": [""], "completion_tokens": 2}
+{"id": "project_cc_python/2683", "predictions": ["upsample(flow, is_flow=True)"], "completion_tokens": 8}
+{"id": "project_cc_python/8046", "predictions": [" write(regAddr, regData, 0)"], "completion_tokens": 10}
+{"id": "project_cc_python/8424", "predictions": ["bernoulli("], "completion_tokens": 4}
+{"id": "project_cc_python/5501", "predictions": ["encoded)"], "completion_tokens": 2}
+{"id": "project_cc_python/1099", "predictions": ["asserEqual(df_result.schema, expected_schema)"], "completion_tokens": 9}
+{"id": "project_cc_python/2301", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/1577", "predictions": ["erro"], "completion_tokens": 3}
+{"id": "project_cc_python/9591", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/8802", "predictions": ["implicit_array, EmptyNode))"], "completion_tokens": 6}
+{"id": "project_cc_python/7567", "predictions": ["ATTR_HIGHLIGHT in vars_edge_by_id_by_label[(ei, ej)] else vars_edge_by_id_by_label[(ei, ej)][util_graph.ATTR_HIGHLIGHT])"], "completion_tokens": 34}
+{"id": "project_cc_python/7397", "predictions": ["ckpt.Saver(path)"], "completion_tokens": 5}
+{"id": "project_cc_python/1231", "predictions": ["issues_service.log_error("], "completion_tokens": 5}
+{"id": "project_cc_python/1335", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/3347", "predictions": [""], "completion_tokens": 2}
+{"id": "project_cc_python/8039", "predictions": ["ctl, 0)"], "completion_tokens": 5}
+{"id": "project_cc_python/1829", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/8718", "predictions": [""], "completion_tokens": 2}
+{"id": "project_cc_python/3893", "predictions": ["estimate_filter(filter_params[0], filter_params[1], filter_params[2], filter_params[3], filter_params[4], filter_params[5], filter_params[6], filter_params[7], filter_params[8], filter_params[9], filter_params[10], filter_params[11],"], "completion_tokens": 64}
+{"id": "project_cc_python/6087", "predictions": ["info(f\"User {ctx.user.id} tried to use the clear_convo command but was denied.\")"], "completion_tokens": 21}
+{"id": "project_cc_python/9169", "predictions": ["nerf.utils.path_d_from_control_points(curve_tensor, xy_flip=False))"], "completion_tokens": 16}
+{"id": "project_cc_python/8251", "predictions": ["REGISTERED_FORMATS[args.config_format].parse_args(parser, rem_args, args)"], "completion_tokens": 17}
+{"id": "project_cc_python/2799", "predictions": [" id == post_id).first()"], "completion_tokens": 7}
+{"id": "project_cc_python/1316", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/1270", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/5997", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/3657", "predictions": ["qrt() + c * pred_noise + sigma * noise"], "completion_tokens": 12}
+{"id": "project_cc_python/1142", "predictions": ["versions.get(Config.host.value, 10047400)"], "completion_tokens": 16}
+{"id": "project_cc_python/7606", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/7630", "predictions": ["void_tile_level_to_path(tli)"], "completion_tokens": 8}
+{"id": "project_cc_python/3289", "predictions": ["ve.index_document(code_doc)"], "completion_tokens": 6}
+{"id": "project_cc_python/5855", "predictions": ["actors = [self.actor]"], "completion_tokens": 6}
+{"id": "project_cc_python/9635", "predictions": [" coalesce('test', None, 'test2')"], "completion_tokens": 11}
+{"id": "project_cc_python/5791", "predictions": ["ETL.log_handler.level == level"], "completion_tokens": 8}
+{"id": "project_cc_python/7540", "predictions": ["ReachabilityInfo()"], "completion_tokens": 4}
+{"id": "project_cc_python/571", "predictions": ["agg_data(packet[\"decoded\"][\"telemetry\"][\"deviceMetrics\"])"], "completion_tokens": 12}
+{"id": "project_cc_python/4898", "predictions": ["OnlyOneof()"], "completion_tokens": 4}
+{"id": "project_cc_python/5073", "predictions": [""], "completion_tokens": 1}
+{"id": "project_cc_python/1276", "predictions": [" approve_agent()"], "completion_tokens": 3}
+{"id": "project_cc_python/5071", "predictions": ["ego.state_dict(), save_dir + \"/ego.pt\")"], "completion_tokens": 11}
+{"id": "project_cc_python/8572", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/8244", "predictions": ["\\"], "completion_tokens": 1}
+{"id": "project_cc_python/9628", "predictions": [" add_incident_task(base_object, req_body.get('QueryDescription', 'Review KQL Query Results'), req_body.get('IncidentTaskInstructions'))"], "completion_tokens": 30}
+{"id": "project_cc_python/5491", "predictions": ["erro(\"Prompt %s not found while making prompt.\", reference_hash)"], "completion_tokens": 14}
+{"id": "project_cc_python/3858", "predictions": [" print_greeting(test_message)"], "completion_tokens": 6}
+{"id": "project_cc_python/7629", "predictions": ["errorexit('no tileset specified')"], "completion_tokens": 9}
+{"id": "project_cc_python/8697", "predictions": ["OUTPUT: self.LOG_DIR}"], "completion_tokens": 6}

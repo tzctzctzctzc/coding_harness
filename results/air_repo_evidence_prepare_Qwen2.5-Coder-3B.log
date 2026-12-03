@@ -1,0 +1,3 @@
+2026-11-28 07:59:40.245 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /dev/shm/air-models/Qwen2.5-Coder-3B
+2026-11-28 07:59:40.570 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+Qwen2.5-Coder-3B prepared 1600 paired source prompts

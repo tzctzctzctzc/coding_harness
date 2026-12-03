@@ -1,0 +1,10 @@
+{
+  "cceval": {
+    "rows": 256,
+    "sha256": "2010a621927e8b3413ff60a2bac898bda4d75ee128dd64173be7f5f529608308"
+  },
+  "repoapi": {
+    "rows": 512,
+    "sha256": "f63fe632b354e9ad406298e313f8e4d0e222e0ccdc0b7a98d26422d9984edfca"
+  }
+}

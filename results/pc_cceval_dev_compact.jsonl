@@ -1,0 +1,32 @@
+{"key": "cceval-11f0539cfd7e235593c240cc27dcb0ddc1a33782aa231f49961f8d1e3d9aeb38", "text": "model_path = model_path                          # supply path to model weights file", "n": 14}
+{"key": "cceval-bee98db5d51bfebd6f521b39a831abdb5338a5e0c03cb16b888a046a9e00d68f", "text": "alpha_value = args.alpha", "n": 6}
+{"key": "cceval-414c751882389b2253cc49ec13d28088a53438b13a8e7bce79655675000e321c", "text": "sequence_actual[:, -num_res_tokens:])", "n": 8}
+{"key": "cceval-5523d30f8459ae727bb19511990a69d0f03d38785e482caaddce23e9367260d2", "text": "set_fast_llm_model(\"gpt-3.5-turbo-16k\")", "n": 20}
+{"key": "cceval-34e7b2bbafce7033d2949a1ded841cff0af170022a795047642606b9da82dfea", "text": "smart_llm_model, \"gpt-4\")", "n": 12}
+{"key": "cceval-8e3e745bf6e1b69a6fdd190f67c68df10baa63c8a0b87e7a08b7172bcbc18cb9", "text": "smart_token_limit, 8000)", "n": 11}
+{"key": "cceval-a6575eb86fc840a67b3462e3fba48cca4ca633ce1c12abf408c921dde397a911", "text": "fast_llm_model, \"gpt-3.5-turbo\")", "n": 16}
+{"key": "cceval-83a4579bd5c2004d38c8a22f001d60d15811fff76c7510697cc61c7115d50cd6", "text": "db_k_alpha)))", "n": 4}
+{"key": "cceval-b72d40728004ab6d061b05295c3a88bf718ef47f00aebde682381f79977cedad", "text": "set_smart_token_limit(6000)", "n": 10}
+{"key": "cceval-2b0b516ef72208e4564420cabb0f13613836495f054c73def6b0a5c4c18e8e92", "text": "flow_to_warp(flow_up)", "n": 7}
+{"key": "cceval-be779481f875853b7bfe04c96adef06b85e5bcdcf849580f5454f55a89c7b202", "text": "confirmed_email(email, db)", "n": 6}
+{"key": "cceval-d6d6e7daf151b3af20b814c515e98bd1fe16668bdf6cae1aa659612b92bb7609", "text": "get_game_stats(player_id)", "n": 6}
+{"key": "cceval-f463e481bb1053c327623f98dcdb784ba6c504ebae41566ea16bb165aff66fc4", "text": "upsample(flow, is_flow=True)", "n": 9}
+{"key": "cceval-938e93294a359accd8aeb7062aa5d5f8298f1ceb9cad86b5bee117d3af7675ef", "text": "merge_small_dims(param.shape, options.merge_dims)", "n": 10}
+{"key": "cceval-d3df79772d1eccf157f25717635a9b3de9e8176f3eb2df29a26e151d2d8d4f3b", "text": "setPopupMode(QToolButton.InstantPopup)", "n": 10}
+{"key": "cceval-5757f53d0725f4173c748d345113519410e079fca74c46243517e220ee87d564", "text": "setCheckable(action.isCheckable())", "n": 8}
+{"key": "cceval-755af2d7f14ca2feaef2727eec6378643ccc311a21932b48872b9757320607ef", "text": "get_channel_setting(ctx.channel.id, \"config_temp\", default=config['default_temp'])", "n": 17}
+{"key": "cceval-ab4ce45f4c1227542182d08a8857eaa1775eb502649e1374ba08b6e049baeb61", "text": "tweets.create_tweet(text=tweet_text)", "n": 9}
+{"key": "cceval-b07c206a526a0ecf87de370702af57a3d54d6b1be9db77885114c0c0f8ef96ec", "text": "calculate_normalmap_from_depthmap(self.depthmaps[i], self.intrinsics_depth, self.poses_w2c[i], num_nearest_neighbors=100)", "n": 35}
+{"key": "cceval-96e1fdc3b31eb9d3bc5f639f5c54a82b47e04c9b4a0bd6d34c3a7ecd1119a13b", "text": "meta_path(util.MGROUP_PATH, path_edges)])", "n": 10}
+{"key": "cceval-6397ed3ee9085c3ff9718d0d5ce8f05876f4e81042f8643e5cbc91ae1226c0f9", "text": "ReachabilityInfo()", "n": 5}
+{"key": "cceval-a9620fddf88a93c808c2e55be3f1b99b0a8d6c0e14378245ff813221d6a75b1b", "text": "check(tile_info.tileset == tileset, 'tileset mismatch')", "n": 15}
+{"key": "cceval-4d62fcdba01c1aedbf31d7ab1ae369ca04b8b116cf222fe8a3ad597cb5bc50b4", "text": "read_text_level(tli.textfile, True)", "n": 10}
+{"key": "cceval-5475e108ec2ffd1860d839ceed8cab9dfd956af4f56884dbca1b121f01765db4", "text": "ResultReachInfo()", "n": 4}
+{"key": "cceval-5044832b022b2023edf32d9e8fbe08a10fcaf84421fa85721f4b1d2bad9506ee", "text": "mul(c, scaling)", "n": 5}
+{"key": "cceval-8e886132109244faa42e846dd9cdca2f9d010d91cf914825a54e08b2d0f54eda", "text": "check(game in scheme_info.game_to_tag_to_tiles, 'unrecognized game ' + game)", "n": 19}
+{"key": "cceval-73da0fc1cbae1a53a6074f8c544f81405b6c4de9d1794d30efcd5787cf2f9914", "text": "change_num_in_path_by_pattern(dir_path, child_dir_pattern, new_num)", "n": 17}
+{"key": "cceval-613fe3d7fb380429910927ef678bdb281012b5ee195bc4c5db8d3e474d659e9f", "text": "allclose(one_hot, expected_result)", "n": 9}
+{"key": "cceval-ebb76300b2b0c72e616c40f194c53fbe299b2165edb392b846a5c6ab1ce21cfd", "text": "from_numpy(all_bits))", "n": 6}
+{"key": "cceval-94de7c0077ee48cc8ebdb281a18e04a1c22642b3c1349028a634a693db73d97b", "text": "abs(c) ** 2)))", "n": 7}
+{"key": "cceval-5f80afdca8d78862f10dd60a5e23e507d4c2933902990b70b5c79ffb626d85b1", "text": "write_result(result, source_name, output_dir)", "n": 11}
+{"key": "cceval-80bf4b9b20e41401675ae93ce277d9df2afb723c0dbb3e4c01e745ded31f1653", "text": "START_LINE_PARTS, line)", "n": 8}

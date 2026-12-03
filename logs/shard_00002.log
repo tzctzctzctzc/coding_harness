@@ -1,0 +1,2 @@
+range retry model-00002-of-00004.safetensors 4370464768 HTTPSConnectionPool(host='www.modelscope.cn', port=443): Read timed out. (read timeout=18)
+DONE assets/Qwen2.5-Coder-7B/model-00002-of-00004.safetensors 4932751008

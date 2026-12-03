@@ -1,0 +1,6 @@
+cceval confirm 256 new 256
+64 105
+128 255
+192 377
+256 495
+DONE /root/autodl-tmp/rlcoder_exp/results/panel_cceval_confirm_local_only.jsonl 256 495

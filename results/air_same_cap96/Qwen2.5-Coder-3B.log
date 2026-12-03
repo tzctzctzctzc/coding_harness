@@ -1,0 +1,122 @@
+INFO 11-29 01:32:09 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-29 01:32:13 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/Qwen2.5-Coder-3B] to model_path [/dev/shm/air-models/Qwen2.5-Coder-3B]
+INFO 11-29 01:32:13 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/Qwen2.5-Coder-3B] to model_path [/dev/shm/air-models/Qwen2.5-Coder-3B]
+INFO 11-29 01:32:13 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'max_model_len': 10000, 'gpu_memory_utilization': 0.88, 'max_num_seqs': 64, 'disable_log_stats': True, 'model': '/dev/shm/air-models/Qwen2.5-Coder-3B'}
+INFO 11-29 01:32:13 [model.py:547] Resolved architecture: Qwen2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-29 01:32:13 [model.py:1510] Using max model len 10000
+INFO 11-29 01:32:14 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:14 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:14 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/dev/shm/air-models/Qwen2.5-Coder-3B', speculative_config=None, tokenizer='/dev/shm/air-models/Qwen2.5-Coder-3B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=10000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/dev/shm/air-models/Qwen2.5-Coder-3B, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":128,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:17 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=5015)[0;0m WARNING 11-29 01:32:17 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:17 [gpu_model_runner.py:2602] Starting to load model /dev/shm/air-models/Qwen2.5-Coder-3B...
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:18 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:18 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.58it/s]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.79s/it]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.61s/it]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m 
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:21 [default_loader.py:267] Loading weights took 3.36 seconds
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:22 [gpu_model_runner.py:2653] Model loading took 5.7916 GiB and 3.556767 seconds
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:28 [backends.py:548] Using cache directory: /root/.cache/vllm/torch_compile_cache/bf14e1b89f/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:28 [backends.py:559] Dynamo bytecode transform time: 6.09 s
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:31 [backends.py:164] Directly load the compiled graph(s) for dynamic shape from the cache, took 2.495 s
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:32 [monitor.py:34] torch.compile takes 6.09 s in total
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:34 [gpu_worker.py:298] Available KV cache memory: 35.26 GiB
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:34 [kv_cache_utils.py:1087] GPU KV cache size: 1,027,024 tokens
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:34 [kv_cache_utils.py:1091] Maximum concurrency for 10,000 tokens per request: 102.70x
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▌        | 3/19 [00:00<00:00, 25.47it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  32%|███▏      | 6/19 [00:00<00:00, 24.19it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  47%|████▋     | 9/19 [00:00<00:00, 25.35it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 12/19 [00:00<00:00, 26.45it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  79%|███████▉  | 15/19 [00:00<00:00, 27.15it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 19/19 [00:00<00:00, 25.71it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 19/19 [00:00<00:00, 25.79it/s]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/11 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  27%|██▋       | 3/11 [00:00<00:00, 24.08it/s]Capturing CUDA graphs (decode, FULL):  55%|█████▍    | 6/11 [00:00<00:00, 25.68it/s]Capturing CUDA graphs (decode, FULL):  82%|████████▏ | 9/11 [00:00<00:00, 26.10it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 11/11 [00:00<00:00, 26.22it/s]
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:36 [gpu_model_runner.py:3480] Graph capturing finished in 2 secs, took 0.22 GiB
+[1;36m(EngineCore_DP0 pid=5015)[0;0m INFO 11-29 01:32:36 [core.py:210] init engine (profile, create kv cache, warmup model) took 14.51 seconds
+INFO 11-29 01:32:37 [llm.py:306] Supported_tasks: ['generate']
+Qwen2.5-Coder-3B development 128 / 1022
+Qwen2.5-Coder-3B development 256 / 1022
+Qwen2.5-Coder-3B development 384 / 1022
+Qwen2.5-Coder-3B development 512 / 1022
+Qwen2.5-Coder-3B development 640 / 1022
+Qwen2.5-Coder-3B development 768 / 1022
+Qwen2.5-Coder-3B development 896 / 1022
+Qwen2.5-Coder-3B development 1022 / 1022
+Qwen2.5-Coder-3B development {'air_raw': 34.38, 'air_extract': 37.5, 'selected_raw': 54.1, 'selected_extract': 54.88, 'online_raw': 53.12, 'online_extract': 53.71}
+Qwen2.5-Coder-3B confirmation 128 / 510
+Qwen2.5-Coder-3B confirmation 256 / 510
+Qwen2.5-Coder-3B confirmation 384 / 510
+Qwen2.5-Coder-3B confirmation 510 / 510
+Qwen2.5-Coder-3B confirmation {'air_raw': 39.06, 'air_extract': 41.8, 'selected_raw': 44.53, 'selected_extract': 50.78, 'online_raw': 44.53, 'online_extract': 50.78}
+INFO 11-29 03:05:58 [__init__.py:216] Automatically detected platform cuda.
+INFO 11-29 03:06:00 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/Qwen2.5-Coder-3B] to model_path [/dev/shm/air-models/Qwen2.5-Coder-3B]
+INFO 11-29 03:06:00 [arg_utils.py:504] HF_HUB_OFFLINE is True, replace model_id [/dev/shm/air-models/Qwen2.5-Coder-3B] to model_path [/dev/shm/air-models/Qwen2.5-Coder-3B]
+INFO 11-29 03:06:00 [utils.py:233] non-default args: {'dtype': 'bfloat16', 'max_model_len': 10000, 'enable_prefix_caching': True, 'gpu_memory_utilization': 0.88, 'max_num_seqs': 64, 'disable_log_stats': True, 'model': '/dev/shm/air-models/Qwen2.5-Coder-3B'}
+INFO 11-29 03:06:00 [model.py:547] Resolved architecture: Qwen2ForCausalLM
+`torch_dtype` is deprecated! Use `dtype` instead!
+INFO 11-29 03:06:00 [model.py:1510] Using max model len 10000
+INFO 11-29 03:06:00 [scheduler.py:205] Chunked prefill is enabled with max_num_batched_tokens=8192.
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:01 [core.py:644] Waiting for init message from front-end.
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:01 [core.py:77] Initializing a V1 LLM engine (v0.11.0) with config: model='/dev/shm/air-models/Qwen2.5-Coder-3B', speculative_config=None, tokenizer='/dev/shm/air-models/Qwen2.5-Coder-3B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=10000, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/dev/shm/air-models/Qwen2.5-Coder-3B, enable_prefix_caching=True, chunked_prefill_enabled=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output","vllm.mamba_mixer2","vllm.mamba_mixer","vllm.short_conv","vllm.linear_attention","vllm.plamo2_mamba_mixer","vllm.gdn_attention","vllm.sparse_attn_indexer"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"cudagraph_mode":[2,1],"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"use_inductor_graph_partition":false,"pass_config":{},"max_capture_size":128,"local_cache_dir":null}
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:03 [parallel_state.py:1208] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(EngineCore_DP0 pid=8603)[0;0m WARNING 11-29 03:06:03 [topk_topp_sampler.py:66] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:04 [gpu_model_runner.py:2602] Starting to load model /dev/shm/air-models/Qwen2.5-Coder-3B...
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:04 [gpu_model_runner.py:2634] Loading model from scratch...
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:04 [cuda.py:366] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/2 [00:00<?, ?it/s]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Loading safetensors checkpoint shards:  50% Completed | 1/2 [00:00<00:00,  1.58it/s]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.78s/it]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Loading safetensors checkpoint shards: 100% Completed | 2/2 [00:03<00:00,  1.61s/it]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m 
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:07 [default_loader.py:267] Loading weights took 3.33 seconds
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:08 [gpu_model_runner.py:2653] Model loading took 5.7916 GiB and 3.528960 seconds
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:14 [backends.py:548] Using cache directory: /root/.cache/vllm/torch_compile_cache/bf14e1b89f/rank_0_0/backbone for vLLM's torch.compile
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:14 [backends.py:559] Dynamo bytecode transform time: 6.18 s
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:17 [backends.py:164] Directly load the compiled graph(s) for dynamic shape from the cache, took 2.473 s
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:18 [monitor.py:34] torch.compile takes 6.18 s in total
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:20 [gpu_worker.py:298] Available KV cache memory: 35.26 GiB
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:20 [kv_cache_utils.py:1087] GPU KV cache size: 1,027,024 tokens
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:20 [kv_cache_utils.py:1091] Maximum concurrency for 10,000 tokens per request: 102.70x
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):   0%|          | 0/19 [00:00<?, ?it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  16%|█▌        | 3/19 [00:00<00:00, 23.83it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  32%|███▏      | 6/19 [00:00<00:00, 22.35it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  47%|████▋     | 9/19 [00:00<00:00, 23.27it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  63%|██████▎   | 12/19 [00:00<00:00, 24.20it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  79%|███████▉  | 15/19 [00:00<00:00, 24.94it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE):  95%|█████████▍| 18/19 [00:00<00:00, 25.48it/s]Capturing CUDA graphs (mixed prefill-decode, PIECEWISE): 100%|██████████| 19/19 [00:00<00:00, 23.59it/s]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m Capturing CUDA graphs (decode, FULL):   0%|          | 0/11 [00:00<?, ?it/s]Capturing CUDA graphs (decode, FULL):  27%|██▋       | 3/11 [00:00<00:00, 22.34it/s]Capturing CUDA graphs (decode, FULL):  55%|█████▍    | 6/11 [00:00<00:00, 22.96it/s]Capturing CUDA graphs (decode, FULL):  82%|████████▏ | 9/11 [00:00<00:00, 22.94it/s]Capturing CUDA graphs (decode, FULL): 100%|██████████| 11/11 [00:00<00:00, 23.10it/s]
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:22 [gpu_model_runner.py:3480] Graph capturing finished in 2 secs, took 0.22 GiB
+[1;36m(EngineCore_DP0 pid=8603)[0;0m INFO 11-29 03:06:22 [core.py:210] init engine (profile, create kv cache, warmup model) took 14.19 seconds
+INFO 11-29 03:06:23 [llm.py:306] Supported_tasks: ['generate']
+Qwen2.5-Coder-3B suffix control development Counter({'n': 512, 'plain': 260, 'fim': 257, 'plain_original_em': 255, 'fim_original_em': 253, 'wins': 14, 'losses': 11})
+Qwen2.5-Coder-3B suffix control confirmation Counter({'n': 256, 'plain': 133, 'plain_original_em': 133, 'fim': 127, 'fim_original_em': 127, 'wins': 6, 'losses': 0})
+Qwen2.5-Coder-3B suffix control full Counter({'n': 1600, 'plain': 803, 'plain_original_em': 797, 'fim': 789, 'fim_original_em': 784, 'wins': 35, 'losses': 21})
+Qwen2.5-Coder-3B block indentation Counter({'n': 256, 'active': 227, 'baseline': 116, 'newline': 115, 'indent': 113, 'losses': 8, 'wins': 5})
+Qwen2.5-Coder-3B repoapi full-context declaration Counter({'n': 128, 'active': 88, 'original': 65, 'restart': 65, 'declaration': 63, 'losses': 2, 'wins': 0})
+Qwen2.5-Coder-3B cceval full-context declaration Counter({'n': 128, 'active': 73, 'declaration': 51, 'original': 50, 'restart': 50, 'wins': 1, 'losses': 0})
+Qwen2.5-Coder-3B cceval revisit {0: Counter({'n': 128, 'eligible': 87, 'arguments': 52, 'original': 50, 'empty': 50, 'arguments_changed': 4, 'empty_changed': 1}), 0.65: Counter({'n': 128, 'eligible': 87, 'arguments': 52, 'original': 50, 'empty': 50, 'arguments_changed': 4, 'empty_changed': 1}), 0.85: Counter({'n': 128, 'eligible': 87, 'arguments': 52, 'original': 50, 'empty': 50, 'arguments_changed': 2})}
+Qwen2.5-Coder-3B repoapi revisit {0: Counter({'n': 128, 'eligible': 81, 'original': 65, 'empty': 65, 'arguments': 65}), 0.65: Counter({'n': 128, 'eligible': 81, 'original': 65, 'empty': 65, 'arguments': 65}), 0.85: Counter({'n': 128, 'eligible': 81, 'original': 65, 'empty': 65, 'arguments': 65})}
+Qwen2.5-Coder-3B cceval Counter({'n': 128, 'active': 97, 'after': 52, 'blank': 51, 'original': 50, 'before': 48, 'wins': 3, 'losses': 1})
+Qwen2.5-Coder-3B repoapi Counter({'n': 128, 'before': 66, 'original': 65, 'blank': 65, 'after': 64, 'active': 41, 'losses': 3, 'wins': 2})
+Qwen2.5-Coder-3B cceval {'n': 128, 'greedy': 50, 'oracle': 64, 'exact': 50, 'medoid': 50, 'binding': 50, 'supported': 50}
+Qwen2.5-Coder-3B repoapi {'n': 128, 'greedy': 65, 'oracle': 69, 'exact': 66, 'medoid': 64, 'binding': 66, 'supported': 65}
+Qwen2.5-Coder-3B development {'air_raw': 34.38, 'air_extract': 37.5, 'selected_raw': 54.1, 'selected_extract': 54.88, 'online_raw': 53.12, 'online_extract': 53.71}
+Qwen2.5-Coder-3B confirmation {'air_raw': 39.06, 'air_extract': 41.8, 'selected_raw': 44.53, 'selected_extract': 50.78, 'online_raw': 44.53, 'online_extract': 50.78}
+Qwen2.5-Coder-3B full 128 / 1650
+Qwen2.5-Coder-3B full 256 / 1650
+Qwen2.5-Coder-3B full 384 / 1650
+Qwen2.5-Coder-3B full 512 / 1650
+Qwen2.5-Coder-3B full 640 / 1650
+Qwen2.5-Coder-3B full 768 / 1650
+Qwen2.5-Coder-3B full 896 / 1650
+Qwen2.5-Coder-3B full 1024 / 1650
+Qwen2.5-Coder-3B full 1152 / 1650
+Qwen2.5-Coder-3B full 1280 / 1650
+Qwen2.5-Coder-3B full 1408 / 1650
+Qwen2.5-Coder-3B full 1536 / 1650
+Qwen2.5-Coder-3B full 1650 / 1650
+Qwen2.5-Coder-3B full {'air_raw': 36.62, 'air_extract': 39.75, 'selected_raw': 48.94, 'selected_extract': 51.81, 'online_raw': 48.44, 'online_extract': 51.25}

@@ -1,0 +1,350 @@
+{
+  "air": {
+    "raw": {
+      "n": 512,
+      "correct": 209,
+      "paper_correct": 253,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 249,
+      "paper_correct": 253,
+      "changes": 473,
+      "wins": 40,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 249,
+      "paper_correct": 253,
+      "changes": 473,
+      "wins": 40,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 257,
+      "paper_correct": 261,
+      "changes": 495,
+      "wins": 48,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 260,
+      "paper_correct": 264,
+      "changes": 495,
+      "wins": 51,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 247,
+      "paper_correct": 250,
+      "changes": 473,
+      "wins": 41,
+      "losses": 3
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 248,
+      "paper_correct": 251,
+      "changes": 473,
+      "wins": 41,
+      "losses": 2
+    }
+  },
+  "boundary": {
+    "raw": {
+      "n": 512,
+      "correct": 263,
+      "paper_correct": 264,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 264,
+      "paper_correct": 264,
+      "changes": 6,
+      "wins": 1,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 264,
+      "paper_correct": 264,
+      "changes": 6,
+      "wins": 1,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 269,
+      "paper_correct": 269,
+      "changes": 36,
+      "wins": 6,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 270,
+      "paper_correct": 270,
+      "changes": 47,
+      "wins": 7,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 261,
+      "paper_correct": 261,
+      "changes": 50,
+      "wins": 1,
+      "losses": 3
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 262,
+      "paper_correct": 262,
+      "changes": 38,
+      "wins": 1,
+      "losses": 2
+    }
+  },
+  "compact_plain_joint": {
+    "raw": {
+      "n": 512,
+      "correct": 239,
+      "paper_correct": 244,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 243,
+      "paper_correct": 244,
+      "changes": 10,
+      "wins": 4,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 243,
+      "paper_correct": 244,
+      "changes": 10,
+      "wins": 4,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 246,
+      "paper_correct": 247,
+      "changes": 43,
+      "wins": 7,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 251,
+      "paper_correct": 252,
+      "changes": 53,
+      "wins": 12,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 240,
+      "paper_correct": 241,
+      "changes": 58,
+      "wins": 5,
+      "losses": 4
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 242,
+      "paper_correct": 243,
+      "changes": 46,
+      "wins": 5,
+      "losses": 2
+    }
+  },
+  "compact_fim_joint": {
+    "raw": {
+      "n": 512,
+      "correct": 223,
+      "paper_correct": 249,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 224,
+      "paper_correct": 249,
+      "changes": 9,
+      "wins": 1,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 224,
+      "paper_correct": 249,
+      "changes": 9,
+      "wins": 1,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 225,
+      "paper_correct": 250,
+      "changes": 32,
+      "wins": 2,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 227,
+      "paper_correct": 252,
+      "changes": 49,
+      "wins": 4,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 226,
+      "paper_correct": 246,
+      "changes": 65,
+      "wins": 7,
+      "losses": 4
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 226,
+      "paper_correct": 248,
+      "changes": 53,
+      "wins": 5,
+      "losses": 2
+    }
+  },
+  "restore_long": {
+    "raw": {
+      "n": 512,
+      "correct": 243,
+      "paper_correct": 262,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 259,
+      "paper_correct": 262,
+      "changes": 142,
+      "wins": 16,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 259,
+      "paper_correct": 262,
+      "changes": 142,
+      "wins": 16,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 263,
+      "paper_correct": 266,
+      "changes": 169,
+      "wins": 20,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 265,
+      "paper_correct": 268,
+      "changes": 177,
+      "wins": 22,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 256,
+      "paper_correct": 259,
+      "changes": 171,
+      "wins": 16,
+      "losses": 3
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 257,
+      "paper_correct": 260,
+      "changes": 163,
+      "wins": 16,
+      "losses": 2
+    }
+  },
+  "compact_fim_air": {
+    "raw": {
+      "n": 512,
+      "correct": 219,
+      "paper_correct": 238,
+      "changes": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "clean": {
+      "n": 512,
+      "correct": 219,
+      "paper_correct": 238,
+      "changes": 9,
+      "wins": 0,
+      "losses": 0
+    },
+    "echo": {
+      "n": 512,
+      "correct": 219,
+      "paper_correct": 238,
+      "changes": 9,
+      "wins": 0,
+      "losses": 0
+    },
+    "first_call": {
+      "n": 512,
+      "correct": 221,
+      "paper_correct": 240,
+      "changes": 33,
+      "wins": 2,
+      "losses": 0
+    },
+    "repo_call": {
+      "n": 512,
+      "correct": 222,
+      "paper_correct": 241,
+      "changes": 49,
+      "wins": 3,
+      "losses": 0
+    },
+    "copy_agrees": {
+      "n": 512,
+      "correct": 225,
+      "paper_correct": 240,
+      "changes": 65,
+      "wins": 10,
+      "losses": 4
+    },
+    "copy_agrees_long": {
+      "n": 512,
+      "correct": 221,
+      "paper_correct": 238,
+      "changes": 50,
+      "wins": 4,
+      "losses": 2
+    }
+  }
+}

@@ -1,0 +1,15 @@
+cceval dev 512 new 890
+64 43
+128 92
+192 142
+256 190
+320 236
+384 280
+448 323
+512 369
+576 415
+640 465
+704 519
+768 567
+832 611
+DONE /root/autodl-tmp/rlcoder_exp/results/panel_cceval_dev_release_rg1_exact.jsonl 512 657

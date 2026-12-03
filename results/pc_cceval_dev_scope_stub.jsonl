@@ -1,0 +1,29 @@
+{"key": "cceval-b6fd3c8f6967a9afe39bc29c6abccaf99cb7ef1aa01a7cb458e75a3616ccdb71", "text": "compile(to_compile)", "n": 4}
+{"key": "cceval-18a3e7686ada48d3bbd3bfe30dc5b96c1b673e1b4c8625096e0d9b488c45f92b", "text": "forward(ids, cache, last_id_only = True)", "n": 11}
+{"key": "cceval-ecd8d465949d33dd2b84094b86fe9ed43c3d2bc2f2243ff9ce8e2ae4fe8d650c", "text": "alpha_value = args.alpha", "n": 6}
+{"key": "cceval-d5d205bdf59451fec764e4830bb4dab9feb1d1126e113d5b155e2e7b906ad266", "text": "model_path = model_path                          # supply path to model weights file", "n": 14}
+{"key": "cceval-330e686d9f59376c0a21e287a6b3d6b37ed8519fae52abfeed793354b47ec0c1", "text": "update(config.sources[\"default\"])", "n": 6}
+{"key": "cceval-baea255cfbe515d5cdd1cc19e1485c90a315b057c1111b9058c86f5927d6aad0", "text": "sample_current(logits_mixed, num = 1)", "n": 11}
+{"key": "cceval-f66c10c4e08b32902265ebbe000ad8e7ff967c2b86fffad9b81e8893aff65e8e", "text": "sources[\"system\"].values())", "n": 7}
+{"key": "cceval-1a780224f28e5dc5bd3c349db9b5a1b439f680413310ffc5051ec396f27a51d8", "text": "HEADER_NAME), \"\")", "n": 4}
+{"key": "cceval-1d6c3654797071e21f2c52767a2a9f7cc43f3163f1fb68e800b03c01714bdaad", "text": "sequence_actual[0, -num_res_tokens:])", "n": 10}
+{"key": "cceval-2154c91c252abb116400df0df492ca3165b321db486f5c40a8b98dae9276d092", "text": "HEADER_NAME), \"1\")", "n": 6}
+{"key": "cceval-8d4c7f554c032de24835fe6003526a7289edbc02a3f7c776174c34ad0ef530fb", "text": "rewrites, exclusive=True),", "n": 6}
+{"key": "cceval-938c9f1c940cdbb899a886bc9008753dc206c91adf93574adc1aedaf74c1fcda", "text": "edge_dragged.connect(self._edge_dragged)", "n": 11}
+{"key": "cceval-ffeed72586489b88f8122390a323185d1c114c785b9cd2414237b70574568105", "text": "get_header_value_from_response(response, self.rule.HEADER_NAME), \"1\")", "n": 16}
+{"key": "cceval-3ba134d30a830beed5ad998310ee51ce00ddd1f740a0c2dd4cd712bfa8265a88", "text": "add_used(node.id)", "n": 6}
+{"key": "cceval-9b68e27583d33c0a1af3994932dd15994723db9c6988e78524d9dacc44997f4e", "text": "partial(matfun, eigvals)", "n": 7}
+{"key": "cceval-7d7229c2292910c2de74d2778e6789206f7835c995b571466f892c3dee6dca6d", "text": "fuse(self.graph_scene.vertex_map[v], self.graph_scene.vertex_map[w])", "n": 15}
+{"key": "cceval-7fc440eb1fc16f8028f0d38bd638b01552ee23d40e6c43677645534afa9f3121", "text": "remove_id(panel.graph_scene.vertex_map[verts[0]])", "n": 12}
+{"key": "cceval-aa5c2e51b90509019bb875981ebdb2dbcdc2ca7f768071c4a9fea32dfbad5f15", "text": "entry.config(textvariable=var)", "n": 7}
+{"key": "cceval-2e4a8cb5e9033ea4768e3c264ea024922721926eb84751a25f17c1cabfe1d659", "text": "glob(\"*.txt\"))", "n": 5}
+{"key": "cceval-23f5694dc4f92e8bd2e5682226db16ae32a0b65c791248838ea1260f05972bdd", "text": "ID_PARTIAL_CHECK.PATH", "n": 7}
+{"key": "cceval-dab0442d473883ce14c1e32491b663ee3eb854022c53fdf30c3a041ab9c620da", "text": "entry.config(validate=\"key\", validatecommand=(self.master.register(validate_max_tokens), '%P'))", "n": 19}
+{"key": "cceval-f8c3539b4ca9de5687831db8c1886a2f822537ff84acc7c24df1ca182964fa47", "text": "generate_embeddings_ctx(context)", "n": 5}
+{"key": "cceval-4000dfe818ca2aebed249b2b4f37565c9bd395f9d093c40e598ed18e2fe5eb2f", "text": "add_command(label=label, underline=0, accelerator=accelerator, state=state, command=command)", "n": 23}
+{"key": "cceval-e7a1a8d94ce1091cd59719294b57cdc15beb3b8618d66dbf0a2c98a7a7a0ce3a", "text": "search_repos(query=query)", "n": 7}
+{"key": "cceval-fb78ed021e8226ed421b35807a711194aeafbd53f914b3676a2070e5b320170a", "text": "tokenize([\"hello world\"])", "n": 6}
+{"key": "cceval-951f8e3660beeae1fc20378b77ca6ceabb17e784ea466839f70ca9d6d91ccb96", "text": "tokenizer_encode([\"hello\", \"world\"])", "n": 8}
+{"key": "cceval-de3531c86e940678491ad1f61dc5b3c910f357dfc4ab9e06cb7baa5eceff7783", "text": "embed_ctx([\"hello world\", \"hello world\"])", "n": 10}
+{"key": "cceval-adfffc5c51fe25d3761505181eee8f669ebf6f75b4724f2bd2a0f85a15e286fd", "text": "get_table([], [])", "n": 4}
+{"key": "cceval-e21824654bb469961bad90b995ccd86b1c226b858079fb3455413b0d0d28e6ce", "text": "segment_text_by_word_length(input_data)", "n": 8}

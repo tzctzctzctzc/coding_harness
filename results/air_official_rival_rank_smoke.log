@@ -1,0 +1,27 @@
+2026-11-27 17:41:53.128 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 17:41:53.518 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/air_official_rival.py", line 238, in <module>
+    elif a.command=="rank_smoke":repo(True)
+  File "/root/autodl-tmp/rlcoder_exp/air_official_rival.py", line 114, in repo
+    model=load_snt_transformer("/dev/shm/air-models/unixcoder-base");ret=StructRetriever(tok,model,TARGETS,"llm","python")
+  File "/root/autodl-tmp/rlcoder_exp/air_source/AIRCoder/src/utils_transformer.py", line 111, in load_snt_transformer
+    model = SentenceTransformer(modules=[word_embedding_model, pooling_model], trust_remote_code=True, device="cuda")
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/sentence_transformers/SentenceTransformer.py", line 367, in __init__
+    self.to(device)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1369, in to
+    return self._apply(convert)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 928, in _apply
+    module._apply(fn)
+  [Previous line repeated 1 more time]
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 955, in _apply
+    param_applied = fn(param)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1355, in convert
+    return t.to(
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/torch/cuda/__init__.py", line 412, in _lazy_init
+    torch._C._cuda_init()
+RuntimeError: No CUDA GPUs are available

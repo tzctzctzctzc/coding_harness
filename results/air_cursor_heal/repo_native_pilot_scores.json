@@ -1,0 +1,27 @@
+{
+  "n": 128,
+  "base": {
+    "n": 128,
+    "paper": 72,
+    "benchmark": 70,
+    "paper_pct": 56.25,
+    "benchmark_pct": 54.6875
+  },
+  "candidate": {
+    "n": 128,
+    "paper": 69,
+    "benchmark": 63,
+    "paper_pct": 53.9062,
+    "benchmark_pct": 49.2188
+  },
+  "paper": {
+    "wins": 0,
+    "losses": 3,
+    "gain_pp": -2.34375
+  },
+  "benchmark": {
+    "wins": 0,
+    "losses": 7,
+    "gain_pp": -5.46875
+  }
+}

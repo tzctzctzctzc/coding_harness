@@ -1,0 +1,8 @@
+cceval dev 512 new 412
+64 99
+128 215
+192 331
+256 442
+320 544
+384 610
+DONE /root/autodl-tmp/rlcoder_exp/results/panel_cceval_dev_anchor_budget_only.jsonl 512 640

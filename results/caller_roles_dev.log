@@ -1,0 +1,11 @@
+cceval dev 512 new 582
+64 153
+128 395
+192 555
+256 730
+320 877
+384 1033
+448 1179
+512 1356
+576 1515
+DONE /root/autodl-tmp/rlcoder_exp/results/panel_cceval_dev_roles.jsonl 512 1530

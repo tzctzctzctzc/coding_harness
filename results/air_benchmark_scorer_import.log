@@ -1,0 +1,25 @@
+/root/air-protocol/benchmark/fuzzywuzzy/fuzz.py:11: UserWarning: Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning
+  warnings.warn('Using slow pure-python SequenceMatcher. Install python-Levenshtein to remove this warning')
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/root/autodl-tmp/rlcoder_exp/air_benchmark_score.py", line 30, in initialize
+    import eval_metric
+  File "/root/autodl-tmp/rlcoder_exp/results/air_benchmark_sources/eval_metric.py", line 8, in <module>
+    from eval_utils import (
+  File "/root/autodl-tmp/rlcoder_exp/results/air_benchmark_sources/eval_utils.py", line 24, in <module>
+    from sacrebleu.tokenizers.tokenizer_intl import TokenizerV14International
+  File "/root/air-protocol/benchmark/sacrebleu/__init__.py", line 21, in <module>
+    from .compat import (
+  File "/root/air-protocol/benchmark/sacrebleu/compat.py", line 3, in <module>
+    from .metrics import BLEU, CHRF, TER, BLEUScore, CHRFScore, TERScore
+  File "/root/air-protocol/benchmark/sacrebleu/metrics/__init__.py", line 3, in <module>
+    from .bleu import BLEU, BLEUScore   # noqa: F401
+  File "/root/air-protocol/benchmark/sacrebleu/metrics/bleu.py", line 8, in <module>
+    from ..utils import my_log, sum_of_lists
+  File "/root/air-protocol/benchmark/sacrebleu/utils.py", line 639, in <module>
+    from .dataset import DATASETS, SUBSETS  # noqa: E402
+  File "/root/air-protocol/benchmark/sacrebleu/dataset/__init__.py", line 28, in <module>
+    from .wmt_xml import WMTXMLDataset
+  File "/root/air-protocol/benchmark/sacrebleu/dataset/wmt_xml.py", line 3, in <module>
+    import lxml.etree as ET
+ModuleNotFoundError: No module named 'lxml'

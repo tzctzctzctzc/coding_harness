@@ -1,0 +1,41 @@
+OK assets/Qwen2.5-Coder-1.5B/configuration.json 2
+OK assets/Qwen2.5-Coder-1.5B/config.json 660
+OK assets/Qwen2.5-Coder-1.5B/generation_config.json 117
+OK assets/RLRetriever/config.json 761
+OK assets/Qwen2.5-Coder-1.5B/tokenizer_config.json 7308
+OK assets/RLRetriever/added_tokens.json 71
+OK assets/RLRetriever/special_tokens_map.json 167
+OK assets/RLRetriever/tokenizer_config.json 1273
+OK assets/Qwen2.5-Coder-1.5B/merges.txt 1671839
+OK assets/Qwen2.5-Coder-7B/config.json 668
+OK assets/Qwen2.5-Coder-7B/configuration.json 2
+OK assets/Qwen2.5-Coder-7B/generation_config.json 122
+OK assets/RLRetriever/vocab.json 834821
+OK assets/RLRetriever/tokenizer.json 2140419
+OK assets/RLRetriever/merges.txt 444183
+OK assets/Qwen2.5-Coder-7B/tokenizer_config.json 7308
+OK assets/Qwen2.5-Coder-7B/model.safetensors.index.json 27752
+OK assets/test.jsonl 19731825
+OK assets/Qwen2.5-Coder-7B/merges.txt 1671839
+OK assets/Qwen2.5-Coder-1.5B/vocab.json 2776833
+OK assets/Qwen2.5-Coder-7B/vocab.json 2776833
+RETRY assets/Qwen2.5-Coder-1.5B/tokenizer.json b'curl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 1195515
+RETRY assets/Qwen2.5-Coder-1.5B/tokenizer.json b'curl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 855547
+OK assets/Qwen2.5-Coder-7B/tokenizer.json 7031645
+RETRY assets/Qwen2.5-Coder-1.5B/tokenizer.json b'curl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 5041659
+ERROR https://www.modelscope.cn/models/Qwen/Qwen2.5-Coder-1.5B/resolve/master/tokenizer.json
+RETRY assets/test.parquet b'fter 12000 milliseconds\ncurl: (28) SSL connection timeout\ncurl: (28) Operation timed out after 499707 milliseconds with 5507065 out of 138581769 bytes received\n' 5507065
+RETRY assets/Qwen2.5-Coder-7B/model-00004-of-00004.safetensors b'curl: (28) Operation timed out after 494807 milliseconds with 88701684 out of 1089994880 bytes received\ncurl: (28) Resolving timed out after 12000 milliseconds\n' 0
+RETRY assets/Qwen2.5-Coder-1.5B/model.safetensors b' Operation timed out after 499658 milliseconds with 228948744 out of 3087467144 bytes received\ncurl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 0
+RETRY assets/Qwen2.5-Coder-7B/model-00001-of-00004.safetensors b'rl: (28) Resolving timed out after 12000 milliseconds\ncurl: (28) Operation timed out after 499165 milliseconds with 1362737915 out of 4877660776 bytes received\n' 1362737915
+RETRY assets/RLRetriever/pytorch_model.bin b'milliseconds with 1779864 out of 503785641 bytes received\ncurl: (28) Operation timed out after 497797 milliseconds with 1711591 out of 503785641 bytes received\n' 1711591
+RETRY assets/Qwen2.5-Coder-7B/model-00002-of-00004.safetensors b'seconds with 102382330 out of 4932751008 bytes received\ncurl: (28) Operation timed out after 494114 milliseconds with 79608571 out of 4932751008 bytes received\n' 79608571
+RETRY assets/Qwen2.5-Coder-7B/model-00003-of-00004.safetensors b'conds with 1016216316 out of 4330865200 bytes received\ncurl: (28) Operation timed out after 498416 milliseconds with 573225722 out of 4330865200 bytes received\n' 573225722
+RETRY assets/RLRetriever/pytorch_model.bin b'curl: (28) Resolving timed out after 12000 milliseconds\ncurl: (28) Resolving timed out after 12000 milliseconds\ncurl: (28) SSL connection timeout\n' 1711591
+RETRY assets/Qwen2.5-Coder-7B/model-00004-of-00004.safetensors b'econds with 57899768 out of 1089994880 bytes received\ncurl: (28) Operation timed out after 494655 milliseconds with 1051261688 out of 1089994880 bytes received\n' 1051261688
+OK assets/Qwen2.5-Coder-7B/model-00004-of-00004.safetensors 1089994880
+RETRY assets/Qwen2.5-Coder-1.5B/model.safetensors b'rl: (28) Operation timed out after 492845 milliseconds with 1394178829 out of 3087467144 bytes received\ncurl: (28) Resolving timed out after 12000 milliseconds\n' 0
+RETRY assets/test.parquet b'28) Operation timed out after 493638 milliseconds with 1663771 out of 138581769 bytes received\ncurl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 195032
+RETRY assets/RLRetriever/pytorch_model.bin b'curl: (56) OpenSSL SSL_read: Connection reset by peer, errno 104\n' 1654784
+ERROR https://hf-mirror.com/nov3630/RLRetriever/resolve/main/pytorch_model.bin
+RETRY assets/Qwen2.5-Coder-7B/model-00001-of-00004.safetensors b'conds with 2386164472 out of 4877660776 bytes received\ncurl: (28) Operation timed out after 498879 milliseconds with 116046584 out of 4877660776 bytes received\n' 116046584

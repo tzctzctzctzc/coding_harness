@@ -1,0 +1,812 @@
+{
+  "tag": "cceval",
+  "split": "confirm",
+  "control": "air",
+  "arm": "source_native",
+  "n": 256,
+  "expected": 256,
+  "repos": 129,
+  "correct": 100,
+  "baseline": 44,
+  "em": 39.0625,
+  "base_em": 17.1875,
+  "delta_pp": 21.875,
+  "wins": 57,
+  "losses": 1,
+  "paired_exact_p": 4.0939474033052647e-16,
+  "repo_bootstrap_95": [
+    16.666666666666668,
+    27.626459143968873
+  ],
+  "avg_input_tokens": [
+    5191.6953125,
+    5191.6953125
+  ],
+  "same_length_pairs": 256,
+  "absolute_bounds": [
+    39.0625,
+    39.0625
+  ],
+  "delta_bounds": [
+    21.875,
+    21.875
+  ],
+  "repos_positive": 47,
+  "repos_negative": 1,
+  "by_repo": {
+    "sshh12-llm_oracle-79c8b59": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "quarkslab-tritondse-9805288": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "3dlg-hcvc-M3DRef-CLIP-420419e": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "KyGao-ABGNN-1832ca7": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "imaginationtech-constrainedrandom-db5b49a": [
+      10,
+      4,
+      7,
+      3
+    ],
+    "K024-chatglm-q-eab6472": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Josh-XT-AGiXT-828a01d": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "jiggy-ai-jiggybase-068b82b": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13": [
+      3,
+      3,
+      3,
+      0
+    ],
+    "heshuting555-PAP-FZS3D-e3fc6cb": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "FabienRoger-concistency-lenses-6500b44": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "Fsoft-AIC-Class-Based-Influence-Functions-b957b78": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "flatironinstitute-mountainsort5-3e85076": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Cybereason-eztw-94a0ae9": [
+      7,
+      1,
+      2,
+      1
+    ],
+    "eimenhmdt-autoresearcher-5235ee7": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "ieasybooks-tafrigh-4aece79": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "omron-sinicx-action-constrained-RL-benchmark-47b85fb": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "bazingagin-npc_gzip-928659e": [
+      2,
+      2,
+      1,
+      -1
+    ],
+    "ChuloAI-BrainChulo-cacf3ac": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "Stardust-hyx-Instruction_Tuning-62e36d0": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "CPJKU-paow-c8ead3d": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "pycob-pyvibe-1c1c138": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "fivexl-terraform-aws-sso-elevator-fd46f09": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "kraemer-lab-GRAPEVNE-1d241a8": [
+      3,
+      0,
+      1,
+      1
+    ],
+    "nvidia-holoscan-holoscan-test-suite-e7a809d": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "brown-ivl-Cafi-Net-6171499": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "AdaptChat-adapt.py-9e079c0": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "Srameo-DNF-974080a": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "s41m0n-enid-227634a": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "0xDebabrata-citrus-3621143": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Co1Li1La1-yoshino-bot-5fe202f": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "stac-utils-stac-asset-a83c660": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "livekit-client-sdk-python-b14fa6c": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "celyes-checkr-dabd705": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "radar-research-lab-MFGLib-7f12f9d": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "cupidbow20000-cosmos20000-049e193": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "SuperpoweredAI-task-tree-agent-45b0a49": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "Donnype-xtdb-py-fc89588": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "pitaya1001-hta-c83dc5c": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "twopointone-stripe-integrations-ec992eb": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "fritzsedlazeck-Spectre-01b8ed5": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "TheStageAI-TorchIntegral-baf578b": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "evalplus-evalplus-8b713cd": [
+      4,
+      0,
+      0,
+      0
+    ],
+    "huanranchen-EnergyBasedGenerativeModel-ad5989a": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "ZX-Yin-ms-nerf-9009137": [
+      3,
+      0,
+      2,
+      2
+    ],
+    "thismlguy-code-genie-58f789c": [
+      3,
+      0,
+      0,
+      0
+    ],
+    "RangiLyu-llama.mmengine-1887d56": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "snu-mllab-Efficient-CNN-Depth-Compression-2828ae8": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "dpasse-extr-f695d3c": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "ZikangXiong-STL-Mobile-Robot-eecd396": [
+      2,
+      0,
+      2,
+      2
+    ],
+    "operand-agency-07b1076": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "KimmiShi-TorchDistPackage-cc385cc": [
+      4,
+      0,
+      2,
+      2
+    ],
+    "opticore-netbox-nornir-3cd275e": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pp-mo-ncdata-555ff35": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "ironwoodcall-TagTracker-bb1e3d9": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "inWeb3ai-chatWeb3-cf1c933": [
+      3,
+      0,
+      1,
+      1
+    ],
+    "dishb-hive-f0bf4b5": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "ppoitier-sign-language-tools-46eadf9": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "smpanaro-more-ane-transformers-d5aec6f": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "orsinium-labs-pytypest-80c40ed": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "voneiden-ocp-freecad-cam-4813dc9": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "patio-python-patio-f65bd65": [
+      2,
+      0,
+      2,
+      2
+    ],
+    "chunbolang-R2Net-856e1cc": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "microsoft-gpt-review-b0b9842": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "OpenGSL-OpenGSL-b40738c": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "NoFish-528-encodec-pytorch-9c2f4a0": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "opticore-netbox-celery-553cbe6": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "clear-nus-NCDSSM-7212bba": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "microsoft-deep-language-networks-e7accd0": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "mp3guy-SymE3-445731e": [
+      9,
+      0,
+      0,
+      0
+    ],
+    "liuzuxin-OSRL-6ede2c2": [
+      2,
+      0,
+      2,
+      2
+    ],
+    "34j-boost-loss-ff08630": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "RobertoCorti-gptravel-bcf49dd": [
+      5,
+      0,
+      0,
+      0
+    ],
+    "AlphaDinosaur89-glang-de75a3e": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "paulpanwang-Cas6D-245489d": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "NKI-AI-STAPLER-bf072e9": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "leonelhs-face-shine-8f21b90": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "adrienbrignon-mkdocs-exporter-bdbd7b5": [
+      7,
+      0,
+      1,
+      1
+    ],
+    "knrdl-acme-ca-server-53598ad": [
+      4,
+      1,
+      3,
+      2
+    ],
+    "doublewinter0-auto-dns-d9e3a40": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "google-lineax-4e8a44a": [
+      4,
+      0,
+      1,
+      1
+    ],
+    "IntelligenzaArtificiale-Free-Auto-GPT-095e991": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "piercefreeman-vectordb-orm-0b7fe7d": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "egrinstein-gnn_ssl-74c7b5a": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "somaonishi-MTR-33b87b3": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "blurry-dev-blurry-1d20aad": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "kyegomez-Blockwise-Parallel-Transformer-f849b04": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "IBM-domain-adaptive-attribution-robustness-b4c2bee": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "steklyashka33-Minecraft-Mod-Translator-92de64d": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "stn-tap-jquants-336373c": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "SKbarbon-swoopyui-a4fb25d": [
+      6,
+      1,
+      1,
+      0
+    ],
+    "shijiuchen-Nodens-5589567": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nobu-g-JGLUE-evaluation-scripts-2a39b31": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "SolarisNeko-suger-python-67383eb": [
+      3,
+      2,
+      2,
+      0
+    ],
+    "utiasDSL-fmpc_socp-de13764": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "eugenos-programos-Own-language-with-LLVM-lite-c8b9e08": [
+      2,
+      0,
+      2,
+      2
+    ],
+    "yuvalkirstain-PickScore-5fa69e8": [
+      2,
+      1,
+      2,
+      1
+    ],
+    "hyp3rd-telegram-discord-bridge-24fa2fb": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "llmapi-io-llmapi-server-cdae9ca": [
+      4,
+      1,
+      1,
+      0
+    ],
+    "celluloseai-sdk-9bb71fb": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "airdot-io-airdot-deployer-4897777": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "valentingol-cliconfig-c772180": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "chunmeifeng-FedPR-f5c3e67": [
+      2,
+      2,
+      2,
+      0
+    ],
+    "zmzhang2000-HybRank-b68bd2f": [
+      3,
+      0,
+      1,
+      1
+    ],
+    "mraniki-dxsp-71b0c1e": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "tmori-generative-agents-81cabfd": [
+      3,
+      1,
+      1,
+      0
+    ],
+    "havenhq-haven-fa692f2": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "wxian3-NeuroLens-380d68c": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "pimoroni-badger2040-24d6eb6": [
+      7,
+      1,
+      2,
+      1
+    ],
+    "CassioML-cassio-7953897": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "dory111111-Pengenuity-297d9ee": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "slonogram-slonogram-9f86552": [
+      3,
+      0,
+      2,
+      2
+    ],
+    "jfc43-stratified-adv-rej-bfdc043": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "caniko-pydantic-numpy-abcfd59": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "DMSintalor-OJ-Be-f04ae6e": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "LineIndent-material_design_flet-bca5bd8": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "slawekradzyminski-personal-ai-assistant-2736d10": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "motherofcoconuts-async-dramatiq-b9512a1": [
+      1,
+      0,
+      1,
+      1
+    ],
+    "janvarev-OneRingTranslator-e4dab8d": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "PatrickKalkman-python-eda-e98886c": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "tricktreat-PromptNER-3857235": [
+      2,
+      1,
+      1,
+      0
+    ],
+    "Hxyou-IdealGPT-54f5acf": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "kiran94-prfiesta-c37e012": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7": [
+      2,
+      0,
+      1,
+      1
+    ],
+    "meh9-game-of-life-8767f07": [
+      1,
+      1,
+      1,
+      0
+    ]
+  }
+}

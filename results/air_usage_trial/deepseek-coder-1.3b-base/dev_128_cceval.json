@@ -1,0 +1,1932 @@
+{
+  "summary": {
+    "n": 128,
+    "requested": 128,
+    "wins": 0,
+    "losses": 1,
+    "correct": {
+      "control": 45,
+      "prior": 44
+    }
+  },
+  "predictions": [
+    {
+      "id": "project_cc_python/6217",
+      "repo": "brdav-cma-fdae11a",
+      "prompt_sha256": "fb4f06f51ecbed0e1d3e77749ceddffb8de1c910a85a99d94370f09c092cb110",
+      "control": {
+        "text": "_transform_inputs(inputs)\n        return sum(stage(x) for stage in self.convs)\n# models/heads/projection.py\n# Copyright (c) OpenMMLab.",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_transform_inputs(inputs)\n        return sum(stage(x) for stage in self.conv2d_list)\n\n    def load_pretrained(self, pretrained):\n        if pretrained",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3765",
+      "repo": "graphcore-PopTransformer-1314598",
+      "prompt_sha256": "cf353db83c31ea71a3494b2efbe5cd09306e2209a9b8585f62913b078f33d9eb",
+      "control": {
+        "text": "remap_tensor(graph, input_embeds + pos_embeds)\n        return embeds\n\n\nclass TransformerEmbedding(TPTransformerEmbedding, BaseTransformerEmbedding):\n   ",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "remap_tensor(graph, input_embeds + pos_embeds)\n        return embeds\n\n\nclass TransformerEmbedding(TPTransformerEmbedding, BaseTransformerEmbedding):\n   ",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8328",
+      "repo": "kit-cel-mokka-8a555d9",
+      "prompt_sha256": "ab47983f654776125620b32bda895705392398229d7fd31a5673e95c91a86787",
+      "control": {
+        "text": "sqrt(P_in / 2)\n    symbols = gen.normal(symbols, np.sqrt(P_in / 2), size=(N,))\n    return symbols\n\n\ndef generate_B",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "sqrt(P_in / 2)\n    symbols = gen.normal(symbols, np.sqrt(P_in / 2), size=(N,))\n    return symbols\n\n\ndef generate_B",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1632",
+      "repo": "log10-io-log10-d605f37",
+      "prompt_sha256": "9bec2af92ae97f63381e253a6a37755fb8404cda8f931febc9343f0c14b59021",
+      "control": {
+        "text": "run(inp))\n# examples/logging/langchain_sqlagent.py\nimport faker\nimport sqlalchemy\nfrom langchain.sql_database import SQLDatabase\nfrom langchain.agents.agent",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "run(inp))\n# examples/logging/langchain_sqlagent.py\nimport faker\nimport sqlalchemy\nfrom langchain.sql_database import SQLDatabase\nfrom langchain.agents.agent",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1437",
+      "repo": "continuum-llms-acad-gpt-9513178",
+      "prompt_sha256": "8c2d501d3ab7df4d7156b2a5aaf99a78b68d039ae99ac03cb2f9aacdef8c0e73",
+      "control": {
+        "text": "get_messages(query=\"Hello\", topk=1)\n\n        # assert that the message is correct\n        assert messages[0].text == \"Hello\", \"Incorrect message returned.\"\n\n    def test_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_messages(query=\"Hello\", topk=1)\n\n        # assert that the message is correct\n        assert messages[0].text == \"Hello\", \"Incorrect message returned.\"\n\n    def test_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2656",
+      "repo": "tarsil-databasez-01b23b0",
+      "prompt_sha256": "8e30a069fcb56a56318771493e85aac0d423b0a9eec05b0160c85310689d5ef3",
+      "control": {
+        "text": "username == \"username\"\n    assert u.password == \"password\"\n    assert u.hostname == \"localhost\"\n    assert u.port == 123\n    assert u.database == \"mydatabase\"\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "username == \"username\"\n    assert u.password == \"password\"\n    assert u.hostname == \"localhost\"\n    assert u.port == 123\n    assert u.database == \"mydatabase\"\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/732",
+      "repo": "BrianPugh-tamp-85634f4",
+      "prompt_sha256": "d4c53ca33ee66e61e50e2041bb0a4c664d25e4647f0a4e61bf863d13d07c8426",
+      "control": {
+        "text": "resolve()\n    if not file.exists():\n        return None\n    line = lines[0]\n    if line is None:\n        return None\n    line = line - 1\n    return f\"{code",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "resolve()\n    if not file.exists():\n        return None\n    line = lines[0]\n    if line is None:\n        return None\n    line = line - 1\n    return f\"{code",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8686",
+      "repo": "ryongithub-GatedPromptTuning-1de14b5",
+      "prompt_sha256": "e13e3c9a82ebe21794401b4aff6be981a686b0ff73812ef926569f11a42db25c",
+      "control": {
+        "text": "open(filename, \"r\")\n\n# src/utils/train_utils.py\n#!/usr/bin/env python3\n\n\"\"\"\nUtility functions for training.\n\"\"\"\nimport torch\nimport tor",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "open(filename, \"r\")\n\n# src/utils/train_utils.py\n#!/usr/bin/env python3\n\n\"\"\"\nUtility functions for training.\n\"\"\"\nimport torch\nimport tor",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8865",
+      "repo": "Mattie-chatsnack-94305b2",
+      "prompt_sha256": "a4317d395fe330a106bbf4710fbda56b06d7e008d345e6984505488ee2b5f990",
+      "control": {
+        "text": "chat(recipe_text.content)\n    recipe_chat.save()\n    print(recipe_chat.response)\n\nif __name__ == \"__main__\":\n    main()\n# examples/",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "chat(recipe_text.content)\n    recipe_chat.save()\n    print(recipe_chat.response)\n\nif __name__ == \"__main__\":\n    main()\n# examples/",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1861",
+      "repo": "swan-utokyo-deir-385d351",
+      "prompt_sha256": "8c3e9e6d3b43782261441e2eba14fceeff3d999276bbda8e57b0351e11adf503",
+      "control": {
+        "text": "update(self.intrinsic_rewards)\n        self.intrinsic_rewards = normalize_rewards(\n            self.intrinsic_rewards,\n            self.int_rew_co",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "update(self.intrinsic_rewards)\n        self.intrinsic_rewards = np.clip(\n            self.intrinsic_rewards / self.int_rew_stats.std,\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9440",
+      "repo": "paulromano-endf-python-745bbb5",
+      "prompt_sha256": "9494e93e2474f297ab0c1b14bf7e4ae851054a299c93f97b5f8a0fc17c04b5f3",
+      "control": {
+        "text": "Table(filename_or_table)\n\n        # Determine atomic number, mass number, and metastable state\n        metadata = table.get_metadata(table.atomic_number, metastable_scheme)\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "Table(filename_or_table)\n\n        # Determine atomic number, mass number, and metastable state\n        metadata = table.get_metadata(table.atomic_number, metastable_scheme)\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1648",
+      "repo": "BlueBrain-Currentscape-29753e8",
+      "prompt_sha256": "1ec6bdaaab67480547b92847369d25394319de87e9c6dd423d35ca1e51393b25",
+      "control": {
+        "text": "neg_sum, [0, 0, 0])\n    assert np.array_equal(currs.pos_norm, [0, 1, 0])\n    assert np.array_equal(cur",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "neg_sum, [0, 0, 0])\n    assert np.array_equal(currs.pos_norm, [0, 1, 0])\n    assert np.array_equal(cur",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2488",
+      "repo": "UMEssen-matrix-scala-bd97a56",
+      "prompt_sha256": "f01723974be6cace355a593ae14101ce705bcb211a2ba53667c6f59cafdd807d",
+      "control": {
+        "text": "to_polymorphic() if is_required else t\n    return wrapped\n\n\ndef to_model_name(s: str) -> str:\n    word_regex =  r'[a-zA",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "to_polymorphic() if is_required else t\n    return wrapped\n\n\ndef to_model_name(s: str) -> str:\n    word_regex =  r'[a-zA",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7932",
+      "repo": "wolfhoundgelert-xman-1da4d2d",
+      "prompt_sha256": "4222de5d3b8bdc74ba9340e3e33d2faefd780f73c049edfde6854f880419af63",
+      "control": {
+        "text": "change_num_in_path_by_pattern(dir_path, child_dir_pattern, new_num)\n        filesystem.rename_or_move_dir(dir_path, new_path)\n",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "change_num_in_path_by_pattern(dir_path, child_dir_pattern, new_num)\n        filesystem.rename_or_move_dir(dir_path, new_path)\n",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/510",
+      "repo": "rmihaylov-falcontune-6bd029e",
+      "prompt_sha256": "b5f5e409d272e0081e1e5cb9324b5859060fc3d3a3faf94c663734a170c57970",
+      "control": {
+        "text": "cat(v) for k, v in out.items()}\n\n        return out\n\n    def prepare_data(self) -> None:\n        \"\"\"Loads dataset from file and prepares train_data for",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "cat(v) for k, v in out.items()}\n\n        return out\n\n    def prepare_data(self) -> None:\n        \"\"\"Loads dataset from file and prepares train_data for",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1036",
+      "repo": "open-mmlab-Multimodal-GPT-9c73e47",
+      "prompt_sha256": "d7733ab7b47f4b00cd90ca09867fb1f139783cacdad79e61b7198b067f42ccea",
+      "control": {
+        "text": "freeze_parameters()\n    return model, image_processor, text_tokenizer\n\n\ndef _infer_decoder_layers_attr_name(lang_encoder):\n    \"\"\"\n    Infer the",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "freeze_parameters()\n    return model, image_processor, text_tokenizer\n\n\ndef _infer_decoder_layers_attr_name(lang_encoder) -> str:\n    \"\"\"\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1423",
+      "repo": "heng840-All_pipeline_Information_Extraction-e94dd96",
+      "prompt_sha256": "173af18dfed4f0779c3add39bf1e928b2d8eb8211d56d76ece9825627bf996b0",
+      "control": {
+        "text": "reader(device, True):\n            sentences_s, mask_s, sentences_t, mask_t, event1, event1_mask, event2, event2_mask, data_y = batch\n            optim",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "reader(device, True):\n            sentences_s, mask_s, sentences_t, mask_t, event1, event1_mask, event2, event2_mask, data_y = batch\n            optim",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1949",
+      "repo": "Donkie-Spoolman-2fcfc38",
+      "prompt_sha256": "8375826e5cb65e5020ef6f081108d045b7930f252f05bcff0fc84b63944ab4a4",
+      "control": {
+        "text": "Vendor] = None\n    if vendor_id is not None:\n        vendor_item = await vendor.get_by_id(db, vendor_id)\n\n    db_item = models.Filament(",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "Vendor] = None\n    if vendor_id is not None:\n        vendor_item = await vendor.get_by_id(db, vendor_id)\n    db_item = models.Filament(\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8345",
+      "repo": "kit-cel-mokka-8a555d9",
+      "prompt_sha256": "5c0d2c31d9f39fa8cba0f485b84649722529df3268d32dd233e496fe79451487",
+      "control": {
+        "text": "tensor(all_bits))\n    assert one_hot.shape == (2**m, m)\n\n# tests/mokka/test_utils.py\ndef test_import():\n    import mokka",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "tensor(all_bits))\n    assert one_hot.shape == (2**m, m)\n\n\ndef test_one_hot():\n    m = 4\n    all_bits = generators.numpy",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/873",
+      "repo": "techonomydev-django-crispy-tableselect-e2e7016",
+      "prompt_sha256": "5cc497be0ae2205c7e8d658b687356ee168c7cc8e52bf77b754020b189f1572d",
+      "control": {
+        "text": "get_table(\"foo\", [])\n    assert not table.orderable\n\n\ndef test_helper_always_disables_orderable_option_when_orderable_is_set_to_false():\n",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_table(\"foo\", [])\n    assert not table.orderable\n\n\ndef test_helper_always_disables_orderable_option():\n    \"\"\"Check that the helper always returns a table with the order",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3963",
+      "repo": "CERT-EDF-generaptor-e71eb4c",
+      "prompt_sha256": "31c007fe95aaa5c6c9e0eb439c109798ff78913c0700a18c4cd18a3f71368413",
+      "control": {
+        "text": "info(\"generated private key secret: %s\", private_key_secret)\n    return private_key_secret\n\n\ndef _provide_private_key_file(\n    ask_password: bool = False,",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "info(\"generated private key secret: %s\", private_key_secret)\n    return private_key_secret\n\n\ndef _provide_private_key_file(\n    ask_password: bool = False,",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8680",
+      "repo": "ryongithub-GatedPromptTuning-1de14b5",
+      "prompt_sha256": "c1bdd2d83a9262c4ed37cc6cd2ae8787b275ded93241fac1fd2e392564bab25b",
+      "control": {
+        "text": "lookup(vtab_dataname)\n    else:\n        raise ValueError(\"The input pipeline supports `{}`.\".format(\n            \"`, `\".join(DATASETS)))\n\n    data",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "lookup(vtab_dataname)\n    else:\n        raise ValueError(\"The input pipeline supports `train`, `val`, `test`.\"\n                         \"Provided mode is {}\".format(mode",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5767",
+      "repo": "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b",
+      "prompt_sha256": "a528b541dfb231f5fb1f31644fd041be2da0dbef6cb562ffdf3463b0d67f49a7",
+      "control": {
+        "text": "columns), 4)\n\n    def test_transform_data(self):\n        # Test data transformation function\n        transformed_data = transform_data(self.raw_data)\n        self.assertIsInstance(",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "columns), 4)\n\n    def test_transform_data(self):\n        # Test data transformation function\n        transformed_data = transform_data(self.raw_data)\n        self.assertIsInstance(",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4646",
+      "repo": "YangXiaocui1215-GMP-d3cb04f",
+      "prompt_sha256": "499cb66554efe93250639b454f06a078eefd3bf7473cb84310ee84c95a5fc9be",
+      "control": {
+        "text": "clip_gradient(optimizer, args.grad_clip)\n        optimizer.step()\n\n        if logger is not None and i % log_interval == 0:\n            logger.info('Epoch [{}/",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "clip_gradient(optimizer, args.grad_clip)\n        optimizer.step()\n\n        if logger is not None and i % log_interval == 0:\n            logger.info('Epoch [{}/",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1022",
+      "repo": "virtualzx-nad-easy_llm_agents-8a29505",
+      "prompt_sha256": "45544c1b3148f6b3b54cf881e9eed107d15727f812cf2be2ebeb116ed5e4ab50",
+      "control": {
+        "text": "\n# lm_agent/commands/command.py\n    def generate_response_to_human(self):\n        \"\"\"If this returns anything, it will be shown to the human user.\"\"\"\n        pass\n\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "\n# lm_agent/commands/command.py\n    def generate_response_to_human(self):\n        \"\"\"If this returns anything, it will be shown to the human user.\"\"\"\n        pass\n\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6957",
+      "repo": "iuiaoin-wechat-gptbot-b379085",
+      "prompt_sha256": "90e0ad2980de64de2efcd7e2395612736eec1d79d8dc53a4724c53a63ce2d14c",
+      "control": {
+        "text": "info(f\"config: {config}\")\n\n\ndef read_file(path):\n    with open(path, \"r\", encoding=\"utf-8\") as f:\n        return f.read()\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "info(f\"config: {config}\")\n\n\ndef read_file(path):\n    with open(path, \"r\", encoding=\"utf-8\") as f:\n        return f.read()\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1903",
+      "repo": "JerryYLi-svitt-c8806b3",
+      "prompt_sha256": "880045278995af4291064602929f5b9edecce895628c80013f2f17fe1d572d7e",
+      "control": {
+        "text": "log_every(data_loader, config.log_freq, header)\n    for n, data in enumerate(iterator):\n        image, text, idx = data\n        image = image.to(device,",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "log_every(data_loader, log_freq, header)\n    for n, data in enumerate(iterator):\n        image, question, question_id = data\n        image = image.to(device,",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1558",
+      "repo": "camenduru-minigpt4-439e050",
+      "prompt_sha256": "27f286a48582fa55d6b71007b3da2a8ac691320924e85fd489d70eb534829fe0",
+      "control": {
+        "text": "get_model_class(model)\n        model_config = model_cls.build(**kwargs)\n        return model_config\n\n    @staticmethod\n    def build_dataset_config(config):\n       ",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_model_class(model)\n        model_config = model_cls.from_config(model_config).build(**kwargs)\n        return model_config\n\n    @staticmethod\n    def build_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2941",
+      "repo": "bharatsubedi-PARseq_torch-8ffcb95",
+      "prompt_sha256": "adbb5cd5f37ffd52776c0488204baf87a9a51d0c39837d208c0aacbe2c376a4f",
+      "control": {
+        "text": "eval()\nmodel.to(device)\n\n# model/parseq_test.py\n        self.batch_size = batch_size\n        self.lr = lr\n        self.warmup_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "eval()\nmodel.to(device)\n\n# model/parseq_test.py\n        self.batch_size = batch_size\n        self.lr = lr\n        self.warmup_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/24",
+      "repo": "appsignal-appsignal-python-5a0cfa9",
+      "prompt_sha256": "8ff852f602556ef60c772efaa2cd02042ef04785faec56c0dfe8330c6b90b2b2",
+      "control": {
+        "text": "sources[\"system\"].keys())\n    assert config.sources[\"system\"][\"app_path\"] == os.getcwd()\n\n\ndef test_environment_source():\n    config = Config()\n\n    assert list",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "sources[\"system\"].keys())\n    assert config.sources[\"system\"][\"app_path\"] == os.getcwd()\n\n\ndef test_environment_source():\n    config = Config()\n\n    assert list",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4887",
+      "repo": "BioMag-mtbi_meeg-b757aa8",
+      "prompt_sha256": "ebf8c3862473642f3c1985ed49e241540722ee765a240285c34b339fb6d51dee",
+      "control": {
+        "text": "replace('1', '')\n        run = 1\n    elif '2' in task:\n        task_wo_run = task.replace('2', '')\n        run = 2\n    else:\n        task",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "replace('1', '')\n        run = 1\n    elif '2' in task:\n        task_wo_run = task.replace('2', '')\n        run = 2\n    else:\n        task",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8773",
+      "repo": "run-llama-llama-lab-3364c9e",
+      "prompt_sha256": "b214c7b9997541328143f85f746685b4978467274a7fad308f44173c9b02d6ec",
+      "control": {
+        "text": "get_response()\n        print_pretty(response)\n        command = response.command.action\n        args = response.command.args\n        user_query = response.thoughts\n        print(f\"Running command",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_response()\n        print_pretty(response)\n        command = response.command.action\n        args = response.command.args\n        user_query = response.thoughts\n        print(f\"Running command",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9317",
+      "repo": "AICPS-RS2G-b4e985f",
+      "prompt_sha256": "4ccfe56997f698472de2edf955f5f31eef232a0403c603d4b1729b9a819a5dfe",
+      "control": {
+        "text": "eval_model(current_epoch=0)\n    else:\n        raise ValueError(\"Task unrecognized\")\n\n    trainer.save_model()\n\nif __name__ == \"__main__\":",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "eval_model(current_epoch=0)\n        \n    elif learning_config.training_config[\"dataset_type\"] == \"scenegraph\":\n        trainer = Scenegraph_Trainer",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6293",
+      "repo": "light1726-BetaVAE_VC-08902f2",
+      "prompt_sha256": "e919b0c23feecc74ff552da04d4211f6e77cc5f4f2c122cb22de0ec4fa824651",
+      "control": {
+        "text": "positional_encoding(max_time, dim)\n        pos = self.pe_dropout(pos, training=training)\n        att_outs = prenet_outs + pos\n        for att in self.att",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "positional_encoding(max_time, dim)\n        pos = self.pe_dropout(pos, training=training)\n        att_outs = prenet_outs + pos\n        for att in self.att",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3443",
+      "repo": "kabachuha-sd-webui-text2video-20ead10",
+      "prompt_sha256": "0232e5557d8a167a619363c5e40504411b9d33a032258aa7dfc3e91a612cc0e0",
+      "control": {
+        "text": "device)\n        z = self.encode_with_transformers(ids)\n        z = z.detach().cpu().numpy()\n        z = z.reshape(z.shape[0], z",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "device)\n        z = self.encode_with_transformer(ids)\n        z = z.squeeze(0)\n        z = z.detach().cpu().numpy()\n        z =",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4914",
+      "repo": "jborean93-dpapi-ng-57143c3",
+      "prompt_sha256": "5a685e1cc390746ef7ed58283f932dfefed5264c3282793d0f4e9a56f88b2e9a",
+      "control": {
+        "text": "async_ncrypt_unprotect_secret(enc_blob)\n    assert actual == data\n# tests/test_rpc/test_request.py\ndef test_request_to_bytes() -> None:",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "async_ncrypt_unprotect_secret(enc_blob)\n    assert actual == data\n\n\n@pytest.mark.asyncio\nasync def test_decrypt_async_with_nonce_and_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/827",
+      "repo": "Zhang-Zhiyuan-zzy-hotpot-3a13089",
+      "prompt_sha256": "61d8081b43cfd3369285c3e4a5ffaa4b3d265c0accac63a3512d85b341755b23",
+      "control": {
+        "text": "data_root, 'solvents')\n        self._data = {}\n        for file in dir_solvents.glob('*.json'):\n            with open(file, 'r') as f:\n               ",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "data_root, 'solvents')\n        self._data = {}\n        for file in dir_solvents.glob('*.json'):\n            with open(file, 'r') as f:\n               ",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1474",
+      "repo": "fbdp1202-tts_data_engine-02353ab",
+      "prompt_sha256": "2280468e12b3419a415c39f113f69f1cd3825bb23862e8c3e0bf338158dfeacf",
+      "control": {
+        "text": "pred_topk_with_label(seg_waveform, topk=topk)\n            for sc_result in sc_results:\n                results['code'].append(sc_result[0])\n                results",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "pred_topk_with_label(seg_waveform, topk=topk)\n            for sc_result in sc_results:\n                results['code'].append(sc_result[0])\n                results",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3764",
+      "repo": "graphcore-PopTransformer-1314598",
+      "prompt_sha256": "5a00796088b814cdd5dd6222a75eb63250e7d350ae872ecd51484257554bfb0f",
+      "control": {
+        "text": "context, None, self.vocab_size, self.embd_size)\n\n    def __call__(self, graph, input_ids, sequence_length):\n        with graph.nameScope(self.",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "context, None, self.vocab_size, self.embd_size)\n\n    def __call__(self, graph, input_ids, sequence_length):\n        with graph.nameScope(self.",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6672",
+      "repo": "AlexGidiotis-gpt-light-ae75a5e",
+      "prompt_sha256": "afefcc637f8a77b1e6eef149e1cddff6fdb82c6515d7eaa9bf0fa16caba16f42",
+      "control": {
+        "text": "save_metadata(dir_path=\"data/tinyshakespeare\")\n\n\nif __name__ == \"__main__\":\n    main()\n\n# test/unit/data_io/test_data",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "save_metadata(dir_path=\"data/tinyshakespeare\")\n\n\nif __name__ == \"__main__\":\n    main()\n\n# test/unit/data_io/test_data",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8625",
+      "repo": "ycc140-fastapi_messaging-bed8c86",
+      "prompt_sha256": "56a1c6c48f08001a2910ed6e6efb2f1e2f9c5446085162d534b6a55109c3012b",
+      "control": {
+        "text": "db.payments.insert_one(payload.to_mongo())\n\n        return response.acknowledged\n\n    # ---------------------------------------------------------\n    #\n    @staticmethod\n    async def read(",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "db.payments.insert_one(payload.to_mongo())\n\n        return response.acknowledged\n\n    # ---------------------------------------------------------\n    #\n    @staticmethod\n    async def read_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6909",
+      "repo": "IntelLabs-GraVi-T-08d95be",
+      "prompt_sha256": "81dd7436b67a2aadd8c499dde8d38e3996afacfb502205bcaaea22bfb4a6cda0",
+      "control": {
+        "text": "BoxList(detected_boxes)\n    groundtruth_boxlist = np_box_list.BoxList(groundtruth_boxes)\n    overlaps, iou, ioa, scores, num_box",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "BoxList(detected_boxes)\n    groundtruth_boxlist = np_box_list.BoxList(groundtruth_boxes)\n    overlaps, iou, ioa, scores, num_box",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8819",
+      "repo": "Mattie-chatsnack-94305b2",
+      "prompt_sha256": "87bf0aa73c178cb93200795ab590512f9624b2c3e1684e0c4433f3d9411d6db7",
+      "control": {
+        "text": "load(filename)\n        default_packs[pack_name] = ChatPromptProxy(default_system_message=ChatsnackHelper_default_system_message, default_engine=\"gpt-4\")",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "load(filename)\n        default_packs[pack_name] = ChatPromptProxy(default_system_message=ChatsnackHelper_default_system_message)\n\n# chatsnack/chat/",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9212",
+      "repo": "kaiokendev-superbig-be5500b",
+      "prompt_sha256": "edd4da3a5bf25011e4a55dcb2fdc997ab5d6b786253a1d62d3b310544a1314eb",
+      "control": {
+        "text": "metadata.add('inferred_from', 'text')\n            inferred_source.metadata.add('inferred_from_url', string)\n            inferred_source.metadata.add('inferred",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "metadata.add('inferred_from', 'text')\n            inferred_source.metadata.add('inferred_from_url', string)\n            inferred_source.metadata.add('inferred",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2247",
+      "repo": "usecakework-async-backend-c288d0b",
+      "prompt_sha256": "3d23471f4cc74f8f4ccf1a46aa112c1e235b035aef400f07c51a33df8ca3fa05",
+      "control": {
+        "text": "add_CakeworkServicer_to_server(Cakework(), server)\n    server.add_insecure_port('[::]:' + port)\n    server.start()\n    logging.info",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "add_CakeworkServicer_to_server(Cakework(), server)\n    server.add_insecure_port('[::]:' + port)\n    server.start()\n    logging.info",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8970",
+      "repo": "Facico-Chinese-Vicuna-1c4cbfc",
+      "prompt_sha256": "b78f60a8552f75a458bae71a6f42a7fc3812b6e04c401ffc0adf225b06c8bdbd",
+      "control": {
+        "text": "set_console_logger(__name__)\n\n# 1. load data\ndata = load_dataset(\"json\", data_files=DATA_PATH)\n\n# 2. load model\nmodel = LlamaForC",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "set_console_logger(__name__)\n\n# 1. load data\ndata = load_dataset(\"json\", data_files=DATA_PATH)\n\n# 2. load model\nmodel = LlamaForC",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8452",
+      "repo": "DFilyushin-habr-project-inn-0465f4f",
+      "prompt_sha256": "1779fb68c6ad8a7bb3446923cda8523887fb41f592f2f4991ad6debee063ced3",
+      "control": {
+        "text": "_send_error_response(response, result_queue)\n        await message.ack()\n\n        return _function\n# src/inn_service/infrastructure/queue_manager/queue_manager.py\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_send_error_response(response, result_queue)\n        await message.ack()\n\n        return _function\n# src/inn_service/infrastructure/queue_manager/queue_manager.py\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3547",
+      "repo": "StigLidu-AutoTruss-ffb5707",
+      "prompt_sha256": "bc1a1327885203c7a7fb561162ade78d38fd645e33114edae359871be93955c0",
+      "control": {
+        "text": "run(points, edges)\n        if not is_struct:\n            ret[3] = False  # Not struct\n        return ret\n\n    def _get_reward(self):\n        return self._re",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "run(points, edges)\n        if not is_struct:\n            ret[3] = False  # Not in valid dynamics\n        return ret\n\n    def _get_action(self, action):\n        if",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6251",
+      "repo": "DAMO-NLP-SG-MT-LLaMA-c72f7db",
+      "prompt_sha256": "623c267b70192bcd2e039c04ce079397b445c49a98d9f31c3cc9fa79b80cc7c9",
+      "control": {
+        "text": "compute_metric(all_golds, all_preds)\n    logger.warning(\n        f\"EVAL INFO {lang} of {data_path} -> valid_f1 is: {scores",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "compute_metric(all_golds, all_preds)\n    logger.warning(\n        f\"EVAL INFO {lang} of {data_path} -> valid_f1 is: {scores",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3602",
+      "repo": "tungduongbk-airflow-custom-plugins-f0f571d",
+      "prompt_sha256": "d5c25e3e3db9d0590fbdd19a6bac64435e25eb09ad840934c380879385be5870",
+      "control": {
+        "text": "insert_dataframe(df, self.cassandra_table, async_timeout=self.async_timeout, write_consistency_level=self.write_consistency_level)\n\n# operators/postgres.",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "insert_dataframe(df, self.cassandra_table, async_timeout=self.async_timeout, write_consistency_level=self.write_consistency_level)\n\n# operators/postgres.",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/517",
+      "repo": "rmihaylov-falcontune-6bd029e",
+      "prompt_sha256": "03459522175c583f25eee3500453093268084a06044b4a4bde4d78644a4e64b5",
+      "control": {
+        "text": "is_grad_enabled():\n                return result\n            else:\n                return self.lora_A[self.active_adapter].forward(result)\n        else:\n            return result\n\n    def update",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "is_grad_enabled():\n                return result\n            else:\n                return self.lora_A[self.active_adapter].forward(result)\n        else:\n            return result\n\n    def update",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2585",
+      "repo": "Materials-Data-Science-and-Informatics-somesy-a47ca93",
+      "prompt_sha256": "1267319bede7b6c3de581143403bd27d15d4c6cd7757dca4cec5e4b65fbad435",
+      "control": {
+        "text": "from_input_file(Path(\"tests/data/somesy.toml\")).project\n\n\n@pytest.fixture\ndef package_json() -> dict:\n    return PackageJSON.from_",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "from_input_file(Path(\"tests/data/somesy.toml\")).project\n\n\n@pytest.fixture\ndef package_json() -> dict:\n    return SomesyInput.",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5123",
+      "repo": "edarchimbaud-systematic-trading-a9fec02",
+      "prompt_sha256": "c92a878f84285afbaacedc41d8976fe55735eac1e8924153f052ec2b9e679b9a",
+      "control": {
+        "text": "exists_in_kili(self.tgt_kili_project_id):\n                continue\n            paper.from_ssrn()\n            paper.to_kili(self.tgt_kili_",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "exists_in_kili(self.tgt_kili_project_id):\n                continue\n            paper.from_ssrn()\n            paper.to_kili(self.tgt_kili_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6430",
+      "repo": "melMass-comfy_mtb-3b07984",
+      "prompt_sha256": "04f75ab6137481b8969a9b7ca96da7cfc53250065b10015e0cef96c055db3e5d",
+      "control": {
+        "text": "warning(f\"No face found for face {face_num}\")\n\n            result_image = Image.fromarray(cv2.cvtColor(result, cv2.COLOR_BGR2RGB))",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "warning(f\"No face found for face {face_num}\")\n\n            result_image = Image.fromarray(cv2.cvtColor(result, cv2.COLOR_BGR2RGB))",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8451",
+      "repo": "DFilyushin-habr-project-inn-0465f4f",
+      "prompt_sha256": "46687fc2b7fdf2f35f4ce687b2c7de60779efa83928ffd3c893412777d95661e",
+      "control": {
+        "text": "parse_obj(message)\n        response = await self.service.get_client_inn(client_data)\n        await self.rabbitmq_connection.send_data_in_queue(response.dict",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "parse_obj(message)\n        response = await self.service.get_client_inn(client_data)\n        await self.rabbitmq_connection.send_data_in_queue(response.dict",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3757",
+      "repo": "graphcore-PopTransformer-1314598",
+      "prompt_sha256": "6cc52b79422c0f146692c9f4a0b9c5a118277ebc8e4df78c7e85f8dbd0bb8120",
+      "control": {
+        "text": "add_initialized_input_tensor(time_decay_np, time_decay_key)\n\n        time_first_key = '.'.join([self.context, 'time_first'])\n       ",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "add_initialized_input_tensor(time_decay_np, time_decay_key)\n\n        time_first_key = '.'.join([self.context, 'time_first'])\n       ",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5116",
+      "repo": "francoismdj-netbox-kea-dhcp-f53d9df",
+      "prompt_sha256": "5a20fc7c15cef1b3bd3523a8d7e1cc96035b28ffa8f329e619b298c639f2cc4f",
+      "control": {
+        "text": "sync_iprange(250)\n        self.nb.ip_range.assert_called_once_with(250)\n        self.kea.set_pool.assert_has_calls",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "sync_iprange(250)\n        self.nb.ip_range.assert_called_once_with(250)\n        self.nb.prefixes.assert_called_once_with(",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/749",
+      "repo": "gitguesser-gitguesser-297d633",
+      "prompt_sha256": "b1c2563b418a7b918f8d13e215562580ae39750a4e3d79d39928a2dc9d84ceb2",
+      "control": {
+        "text": "search_repos(query=query)",
+        "em": 1,
+        "emitted": 10
+      },
+      "prior": {
+        "text": "search_repos(query=query)",
+        "em": 1,
+        "emitted": 10
+      }
+    },
+    {
+      "id": "project_cc_python/6666",
+      "repo": "AlexGidiotis-gpt-light-ae75a5e",
+      "prompt_sha256": "2fe617c84cc83f6525dbfccc1811f6eff2a8f7f46ae9b08dbb8bff60e172ab17",
+      "control": {
+        "text": "save_data(train_ids, dir_path=dataset_dir, fname=\"train\")\n    val_ids = data_encoder.encode(val_data)\n    data_encoder.save_",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "save_data(train_ids, dir_path=dataset_dir, fname=\"train\")\n    data_encoder.save_metadata(dir_path=dataset_dir)\n\n    train_data =",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9864",
+      "repo": "javiber-scrat-748926a",
+      "prompt_sha256": "34f6dccd1c4e14bef0061af53eb0355168b1817ddb79d85efa1bee766d42214b",
+      "control": {
+        "text": "stash(hash_key, func_time, result)\n            return result\n\n        return wrapper\n\n    return deco\n# scrat/squirrel.py\n# scrat/squirrel.py",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "stash(hash_key, func_time, result)\n            return result\n\n        return wrapper\n\n    return deco\n# scrat/squirrel.py\n# scrat/squirrel.py",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8540",
+      "repo": "teelinsan-parallel-decoding-b16a009",
+      "prompt_sha256": "2da2dca37a7ff33adab01e29f12be66cd48245da5e8a432f878da4d9b013ab92",
+      "control": {
+        "text": "compute_beam_search(cfg)\n\n\n@hydra.main(config_path=\"configs\", config_name=\"config\")\ndef main(cfg):\n    tokenizer = load_tokenizer",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "compute_beam_search(cfg)\n\n\n@hydra.main(config_path=\"configs\", config_name=\"config\")\ndef main(cfg):\n    tokenizer = load_tokenizer",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6903",
+      "repo": "IntelLabs-GraVi-T-08d95be",
+      "prompt_sha256": "9700a3870ebf6143d6688dee6a5aa40309a075b6358c5cd764849d8e0620b62a",
+      "control": {
+        "text": "state_dict(), os.path.join(path_result, 'ckpt_best.pt'))\n\n        # Log the training and validation loss\n        logger.info(f'[{epoch:04d",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "state_dict(), os.path.join(path_result, 'ckpt_best.pt'))\n\n        # Log the training and validation loss\n        logger.info(f'[{epoch:04d",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5694",
+      "repo": "kaiko-ai-typedspark-cf5bc65",
+      "prompt_sha256": "cb14cc468f69786537c25c888cc8d2ee63ece0caeec6a0fc250d788c75f60a86",
+      "control": {
+        "text": "__repr__()\n\n\ndef test_offending_schemas_get_schema_definition_as_string_exceptions():\n    for schema in offending_schemas:\n        schema.get_schema_definition",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "__repr__()\n\n\ndef test_offending_schemas_repr_exceptions():\n    for schema in offending_schemas:\n        schema.get_schema_definition_as_string(include_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2577",
+      "repo": "Materials-Data-Science-and-Informatics-somesy-a47ca93",
+      "prompt_sha256": "c9ddcb44d416cd30852ac3b40aa64da95d80d01b25049c949e12c6ab3f954a0f",
+      "control": {
+        "text": "_get_property([\"authors\", 0])]\n\n    @authors.setter\n    def authors(self, authors: List[Person]) -> None:\n        \"\"\"Set the only author of the",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_get_property([\"authors\", 0])]\n\n    @authors.setter\n    def authors(self, authors: List[Person]) -> None:\n        \"\"\"Set the authors of the project",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6963",
+      "repo": "iuiaoin-wechat-gptbot-b379085",
+      "prompt_sha256": "db5a0f6d5c6117cc903ecdfa2e16daa26f04c95afd9bd04bc2531dca6d23d6c5",
+      "control": {
+        "text": "DID_RECEIVE_MESSAGE, instance.did_receive_message)\n                self.on(EventType.WILL_GENERATE_REPLY, instance.will_generate_reply",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "DID_RECEIVE_MESSAGE, instance.did_receive_message)\n                self.on(EventType.WILL_GENERATE_REPLY, instance.will_generate_reply",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5125",
+      "repo": "edarchimbaud-systematic-trading-a9fec02",
+      "prompt_sha256": "961136b45ac84394b0943e887be79dedbc54f31c6442dbb14ec98cc2f33c7105",
+      "control": {
+        "text": "pdf_path is None:\n                continue\n            paper.to_kili(self.tgt_kili_project_id)\n# systematic_trading/strategy_ideas/ssrn_paper_",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "exists_in_kili(self.tgt_kili_project_id):\n                continue\n            paper.to_kili(self.tgt_kili_project_id)\n# systematic_tr",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9514",
+      "repo": "pawelkn-xapi-python-788a721",
+      "prompt_sha256": "b8dc0141e7cf8613cb338027ed99b45e1aad818389511eea4bef64d628d16ab6",
+      "control": {
+        "text": "getProfitCalculation(\"symbol\", 123, 456, 789, 1011)\n        self.socket._transaction.assert_awaited_once_with({\n           ",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "getProfitCalculation(\"symbol\", 123, 456, 789, 1011)\n        self.socket._transaction.assert_awaited_once_with({\n           ",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9428",
+      "repo": "paulromano-endf-python-745bbb5",
+      "prompt_sha256": "fac032cc61b6a0de0792f28c4b388507869a81ed5c441c34d3d367f647eecca3",
+      "control": {
+        "text": "sub('e', '', ' '.join(lines[_ACE_HEADER_SIZE + n_lines:]))\n            xss = np.fromstring(datastr, sep=' ')\n\n        # Create",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "sub(r'\\s+', ' ', datastr)\n            xss = np.fromstring(datastr, sep=' ')\n\n        # Create ACE table with data read in\n        table =",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1440",
+      "repo": "continuum-llms-acad-gpt-9513178",
+      "prompt_sha256": "d49a724d99502db1ab6283146c283c0e31bfa18cef12c1e4acc941bf2736652f",
+      "control": {
+        "text": "converse(message=user_message)\n\n    # Print the response\n    print(f\"\\n{response.chat_gpt_answer}\")\n\n# acad_gpt/llm_client",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "converse(message=user_message)\n\n    # Print the response\n    print(f\"\\n{response.chat_gpt_answer}\")\n\n# acad_gpt/llm_client",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8833",
+      "repo": "Mattie-chatsnack-94305b2",
+      "prompt_sha256": "bcde07440357ec2992ed18c6f235f13b2bb1eaefc26ed84a9ae7b152b9b5e167",
+      "control": {
+        "text": "ask()\n    assert output == \"YES\"\n\n#tests/test_chatsnack_yaml_peeves.py\nimport pytest\nfrom chatsnack import Chat, Text, CHATSN",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "ask()\n    assert output == \"YES\"\n\n#tests/test_chatsnack_yaml_peeves.py\nimport pytest\nfrom chatsnack import Chat, Text, CHATSN",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8341",
+      "repo": "kit-cel-mokka-8a555d9",
+      "prompt_sha256": "daf899836603018b295e3a8041345109ede83cc325e4bb8ec6fc639e39322567",
+      "control": {
+        "text": "numpy.QAM(m).get_constellation().flatten()\n    assert np.allclose(symbols, reference_symbols)\n\n\ndef test_simple_constellation_mapper",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "numpy.QAM(m).get_constellation().flatten()\n    assert np.allclose(symbols, reference_symbols)\n\n\ndef test_simple_constellation_mapper",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1673",
+      "repo": "amazon-science-ope-learn-action-embeddings-4ff26bf",
+      "prompt_sha256": "3d8666ba5d4a036ddad8f57776454257820635d796fbfd8c3aa8af82b0600012",
+      "control": {
+        "text": "\n# experiments/abstracts/abstract_experiments.py\n                trail_tracker.log_parameters({**job_parameters})\n                sm_trial.add_trial_component(trail_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_s3_path(experiment_name, trial.name)\n            try:\n                result = result.append(pd.read_csv(f\"{s3_path}/result_df.csv\",",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5759",
+      "repo": "N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b",
+      "prompt_sha256": "b7cdb554e983a8209e867f3546bce351e2d904554c62a08dc71bb30bb8d602e4",
+      "control": {
+        "text": "values).float()\n        outputs = model(inputs)\n        outputs = outputs.numpy()\n\n    # Save the predictions to a CSV file\n    output_path = os.path.join(args",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "values).float()\n        outputs = model(inputs)\n        outputs = outputs.numpy()\n\n    # Save the predictions to a CSV file\n    output_path = os.path.join(args",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4108",
+      "repo": "bxdoan-venom-auto-da0fcfa",
+      "prompt_sha256": "80699d6f071fcdd0c646e821f9c9f455f18b941961c8481e01ffcda320bce701",
+      "control": {
+        "text": "\n# app/base.py\n\nlogger = get_logger(__name__)\n\n\nclass BaseAuto(object):\n\n    def __init__(self, **kwargs):\n        self.list_account = []\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "\n# app/base.py\n\nlogger = get_logger(__name__)\n\n\nclass BaseAuto(object):\n\n    def __init__(self, **kwargs):\n        self.list_account = []\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7354",
+      "repo": "medley56-space_packet_parser-d94290c",
+      "prompt_sha256": "ea3803d484666b20661b114f9126dec4e243e24a30f308979593e07548e6fb7b",
+      "control": {
+        "text": "PacketParser(suda_definition)\n\n    suda_packet_file = suda_test_data_dir / 'S01_G011_LZ_2021-0",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "PacketParser(suda_definition)\n\n    suda_packet_file = suda_test_data_dir / 'suda_combined_science_definition.xml'\n    with suda_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/718",
+      "repo": "BrianPugh-tamp-85634f4",
+      "prompt_sha256": "29cf41407edcd9fbd727ffc9e4d302294e76d7437838db40be37f6756471f354",
+      "control": {
+        "text": "Counter()\n    for data in data_list:\n        for char in data:\n            counter[char] += 1\n    return counter.most_common(n)\n\n\ndef main():\n    parser = arg",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "Counter()\n    for data in data_list:\n        for k in data:\n            counter[k] += 1\n    return counter.most_common(n)\n\n\ndef main():\n    parser = arg",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6966",
+      "repo": "iuiaoin-wechat-gptbot-b379085",
+      "prompt_sha256": "65b9a5888914c3abb2a205ac49d3ef528287dd4f804daed86991c03e73fc80f1",
+      "control": {
+        "text": "WILL_SEND_REPLY, instance.will_send_reply)\n\n# plugins/__init__.py\nfrom .event import EventType, EventAction, Event\nfrom .manager import Plugin",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "WILL_SEND_REPLY, instance.will_send_reply)\n                self.on(EventType.WILL_DECORATE_REPLY, instance.will_decorate_re",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9404",
+      "repo": "LLukas22-llm-rs-python-90e5e70",
+      "prompt_sha256": "31e6d667b37f37939ef831e88b1f2a785f0c8529a310a52b15e1521006a6def0",
+      "control": {
+        "text": "GGJT,callback:Optional[Callable[[str],None]]=None) -> None:\n        \"\"\"\n        Quantizes a model.\n        \"\"\"\n        ...\n\n    @staticmethod\n    def load",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "GGJT,callback:Optional[Callable[[str],None]]=None) -> None:\n        \"\"\"\n        Quantizes a model.\n        \"\"\"\n        ...\n\n    @staticmethod\n    def quant",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/25",
+      "repo": "appsignal-appsignal-python-5a0cfa9",
+      "prompt_sha256": "045ab0ba1ed672c5179bb591b5eb04297d90097e41ccb2b5433cac6b7787b4b0",
+      "control": {
+        "text": "update(self.sources[\"default\"])\n    final_options.update(self.sources[\"system\"])\n    final_options.update(self.sources[\"environment\"])\n    final_options.update(self",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "update(self.sources[\"default\"])\n    final_options.update(self.sources[\"system\"])\n    final_options.update(self.sources[\"environment\"])\n    final_options.update(self",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4915",
+      "repo": "jborean93-dpapi-ng-57143c3",
+      "prompt_sha256": "5cffb8f5db2935d302b35b21b055eaadcccdff5967d944e232a6c8856226f1eb",
+      "control": {
+        "text": "ncrypt_protect_secret(data, **kwargs)\n    assert isinstance(blob, bytes)\n\n\n@pytest.mark.asyncio\nasync def test_encrypt_async_as_authorised_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "ncrypt_protect_secret(\n        data,\n        protection_level=dpapi_ng.ProtectionLevel.AuthorizedUser,\n        **kwargs,\n    )\n\n    wsman = psrp",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5235",
+      "repo": "lxjmaster-ja3requests-90a33e6",
+      "prompt_sha256": "01d854bd0036ba50c15f236aa7ad7eb13e5ff66125cce7a0fe6d08692becbc5a",
+      "control": {
+        "text": "\n# ja3requests/base/_context.py\n        \"\"\"\n        Body\n        :return:\n        \"\"\"\n        return self._body\n\n    @body.setter\n    def body(self, attr",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "\n# ja3requests/base/_context.py\n        \"\"\"\n        Body\n        :return:\n        \"\"\"\n        return self._body\n\n    @body.setter\n    def body(self, attr",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/676",
+      "repo": "vsiegel-thoughttree-84b1498",
+      "prompt_sha256": "30036d5f6c5fd2fe3d1cc25ce66938be46a656e37f8fa6c9679e07508d815342",
+      "control": {
+        "text": "add(sheet, text=\"\")\n            notebook.pack(fill=\"both\", expand=True)\n            self.insert(index, \"\")\n            self.tag_add(\"assistant\", index, index",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "add(sheet, text=\"\")\n            notebook.pack(fill=\"both\", expand=True)\n\n\n            if parent:\n                parent_tab_label = parent.tab(parent.select(), \"",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9285",
+      "repo": "AICPS-RS2G-b4e985f",
+      "prompt_sha256": "b583623044a9eeaea7fff1493e3b693cb576b9adb891229f9ff6249025b0453b",
+      "control": {
+        "text": "config.training_config['task_type'] in ['sequence_classification','graph_classification','collision_prediction']):\n            self.training_data, self.testing_data = self.build_sc",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "config.training_config['task_type'] in ['sequence_classification','graph_classification','collision_prediction']):\n            self.training_data, self.testing_data = self.build_sc",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4600",
+      "repo": "CircuitSacul-io-775ac7c",
+      "prompt_sha256": "0f0d1943bb6519fe1fdc74f970c3d006879f03a8f2c01c110016668f176d1ecc",
+      "control": {
+        "text": "Code(dct[\"code\"], dct[\"lang\"])\n        blocks.append(code)\n\n    return blocks\n\n\nasync def _get_code_attachments(\n    attachments: list[Att",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "Code(dct[\"code\"], dct[\"lang\"])\n        blocks.append(code)\n\n    return blocks\n\n\nasync def _get_code_attachments(\n    attachments: list[Att",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6320",
+      "repo": "entangled-entangled.py-4dcbb63",
+      "prompt_sha256": "6147c1304b3319053f5393b50d0f03a67b8ad42ee4c097c7d62ad3cd7e09357b",
+      "control": {
+        "text": "changed()\n        for path in orphans:\n            if path not in self.updates:\n                logging.debug(\"deleting orphan `%s`\", path)\n                self.actions.append(Delete",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "changed()\n        for path in orphans:\n            if path not in self.db:\n                logging.debug(\"deleting orphan `%s`\", path)\n                self.actions.append(Delete",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6726",
+      "repo": "dichem-django-excel-report-686e1da",
+      "prompt_sha256": "af417ef7540714680fcc77ed2b8430bbbce2012541ab399bd1b1b1377a6f4eb0",
+      "control": {
+        "text": "_select_related, set())\n\n#tests/test_report.py\nfrom django.test import TestCase\n\nfrom .models import Product, Size, Pic\nfrom django_excel_report import Base",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_select_related, set())\n\n#tests/test_report.py\nfrom django.test import TestCase\n\nfrom .models import Product, Size, Pic\nfrom django_excel_report import Base",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9803",
+      "repo": "datasig-ac-uk-RoughPy-fbd9016",
+      "prompt_sha256": "9de850a05a3f2d66eb24e857214f70a4a88075cc3700e02408c3d2d03f5dda5c",
+      "control": {
+        "text": "antipode()\n\n    assert result.storage_type == vec_type\n    assert result.dtype == coeff_type\n\n\ndef test_antipode_with_tensor_key(width,",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "antipode()\n\n    assert result.width == width\n    assert result.max_degree == depth\n    assert result.storage_type == vec_type\n    assert result.dtype == coeff_type",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/4741",
+      "repo": "Cerlancism-faster-whisper-webui-884f5fd",
+      "prompt_sha256": "0d7f45ca9e39240a0b4372268312392584db0c1a29356fe0162b6b25ba8aa7c5",
+      "control": {
+        "text": "set_parallel_devices(vad_parallel_devices=vad_parallel_devices)\n    transcriber.set_auto_parallel(auto_parallel=auto_parallel)\n\n    for model_task in model",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "set_parallel_devices(vad_parallel_devices=vad_parallel_devices)\n    transcriber.set_auto_parallel(auto_parallel=auto_parallel)\n\n    for model_task in model",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7431",
+      "repo": "slewie-HypONIC-5b95063",
+      "prompt_sha256": "ded0adb551ee1e94e6f082e341e540bbaf0d424441662a1bd8d5b3f7ae03bd69",
+      "control": {
+        "text": "update_history(current_epoch, end - start)\n            if self.early_stopping is not None and self.history.is_early_stopping(current_epoch, self.early_stopping",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "update_history(current_epoch, end - start)\n            if self.early_stopping is not None:\n                if self.history.is_early_stopping(current_epoch, self.early",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3103",
+      "repo": "yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7",
+      "prompt_sha256": "0f39c4bee66dd9e34428afdfb80eac37bb08da4a30d2131903ab91694baa12f8",
+      "control": {
+        "text": "augment_dataset()\n    style_loader.save_to_binary(\"style100_train_test_binary\", style_loader.train_dict)\n    style_loader.save_to_binary(\"",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "augment_dataset()\n    style_loader.save_train_test_dataset(\"deep_phase_gv\")\n\ndef splitStyle100TrainTestSet():\n    style_loader = StyleLoader()",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8662",
+      "repo": "ryongithub-GatedPromptTuning-1de14b5",
+      "prompt_sha256": "e21dd0b0f98f515958431c8511de55866ee9e6c74d471f67ae2256845f58fe1e",
+      "control": {
+        "text": "train(train_loader, val_loader, test_loader)\n\n\nif __name__ == \"__main__\":\n    args = default_argument_parser().parse_args()\n    cfg = setup(",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "train(train_loader, val_loader, test_loader)\n\n\nif __name__ == \"__main__\":\n    args = default_argument_parser().parse_args()\n    cfg = setup(",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6985",
+      "repo": "JuniusLuo-VecLucene-8a47c91",
+      "prompt_sha256": "3802c102aae3898a98edde164c80f29373bafb03da08628b6614a19e4832c499",
+      "control": {
+        "text": "l2:\n            # l2 distance, lower distance means closer\n            distances = [1 / (1 + d) for d in distances]\n        elif self.space == Space.ip:\n            # inner/dot",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "l2:\n            # l2 distance, lower distance means closer\n            distances = [1 / (1 + d) for d in distances]\n        elif self.space == Space.ip:\n            # inner/dot",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/235",
+      "repo": "philtabor-ProtoRL-31f81e7",
+      "prompt_sha256": "bbf40a292d098f7db24464799d4b4e312b107de0a99f1ccacb71ecd0959a0f8b",
+      "control": {
+        "text": "update_network_parameters(self.actor, self.target_value, tau=1.0)\n        self.update_network_parameters(self.critic_1, self.target_value, tau",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "update_network_parameters(self.actor, self.target_value, tau=1.0)\n        self.update_network_parameters(self.critic_1, self.target_value, tau",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7947",
+      "repo": "wolfhoundgelert-xman-1da4d2d",
+      "prompt_sha256": "8cf346cd7a1d46eb72a997b0220b2eb2c2c7e5ccd65c0a09ef61b9d3620a4fd0",
+      "control": {
+        "text": "__WORKFLOW}`, but `{status}` was given.\")\n    return lst\n\n\ndef filter_by_status(status_or_list, func: Callable[[ExpStructStatus], bool",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "__WORKFLOW}`, but `{status}` was given.\")\n    return lst\n\n\ndef filter_by_status(status_or_list, func: Callable[[ExpStructStatus], bool",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7228",
+      "repo": "dbt-labs-dbt-meshify-a11e507",
+      "prompt_sha256": "2ed3b26421c97886f3836f890376977db96d5be9146db681b597c85098c88cbf",
+      "control": {
+        "text": "from_directory(proj_path, read_catalog=False)\n    assert project.public_contracted_models == expected_public_contracted_models\n    teardown_test_project(proj_path",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "from_directory(proj_path, read_catalog=False)\n    assert project.public_contracted_models == expected_public_contracted_models\n    teardown_test_project(proj_path",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1191",
+      "repo": "Kubenew-ChaosGPT-2c40353",
+      "prompt_sha256": "502880c5ee3a047e62d2110ddc3eef46d54693977f2945d529e4c6f1f3894f38",
+      "control": {
+        "text": "set_smart_token_limit(10000)\n        self.assertEqual(config.smart_token_limit, 10000)\n\n    def test_set_openai_api_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "set_smart_token_limit(10000)\n        self.assertEqual(config.smart_token_limit, 10000)\n\n    def test_set_openai_api_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/286",
+      "repo": "Spawning-Inc-datadiligence-9e949d2",
+      "prompt_sha256": "4bee152b840751d095d075263a638b4d234ba9abd737918914a4336287121c15",
+      "control": {
+        "text": "exceptions.XRobotsTagNoParam, self.rule.is_allowed, None, None)\n        self.assertRaises(dd.exceptions.TDMRepNoParam, self.rule.get_header",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "exceptions.XRobotsTagNoParam, self.rule.is_allowed, None, None)\n        self.assertRaises(dd.exceptions.HttpUnknownHeaderObject, self.rule.get_header_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/799",
+      "repo": "diptanu-indexify-216ecf2",
+      "prompt_sha256": "7180d7da281cd45e948321bd3a6844bcc05455837b3c75cf86cddb26a19308aa",
+      "control": {
+        "text": "_tokenize(\"hello world\")\n        self.assertEqual(len(chunks), 2)\n        self.assertEqual(chunks[0], \"hello\")\n        self.assertEqual(chunks[1], \"world",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_tokenize(\"hello world\")\n        self.assertEqual(len(chunks), 2)\n        self.assertEqual(len(chunks[0]), 3)\n\n    def test_tokenize_mult",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1667",
+      "repo": "BlueBrain-Currentscape-29753e8",
+      "prompt_sha256": "41b04d7f055b8a7fe84f4eaf4c7969c261d294b0a1312ca5cfe97dda742b5bcd",
+      "control": {
+        "text": "xticks_for_imshow() is None\n\n    ds = DataSet(data=None, time=[0, 1], xticks=[0, 1, 2])\n    assert np.",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "xticks_for_imshow() is None\n\n    ds = DataSet(data=None, time=[0, 1], xticks=[0, 1])\n    assert ds.xticks_",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7052",
+      "repo": "remixer-dec-botality-ii-f8402d5",
+      "prompt_sha256": "37a100ba9495d3891147d37c3a8c1440ccc6ca6648a78f7122918044e31857c7",
+      "control": {
+        "text": "tts_mode == 'remote' else tts\n          wrapped_runner = semaphore_wrapper(self.semaphore, task_function)\n          error, data = await wrapped_runner(text, voice,",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "tts_mode == 'remote' else tts\n          wrapped_runner = semaphore_wrapper(self.semaphore, task_function)\n          error, data = await wrapped_runner(text, voice,",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5133",
+      "repo": "edarchimbaud-systematic-trading-a9fec02",
+      "prompt_sha256": "87c52afd72e773b5a22417e6d0e328f4eb9a98ceed3b1e80af871a0004794cae",
+      "control": {
+        "text": "from_pandas(self.dataset_df)\n        dataset.push_to_hub(f\"{self.username}/{self.name}\", tag=tag)\n\n# systematic_trading/",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "from_pandas(self.dataset_df)\n        dataset.push_to_hub(f\"{self.username}/{self.name}\")\n\n# systematic_trading/datasets/",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/9311",
+      "repo": "AICPS-RS2G-b4e985f",
+      "prompt_sha256": "fa1057d3be40bb4e41621cabd5b55b1f9e35fc64adbe3b88b4ef93e4da9b56ed",
+      "control": {
+        "text": "build_model()\n        trainer.learn()\n        trainer.evaluate()\n    elif learning_config.training_config[\"dataset_type\"] == \"scenegraph\":\n        trainer = Scen",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "build_model()\n        trainer.learn()\n        trainer.evaluate()\n    else:\n        raise ValueError(\"Task unrecognized\")\n\n    trainer.save_model()\n\nif __",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2173",
+      "repo": "aiplan4eu-UP4ROS-59c1358",
+      "prompt_sha256": "05e6c0449df836f5ebccd0fddc8deeeec1ad887a24bb8e13909b204f2a99925b",
+      "control": {
+        "text": "plan_one_shot_remote_callback(goal_msg)\n\n    expected_result = msgs.PlanOneShotRemoteResult()\n    expected_result.success = True\n    expected_result.message",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "plan_one_shot_remote_callback(goal_msg)\n\n    expected_result = msgs.PlanOneShotResult()\n    expected_result.success = True\n    expected_result.message =",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1471",
+      "repo": "fbdp1202-tts_data_engine-02353ab",
+      "prompt_sha256": "f72cd8c63241f3eae8da1710091a5713c48822e8db1dc8cc2c26c1357b41edd6",
+      "control": {
+        "text": "load_state_dict(model_dict)\n\n    def load_nmr_emb(self, nmr_feat_path, nmr_wav_dir):\n\n        nmr_feat_",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "load_state_dict(model_dict)\n\n    def load_nmr_emb(self, nmr_feat_path, nmr_wav_dir):\n\n        nmr_feat_",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7931",
+      "repo": "wolfhoundgelert-xman-1da4d2d",
+      "prompt_sha256": "1fc9cf1bb53bc5d4049427080013941b570b47ad93eb0b8345d15334197f1c8c",
+      "control": {
+        "text": "get_child_class(self)) + \"{num}\"\n        new_dir_path = filesystem.change_child_num_in_path(dir_path, new_num, child_dir_pattern)\n",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_child_class(self)) + \"{num}\"\n        new_dir_path = filesystem.change_child_num_in_path(dir_path, new_num, child_dir_pattern)\n",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7480",
+      "repo": "slewie-HypONIC-5b95063",
+      "prompt_sha256": "a3fe300fd58020d73a9f66fc9d81f50617a385c4d5b1ea0b491ef01434aaa695",
+      "control": {
+        "text": "_argminmax()(self.scores)\n        self.best_score = self.scores[best_idx]\n        self.best_solution = self.population[best_idx]\n\n",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_argminmax()(self.scores)\n        self.best_score = self.scores[best_idx]\n        self.best_solution = self.population[best_idx]\n\n",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6422",
+      "repo": "melMass-comfy_mtb-3b07984",
+      "prompt_sha256": "b05dd5e83698ceea5ac89491b954ee902a11a29d14673272d785539853123aaa",
+      "control": {
+        "text": "error(\"No face restore or upscale models found\")\n            raise ValueError(\"No face restore or upscale models found\")\n\n        models = []\n        if fr_models_path is not None:\n            models.",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "error(\"No face restore or upscale models found\")\n            raise ValueError(\"No face restore or upscale models found\")\n\n        models = []\n        if fr_models_path is not None:\n            models.",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6764",
+      "repo": "cibere-kick.py-03541c0",
+      "prompt_sha256": "1ca3bd7b4fda09dde72eb935402c39ddd2d385650536a805dcddf8e99647a974",
+      "control": {
+        "text": "get_user(name)\n        return User(data=data, http=self.http)\n\n    async def fetch_chatroom(self, name: str, /) -> Chatroom:\n        \"\"\"\n",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_user(name)\n        return User(data=data, http=self.http)\n\n\nclass User:\n    \"\"\"\n    This class represents a user on kick.\n\n    Parameters\n    ",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7372",
+      "repo": "ZJUM3-LLMEval_RCC-a731888",
+      "prompt_sha256": "745d400822148e7ec9c2d648c149025bfc82bcb2cb4400a5a20792f2793c9afe",
+      "control": {
+        "text": "get_path(self.para, self.data)\n\n    def get_eval(self, type = 'robustness') :\n        if type == 'robustness' : return robEval.robust",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_path(self.para, self.data)\n\n    def get_eval(self, type = 'robustness', res_dir = None) :\n        indir = 'Datasets\\Attacker",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1433",
+      "repo": "continuum-llms-acad-gpt-9513178",
+      "prompt_sha256": "7e88477eb0b80aa479fc251b2b9f91e240a55b1f1ff1d2e1dbb727773f09cb8e",
+      "control": {
+        "text": "conversations) == 0\n\n        # add a conversation to the memory manager\n        conversation = Memory(conversation_id=\"1\")\n        memory_manager.add_conversation(conversation)\n\n       ",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "conversations) == 0\n\n        # add a conversation to the memory manager\n        conversation = Memory(conversation_id=\"1\")\n        memory_manager.add_conversation(conversation)\n\n       ",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/818",
+      "repo": "Zhang-Zhiyuan-zzy-hotpot-3a13089",
+      "prompt_sha256": "d7b5fb5ec323375a0d467bfee15272ff46e8e362a2eeea6396c647d386aa56eb",
+      "control": {
+        "text": "data_root, 'molecules', 'c1cc2(O[Fe+3]O2)(N)ccc1.smi')\n        mol = hp.Molecule.read_from(",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "data_root, 'molecules', 'c1cc2(O[Fe+3]O2)(N)ccc1', 'smi')\n        mol = hp.Molecule.read_from",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3511",
+      "repo": "HiPer0-HiPer-48a2f6e",
+      "prompt_sha256": "def06a844664d5c1a851fc577b575220424db260b6acfa658a96e24495ae15d1",
+      "control": {
+        "text": "from_pretrained(args.pretrained_model_name, subfolder=\"pipeline\", use_auth_token=True)\n    pipe.to(accelerator.device, dtype=weight_d",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "from_pretrained(args.pretrained_model_name, subfolder=\"pipeline\", use_auth_token=True)\n    pipe.to(accelerator.device, dtype=weight_d",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8903",
+      "repo": "ycyy-faster-whisper-webui-fe432f8",
+      "prompt_sha256": "bb8e60ddeaee8f5f0a3f99cd35ef9930304a7c48cfa399cfc57f8693dbb8d17c",
+      "control": {
+        "text": "process_vad(source_path, model, vadOptions, progressListener=transcriber.create_progress_listener(source_name))\n\n            output_files, text, vtt = transcriber.",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "process_vad(source_path, model, vadOptions, progressListener=transcriber.create_progress_listener(source_name))\n\n            output_files, text, vtt = transcriber.",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6607",
+      "repo": "edsaav-nail-64acdc6",
+      "prompt_sha256": "2c0a6e993e089c37dd60de5fc65d584dab6bafd3b8ac07ed9981a29b3e436095",
+      "control": {
+        "text": "apply_changes(\"Modified content\") is True\n\n    # Check if the file was updated with the new content\n    assert file_path.read_text() == \"Modified content\"\n\n    # Check if the",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "apply_changes(\"Modified content\") is True\n\n    # Check if the file was updated with the new content\n    assert file_path.read_text() == \"Modified content\"\n\n    # Check if the",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/3681",
+      "repo": "graphcore-PopTransformer-1314598",
+      "prompt_sha256": "14aaeec055100ef23a1df027a690290b2dec87541266a72caec91d60006299b0",
+      "control": {
+        "text": "add(graph, variance, variance_epsilon)\n        variance = ops.sqrt(graph, variance)\n        x = ops.div(graph, x, variance)\n        return x\n\n\nclass RMS",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "add(graph, variance, variance_epsilon)\n        variance = ops.sqrt(graph, variance)\n        x = ops.div(graph, x, variance)\n        return x\n\n\nclass TPR",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1214",
+      "repo": "OHDSI-Apollo-57fa612",
+      "prompt_sha256": "a309e334c0cdb0462623ce801ee6c090a2a09611a8d8e1f08922b0a1fc599999",
+      "control": {
+        "text": "ConceptTokenizer()\n            self._visit_tokenizer.load_from_json(json_file)\n        else:\n            self._visit_tokenizer = tokenizer.ConceptTokenizer()\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "ConceptTokenizer()\n            self._visit_tokenizer.load_from_json(json_file)\n        else:\n            self._visit_tokenizer = tokenizer.ConceptTokenizer()\n",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5525",
+      "repo": "profcomff-social-api-d0b645b",
+      "prompt_sha256": "e192790269232b8de599a49fe84c63c7ed8f998ad750748465fdd7f0e4092b87",
+      "control": {
+        "text": "_check(event)\n\n\ndef test_regex_filter(event: dict):\n    p = EventProcessor(\n        dict(action=r\"^(assigned|unassigned)$\"),\n        l",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "_check(event)\n\n\ndef test_regex_filter(event: dict):\n    p = EventProcessor(\n        dict(action=\"resolved\"),\n        lambda e: None\n    )\n    assert",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/2178",
+      "repo": "aiplan4eu-UP4ROS-59c1358",
+      "prompt_sha256": "7d8a74a0c8ebf3d0fae665691635380f08f2b2ca5ef2811fe1e50812c19522d9",
+      "control": {
+        "text": "pddl_plan_one_shot_callback(goal_msg)\n\n    expected_result = msgs.PDDLPlanOneShotResult()\n    expected_result.success = True\n    expected",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "pddl_plan_one_shot_callback(goal_msg)\n\n    expected_result = msgs.PDDLPlanOneShotResult()\n    expected_result.success = True\n    expected",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8839",
+      "repo": "Mattie-chatsnack-94305b2",
+      "prompt_sha256": "01a24a241003222a2dca58ca7b7a362eb4adcca14e9fae49174d68abdd461fba",
+      "control": {
+        "text": "system(\"Respond only with 'DUCK!' regardless of what is said.\")\n    chat.user(\"Should I buy a goose or a duck?\")\n    chat.params = ChatParams(temperature = 0.0",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "system(\"Respond only with 'DUCK!' regardless of what is said.\")\n    chat.user(\"Should I buy a goose or a duck?\")\n    chat.params = ChatParams(temperature = 0.0",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1166",
+      "repo": "Kubenew-ChaosGPT-2c40353",
+      "prompt_sha256": "a57f1a2faf2bed3084ae7ed9e62d23a6ee81160c1130bc9d591ac7cea4f599f7",
+      "control": {
+        "text": "say_text(title)\n        if title:\n            self.typing_logger.log(level, title, content)\n        else:\n            self.logger.log(level, content)\n\n\n#",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "say_text(title)\n        if title:\n            self.typing_logger.log(level, title, content)\n        else:\n            self.logger.log(level, content)\n\n\n#",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/5100",
+      "repo": "RobinSchfr-Lightning-control-for-Nanoleaf-dedf122",
+      "prompt_sha256": "f573b8092f7e5a289fe44ce9d390c257d7f24b8dadd32a80c5f6d97c3d575a31",
+      "control": {
+        "text": "HEXtoHSB(self.secondaryColor)\n                effectJson['pluginOptions'].append({'name': 'secondaryColor', 'value': secondaryH})\n                effectJson['pluginOptions'].append({'name': '",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "HEXtoHSB(self.secondaryColor)\n                effectJson['pluginOptions'].append({'name': 'secondaryColor', 'value': secondaryH})\n                effectJson['pluginOptions'].append({'name': '",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/1183",
+      "repo": "Kubenew-ChaosGPT-2c40353",
+      "prompt_sha256": "4a8b434a5be19ebfd9aded4d117203aec078067f71f5b4fb8237059b78b6c42e",
+      "control": {
+        "text": "smart_llm_model, \"gpt-4\")\n        self.assertEqual(config.fast_token_limit, 4000)\n        self.assertEqual(config.smart_token_limit, ",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "smart_llm_model, \"gpt-4\")\n        self.assertEqual(config.fast_token_limit, 4000)\n        self.assertEqual(config.smart_token_limit, ",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/102",
+      "repo": "turboderp-exllama-a544085",
+      "prompt_sha256": "cd3302810861e7a624ab35d0897adbf1499e1c6fde03398e86286d273ec1ef73",
+      "control": {
+        "text": "sequence[0, :num_res_tokens])\n        print(text, end = \"\")\n        sys.stdout.flush()\n\n        # If we're at the end of the context, stop\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "sequence_actual[:, -num_res_tokens:])\n        print(text, end = \"\")\n        sys.stdout.flush()\n\n    # If we're approaching the context limit, prune",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7732",
+      "repo": "ches-001-metatune-278c315",
+      "prompt_sha256": "0e6e4975798a8abcafc2027444f35db048ce970b27b61c336c280bc89198e92e",
+      "control": {
+        "text": "evaluate_sampled_model(\"classification\", LinearDiscriminantAnalysis, params)\n        self.model = model\n\n        return model\n# tune_classifier/discriminant_analysis_class",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "evaluate_sampled_model(\"classification\", LinearDiscriminantAnalysis, params)\n        self.model = model\n\n        return model\n# tune_classifier/discriminant_analysis_class",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8904",
+      "repo": "ycyy-faster-whisper-webui-fe432f8",
+      "prompt_sha256": "3684fa4384d6134f460dcae7e705adda493a945d174bb48eed779b7b48a71a09",
+      "control": {
+        "text": "write_result(result, source_name, output_dir)\n\n    return sources\n\n# cli.py\n    parser.add_argument(\"--vad_merge_window\", type=optional_float,",
+        "em": 1,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "write_result(result, source_name, output_dir)\n\n    return sources\n\n# cli.py\n    parser.add_argument(\"--vad_merge_window\", type=optional_float,",
+        "em": 1,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/6932",
+      "repo": "graphcore-research-unit-scaling-demo-9d9daed",
+      "prompt_sha256": "32eb55072a35d6b83ad92524cacc5e23e34467232d051076a5ecfab78beb10d4",
+      "control": {
+        "text": "named_weights(layer):\n            self._variable_to_weight_name[weight] = (name, weight_name)\n\n    def track(self, layer: keras.layers.Layer) ->",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "named_weights(layer):\n            self._variable_to_weight_name[weight] = (name, weight_name)\n\n    def track(self, layer: keras.layers.Layer) ->",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/8168",
+      "repo": "ansys-pyaedt-toolkit-template-73b2fc9",
+      "control": {
+        "text": "get_installed_aedt_version()), 200\n\n\n@app.route(\"/get_aedt_version\", methods=[\"GET\"])\ndef get_aedt_version_call():",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "get_installed_aedt_version()), 200\n\n\n@app.route(\"/get_aedt_version\", methods=[\"GET\"])\ndef get_aedt_version_call():",
+        "em": 0,
+        "emitted": 48
+      }
+    },
+    {
+      "id": "project_cc_python/7140",
+      "repo": "bytewax-rt-embed-7069fc6",
+      "control": {
+        "text": "transform(TRANSFORM_CHAIN)\npl.device(DEVICE)\npl.embed(batch_size=10)\n\n# Now, we can use the embeddings to compute the cosine similarity between\n",
+        "em": 0,
+        "emitted": 48
+      },
+      "prior": {
+        "text": "transform(TRANSFORM_CHAIN)\npl.device(DEVICE)\npl.embed(batch_size=10)\n\n# Now, we can use the embeddings to compute the cosine similarity between\n",
+        "em": 0,
+        "emitted": 48
+      }
+    }
+  ]
+}

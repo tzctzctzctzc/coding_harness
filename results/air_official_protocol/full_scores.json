@@ -1,0 +1,78 @@
+{
+  "cceval": {
+    "cursor_source/raw": {
+      "n": 2665,
+      "correct": 681,
+      "em": 25.5535,
+      "wins": 586,
+      "losses": 38,
+      "delta_vs_rg1": 20.5629,
+      "repo_interval": [
+        18.33910034602076,
+        23.10940499040307
+      ]
+    },
+    "rg1/raw": {
+      "n": 2665,
+      "correct": 133,
+      "em": 4.9906,
+      "wins": 0,
+      "losses": 0,
+      "delta_vs_rg1": 0.0,
+      "repo_interval": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "repoapi": {
+    "cursor_rg1/raw": {
+      "n": 1600,
+      "correct": 741,
+      "em": 46.3125,
+      "wins": 144,
+      "losses": 17,
+      "delta_vs_rg1": 7.9375,
+      "repo_interval": [
+        5.125,
+        11.5625
+      ]
+    },
+    "cursor_rg1/repo_call": {
+      "n": 1600,
+      "correct": 757,
+      "em": 47.3125,
+      "wins": 159,
+      "losses": 16,
+      "delta_vs_rg1": 8.9375,
+      "repo_interval": [
+        5.875,
+        12.6875
+      ]
+    },
+    "rg1/raw": {
+      "n": 1600,
+      "correct": 614,
+      "em": 38.375,
+      "wins": 0,
+      "losses": 0,
+      "delta_vs_rg1": 0.0,
+      "repo_interval": [
+        0.0,
+        0.0
+      ]
+    },
+    "rg1/repo_call": {
+      "n": 1600,
+      "correct": 734,
+      "em": 45.875,
+      "wins": 120,
+      "losses": 0,
+      "delta_vs_rg1": 7.5,
+      "repo_interval": [
+        4.75,
+        10.875
+      ]
+    }
+  }
+}

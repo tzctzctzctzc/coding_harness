@@ -1,0 +1,14 @@
+Collecting omegaconf==2.3.0
+  Downloading omegaconf-2.3.0-py3-none-any.whl (79 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.5/79.5 kB 227.8 kB/s eta 0:00:00
+Collecting antlr4-python3-runtime==4.9.*
+  Downloading antlr4-python3-runtime-4.9.3.tar.gz (117 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 117.0/117.0 kB 74.4 kB/s eta 0:00:00
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Requirement already satisfied: PyYAML>=5.1.0 in /root/air-protocol/venv/lib/python3.10/site-packages (from omegaconf==2.3.0) (6.0.4)
+Using legacy 'setup.py install' for antlr4-python3-runtime, since package 'wheel' is not installed.
+Installing collected packages: antlr4-python3-runtime, omegaconf
+  Running setup.py install for antlr4-python3-runtime: started
+  Running setup.py install for antlr4-python3-runtime: finished with status 'done'
+Successfully installed antlr4-python3-runtime-4.9.3 omegaconf-2.3.0

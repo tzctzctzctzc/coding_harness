@@ -1,0 +1,2 @@
+{'port': 18430, 'n': 36, 'seconds': 38.21447477399488, 'items_per_min': 56.52308484610888, 'generated_tokens_per_s': 33.49516139028674, 'exact': 36}
+{'port': 18432, 'n': 36, 'seconds': 35.38550178101286, 'items_per_min': 61.04194913971834, 'generated_tokens_per_s': 35.09912075533805, 'exact': 33}

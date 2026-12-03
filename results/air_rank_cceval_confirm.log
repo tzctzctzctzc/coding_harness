@@ -1,0 +1,145 @@
+2026-11-27 11:29:53.726 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 11:29:54.027 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+SentenceTransformer(
+  (0): Transformer({'max_seq_length': 1024, 'do_lower_case': False, 'architecture': 'RobertaModel'})
+  (1): Pooling({'word_embedding_dimension': 768, 'pooling_mode_cls_token': True, 'pooling_mode_mean_tokens': False, 'pooling_mode_max_tokens': False, 'pooling_mode_mean_sqrt_len_tokens': False, 'pooling_mode_weightedmean_tokens': False, 'pooling_mode_lasttoken': False, 'include_prompt': True})
+)
+2026-11-27 11:29:55.314 +08:00 | INFO     | retriever:__init__:116 - Init StructRetriever
+ranked cceval confirm 0xDebabrata-citrus-3621143 1
+ranked cceval confirm 34j-boost-loss-ff08630 2
+ranked cceval confirm 3dlg-hcvc-M3DRef-CLIP-420419e 3
+ranked cceval confirm AdaptChat-adapt.py-9e079c0 5
+ranked cceval confirm AlphaDinosaur89-glang-de75a3e 6
+ranked cceval confirm CPJKU-paow-c8ead3d 7
+ranked cceval confirm CassioML-cassio-7953897 8
+ranked cceval confirm ChuloAI-BrainChulo-cacf3ac 9
+  0%|          | 0/26 [00:00<?, ?it/s] 38%|███▊      | 10/26 [00:00<00:00, 87.70it/s] 73%|███████▎  | 19/26 [00:00<00:00, 88.23it/s]100%|██████████| 26/26 [00:00<00:00, 103.60it/s]
+2026-11-27 11:58:23.167 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Co1Li1La1-yoshino-bot-5fe202f.pkl
+  0%|          | 0/49 [00:00<?, ?it/s]100%|██████████| 49/49 [00:00<00:00, 200704.00it/s]
+ranked cceval confirm Co1Li1La1-yoshino-bot-5fe202f 11
+ranked cceval confirm Cybereason-eztw-94a0ae9 18
+ranked cceval confirm DMSintalor-OJ-Be-f04ae6e 19
+ranked cceval confirm Donnype-xtdb-py-fc89588 21
+ranked cceval confirm FabienRoger-concistency-lenses-6500b44 23
+ranked cceval confirm Fsoft-AIC-Class-Based-Influence-Functions-b957b78 24
+ranked cceval confirm Hxyou-IdealGPT-54f5acf 25
+ranked cceval confirm IBM-domain-adaptive-attribution-robustness-b4c2bee 27
+ranked cceval confirm IntelligenzaArtificiale-Free-Auto-GPT-095e991 28
+ranked cceval confirm Josh-XT-AGiXT-828a01d 29
+ranked cceval confirm K024-chatglm-q-eab6472 32
+ranked cceval confirm KTH-FlowAI-DeepReinforcementLearning_RayleighBenard2D_Control-d1a8dd6 33
+  0%|          | 0/39 [00:00<?, ?it/s] 23%|██▎       | 9/39 [00:00<00:00, 82.28it/s] 59%|█████▉    | 23/39 [00:00<00:00, 107.10it/s] 87%|████████▋ | 34/39 [00:00<00:00, 84.07it/s] 100%|██████████| 39/39 [00:00<00:00, 85.30it/s]
+2026-11-27 11:58:28.141 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7.pkl
+  0%|          | 0/75 [00:00<?, ?it/s]100%|██████████| 75/75 [00:00<00:00, 227292.49it/s]
+ranked cceval confirm Kamilfo-Developer-alice-sleepy-helper-skill-febf9f7 35
+ranked cceval confirm KimmiShi-TorchDistPackage-cc385cc 39
+ranked cceval confirm KyGao-ABGNN-1832ca7 40
+ranked cceval confirm LineIndent-material_design_flet-bca5bd8 42
+ranked cceval confirm NKI-AI-STAPLER-bf072e9 43
+ranked cceval confirm NoFish-528-encodec-pytorch-9c2f4a0 44
+ranked cceval confirm OpenGSL-OpenGSL-b40738c 45
+ranked cceval confirm Panzer-Jack-ChatGLM_VITS_For_QQ-Rob-5b11f0a 46
+ranked cceval confirm PatrickKalkman-python-eda-e98886c 48
+ranked cceval confirm RangiLyu-llama.mmengine-1887d56 50
+ranked cceval confirm RobertoCorti-gptravel-bcf49dd 55
+ranked cceval confirm SKbarbon-swoopyui-a4fb25d 61
+ranked cceval confirm SolarisNeko-suger-python-67383eb 64
+ranked cceval confirm Srameo-DNF-974080a 65
+ranked cceval confirm Stardust-hyx-Instruction_Tuning-62e36d0 67
+ranked cceval confirm SuperpoweredAI-task-tree-agent-45b0a49 70
+ranked cceval confirm TheStageAI-TorchIntegral-baf578b 71
+ranked cceval confirm ZX-Yin-ms-nerf-9009137 74
+ranked cceval confirm ZhangJD-ong-MoSID-Breast-Tumor-Segmentation-from-Multi-parametric-MRI-e826e12 77
+ranked cceval confirm ZikangXiong-STL-Mobile-Robot-eecd396 79
+ranked cceval confirm adrienbrignon-mkdocs-exporter-bdbd7b5 86
+ranked cceval confirm airdot-io-airdot-deployer-4897777 87
+ranked cceval confirm bazingagin-npc_gzip-928659e 89
+ranked cceval confirm blurry-dev-blurry-1d20aad 90
+ranked cceval confirm brown-ivl-Cafi-Net-6171499 91
+ranked cceval confirm caniko-pydantic-numpy-abcfd59 92
+ranked cceval confirm celluloseai-sdk-9bb71fb 95
+ranked cceval confirm celyes-checkr-dabd705 96
+ranked cceval confirm chunbolang-R2Net-856e1cc 97
+ranked cceval confirm chunmeifeng-FedPR-f5c3e67 99
+ranked cceval confirm clear-nus-NCDSSM-7212bba 100
+ranked cceval confirm cupidbow20000-cosmos20000-049e193 101
+  0%|          | 0/20 [00:00<?, ?it/s] 25%|██▌       | 5/20 [00:00<00:00, 42.79it/s]100%|██████████| 20/20 [00:00<00:00, 94.82it/s]
+2026-11-27 11:58:42.550 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/dishb-hive-f0bf4b5.pkl
+  0%|          | 0/32 [00:00<?, ?it/s]100%|██████████| 32/32 [00:00<00:00, 197961.25it/s]
+ranked cceval confirm dishb-hive-f0bf4b5 102
+ranked cceval confirm dory111111-Pengenuity-297d9ee 103
+ranked cceval confirm doublewinter0-auto-dns-d9e3a40 105
+ranked cceval confirm dpasse-extr-f695d3c 107
+ranked cceval confirm egrinstein-gnn_ssl-74c7b5a 110
+ranked cceval confirm eimenhmdt-autoresearcher-5235ee7 111
+ranked cceval confirm eugenos-programos-Own-language-with-LLVM-lite-c8b9e08 113
+ranked cceval confirm evalplus-evalplus-8b713cd 117
+ranked cceval confirm fivexl-terraform-aws-sso-elevator-fd46f09 119
+ranked cceval confirm flatironinstitute-mountainsort5-3e85076 120
+ranked cceval confirm fritzsedlazeck-Spectre-01b8ed5 121
+ranked cceval confirm google-lineax-4e8a44a 125
+ranked cceval confirm havenhq-haven-fa692f2 127
+ranked cceval confirm heshuting555-PAP-FZS3D-e3fc6cb 128
+ranked cceval confirm huanranchen-EnergyBasedGenerativeModel-ad5989a 129
+ranked cceval confirm hyp3rd-telegram-discord-bridge-24fa2fb 130
+ranked cceval confirm ieasybooks-tafrigh-4aece79 131
+ranked cceval confirm imaginationtech-constrainedrandom-db5b49a 141
+ranked cceval confirm inWeb3ai-chatWeb3-cf1c933 144
+ranked cceval confirm ironwoodcall-TagTracker-bb1e3d9 146
+ranked cceval confirm janvarev-OneRingTranslator-e4dab8d 147
+ranked cceval confirm jfc43-stratified-adv-rej-bfdc043 148
+ranked cceval confirm jiggy-ai-jiggybase-068b82b 149
+ranked cceval confirm kiran94-prfiesta-c37e012 150
+ranked cceval confirm knrdl-acme-ca-server-53598ad 154
+ranked cceval confirm kraemer-lab-GRAPEVNE-1d241a8 157
+ranked cceval confirm krishnaik06-Chicken-Disease-Classification-Projects-d0f5e13 160
+ranked cceval confirm kyegomez-Blockwise-Parallel-Transformer-f849b04 161
+ranked cceval confirm leonelhs-face-shine-8f21b90 162
+ranked cceval confirm line-Meta-AI-Video-Similarity-Challenge-3rd-Place-Solution-b8cf098 163
+ranked cceval confirm liuzuxin-OSRL-6ede2c2 165
+ranked cceval confirm livekit-client-sdk-python-b14fa6c 166
+ranked cceval confirm llmapi-io-llmapi-server-cdae9ca 170
+ranked cceval confirm meh9-game-of-life-8767f07 171
+ranked cceval confirm microsoft-deep-language-networks-e7accd0 173
+ranked cceval confirm microsoft-gpt-review-b0b9842 175
+ranked cceval confirm motherofcoconuts-async-dramatiq-b9512a1 176
+ranked cceval confirm mp3guy-SymE3-445731e 185
+ranked cceval confirm mraniki-dxsp-71b0c1e 187
+ranked cceval confirm nobu-g-JGLUE-evaluation-scripts-2a39b31 189
+ranked cceval confirm nvidia-holoscan-holoscan-test-suite-e7a809d 190
+ranked cceval confirm omron-sinicx-action-constrained-RL-benchmark-47b85fb 192
+ranked cceval confirm operand-agency-07b1076 194
+ranked cceval confirm opticore-netbox-celery-553cbe6 195
+ranked cceval confirm opticore-netbox-nornir-3cd275e 196
+ranked cceval confirm orsinium-labs-pytypest-80c40ed 197
+ranked cceval confirm patio-python-patio-f65bd65 199
+ranked cceval confirm paulpanwang-Cas6D-245489d 202
+ranked cceval confirm piercefreeman-vectordb-orm-0b7fe7d 204
+ranked cceval confirm pimoroni-badger2040-24d6eb6 211
+ranked cceval confirm pitaya1001-hta-c83dc5c 212
+ranked cceval confirm pp-mo-ncdata-555ff35 213
+ranked cceval confirm ppoitier-sign-language-tools-46eadf9 214
+ranked cceval confirm pycob-pyvibe-1c1c138 216
+ranked cceval confirm quarkslab-tritondse-9805288 218
+ranked cceval confirm radar-research-lab-MFGLib-7f12f9d 220
+ranked cceval confirm s41m0n-enid-227634a 221
+ranked cceval confirm shijiuchen-Nodens-5589567 223
+ranked cceval confirm slawekradzyminski-personal-ai-assistant-2736d10 225
+ranked cceval confirm slonogram-slonogram-9f86552 228
+ranked cceval confirm smpanaro-more-ane-transformers-d5aec6f 229
+ranked cceval confirm snu-mllab-Efficient-CNN-Depth-Compression-2828ae8 230
+ranked cceval confirm somaonishi-MTR-33b87b3 233
+ranked cceval confirm sshh12-llm_oracle-79c8b59 234
+ranked cceval confirm stac-utils-stac-asset-a83c660 235
+ranked cceval confirm steklyashka33-Minecraft-Mod-Translator-92de64d 236
+ranked cceval confirm stn-tap-jquants-336373c 237
+ranked cceval confirm thismlguy-code-genie-58f789c 240
+ranked cceval confirm tmori-generative-agents-81cabfd 243
+ranked cceval confirm tricktreat-PromptNER-3857235 245
+ranked cceval confirm twopointone-stripe-integrations-ec992eb 246
+ranked cceval confirm utiasDSL-fmpc_socp-de13764 248
+ranked cceval confirm valentingol-cliconfig-c772180 249
+ranked cceval confirm voneiden-ocp-freecad-cam-4813dc9 250
+ranked cceval confirm wxian3-NeuroLens-380d68c 251
+ranked cceval confirm yuvalkirstain-PickScore-5fa69e8 253
+ranked cceval confirm zmzhang2000-HybRank-b68bd2f 256

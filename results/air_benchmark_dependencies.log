@@ -1,0 +1,18 @@
+Collecting tree_sitter==0.20.4
+  Downloading tree_sitter-0.20.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (488 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 488.2/488.2 kB 17.9 kB/s eta 0:00:00
+Collecting tree_sitter_languages==1.10.2
+  Downloading tree_sitter_languages-1.10.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (8.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 13.9 kB/s eta 0:00:00
+Collecting timeout-decorator==0.5.0
+  Downloading timeout-decorator-0.5.0.tar.gz (4.8 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Using legacy 'setup.py install' for timeout-decorator, since package 'wheel' is not installed.
+Installing collected packages: tree_sitter_languages, timeout-decorator, tree_sitter
+  Running setup.py install for timeout-decorator: started
+  Running setup.py install for timeout-decorator: finished with status 'done'
+Successfully installed timeout-decorator-0.5.0 tree_sitter-0.20.4 tree_sitter_languages-1.10.2
+
+[notice] A new release of pip available: 22.2.2 -> 26.3
+[notice] To update, run: python -m pip install --upgrade pip

@@ -1,0 +1,378 @@
+2026-11-27 10:41:35.037 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-27 10:41:35.363 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+SentenceTransformer(
+  (0): Transformer({'max_seq_length': 1024, 'do_lower_case': False, 'architecture': 'RobertaModel'})
+  (1): Pooling({'word_embedding_dimension': 768, 'pooling_mode_cls_token': True, 'pooling_mode_mean_tokens': False, 'pooling_mode_max_tokens': False, 'pooling_mode_mean_sqrt_len_tokens': False, 'pooling_mode_weightedmean_tokens': False, 'pooling_mode_lasttoken': False, 'include_prompt': True})
+)
+2026-11-27 10:41:36.795 +08:00 | INFO     | retriever:__init__:116 - Init StructRetriever
+ranked cceval dev turboderp-exllama-a544085 5
+  0%|          | 0/27 [00:00<?, ?it/s]100%|██████████| 27/27 [00:00<00:00, 490.07it/s]
+2026-11-27 10:41:44.158 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/diohabara-pychd-b1d0a38.pkl
+  0%|          | 0/25 [00:00<?, ?it/s]100%|██████████| 25/25 [00:00<00:00, 204400.78it/s]
+ranked cceval dev diohabara-pychd-b1d0a38 6
+  0%|          | 0/28 [00:00<?, ?it/s] 46%|████▋     | 13/28 [00:00<00:00, 123.58it/s] 93%|█████████▎| 26/28 [00:00<00:00, 112.25it/s]100%|██████████| 28/28 [00:00<00:00, 121.47it/s]
+2026-11-27 10:41:44.923 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/appsignal-appsignal-python-5a0cfa9.pkl
+  0%|          | 0/49 [00:00<?, ?it/s]100%|██████████| 49/49 [00:00<00:00, 233016.89it/s]
+ranked cceval dev appsignal-appsignal-python-5a0cfa9 8
+  0%|          | 0/29 [00:00<?, ?it/s] 62%|██████▏   | 18/29 [00:00<00:00, 172.87it/s]100%|██████████| 29/29 [00:00<00:00, 74.72it/s] 
+2026-11-27 10:41:46.473 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Spawning-Inc-datadiligence-9e949d2.pkl
+  0%|          | 0/43 [00:00<?, ?it/s]100%|██████████| 43/43 [00:00<00:00, 235758.26it/s]
+ranked cceval dev Spawning-Inc-datadiligence-9e949d2 13
+  0%|          | 0/45 [00:00<?, ?it/s] 53%|█████▎    | 24/45 [00:00<00:00, 232.01it/s]100%|██████████| 45/45 [00:00<00:00, 240.13it/s]
+2026-11-27 10:41:48.180 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/philtabor-ProtoRL-31f81e7.pkl
+  0%|          | 0/51 [00:00<?, ?it/s]100%|██████████| 51/51 [00:00<00:00, 228291.89it/s]
+ranked cceval dev philtabor-ProtoRL-31f81e7 14
+  0%|          | 0/20 [00:00<?, ?it/s] 40%|████      | 8/20 [00:00<00:00, 64.89it/s] 75%|███████▌  | 15/20 [00:00<00:00, 40.51it/s]100%|██████████| 20/20 [00:00<00:00, 50.64it/s]
+2026-11-27 10:41:49.617 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Quantomatic-zxlive-c7b5c28.pkl
+  0%|          | 0/68 [00:00<?, ?it/s]100%|██████████| 68/68 [00:00<00:00, 213642.45it/s]
+ranked cceval dev Quantomatic-zxlive-c7b5c28 19
+  0%|          | 0/25 [00:00<?, ?it/s] 28%|██▊       | 7/25 [00:00<00:00, 61.26it/s] 56%|█████▌    | 14/25 [00:00<00:00, 64.24it/s]100%|██████████| 25/25 [00:00<00:00, 100.46it/s]
+2026-11-27 10:41:52.169 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/ashi-ta-speechGLUE-724cf40.pkl
+  0%|          | 0/45 [00:00<?, ?it/s]100%|██████████| 45/45 [00:00<00:00, 233593.66it/s]
+ranked cceval dev ashi-ta-speechGLUE-724cf40 20
+  0%|          | 0/30 [00:00<?, ?it/s] 10%|█         | 3/30 [00:00<00:00, 27.10it/s] 33%|███▎      | 10/30 [00:00<00:00, 43.86it/s] 50%|█████     | 15/30 [00:00<00:00, 45.50it/s] 83%|████████▎ | 25/30 [00:00<00:00, 63.69it/s]100%|██████████| 30/30 [00:00<00:00, 59.51it/s]
+2026-11-27 10:41:54.048 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/ini-multigrid-01ee811.pkl
+  0%|          | 0/85 [00:00<?, ?it/s]100%|██████████| 85/85 [00:00<00:00, 241541.90it/s]
+ranked cceval dev ini-multigrid-01ee811 21
+  0%|          | 0/27 [00:00<?, ?it/s] 30%|██▉       | 8/27 [00:00<00:00, 75.20it/s] 63%|██████▎   | 17/27 [00:00<00:00, 49.43it/s] 93%|█████████▎| 25/27 [00:00<00:00, 59.04it/s]100%|██████████| 27/27 [00:00<00:00, 45.55it/s]
+2026-11-27 10:41:57.083 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/rmihaylov-falcontune-6bd029e.pkl
+  0%|          | 0/91 [00:00<?, ?it/s]100%|██████████| 91/91 [00:00<00:00, 261425.80it/s]
+ranked cceval dev rmihaylov-falcontune-6bd029e 24
+  0%|          | 0/29 [00:00<?, ?it/s] 28%|██▊       | 8/29 [00:00<00:00, 27.39it/s] 59%|█████▊    | 17/29 [00:00<00:00, 45.04it/s]100%|██████████| 29/29 [00:00<00:00, 59.81it/s]
+2026-11-27 10:42:00.423 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/peach-db-peachdb-0fb089b.pkl
+  0%|          | 0/49 [00:00<?, ?it/s]100%|██████████| 49/49 [00:00<00:00, 213417.34it/s]
+ranked cceval dev peach-db-peachdb-0fb089b 25
+  0%|          | 0/25 [00:00<?, ?it/s] 68%|██████▊   | 17/25 [00:00<00:00, 155.77it/s]100%|██████████| 25/25 [00:00<00:00, 178.80it/s]
+2026-11-27 10:42:08.116 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/davidmaamoaix-singleline-311d35f.pkl
+  0%|          | 0/33 [00:00<?, ?it/s]100%|██████████| 33/33 [00:00<00:00, 196887.67it/s]
+ranked cceval dev davidmaamoaix-singleline-311d35f 26
+  0%|          | 0/20 [00:00<?, ?it/s] 50%|█████     | 10/20 [00:00<00:00, 86.78it/s]100%|██████████| 20/20 [00:00<00:00, 86.79it/s]100%|██████████| 20/20 [00:00<00:00, 86.72it/s]
+2026-11-27 10:42:09.061 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/geoffwhittington-meshtastic-matrix-relay-ffe969f.pkl
+  0%|          | 0/41 [00:00<?, ?it/s]100%|██████████| 41/41 [00:00<00:00, 198575.59it/s]
+ranked cceval dev geoffwhittington-meshtastic-matrix-relay-ffe969f 27
+  0%|          | 0/44 [00:00<?, ?it/s] 32%|███▏      | 14/44 [00:00<00:00, 136.39it/s]100%|██████████| 44/44 [00:00<00:00, 232.94it/s]
+2026-11-27 10:42:10.135 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/pnkraemer-matfree-9b88279.pkl
+  0%|          | 0/53 [00:00<?, ?it/s]100%|██████████| 53/53 [00:00<00:00, 216664.83it/s]
+ranked cceval dev pnkraemer-matfree-9b88279 28
+  0%|          | 0/34 [00:00<?, ?it/s] 85%|████████▌ | 29/34 [00:00<00:00, 253.05it/s]100%|██████████| 34/34 [00:00<00:00, 287.70it/s]
+2026-11-27 10:42:11.344 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/SilicalNZ-TapTitans2py-0d5409d.pkl
+  0%|          | 0/34 [00:00<?, ?it/s]100%|██████████| 34/34 [00:00<00:00, 218721.37it/s]
+ranked cceval dev SilicalNZ-TapTitans2py-0d5409d 30
+  0%|          | 0/46 [00:00<?, ?it/s] 33%|███▎      | 15/46 [00:00<00:00, 127.70it/s] 61%|██████    | 28/46 [00:00<00:00, 115.42it/s] 87%|████████▋ | 40/46 [00:00<00:00, 101.84it/s]100%|██████████| 46/46 [00:00<00:00, 117.35it/s]
+2026-11-27 10:42:12.406 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/vsiegel-thoughttree-84b1498.pkl
+  0%|          | 0/69 [00:00<?, ?it/s]100%|██████████| 69/69 [00:00<00:00, 217599.23it/s]
+ranked cceval dev vsiegel-thoughttree-84b1498 36
+  0%|          | 0/41 [00:00<?, ?it/s] 41%|████▏     | 17/41 [00:00<00:00, 141.92it/s]100%|██████████| 41/41 [00:00<00:00, 199.01it/s]
+2026-11-27 10:42:14.398 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/taptorestart-forms-40b1a91.pkl
+  0%|          | 0/42 [00:00<?, ?it/s]100%|██████████| 42/42 [00:00<00:00, 223838.33it/s]
+ranked cceval dev taptorestart-forms-40b1a91 37
+  0%|          | 0/39 [00:00<?, ?it/s] 23%|██▎       | 9/39 [00:00<00:00, 81.34it/s] 46%|████▌     | 18/39 [00:00<00:00, 68.48it/s] 72%|███████▏  | 28/39 [00:00<00:00, 76.98it/s]100%|██████████| 39/39 [00:00<00:00, 94.03it/s]
+2026-11-27 10:42:15.610 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/BrianPugh-tamp-85634f4.pkl
+  0%|          | 0/78 [00:00<?, ?it/s]100%|██████████| 78/78 [00:00<00:00, 224849.29it/s]
+ranked cceval dev BrianPugh-tamp-85634f4 41
+  0%|          | 0/25 [00:00<?, ?it/s] 52%|█████▏    | 13/25 [00:00<00:00, 127.32it/s]100%|██████████| 25/25 [00:00<00:00, 79.69it/s] 
+2026-11-27 10:42:17.270 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/xrcyz-dpg-swisscontrols-9412ad4.pkl
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 236698.87it/s]
+ranked cceval dev xrcyz-dpg-swisscontrols-9412ad4 42
+  0%|          | 0/31 [00:00<?, ?it/s]100%|██████████| 31/31 [00:00<00:00, 341.80it/s]
+2026-11-27 10:42:17.953 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/gitguesser-gitguesser-297d633.pkl
+  0%|          | 0/27 [00:00<?, ?it/s]100%|██████████| 27/27 [00:00<00:00, 180904.49it/s]
+ranked cceval dev gitguesser-gitguesser-297d633 43
+  0%|          | 0/20 [00:00<?, ?it/s]100%|██████████| 20/20 [00:00<00:00, 243.65it/s]
+2026-11-27 10:42:18.329 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/gorarakelyan-langchain-chatbot-72a8678.pkl
+  0%|          | 0/21 [00:00<?, ?it/s]100%|██████████| 21/21 [00:00<00:00, 194437.93it/s]
+ranked cceval dev gorarakelyan-langchain-chatbot-72a8678 44
+  0%|          | 0/24 [00:00<?, ?it/s]100%|██████████| 24/24 [00:00<00:00, 352.57it/s]
+2026-11-27 10:42:18.716 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/diptanu-indexify-216ecf2.pkl
+  0%|          | 0/20 [00:00<?, ?it/s]100%|██████████| 20/20 [00:00<00:00, 152520.15it/s]
+ranked cceval dev diptanu-indexify-216ecf2 48
+  0%|          | 0/30 [00:00<?, ?it/s] 20%|██        | 6/30 [00:00<00:00, 47.77it/s] 37%|███▋      | 11/30 [00:00<00:01, 10.01it/s] 53%|█████▎    | 16/30 [00:01<00:00, 15.21it/s] 70%|███████   | 21/30 [00:01<00:00, 17.65it/s]100%|██████████| 30/30 [00:01<00:00, 23.08it/s]
+2026-11-27 10:42:20.723 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Zhang-Zhiyuan-zzy-hotpot-3a13089.pkl
+  0%|          | 0/134 [00:00<?, ?it/s]100%|██████████| 134/134 [00:00<00:00, 194611.06it/s]
+ranked cceval dev Zhang-Zhiyuan-zzy-hotpot-3a13089 51
+  0%|          | 0/28 [00:00<?, ?it/s] 93%|█████████▎| 26/28 [00:00<00:00, 235.00it/s]100%|██████████| 28/28 [00:00<00:00, 245.34it/s]
+2026-11-27 10:42:23.069 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/techonomydev-django-crispy-tableselect-e2e7016.pkl
+  0%|          | 0/28 [00:00<?, ?it/s]100%|██████████| 28/28 [00:00<00:00, 180677.71it/s]
+ranked cceval dev techonomydev-django-crispy-tableselect-e2e7016 52
+  0%|          | 0/33 [00:00<?, ?it/s] 48%|████▊     | 16/33 [00:00<00:00, 153.97it/s]100%|██████████| 33/33 [00:00<00:00, 161.82it/s]
+2026-11-27 10:42:23.636 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/isayahc-Semi-Automated-Youtube-Channel-80b0201.pkl
+  0%|          | 0/39 [00:00<?, ?it/s]100%|██████████| 39/39 [00:00<00:00, 218395.00it/s]
+ranked cceval dev isayahc-Semi-Automated-Youtube-Channel-80b0201 53
+  0%|          | 0/31 [00:00<?, ?it/s] 19%|█▉        | 6/31 [00:00<00:00, 59.86it/s] 68%|██████▊   | 21/31 [00:00<00:00, 109.36it/s]100%|██████████| 31/31 [00:00<00:00, 103.47it/s]
+2026-11-27 10:42:24.467 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/jfamestad-TexasHoldemAgents-a171a13.pkl
+  0%|          | 0/49 [00:00<?, ?it/s]100%|██████████| 49/49 [00:00<00:00, 220515.98it/s]
+ranked cceval dev jfamestad-TexasHoldemAgents-a171a13 56
+  0%|          | 0/32 [00:00<?, ?it/s] 47%|████▋     | 15/32 [00:00<00:00, 128.93it/s] 88%|████████▊ | 28/32 [00:00<00:00, 64.79it/s] 100%|██████████| 32/32 [00:00<00:00, 71.61it/s]
+2026-11-27 10:42:25.710 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/virtualzx-nad-easy_llm_agents-8a29505.pkl
+  0%|          | 0/76 [00:00<?, ?it/s]100%|██████████| 76/76 [00:00<00:00, 256449.80it/s]
+ranked cceval dev virtualzx-nad-easy_llm_agents-8a29505 58
+  0%|          | 0/48 [00:00<?, ?it/s]  6%|▋         | 3/48 [00:00<00:01, 26.59it/s] 25%|██▌       | 12/48 [00:00<00:00, 58.86it/s] 38%|███▊      | 18/48 [00:00<00:00, 45.06it/s] 62%|██████▎   | 30/48 [00:00<00:00, 63.77it/s] 77%|███████▋  | 37/48 [00:00<00:00, 64.72it/s] 92%|█████████▏| 44/48 [00:00<00:00, 58.71it/s]100%|██████████| 48/48 [00:00<00:00, 56.47it/s]
+2026-11-27 10:42:27.462 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/manoskary-vocsep_ijcai2023-ae7bef9.pkl
+  0%|          | 0/147 [00:00<?, ?it/s]100%|██████████| 147/147 [00:00<00:00, 240844.80it/s]
+ranked cceval dev manoskary-vocsep_ijcai2023-ae7bef9 60
+  0%|          | 0/37 [00:00<?, ?it/s] 35%|███▌      | 13/37 [00:00<00:00, 124.58it/s] 76%|███████▌  | 28/37 [00:00<00:00, 134.39it/s]100%|██████████| 37/37 [00:00<00:00, 95.82it/s] 
+2026-11-27 10:42:30.748 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/open-mmlab-Multimodal-GPT-9c73e47.pkl
+  0%|          | 0/74 [00:00<?, ?it/s]100%|██████████| 74/74 [00:00<00:00, 245552.61it/s]
+ranked cceval dev open-mmlab-Multimodal-GPT-9c73e47 62
+  0%|          | 0/46 [00:00<?, ?it/s] 63%|██████▎   | 29/46 [00:00<00:00, 277.70it/s]100%|██████████| 46/46 [00:00<00:00, 234.59it/s]
+2026-11-27 10:42:32.567 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/finopsfoundation-focus-spec-validator-7efbac5.pkl
+  0%|          | 0/47 [00:00<?, ?it/s]100%|██████████| 47/47 [00:00<00:00, 189005.07it/s]
+ranked cceval dev finopsfoundation-focus-spec-validator-7efbac5 63
+  0%|          | 0/22 [00:00<?, ?it/s]100%|██████████| 22/22 [00:00<00:00, 230.85it/s]
+2026-11-27 10:42:33.605 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/prophecy-io-spark-ai-fd52ad1.pkl
+  0%|          | 0/19 [00:00<?, ?it/s]100%|██████████| 19/19 [00:00<00:00, 143588.79it/s]
+ranked cceval dev prophecy-io-spark-ai-fd52ad1 64
+  0%|          | 0/25 [00:00<?, ?it/s] 60%|██████    | 15/25 [00:00<00:00, 141.51it/s]100%|██████████| 25/25 [00:00<00:00, 197.40it/s]
+2026-11-27 10:42:34.266 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/lskyset-priconne-asset-extractor-3d54812.pkl
+  0%|          | 0/34 [00:00<?, ?it/s]100%|██████████| 34/34 [00:00<00:00, 196157.27it/s]
+ranked cceval dev lskyset-priconne-asset-extractor-3d54812 65
+  0%|          | 0/25 [00:00<?, ?it/s] 28%|██▊       | 7/25 [00:00<00:00, 60.10it/s] 72%|███████▏  | 18/25 [00:00<00:00, 82.35it/s]100%|██████████| 25/25 [00:00<00:00, 70.15it/s]
+2026-11-27 10:42:35.200 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/OHDSI-Apollo-57fa612.pkl
+  0%|          | 0/58 [00:00<?, ?it/s]100%|██████████| 58/58 [00:00<00:00, 221759.01it/s]
+ranked cceval dev OHDSI-Apollo-57fa612 66
+  0%|          | 0/22 [00:00<?, ?it/s] 55%|█████▍    | 12/22 [00:00<00:00, 108.39it/s]100%|██████████| 22/22 [00:00<00:00, 121.50it/s]
+2026-11-27 10:42:36.412 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb.pkl
+  0%|          | 0/34 [00:00<?, ?it/s]100%|██████████| 34/34 [00:00<00:00, 197242.51it/s]
+ranked cceval dev hyperliquid-dex-hyperliquid-python-sdk-6ddfbfb 69
+  0%|          | 0/38 [00:00<?, ?it/s] 26%|██▋       | 10/38 [00:00<00:00, 85.49it/s] 50%|█████     | 19/38 [00:00<00:00, 86.26it/s] 95%|█████████▍| 36/38 [00:00<00:00, 121.09it/s]100%|██████████| 38/38 [00:00<00:00, 110.00it/s]
+2026-11-27 10:42:37.445 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/Kubenew-ChaosGPT-2c40353.pkl
+  0%|          | 0/61 [00:00<?, ?it/s]100%|██████████| 61/61 [00:00<00:00, 213566.40it/s]
+ranked cceval dev Kubenew-ChaosGPT-2c40353 75
+  0%|          | 0/42 [00:00<?, ?it/s] 19%|█▉        | 8/42 [00:00<00:00, 68.35it/s] 64%|██████▍   | 27/42 [00:00<00:00, 124.14it/s] 95%|█████████▌| 40/42 [00:00<00:00, 78.77it/s] 100%|██████████| 42/42 [00:00<00:00, 84.79it/s]
+2026-11-27 10:42:39.406 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/irgolic-AutoPR-10e2891.pkl
+  0%|          | 0/77 [00:00<?, ?it/s]100%|██████████| 77/77 [00:00<00:00, 234881.02it/s]
+ranked cceval dev irgolic-AutoPR-10e2891 76
+  0%|          | 0/45 [00:00<?, ?it/s] 36%|███▌      | 16/45 [00:00<00:00, 152.20it/s] 71%|███████   | 32/45 [00:00<00:00, 117.18it/s]100%|██████████| 45/45 [00:00<00:00, 88.74it/s] 100%|██████████| 45/45 [00:00<00:00, 97.31it/s]
+2026-11-27 10:42:40.705 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/last-war-photoshare-fastapi-67888ff.pkl
+  0%|          | 0/86 [00:00<?, ?it/s]100%|██████████| 86/86 [00:00<00:00, 226292.44it/s]
+ranked cceval dev last-war-photoshare-fastapi-67888ff 78
+  0%|          | 0/36 [00:00<?, ?it/s] 28%|██▊       | 10/36 [00:00<00:00, 78.88it/s] 50%|█████     | 18/36 [00:00<00:00, 58.63it/s] 69%|██████▉   | 25/36 [00:00<00:00, 59.73it/s] 89%|████████▉ | 32/36 [00:00<00:00, 42.57it/s]100%|██████████| 36/36 [00:00<00:00, 46.33it/s]
+2026-11-27 10:42:42.600 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/heng840-All_pipeline_Information_Extraction-e94dd96.pkl
+  0%|          | 0/89 [00:00<?, ?it/s]100%|██████████| 89/89 [00:00<00:00, 245749.21it/s]
+ranked cceval dev heng840-All_pipeline_Information_Extraction-e94dd96 79
+  0%|          | 0/30 [00:00<?, ?it/s]  7%|▋         | 2/30 [00:00<00:01, 17.47it/s] 23%|██▎       | 7/30 [00:00<00:00, 34.71it/s] 37%|███▋      | 11/30 [00:00<00:00, 33.51it/s] 53%|█████▎    | 16/30 [00:00<00:00, 34.00it/s] 73%|███████▎  | 22/30 [00:00<00:00, 32.16it/s] 87%|████████▋ | 26/30 [00:00<00:00, 25.98it/s]100%|██████████| 30/30 [00:00<00:00, 30.35it/s]
+2026-11-27 10:42:44.548 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/fbdp1202-tts_data_engine-02353ab.pkl
+  0%|          | 0/134 [00:00<?, ?it/s]100%|██████████| 134/134 [00:00<00:00, 207087.96it/s]
+ranked cceval dev fbdp1202-tts_data_engine-02353ab 82
+  0%|          | 0/22 [00:00<?, ?it/s] 50%|█████     | 11/22 [00:00<00:00, 94.22it/s]100%|██████████| 22/22 [00:00<00:00, 153.54it/s]
+2026-11-27 10:42:47.051 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/neo4j-NaLLM-ca04662.pkl
+  0%|          | 0/28 [00:00<?, ?it/s]100%|██████████| 28/28 [00:00<00:00, 188508.04it/s]
+ranked cceval dev neo4j-NaLLM-ca04662 83
+  0%|          | 0/45 [00:00<?, ?it/s] 53%|█████▎    | 24/45 [00:00<00:00, 237.29it/s]100%|██████████| 45/45 [00:00<00:00, 167.13it/s]
+2026-11-27 10:42:48.065 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/continuum-llms-acad-gpt-9513178.pkl
+  0%|          | 0/51 [00:00<?, ?it/s]100%|██████████| 51/51 [00:00<00:00, 223754.71it/s]
+ranked cceval dev continuum-llms-acad-gpt-9513178 86
+  0%|          | 0/21 [00:00<?, ?it/s] 29%|██▊       | 6/21 [00:00<00:00, 51.42it/s] 71%|███████▏  | 15/21 [00:00<00:00, 58.85it/s]100%|██████████| 21/21 [00:00<00:00, 66.86it/s]
+2026-11-27 10:42:49.812 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/obahamonde-aiofauna-67993d2.pkl
+  0%|          | 0/44 [00:00<?, ?it/s]100%|██████████| 44/44 [00:00<00:00, 151518.37it/s]
+ranked cceval dev obahamonde-aiofauna-67993d2 87
+  0%|          | 0/49 [00:00<?, ?it/s] 14%|█▍        | 7/49 [00:00<00:00, 62.35it/s] 29%|██▊       | 14/49 [00:00<00:00, 44.85it/s] 39%|███▉      | 19/49 [00:00<00:00, 45.30it/s] 51%|█████     | 25/49 [00:00<00:00, 47.99it/s] 63%|██████▎   | 31/49 [00:00<00:00, 42.85it/s]Token indices sequence length is longer than the specified maximum sequence length for this model (54656 > 32768). Running this sequence through the model will result in indexing errors
+ 73%|███████▎  | 36/49 [00:01<00:00, 18.12it/s] 86%|████████▌ | 42/49 [00:01<00:00, 22.35it/s] 96%|█████████▌| 47/49 [00:01<00:00, 17.57it/s]100%|██████████| 49/49 [00:02<00:00, 22.46it/s]
+2026-11-27 10:42:53.160 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/ml-research-SLASH-8d0f42d.pkl
+  0%|          | 0/184 [00:00<?, ?it/s]100%|██████████| 184/184 [00:00<00:00, 247912.60it/s]
+ranked cceval dev ml-research-SLASH-8d0f42d 88
+  0%|          | 0/31 [00:00<?, ?it/s] 19%|█▉        | 6/31 [00:00<00:00, 41.82it/s] 87%|████████▋ | 27/31 [00:00<00:00, 114.75it/s]100%|██████████| 31/31 [00:00<00:00, 94.77it/s] 
+2026-11-27 10:42:56.487 +08:00 | INFO     | utils:save_pickle:57 - saving pickle file to cache/slices/Qwen2.5-Coder-7B-slice_size800/maybelinot-yamx-5e304a5.pkl
+  0%|          | 0/50 [00:00<?, ?it/s]100%|██████████| 50/50 [00:00<00:00, 242165.36it/s]
+ranked cceval dev maybelinot-yamx-5e304a5 89
+ranked cceval dev camenduru-minigpt4-439e050 90
+ranked cceval dev EdwardLeeLPZ-PowerBEV-7ead4ce 91
+ranked cceval dev PatrickKalkman-python-di-2230ea4 93
+ranked cceval dev log10-io-log10-d605f37 95
+ranked cceval dev BlueBrain-Currentscape-29753e8 102
+ranked cceval dev amazon-science-ope-learn-action-embeddings-4ff26bf 103
+ranked cceval dev iryna-kondr-scikit-llm-38ad5e9 104
+ranked cceval dev alex-zaikman-fastapi-postgres-tmpl-cc200aa 105
+ranked cceval dev swan-utokyo-deir-385d351 107
+ranked cceval dev opensean-kedro-graphql-75c7dae 109
+ranked cceval dev griffinbholt-decisionmaking-code-py-e08645e 111
+ranked cceval dev JerryYLi-svitt-c8806b3 112
+ranked cceval dev doccano-doccano-mini-0ef6c33 113
+ranked cceval dev Donkie-Spoolman-2fcfc38 115
+ranked cceval dev aiplan4eu-UP4ROS-59c1358 117
+ranked cceval dev willleeney-ugle-7cfe1b3 118
+ranked cceval dev memew1se-OpenRSS-f7b766b 119
+ranked cceval dev IBM-auto-contrastive-generation-4874a25 120
+ranked cceval dev OpenAccess-AI-Collective-axolotl-2c37bf6 121
+ranked cceval dev ZhengPeng7-CoSOD_fps_collection-bee3764 122
+ranked cceval dev colindecourt-darod-ab4878e 124
+ranked cceval dev UMEssen-matrix-scala-bd97a56 126
+ranked cceval dev usecakework-async-backend-c288d0b 127
+ranked cceval dev salesforce-AuditNLG-c473044 129
+ranked cceval dev theneonwhale-frt-photo-share-6659afb 130
+ranked cceval dev Materials-Data-Science-and-Informatics-somesy-a47ca93 137
+ranked cceval dev JunbongJang-contour-tracking-1219b66 139
+ranked cceval dev tarsil-databasez-01b23b0 141
+ranked cceval dev GoogleCloudPlatform-alloydb-python-connector-a397ea7 142
+ranked cceval dev awslabs-decode-answer-logical-form-08d5790 143
+ranked cceval dev algorand-conduit-bcb54fd 144
+ranked cceval dev deep-diver-TFX-WandB-05c63c4 148
+ranked cceval dev husisy-arxiv-gpt-ef98efb 149
+ranked cceval dev SindiLab-scANNA-b65b3d8 152
+ranked cceval dev leandl-wvalidate-8cb9603 154
+ranked cceval dev yangbang18-ZeroNLG-bbd3f33 157
+ranked cceval dev ortursucceeh-Project-PhotoShare-1942d61 160
+ranked cceval dev bharatsubedi-PARseq_torch-8ffcb95 162
+ranked cceval dev viper-framework-viper2-bd8aa34 164
+unavailable cache ml-opt-lab-sdmgrad-86963c6 1
+ranked cceval dev yuyujunjun-RSMT-Realtime-Stylized-Motion-Transition-67c65b7 167
+ranked cceval dev Adeon18-Mori-Bazius-Backend-f33b8ba 171
+ranked cceval dev Ying1123-llm-caching-multiplexing-2dc7e69 172
+ranked cceval dev Textualize-frogmouth-965b92e 173
+ranked cceval dev vectara-vectara-ingest-0a867f1 174
+ranked cceval dev metalbobinou-python-ListComparator-00b6794 175
+ranked cceval dev marcpage-pylavi-90a3e81 176
+ranked cceval dev fuzzylabs-matcha-examples-c780c2e 177
+ranked cceval dev HiPer0-HiPer-48a2f6e 178
+ranked cceval dev kabachuha-sd-webui-text2video-20ead10 180
+ranked cceval dev tigrisdata-tigris-client-python-667d484 181
+ranked cceval dev Stevenic-promptrix-py-6ed7059 185
+ranked cceval dev StigLidu-AutoTruss-ffb5707 190
+ranked cceval dev tungduongbk-airflow-custom-plugins-f0f571d 193
+ranked cceval dev ezhang7423-language-control-diffusion-63cdafb 194
+ranked cceval dev graphcore-PopTransformer-1314598 208
+ranked cceval dev eloimoliner-BABE-777b624 209
+ranked cceval dev lhenault-simpleAI-1ac4954 210
+ranked cceval dev CERT-EDF-generaptor-e71eb4c 212
+ranked cceval dev jdum-asciinema-scene-82f586d 213
+ranked cceval dev ch3njust1n-generative-api-a2ac928 214
+ranked cceval dev bxdoan-venom-auto-da0fcfa 218
+ranked cceval dev vetka925-llms-lora-8bit-4bit-finetuning-lit-eb1b149 219
+ranked cceval dev v-mikhaylov-tfold-release-e2bae1f 221
+ranked cceval dev langchain-ai-kork-3ff7137 224
+ranked cceval dev pygfx-gfxmorph-0a3a9d9 225
+ranked cceval dev nyaarium-blender-nyaatools-4fc69af 226
+ranked cceval dev vladkens-twscrape-4f2ee7f 228
+ranked cceval dev Innocentsax-AirBnB_clone-a48e44b 230
+ranked cceval dev CircuitSacul-io-775ac7c 231
+ranked cceval dev gabrielmbmb-kaflow-1c5ec86 232
+ranked cceval dev iqmo-org-magic_duckdb-62e6fcc 233
+ranked cceval dev YangXiaocui1215-GMP-d3cb04f 235
+ranked cceval dev danilonumeroso-dar-64e8631 236
+ranked cceval dev Cerlancism-faster-whisper-webui-884f5fd 240
+ranked cceval dev leggedrobotics-rayen-2ac7086 241
+ranked cceval dev blurgyy-jaxngp-adbe49e 242
+ranked cceval dev continue-revolution-sd-webui-segment-anything-5df716b 243
+ranked cceval dev BioMag-mtbi_meeg-b757aa8 244
+ranked cceval dev lucmos-powermanim-1bcf62a 246
+ranked cceval dev bufbuild-protovalidate-python-2eee9ba 247
+ranked cceval dev jborean93-dpapi-ng-57143c3 250
+ranked cceval dev happen2me-subgraph-retrieval-toolkit-5655cb3 251
+ranked cceval dev google-research-precondition-861d2da 253
+ranked cceval dev canpool-QxRibbon-4bbd7f5 258
+ranked cceval dev Jackory-RPBT-dbf3696 260
+ranked cceval dev RobinSchfr-Lightning-control-for-Nanoleaf-dedf122 262
+ranked cceval dev francoismdj-netbox-kea-dhcp-f53d9df 264
+ranked cceval dev edarchimbaud-systematic-trading-a9fec02 268
+ranked cceval dev lxjmaster-ja3requests-90a33e6 269
+ranked cceval dev kadirnar-segment-anything-video-039392c 272
+ranked cceval dev devchat-ai-devchat-a8c53d2 274
+ranked cceval dev hugofloresgarcia-vampnet-6de4eeb 277
+ranked cceval dev Lightning-AI-lit-llama-da71ade 278
+ranked cceval dev hq0709-Depth-NeuS-49d93d4 282
+ranked cceval dev profcomff-social-api-d0b645b 283
+ranked cceval dev RTIInternational-teehr-2bd727d 284
+ranked cceval dev tongyuantongyu-cycmunet-3c34dbe 285
+ranked cceval dev kaiko-ai-typedspark-cf5bc65 287
+ranked cceval dev Arbol-Project-gridded-etl-tools-320efc1 289
+ranked cceval dev maxvanspengler-hyperbolic_learning_library-f6cfca3 290
+ranked cceval dev N00Bception-AI-Powered-5G-OpenRAN-Optimizer-a0eac7b 293
+ranked cceval dev EleutherAI-concept-erasure-0d4dbcb 295
+ranked cceval dev yairl-r1xbot-5323f61 296
+ranked cceval dev odtuyzt-chrono-kit-923b505 298
+ranked cceval dev yoheinakajima-babyagi-d10b08c 300
+ranked cceval dev nccgroup-libslub-7732a54 304
+ranked cceval dev jannerm-ddpo-f0b6ca7 305
+ranked cceval dev continuum-llms-chatgpt-memory-ee08ccc 306
+ranked cceval dev ergodicio-adept-2c7eee5 308
+ranked cceval dev DAMO-NLP-SG-MT-LLaMA-c72f7db 310
+ranked cceval dev brdav-cma-fdae11a 311
+ranked cceval dev Mikanwolfe-Kuro-55d0744 313
+ranked cceval dev light1726-BetaVAE_VC-08902f2 314
+ranked cceval dev entangled-entangled.py-4dcbb63 315
+ranked cceval dev melMass-comfy_mtb-3b07984 317
+ranked cceval dev Adam-Vandervorst-PyBHV-ff5dcca 321
+ranked cceval dev OSIPI-TF2.4_IVIM-MRI_CodeCollection-686d23e 322
+ranked cceval dev edsaav-nail-64acdc6 323
+ranked cceval dev congtuong-docile-44e4fce 325
+ranked cceval dev AlexGidiotis-gpt-light-ae75a5e 328
+ranked cceval dev dichem-django-excel-report-686e1da 330
+ranked cceval dev apple-ml-tract-ad25296 331
+ranked cceval dev cibere-kick.py-03541c0 333
+ranked cceval dev CMU-MultiComp-Lab-CMU-MultimodalSDK-3e27d37 335
+ranked cceval dev chrisrude-oobabot-fa234d6 336
+ranked cceval dev IntelLabs-GraVi-T-08d95be 339
+ranked cceval dev AntonOsika-gpt-engineer-fc80507 340
+ranked cceval dev yangalan123-Amortized-Interpretability-13e3500 341
+ranked cceval dev graphcore-research-unit-scaling-demo-9d9daed 342
+ranked cceval dev iuiaoin-wechat-gptbot-b379085 347
+ranked cceval dev JuniusLuo-VecLucene-8a47c91 349
+ranked cceval dev eurobios-scb-acrocord-94aeb5e 351
+ranked cceval dev mlfoundations-dataset2metadata-a673a83 352
+unavailable cache bytewax-rt-embed-7069fc6 4
+ranked cceval dev remixer-dec-botality-ii-f8402d5 357
+ranked cceval dev pomponchik-instld-1df14ba 358
+ranked cceval dev sweetice-PEER-CVPR23-142442f 359
+ranked cceval dev janghyuk-choi-slot-attention-lightning-2993443 360
+ranked cceval dev Sygil-Dev-muse-maskgit-pytorch-7d7c00c 361
+ranked cceval dev medley56-space_packet_parser-d94290c 363
+ranked cceval dev dbt-labs-dbt-meshify-a11e507 366
+ranked cceval dev ZJUM3-LLMEval_RCC-a731888 368
+ranked cceval dev microsoft-seqrecord-55c8d91 370
+ranked cceval dev uripeled2-llm-client-sdk-66af541 373
+ranked cceval dev shug2k-content-review-tool-93305bb 374
+ranked cceval dev Significant-Gravitas-Auto-GPT-Plugins-3975893 376
+ranked cceval dev slewie-HypONIC-5b95063 381
+ranked cceval dev Priesemann-Group-nninfo-8289154 382
+ranked cceval dev crowdgames-sturgeon-pub-a235e6d 392
+ranked cceval dev ches-001-metatune-278c315 397
+ranked cceval dev wolfhoundgelert-xman-1da4d2d 405
+ranked cceval dev solo-spice-sospice-64c941b 406
+ranked cceval dev scottjiao-SlotGAT_ICML23-4aa4583 408
+ranked cceval dev MatteoSalvatori-INCE-23e589c 409
+ranked cceval dev amd-Open-Field-Health-Check-415e8a6 413
+ranked cceval dev lambrou-SemTerm-b57ef90 414
+ranked cceval dev callowayproject-bump-my-version-0cf1cb5 415
+unavailable cache ansys-pyaedt-toolkit-template-73b2fc9 3
+ranked cceval dev JohnnyIrvin-shell-craft-26a7af7 417
+ranked cceval dev epfml-landmark-attention-111ee30 419
+ranked cceval dev elementsinteractive-twyn-4517d87 421
+ranked cceval dev xsfa-pointstorm-ede28ec 422
+ranked cceval dev kit-cel-mokka-8a555d9 429
+ranked cceval dev danyi1212-celery-insights-a742653 430
+ranked cceval dev anarchy-ai-LLM-VM-83da960 433
+ranked cceval dev satyapravin-Deribit-Option-Arb-c6fead7 434
+ranked cceval dev DFilyushin-habr-project-inn-0465f4f 436
+ranked cceval dev Genentech-walk-jump-3cfaa37 437
+ranked cceval dev teelinsan-parallel-decoding-b16a009 439
+ranked cceval dev chatnoir-eu-web-content-extraction-benchmark-221b650 440
+ranked cceval dev czczup-GPTrans-1f6f651 441
+ranked cceval dev ycc140-fastapi_messaging-bed8c86 442
+ranked cceval dev lwb2099-stable_diffusion_pytorch-dbdb663 443
+ranked cceval dev SEIAROTg-autobean-format-2a51179 444
+ranked cceval dev ryongithub-GatedPromptTuning-1de14b5 449
+ranked cceval dev run-llama-llama-lab-3364c9e 451
+ranked cceval dev quarkslab-pastis-d790def 452
+ranked cceval dev davisyoshida-qax-34f0905 453
+ranked cceval dev Mattie-chatsnack-94305b2 457
+ranked cceval dev ycyy-faster-whisper-webui-fe432f8 460
+ranked cceval dev argus-hdps-rico-426daa0 461
+ranked cceval dev FizzleDorf-AIT-ad34668 463
+ranked cceval dev mecene-studio-debugGpt-20e9b61 464
+ranked cceval dev Facico-Chinese-Vicuna-1c4cbfc 465
+ranked cceval dev esnya-lm-talkbot-f072b85 466
+ranked cceval dev thuliu-yt16-dualvector-e5ae56e 467
+ranked cceval dev kaiokendev-superbig-be5500b 470
+ranked cceval dev bond-anton-BDPotentiometer-872a7e2 473
+ranked cceval dev AICPS-RS2G-b4e985f 477
+ranked cceval dev LLukas22-llm-rs-python-90e5e70 478
+ranked cceval dev axelmunch-laser-tag-38f6fc0 479
+ranked cceval dev speedb-io-log-parser-d600b0e 480
+ranked cceval dev pawelkn-xapi-python-788a721 485
+ranked cceval dev paulromano-endf-python-745bbb5 488
+ranked cceval dev briandelmsft-STAT-Function-f91d421 491
+ranked cceval dev rosemary666-chatgpt-3adfb2d 493
+ranked cceval dev NREL-BuildingsBench-cc4b03d 495
+ranked cceval dev yotakayama-STLCCP-edcfad4 496
+ranked cceval dev javiber-scrat-748926a 498
+ranked cceval dev datasig-ac-uk-RoughPy-fbd9016 504

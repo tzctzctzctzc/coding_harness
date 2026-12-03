@@ -1,0 +1,62 @@
+{
+  "cceval": {
+    "air/raw": {
+      "benchmark": 435,
+      "benchmark_pct": 16.4523,
+      "n": 2644,
+      "paper": 434,
+      "paper_pct": 16.4145
+    },
+    "source_native/raw": {
+      "benchmark": 1055,
+      "benchmark_pct": 39.9017,
+      "n": 2644,
+      "paper": 1083,
+      "paper_pct": 40.9607
+    }
+  },
+  "repoapi": {
+    "air/raw": {
+      "benchmark": 633,
+      "benchmark_pct": 39.5625,
+      "n": 1600,
+      "paper": 787,
+      "paper_pct": 49.1875
+    },
+    "air/repo_call": {
+      "benchmark": 806,
+      "benchmark_pct": 50.375,
+      "n": 1600,
+      "paper": 827,
+      "paper_pct": 51.6875
+    },
+    "boundary/raw": {
+      "benchmark": 816,
+      "benchmark_pct": 51.0,
+      "n": 1600,
+      "paper": 822,
+      "paper_pct": 51.375
+    },
+    "boundary/repo_call": {
+      "benchmark": 847,
+      "benchmark_pct": 52.9375,
+      "n": 1600,
+      "paper": 848,
+      "paper_pct": 53.0
+    },
+    "long_local_native/raw": {
+      "benchmark": 779,
+      "benchmark_pct": 48.6875,
+      "n": 1600,
+      "paper": 786,
+      "paper_pct": 49.125
+    },
+    "long_local_native/repo_call": {
+      "benchmark": 830,
+      "benchmark_pct": 51.875,
+      "n": 1600,
+      "paper": 834,
+      "paper_pct": 52.125
+    }
+  }
+}

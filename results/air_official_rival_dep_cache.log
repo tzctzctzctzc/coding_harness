@@ -1,0 +1,4 @@
+2026-11-27 17:40:28.343 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /dev/shm/air-models/Qwen3-8B
+2026-11-27 17:40:28.818 +08:00 | INFO     | utils_transformer:get_special_tokens:40 - tokenizer `/dev/shm/air-models/Qwen3-8B` do not support fim
+2026-11-27 17:40:28.818 +08:00 | INFO     | llm_dep_ext:__init__:31 - vLLM should be running on http://localhost:8000/v1 with model /dev/shm/air-models/Qwen3-8B
+new dependency queries, byte-identical cached queries [1420, 180]

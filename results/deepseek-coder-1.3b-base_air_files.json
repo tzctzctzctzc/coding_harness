@@ -1,0 +1,44 @@
+[
+  {
+    "Path": "config.json",
+    "Revision": "c77d97244d960ae063271f2ec638b8f1436131ec",
+    "Size": 631,
+    "Sha256": "aae6fb3378d48735b5f1f7f0046b57e7fd7735ca049ac3fad29ce2c2f37ed1e8"
+  },
+  {
+    "Path": "configuration.json",
+    "Revision": "6fe13de4d9706c47983faefa7bc11a83ea77322e",
+    "Size": 48,
+    "Sha256": "a78221ae93dd8977b26fcd1d106fa5ad7e7f1fd3a7d93bfd9d6fba5ed00ec4d2"
+  },
+  {
+    "Path": "generation_config.json",
+    "Revision": "c77d97244d960ae063271f2ec638b8f1436131ec",
+    "Size": 119,
+    "Sha256": "aee1459302885cf8614f024bd29adae66b518baf640dea6ed8abb2a39aece832"
+  },
+  {
+    "Path": "pytorch_model.bin",
+    "Revision": "c77d97244d960ae063271f2ec638b8f1436131ec",
+    "Size": 2693014838,
+    "Sha256": "a400155e495b4d6b1cd5b05f04c56032b7dbc6bdff940e046a89ffc1cc2fbdcd"
+  },
+  {
+    "Path": "special_tokens_map.json",
+    "Revision": "17f68c062c66a33b3328ad94d71ca2dbc17a966a",
+    "Size": 482,
+    "Sha256": "acb949a6d246354249847f5e1f0dabe04c258271eab55a6d6fac251d7af41075"
+  },
+  {
+    "Path": "tokenizer.json",
+    "Revision": "c77d97244d960ae063271f2ec638b8f1436131ec",
+    "Size": 1367962,
+    "Sha256": "ef48ebdc8546c2d8092349d321f1d162de804a1c8900df2b615c7dc8b02ce141"
+  },
+  {
+    "Path": "tokenizer_config.json",
+    "Revision": "c77d97244d960ae063271f2ec638b8f1436131ec",
+    "Size": 793,
+    "Sha256": "c185a68412e595b34f9a32a2ffd68b726a1286b0936a2b616e7d1a236197fc48"
+  }
+]

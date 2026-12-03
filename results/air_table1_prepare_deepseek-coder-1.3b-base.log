@@ -1,0 +1,24 @@
+2026-11-28 03:00:38.797 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /dev/shm/air-models/deepseek-coder-1.3b-base
+2026-11-28 03:00:38.884 +08:00 | INFO     | utils_transformer:get_special_tokens:40 - tokenizer `/dev/shm/air-models/deepseek-coder-1.3b-base` do not support fim
+2026-11-28 03:00:39.256 +08:00 | INFO     | utils_transformer:get_tokenizer:57 - loading tokenizer from /root/autodl-tmp/rlcoder_exp/assets/Qwen2.5-Coder-7B
+2026-11-28 03:00:39.591 +08:00 | INFO     | utils_transformer:load_snt_transformer:101 - loading sentence transformer from /dev/shm/air-models/unixcoder-base
+Traceback (most recent call last):
+  File "/root/autodl-tmp/rlcoder_exp/air_multimodel_inputs.py", line 243, in <module>
+    prepare(args.model)
+  File "/root/autodl-tmp/rlcoder_exp/air_multimodel_inputs.py", line 162, in prepare
+    encoder = load_snt_transformer(str(MODEL_ROOT/"unixcoder-base"))
+  File "/root/autodl-tmp/rlcoder_exp/air_source/AIRCoder/src/utils_transformer.py", line 102, in load_snt_transformer
+    word_embedding_model = models.Transformer(model_path, max_seq_length=1024)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/sentence_transformers/models/Transformer.py", line 135, in __init__
+    self.tokenizer = AutoTokenizer.from_pretrained(
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/transformers/models/auto/tokenization_auto.py", line 1125, in from_pretrained
+    return tokenizer_class.from_pretrained(pretrained_model_name_or_path, *inputs, **kwargs)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2070, in from_pretrained
+    return cls._from_pretrained(
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2108, in _from_pretrained
+    slow_tokenizer = (cls.slow_tokenizer_class)._from_pretrained(
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/transformers/tokenization_utils_base.py", line 2316, in _from_pretrained
+    tokenizer = cls(*init_inputs, **init_kwargs)
+  File "/root/air-protocol/venv/lib/python3.10/site-packages/transformers/models/roberta/tokenization_roberta.py", line 187, in __init__
+    with open(vocab_file, encoding="utf-8") as vocab_handle:
+TypeError: expected str, bytes or os.PathLike object, not NoneType

@@ -1,0 +1,2189 @@
+{
+  "summary": {
+    "n": 128,
+    "greedy": 53,
+    "oracle": 60,
+    "exact": 53,
+    "medoid": 53,
+    "binding": 53,
+    "supported": 53
+  },
+  "cases": [
+    {
+      "id": "awslabs_fortuna/169",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/196",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/135",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/51",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/184",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/121",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/43",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/182",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/179",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/32",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/136",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/84",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/145",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/56",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/90",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/78",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/113",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/167",
+      "choice": {
+        "exact": 0,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/22",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/157",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/67",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/64",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/86",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/190",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/116",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/144",
+      "choice": {
+        "exact": 2,
+        "medoid": 2,
+        "binding": 1,
+        "supported": 2
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/158",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/97",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/105",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/7",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/122",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/199",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 2,
+        "supported": 2
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/129",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/107",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/160",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/43",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/124",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/140",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/64",
+      "choice": {
+        "exact": 0,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/150",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/113",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/153",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/140",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/139",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/155",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/85",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/59",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/81",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/35",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/173",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/31",
+      "choice": {
+        "exact": 3,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 3
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/105",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/6",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/23",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/114",
+      "choice": {
+        "exact": 2,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 2
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/174",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/45",
+      "choice": {
+        "exact": 0,
+        "medoid": 2,
+        "binding": 2,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/95",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/118",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/82",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/7",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 0,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/149",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/39",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/148",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/193",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/23",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/156",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/38",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 2,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/145",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/191",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/124",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/19",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/122",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/47",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/101",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/169",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 5,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/177",
+      "choice": {
+        "exact": 0,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/46",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/59",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/100",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/100",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/143",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/73",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/80",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/132",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/10",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/128",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 3,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/175",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/77",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/48",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/191",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/130",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/167",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/49",
+      "choice": {
+        "exact": 0,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/149",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/115",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/63",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/112",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/78",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/27",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/95",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/72",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/118",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/197",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/131",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/189",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/65",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/181",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/75",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/98",
+      "choice": {
+        "exact": 0,
+        "medoid": 1,
+        "binding": 4,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/187",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/165",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/94",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/180",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/21",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/62",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 1,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/52",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/122",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/108",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/72",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/6",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pytorch_rl/130",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "google_vizier/8",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/4",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "huggingface_diffusers/113",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "pytorch_rl/36",
+      "choice": {
+        "exact": 3,
+        "medoid": 3,
+        "binding": 3,
+        "supported": 3
+      },
+      "correct": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "awslabs_fortuna/48",
+      "choice": {
+        "exact": 0,
+        "medoid": 0,
+        "binding": 0,
+        "supported": 0
+      },
+      "correct": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "google_vizier/92",
+      "choice": {
+        "exact": 1,
+        "medoid": 1,
+        "binding": 1,
+        "supported": 1
+      },
+      "correct": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
